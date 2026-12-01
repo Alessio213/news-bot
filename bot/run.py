@@ -82,10 +82,9 @@ class Bot:
 
     # ------------------------------------------------------------------ notizie → segnali → ordini
     def process_news(self, allow_new=True, lookback_min=None, record_virtual=True):
+        # Finestra fissa: il feed pubblica le notizie a blocchi e in ritardo, quindi
+        # non riparto dall'ultimo controllo; i doppioni li toglie seen_ids.
         since = self.now - timedelta(minutes=lookback_min or config.MAX_NEWS_AGE_MIN)
-        last = self.state.get("last_news_check")
-        if last and not lookback_min:
-            since = max(since, parse_ts(last) - timedelta(minutes=2))
         news = self.a.news(config.UNIVERSE, iso(since))
         seen = set(self.state["seen_ids"])
         fresh = [n for n in news if str(n["id"]) not in seen]
