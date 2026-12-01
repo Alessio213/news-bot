@@ -203,3 +203,105 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T15:53:25Z,groq,133815098,ABT,2026-12-01T14:31:50Z,UP,0.8,Abbott Receives FDA Approval for Amulet™ 360 Left Atrial Appendage Occluder
 2026-12-01T15:53:25Z,groq,133815107,NOW,2026-12-01T14:31:56Z,NONE,0.85,TTEC Digital Achieves ServiceNow Elite Partner Status
 2026-12-01T15:53:25Z,groq,133816419,GS,2026-12-01T14:32:18Z,UP,0.75,Goldman Sachs Announces $5 Dividend Per Share
+2026-12-01T15:59:26Z,gemini,133692982,CVX,2026-12-01T11:31:12Z,NONE,0.0,SEAMEO and Chevron Partner to Boost STEM Education and Regional Health Initiatives
+2026-12-01T15:59:26Z,gemini,133692983,KO,2026-12-01T11:31:19Z,NONE,0.0,Innocent Drinks Joins Consortium to Advance Sustainable Strawberry Sourcing in Egypt
+2026-12-01T15:59:26Z,gemini,133692985,IBM,2026-12-01T11:31:23Z,NONE,0.0,Odine Named Red Hat Specialized Partner for Container Management
+2026-12-01T15:59:26Z,gemini,133692987,V,2026-12-01T11:31:24Z,NONE,0.0,Visa Launches Visa Marketing 360 (VM360) Platform in Asia Pacific
+2026-12-01T15:59:26Z,gemini,133692988,QCOM,2026-12-01T11:31:24Z,NONE,0.0,Qualcomm Ventures Participates in $93.5 Million Funding Round for Tacit
+2026-12-01T15:59:26Z,gemini,133692990,ORCL,2026-12-01T11:31:27Z,NONE,0.0,Oracle Collaborates with NVIDIA to Integrate Oracle AI Agent Memory with OpenShell
+2026-12-01T15:59:26Z,gemini,133692991,MSFT,2026-12-01T11:31:27Z,NONE,0.0,Persistent Systems and Microsoft Launch Forward Deployed Engineering Program for Enterprise AI
+2026-12-01T15:59:26Z,gemini,133692993,CSCO,2026-12-01T11:31:27Z,NONE,0.0,Cisco Collaborates with NVIDIA on AI Infrastructure and Cybersecurity
+2026-12-01T15:59:26Z,gemini,133692995,TMUS,2026-12-01T11:31:29Z,NONE,0.0,"T-Mobile, Nokia, and NVIDIA Deploy Physical AI Applications on Commercial Network"
+2026-12-01T15:59:26Z,gemini,133692996,AAPL,2026-12-01T11:31:30Z,DOWN,0.6,Apple Updates Legal Complaint Against OpenAI
+2026-12-01T15:59:26Z,gemini,133692998,TXN,2026-12-01T11:31:33Z,NONE,0.0,Texas Instruments' US Manufacturing Expansion Highlighted in NVIDIA Infrastructure Initiative
+2026-12-01T15:59:26Z,gemini,133693004,JPM,2026-12-01T11:31:38Z,DOWN,0.55,Jefferies Adjusts Price Target on JPMorgan Chase
+2026-12-01T15:59:26Z,gemini,133693007,PLTR,2026-12-01T11:31:41Z,UP,0.7,Bernstein Initiates Coverage of Palantir Technologies with Outperform Rating
+2026-12-01T15:59:26Z,gemini,133693011,NVDA,2026-12-01T11:31:51Z,NONE,0.0,NVIDIA Unveils Nemotron 4 Open Model Family
+2026-12-01T15:59:26Z,gemini,133693012,NVDA,2026-12-01T11:31:51Z,NONE,0.0,NVIDIA Launches Space Computing Platform with SpaceX
+2026-12-01T15:59:26Z,gemini,133693013,NVDA,2026-12-01T11:31:51Z,NONE,0.0,NVIDIA Announces New Infrastructure and Software for AI Agents
+2026-12-01T15:59:26Z,gemini,133693014,DIS,2026-12-01T11:31:51Z,UP,0.6,Daiwa Securities Raises Price Target for The Walt Disney Company
+2026-12-01T15:59:26Z,gemini,133693431,AMZN,2026-12-01T11:32:01Z,NONE,0.0,PwC and AWS Announce Three-Year Strategic AI Collaboration
+2026-12-01T15:59:26Z,gemini,133693433,CRM,2026-12-01T11:32:05Z,DOWN,0.6,Truist Securities Adjusts Price Target on Salesforce to $275 From $300
+2026-12-01T15:59:26Z,gemini,133693436,META,2026-12-01T11:32:31Z,UP,0.7,Scotiabank Upgrades Meta Platforms to Sector Outperform
+2026-12-01T15:59:26Z,gemini,133693439,XOM,2026-12-01T11:32:33Z,DOWN,0.6,Exxon Mobil and QatarEnergy's Golden Pass LNG Train 2 Delayed to Q1 2027
+2026-12-01T15:59:26Z,gemini,133719194,LLY,2026-12-01T12:31:21Z,UP,0.6,Biolojic Design Announces Multi-Target Collaboration with Lilly
+2026-12-01T15:59:26Z,gemini,133719195,JNJ,2026-12-01T12:31:24Z,NONE,0.0,Johnson & Johnson Announces Over $850 Million in New U.S. Manufacturing and R&D Investments
+2026-12-01T15:59:26Z,gemini,133719196,JPM,2026-12-01T12:31:27Z,NONE,0.0,JPMorgan Chase Launches Voluntary Investor Voting Program
+2026-12-01T15:59:26Z,gemini,133719197,GS,2026-12-01T12:31:27Z,NONE,0.0,"The Goldman Sachs Group, Inc. Discloses Major Holding in LANXESS Aktiengesellschaft"
+2026-12-01T15:59:26Z,gemini,133719198,KO,2026-12-01T12:31:28Z,DOWN,0.65,Investor Michael Burry Discloses Short Position in The Coca-Cola Company
+2026-12-01T15:59:26Z,gemini,133719199,GE,2026-12-01T12:31:29Z,NONE,0.0,GE Aerospace to Deliver Additional F404-IN20 Engines to India
+2026-12-01T15:59:26Z,gemini,133719203,NVDA,2026-12-01T12:31:32Z,NONE,0.0,NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives
+2026-12-01T15:59:26Z,gemini,133719213,WFC,2026-12-01T12:31:39Z,NONE,0.0,Wells Fargo Releases 2026 Impact of Women-Owned Businesses Report
+2026-12-01T15:59:26Z,gemini,133719216,MA,2026-12-01T12:31:40Z,NONE,0.0,Guggenheim Announces Mastercard Price Target of $795.00
+2026-12-01T15:59:26Z,gemini,133719224,NFLX,2026-12-01T12:31:42Z,NONE,0.0,Italian Court Orders Removal of Scene from Netflix Film
+2026-12-01T15:59:26Z,gemini,133719225,NFLX,2026-12-01T12:31:42Z,NONE,0.0,Netflix-Produced Series 'Blind Sherlock' Wins Rose d'Or Award
+2026-12-01T15:59:26Z,gemini,133719228,DIS,2026-12-01T12:31:44Z,NONE,0.0,Disneyland Resort Announces 2027 Calendar of Events
+2026-12-01T15:59:26Z,gemini,133719229,ABBV,2026-12-01T12:31:46Z,NONE,0.0,AbbVie's ELAHERE® Receives Public Listing in Québec and Saskatchewan
+2026-12-01T15:59:26Z,gemini,133719230,CAT,2026-12-01T12:31:46Z,NONE,0.0,Caterpillar Adopts NVIDIA AI Models for Autonomous Construction Machinery
+2026-12-01T15:59:26Z,gemini,133719749,MS,2026-12-01T12:32:18Z,NONE,0.0,Morgan Stanley Initiates Coverage on MSG Rangers
+2026-12-01T15:59:26Z,gemini,133719770,AMZN,2026-12-01T12:32:38Z,DOWN,0.6,Amazon Announces $13 Billion Convertible Senior Notes Offering
+2026-12-01T15:59:26Z,gemini,133736911,MA,2026-12-01T13:01:23Z,NONE,0.0,Thredd and Creditstar Group Partner to Launch Monefit Mastercard in Estonia
+2026-12-01T15:59:26Z,gemini,133736912,JNJ,2026-12-01T13:01:27Z,UP,0.75,Johnson & Johnson Announces Positive Phase 2b Results for ICOTYDE in Crohn's Disease
+2026-12-01T15:59:26Z,gemini,133736919,PLTR,2026-12-01T13:01:32Z,UP,0.7,Stifel Initiates Coverage of Palantir Technologies with Buy Rating
+2026-12-01T15:59:26Z,gemini,133815057,WMT,2026-12-01T14:31:25Z,NONE,0.0,Walmart Launches Kotomi Harry Potter-Inspired Collection
+2026-12-01T15:59:26Z,gemini,133815058,V,2026-12-01T14:31:27Z,NONE,0.0,Visa Completes Acquisition of BioCatch
+2026-12-01T15:59:26Z,gemini,133815060,PLTR,2026-12-01T14:31:30Z,NONE,0.0,Surf Air Mobility Expands OperatorOS Agreement Powered by Palantir
+2026-12-01T15:59:26Z,gemini,133815063,AMZN,2026-12-01T14:31:35Z,NONE,0.0,iVisa Partners with Amazon to Offer Travel Document Services
+2026-12-01T15:59:26Z,gemini,133815066,ABBV,2026-12-01T14:31:37Z,UP,0.6,AbbVie Announces Positive Phase 3 Results for UBRELVY® in Menstrual Migraine
+2026-12-01T15:59:26Z,gemini,133815067,ABBV,2026-12-01T14:31:37Z,UP,0.6,AbbVie to Advance Bretisilocin to Phase 3 for Major Depressive Disorder
+2026-12-01T15:59:26Z,gemini,133815068,MA,2026-12-01T14:31:38Z,NONE,0.0,Zwipe Launches Branded Mastercard Payment Cards
+2026-12-01T15:59:26Z,gemini,133815089,DIS,2026-12-01T14:31:47Z,NONE,0.0,Disney Vacation Club Announces 2027 Annual Dues Increases
+2026-12-01T15:59:26Z,gemini,133815098,ABT,2026-12-01T14:31:50Z,UP,0.6,Abbott Receives FDA Approval for Amulet™ 360 Left Atrial Appendage Occluder
+2026-12-01T15:59:26Z,gemini,133815107,NOW,2026-12-01T14:31:56Z,NONE,0.0,TTEC Digital Achieves ServiceNow Elite Partner Status
+2026-12-01T15:59:26Z,gemini,133816419,GS,2026-12-01T14:32:18Z,NONE,0.0,Goldman Sachs Announces $5 Dividend Per Share
+2026-12-01T15:59:26Z,groq,133692982,CVX,2026-12-01T11:31:12Z,NONE,0.7,SEAMEO and Chevron Partner to Boost STEM Education and Regional Health Initiatives
+2026-12-01T15:59:26Z,groq,133692983,KO,2026-12-01T11:31:19Z,NONE,0.7,Innocent Drinks Joins Consortium to Advance Sustainable Strawberry Sourcing in Egypt
+2026-12-01T15:59:26Z,groq,133692985,IBM,2026-12-01T11:31:23Z,NONE,0.8,Odine Named Red Hat Specialized Partner for Container Management
+2026-12-01T15:59:26Z,groq,133692987,V,2026-12-01T11:31:24Z,NONE,0.7,Visa Launches Visa Marketing 360 (VM360) Platform in Asia Pacific
+2026-12-01T15:59:26Z,groq,133692988,QCOM,2026-12-01T11:31:24Z,NONE,0.8,Qualcomm Ventures Participates in $93.5 Million Funding Round for Tacit
+2026-12-01T15:59:26Z,groq,133692990,ORCL,2026-12-01T11:31:27Z,UP,0.6,Oracle Collaborates with NVIDIA to Integrate Oracle AI Agent Memory with OpenShell
+2026-12-01T15:59:26Z,groq,133692991,MSFT,2026-12-01T11:31:27Z,UP,0.55,Persistent Systems and Microsoft Launch Forward Deployed Engineering Program for Enterprise AI
+2026-12-01T15:59:26Z,groq,133692993,CSCO,2026-12-01T11:31:27Z,UP,0.55,Cisco Collaborates with NVIDIA on AI Infrastructure and Cybersecurity
+2026-12-01T15:59:26Z,groq,133692995,TMUS,2026-12-01T11:31:29Z,UP,0.55,"T-Mobile, Nokia, and NVIDIA Deploy Physical AI Applications on Commercial Network"
+2026-12-01T15:59:26Z,groq,133692996,AAPL,2026-12-01T11:31:30Z,DOWN,0.6,Apple Updates Legal Complaint Against OpenAI
+2026-12-01T15:59:26Z,groq,133692998,TXN,2026-12-01T11:31:33Z,NONE,0.8,Texas Instruments' US Manufacturing Expansion Highlighted in NVIDIA Infrastructure Initiative
+2026-12-01T15:59:26Z,groq,133693004,JPM,2026-12-01T11:31:38Z,DOWN,0.5,Jefferies Adjusts Price Target on JPMorgan Chase
+2026-12-01T15:59:26Z,groq,133693007,PLTR,2026-12-01T11:31:41Z,UP,0.6,Bernstein Initiates Coverage of Palantir Technologies with Outperform Rating
+2026-12-01T15:59:26Z,groq,133693011,NVDA,2026-12-01T11:31:51Z,UP,0.7,NVIDIA Unveils Nemotron 4 Open Model Family
+2026-12-01T15:59:26Z,groq,133693012,NVDA,2026-12-01T11:31:51Z,UP,0.7,NVIDIA Launches Space Computing Platform with SpaceX
+2026-12-01T15:59:26Z,groq,133693013,NVDA,2026-12-01T11:31:51Z,UP,0.7,NVIDIA Announces New Infrastructure and Software for AI Agents
+2026-12-01T15:59:26Z,groq,133693014,DIS,2026-12-01T11:31:51Z,UP,0.55,Daiwa Securities Raises Price Target for The Walt Disney Company
+2026-12-01T15:59:26Z,groq,133693431,AMZN,2026-12-01T11:32:01Z,UP,0.6,PwC and AWS Announce Three-Year Strategic AI Collaboration
+2026-12-01T15:59:26Z,groq,133693433,CRM,2026-12-01T11:32:05Z,DOWN,0.5,Truist Securities Adjusts Price Target on Salesforce to $275 From $300
+2026-12-01T15:59:26Z,groq,133693436,META,2026-12-01T11:32:31Z,UP,0.6,Scotiabank Upgrades Meta Platforms to Sector Outperform
+2026-12-01T15:59:26Z,groq,133693439,XOM,2026-12-01T11:32:33Z,DOWN,0.6,Exxon Mobil and QatarEnergy's Golden Pass LNG Train 2 Delayed to Q1 2027
+2026-12-01T15:59:26Z,groq,133719194,LLY,2026-12-01T12:31:21Z,UP,0.6,Biolojic Design Announces Multi-Target Collaboration with Lilly
+2026-12-01T15:59:26Z,groq,133719195,JNJ,2026-12-01T12:31:24Z,UP,0.6,Johnson & Johnson Announces Over $850 Million in New U.S. Manufacturing and R&D Investments
+2026-12-01T15:59:26Z,groq,133719196,JPM,2026-12-01T12:31:27Z,NONE,0.8,JPMorgan Chase Launches Voluntary Investor Voting Program
+2026-12-01T15:59:26Z,groq,133719197,GS,2026-12-01T12:31:27Z,NONE,0.8,"The Goldman Sachs Group, Inc. Discloses Major Holding in LANXESS Aktiengesellschaft"
+2026-12-01T15:59:26Z,groq,133719198,KO,2026-12-01T12:31:28Z,DOWN,0.55,Investor Michael Burry Discloses Short Position in The Coca-Cola Company
+2026-12-01T15:59:26Z,groq,133719199,GE,2026-12-01T12:31:29Z,UP,0.6,GE Aerospace to Deliver Additional F404-IN20 Engines to India
+2026-12-01T15:59:26Z,groq,133719203,NVDA,2026-12-01T12:31:32Z,UP,0.65,NVIDIA Announces U.S. Manufacturing Expansion and New Training Initiatives
+2026-12-01T15:59:26Z,groq,133719213,WFC,2026-12-01T12:31:39Z,NONE,0.8,Wells Fargo Releases 2026 Impact of Women-Owned Businesses Report
+2026-12-01T15:59:26Z,groq,133719216,MA,2026-12-01T12:31:40Z,UP,0.6,Guggenheim Announces Mastercard Price Target of $795.00
+2026-12-01T15:59:26Z,groq,133719224,NFLX,2026-12-01T12:31:42Z,NONE,0.7,Italian Court Orders Removal of Scene from Netflix Film
+2026-12-01T15:59:26Z,groq,133719225,NFLX,2026-12-01T12:31:42Z,UP,0.5,Netflix-Produced Series 'Blind Sherlock' Wins Rose d'Or Award
+2026-12-01T15:59:26Z,groq,133719228,DIS,2026-12-01T12:31:44Z,UP,0.55,Disneyland Resort Announces 2027 Calendar of Events
+2026-12-01T15:59:26Z,groq,133719229,ABBV,2026-12-01T12:31:46Z,UP,0.6,AbbVie's ELAHERE® Receives Public Listing in Québec and Saskatchewan
+2026-12-01T15:59:26Z,groq,133719230,CAT,2026-12-01T12:31:46Z,UP,0.6,Caterpillar Adopts NVIDIA AI Models for Autonomous Construction Machinery
+2026-12-01T15:59:26Z,groq,133719749,MS,2026-12-01T12:32:18Z,NONE,0.8,Morgan Stanley Initiates Coverage on MSG Rangers
+2026-12-01T15:59:26Z,groq,133719770,AMZN,2026-12-01T12:32:38Z,NONE,0.6,Amazon Announces $13 Billion Convertible Senior Notes Offering
+2026-12-01T15:59:26Z,groq,133736911,MA,2026-12-01T13:01:23Z,UP,0.55,Thredd and Creditstar Group Partner to Launch Monefit Mastercard in Estonia
+2026-12-01T15:59:26Z,groq,133736912,JNJ,2026-12-01T13:01:27Z,UP,0.7,Johnson & Johnson Announces Positive Phase 2b Results for ICOTYDE in Crohn's Disease
+2026-12-01T15:59:26Z,groq,133736919,PLTR,2026-12-01T13:01:32Z,UP,0.6,Stifel Initiates Coverage of Palantir Technologies with Buy Rating
+2026-12-01T15:59:26Z,groq,133815057,WMT,2026-12-01T14:31:25Z,NONE,0.6,Walmart Launches Kotomi Harry Potter-Inspired Collection
+2026-12-01T15:59:26Z,groq,133815058,V,2026-12-01T14:31:27Z,NONE,0.55,Visa Completes Acquisition of BioCatch
+2026-12-01T15:59:26Z,groq,133815060,PLTR,2026-12-01T14:31:30Z,UP,0.45,Surf Air Mobility Expands OperatorOS Agreement Powered by Palantir
+2026-12-01T15:59:26Z,groq,133815063,AMZN,2026-12-01T14:31:35Z,NONE,0.6,iVisa Partners with Amazon to Offer Travel Document Services
+2026-12-01T15:59:26Z,groq,133815066,ABBV,2026-12-01T14:31:37Z,UP,0.7,AbbVie Announces Positive Phase 3 Results for UBRELVY® in Menstrual Migraine
+2026-12-01T15:59:26Z,groq,133815067,ABBV,2026-12-01T14:31:37Z,UP,0.65,AbbVie to Advance Bretisilocin to Phase 3 for Major Depressive Disorder
+2026-12-01T15:59:26Z,groq,133815068,MA,2026-12-01T14:31:38Z,NONE,0.8,Zwipe Launches Branded Mastercard Payment Cards
+2026-12-01T15:59:26Z,groq,133815089,DIS,2026-12-01T14:31:47Z,NONE,0.6,Disney Vacation Club Announces 2027 Annual Dues Increases
+2026-12-01T15:59:26Z,groq,133815098,ABT,2026-12-01T14:31:50Z,UP,0.75,Abbott Receives FDA Approval for Amulet™ 360 Left Atrial Appendage Occluder
+2026-12-01T15:59:26Z,groq,133815107,NOW,2026-12-01T14:31:56Z,NONE,0.8,TTEC Digital Achieves ServiceNow Elite Partner Status
+2026-12-01T15:59:26Z,groq,133816419,GS,2026-12-01T14:32:18Z,UP,0.7,Goldman Sachs Announces $5 Dividend Per Share
