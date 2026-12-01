@@ -128,6 +128,8 @@ class Bot:
         for name, clf in self.models.items():
             try:
                 results[name] = clf.classify(items, self.now)
+                for e in getattr(clf, "errors", []):  # blocchi persi, ma il resto è valido
+                    self._err(f"llm:{name}", e)
             except Exception as e:  # un modello giù non deve fermare l'altro
                 self._err(f"llm:{name}", e)
 
