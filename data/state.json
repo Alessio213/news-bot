@@ -235,9 +235,39 @@
   "yh-da5c1da2d95eb894",
   "t:trump media borrowed against bitcoin to pay off its bitcoin debt",
   "yh-9e1169669c008f12",
-  "t:jensen huang faces congress should you still bet on nvidia"
+  "t:jensen huang faces congress should you still bet on nvidia",
+  "yh-6b03b86555b97377",
+  "t:ford to stop making cars in germany after nearly 100 years most expensive place in the world",
+  "yh-d82ea2f09679bd15",
+  "t:anthropic gains 3 as dan ives starts coverage at outperform with 120 target microsoft slides 3 alphabet ticks up",
+  "yh-210d761c78457ea7",
+  "t:run it see it mekorma payment hub brings low touch payment processing and high visibility to microsoft dynamics 365 business central",
+  "yh-cc8eb9b0f4280dcf",
+  "t:why dutch bros may be the better coffee stock than starbucks",
+  "yh-b935e3a9a6ef603d",
+  "t:top midday stories trump serious about us stake in nvidia jensen huang denies providing sensitive information to alice huang",
+  "yh-613abf6ad4ff8d29",
+  "t:tesla is still down 6 this year but cathie wood is defending it can tsla stock hit 500 by 2027",
+  "yh-e26feacfbbb08dbc",
+  "t:billionaire investor bill ackman just issued a stern warning to fed chair kevin warsh",
+  "yh-4852fb4da5bd789f",
+  "t:if palantir maintains its growth here s what its stock could be worth in 2030",
+  "yh-d0b7b47a50edac94",
+  "t:why bloom energy exploded higher today",
+  "yh-49c9ea4851890e2f",
+  "t:trump backs nvidia s jensen huang we have to let him get back to business",
+  "yh-38705b650d9926a2",
+  "t:why is nvidia stock up while jensen huang gets grilled in dc",
+  "yh-b4424dfb81cd068c",
+  "t:what is behind alphabet stock s monday jump",
+  "yh-dcde560d29387579",
+  "t:what sent coreweave stock higher",
+  "yh-43cf2b60e3507f51",
+  "t:micron technology sees tighter memory supply through 2028 plans buyback restart",
+  "yh-60efed9a9710e462",
+  "t:what nio nio said on its q3 earnings call"
  ],
- "last_news_check": "2026-12-01T17:07:53Z",
+ "last_news_check": "2026-12-01T17:18:54Z",
  "open_virtual": [
   {
    "day": "2026-12-01",
@@ -447,6 +477,28 @@
    "entry_time": "2026-12-01T17:01:43Z",
    "entry_price": 156.99,
    "headline": "Stocks climb as post-Nvidia tech rebound holds"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "gemini",
+   "symbol": "MU",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-43cf2b60e3507f51",
+   "entry_time": "2026-12-01T17:17:20Z",
+   "entry_price": 718.495,
+   "headline": "Micron Technology Sees Tighter Memory Supply Through 2028, Plans Buyback Restart"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "NIO",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-60efed9a9710e462",
+   "entry_time": "2026-12-01T17:17:20Z",
+   "entry_price": 2.635,
+   "headline": "What NIO (NIO) Said on Its Q3 Earnings Call"
   }
  ],
  "last_open_day": "2026-12-01",
@@ -454,5 +506,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-01T17:07:53Z"
+ "yahoo_last": "2026-12-01T17:17:20Z"
 }

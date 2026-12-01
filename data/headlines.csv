@@ -1264,3 +1264,49 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T17:07:53Z,groq,yh-9e1169669c008f12,NVDA,2026-12-01T17:06:11Z,NONE,0.9,Jensen Huang faces Congress. Should you still bet on Nvidia?
 2026-12-01T17:07:53Z,groq,yh-9e1169669c008f12,TSLA,2026-12-01T17:06:11Z,NONE,0.9,Jensen Huang faces Congress. Should you still bet on Nvidia?
 2026-12-01T17:07:53Z,groq,yh-9e1169669c008f12,TSM,2026-12-01T17:06:11Z,NONE,0.7,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:11:09Z,gemini,yh-6b03b86555b97377,F,2026-12-01T16:51:41Z,UP,0.6,Ford to stop making cars in Germany after nearly 100 years: ‘Most expensive place in the world’
+2026-12-01T17:11:09Z,gemini,yh-d82ea2f09679bd15,AMZN,2026-12-01T17:02:20Z,NONE,0.5,"Anthropic Gains 3% as Dan Ives Starts Coverage at Outperform With $120 Target; Microsoft Slides 3%, Alphabet Ticks Up"
+2026-12-01T17:11:09Z,groq,yh-6b03b86555b97377,F,2026-12-01T16:51:41Z,DOWN,0.8,Ford to stop making cars in Germany after nearly 100 years: ‘Most expensive place in the world’
+2026-12-01T17:11:09Z,groq,yh-d82ea2f09679bd15,AMZN,2026-12-01T17:02:20Z,NONE,0.9,"Anthropic Gains 3% as Dan Ives Starts Coverage at Outperform With $120 Target; Microsoft Slides 3%, Alphabet Ticks Up"
+2026-12-01T17:14:13Z,gemini,yh-210d761c78457ea7,MSFT,2026-12-01T17:01:00Z,NONE,0.0,Run It. See It. Mekorma Payment Hub Brings Low-Touch Payment Processing and High Visibility to Microsoft Dynamics 365 Business Central
+2026-12-01T17:14:13Z,gemini,yh-cc8eb9b0f4280dcf,NVDA,2026-12-01T17:02:02Z,NONE,0.0,Why Dutch Bros May Be the Better Coffee Stock Than Starbucks
+2026-12-01T17:14:13Z,gemini,yh-b935e3a9a6ef603d,NVDA,2026-12-01T17:03:11Z,UP,0.5,Top Midday Stories: Trump Serious About US Stake in Nvidia; Jensen Huang Denies Providing Sensitive Information to Alice Huang
+2026-12-01T17:14:13Z,gemini,yh-613abf6ad4ff8d29,F,2026-12-01T17:03:26Z,NONE,0.0,"Tesla Is Still Down 6% This Year, but Cathie Wood Is Defending It. Can TSLA Stock Hit $500 by 2027?"
+2026-12-01T17:14:13Z,gemini,yh-613abf6ad4ff8d29,RIVN,2026-12-01T17:03:26Z,NONE,0.0,"Tesla Is Still Down 6% This Year, but Cathie Wood Is Defending It. Can TSLA Stock Hit $500 by 2027?"
+2026-12-01T17:14:13Z,gemini,yh-613abf6ad4ff8d29,TSLA,2026-12-01T17:03:26Z,NONE,0.0,"Tesla Is Still Down 6% This Year, but Cathie Wood Is Defending It. Can TSLA Stock Hit $500 by 2027?"
+2026-12-01T17:14:13Z,gemini,yh-e26feacfbbb08dbc,NVDA,2026-12-01T17:04:02Z,NONE,0.0,Billionaire Investor Bill Ackman Just Issued a Stern Warning to Fed Chair Kevin Warsh
+2026-12-01T17:14:13Z,gemini,yh-4852fb4da5bd789f,PLTR,2026-12-01T17:04:14Z,NONE,0.0,"If Palantir Maintains Its Growth, Here’s What Its Stock Could Be Worth in 2030"
+2026-12-01T17:14:13Z,gemini,yh-d0b7b47a50edac94,NVDA,2026-12-01T17:04:30Z,NONE,0.0,Why Bloom Energy Exploded Higher Today
+2026-12-01T17:14:13Z,gemini,yh-49c9ea4851890e2f,NVDA,2026-12-01T17:08:12Z,UP,0.6,Trump backs Nvidia's Jensen Huang: 'We have to let him get back to business'
+2026-12-01T17:14:13Z,gemini,yh-38705b650d9926a2,CRWD,2026-12-01T17:13:34Z,NONE,0.0,Why is Nvidia stock up while Jensen Huang gets grilled in DC?
+2026-12-01T17:14:13Z,gemini,yh-38705b650d9926a2,GOOGL,2026-12-01T17:13:34Z,NONE,0.0,Why is Nvidia stock up while Jensen Huang gets grilled in DC?
+2026-12-01T17:14:13Z,gemini,yh-38705b650d9926a2,INTC,2026-12-01T17:13:34Z,NONE,0.0,Why is Nvidia stock up while Jensen Huang gets grilled in DC?
+2026-12-01T17:14:13Z,gemini,yh-38705b650d9926a2,MU,2026-12-01T17:13:34Z,NONE,0.0,Why is Nvidia stock up while Jensen Huang gets grilled in DC?
+2026-12-01T17:14:13Z,gemini,yh-38705b650d9926a2,NVDA,2026-12-01T17:13:34Z,UP,0.5,Why is Nvidia stock up while Jensen Huang gets grilled in DC?
+2026-12-01T17:14:13Z,gemini,yh-38705b650d9926a2,PANW,2026-12-01T17:13:34Z,NONE,0.0,Why is Nvidia stock up while Jensen Huang gets grilled in DC?
+2026-12-01T17:14:13Z,groq,yh-210d761c78457ea7,MSFT,2026-12-01T17:01:00Z,NONE,0.9,Run It. See It. Mekorma Payment Hub Brings Low-Touch Payment Processing and High Visibility to Microsoft Dynamics 365 Business Central
+2026-12-01T17:14:13Z,groq,yh-cc8eb9b0f4280dcf,NVDA,2026-12-01T17:02:02Z,NONE,0.95,Why Dutch Bros May Be the Better Coffee Stock Than Starbucks
+2026-12-01T17:14:13Z,groq,yh-b935e3a9a6ef603d,NVDA,2026-12-01T17:03:11Z,NONE,0.8,Top Midday Stories: Trump Serious About US Stake in Nvidia; Jensen Huang Denies Providing Sensitive Information to Alice Huang
+2026-12-01T17:14:13Z,groq,yh-613abf6ad4ff8d29,F,2026-12-01T17:03:26Z,NONE,0.95,"Tesla Is Still Down 6% This Year, but Cathie Wood Is Defending It. Can TSLA Stock Hit $500 by 2027?"
+2026-12-01T17:14:13Z,groq,yh-613abf6ad4ff8d29,RIVN,2026-12-01T17:03:26Z,NONE,0.95,"Tesla Is Still Down 6% This Year, but Cathie Wood Is Defending It. Can TSLA Stock Hit $500 by 2027?"
+2026-12-01T17:14:13Z,groq,yh-613abf6ad4ff8d29,TSLA,2026-12-01T17:03:26Z,NONE,0.85,"Tesla Is Still Down 6% This Year, but Cathie Wood Is Defending It. Can TSLA Stock Hit $500 by 2027?"
+2026-12-01T17:14:13Z,groq,yh-e26feacfbbb08dbc,NVDA,2026-12-01T17:04:02Z,NONE,0.9,Billionaire Investor Bill Ackman Just Issued a Stern Warning to Fed Chair Kevin Warsh
+2026-12-01T17:14:13Z,groq,yh-4852fb4da5bd789f,PLTR,2026-12-01T17:04:14Z,NONE,0.9,"If Palantir Maintains Its Growth, Here’s What Its Stock Could Be Worth in 2030"
+2026-12-01T17:14:13Z,groq,yh-d0b7b47a50edac94,NVDA,2026-12-01T17:04:30Z,NONE,0.9,Why Bloom Energy Exploded Higher Today
+2026-12-01T17:14:13Z,groq,yh-49c9ea4851890e2f,NVDA,2026-12-01T17:08:12Z,UP,0.7,Trump backs Nvidia's Jensen Huang: 'We have to let him get back to business'
+2026-12-01T17:14:13Z,groq,yh-38705b650d9926a2,CRWD,2026-12-01T17:13:34Z,NONE,0.95,Why is Nvidia stock up while Jensen Huang gets grilled in DC?
+2026-12-01T17:14:13Z,groq,yh-38705b650d9926a2,GOOGL,2026-12-01T17:13:34Z,NONE,0.95,Why is Nvidia stock up while Jensen Huang gets grilled in DC?
+2026-12-01T17:14:13Z,groq,yh-38705b650d9926a2,INTC,2026-12-01T17:13:34Z,NONE,0.95,Why is Nvidia stock up while Jensen Huang gets grilled in DC?
+2026-12-01T17:14:13Z,groq,yh-38705b650d9926a2,MU,2026-12-01T17:13:34Z,NONE,0.95,Why is Nvidia stock up while Jensen Huang gets grilled in DC?
+2026-12-01T17:14:13Z,groq,yh-38705b650d9926a2,NVDA,2026-12-01T17:13:34Z,UP,0.75,Why is Nvidia stock up while Jensen Huang gets grilled in DC?
+2026-12-01T17:14:13Z,groq,yh-38705b650d9926a2,PANW,2026-12-01T17:13:34Z,NONE,0.9,Why is Nvidia stock up while Jensen Huang gets grilled in DC?
+2026-12-01T17:17:20Z,gemini,yh-b4424dfb81cd068c,GOOGL,2026-12-01T16:59:19Z,NONE,0.0,What Is Behind Alphabet Stock's Monday Jump?
+2026-12-01T17:17:20Z,gemini,yh-dcde560d29387579,GOOGL,2026-12-01T17:01:24Z,NONE,0.0,What Sent CoreWeave Stock Higher?
+2026-12-01T17:17:20Z,gemini,yh-dcde560d29387579,META,2026-12-01T17:01:24Z,NONE,0.0,What Sent CoreWeave Stock Higher?
+2026-12-01T17:17:20Z,gemini,yh-43cf2b60e3507f51,MU,2026-12-01T17:13:33Z,UP,0.8,"Micron Technology Sees Tighter Memory Supply Through 2028, Plans Buyback Restart"
+2026-12-01T17:17:20Z,gemini,yh-60efed9a9710e462,NIO,2026-12-01T17:13:33Z,NONE,0.2,What NIO (NIO) Said on Its Q3 Earnings Call
+2026-12-01T17:17:20Z,groq,yh-b4424dfb81cd068c,GOOGL,2026-12-01T16:59:19Z,NONE,0.6,What Is Behind Alphabet Stock's Monday Jump?
+2026-12-01T17:17:20Z,groq,yh-dcde560d29387579,GOOGL,2026-12-01T17:01:24Z,NONE,0.6,What Sent CoreWeave Stock Higher?
+2026-12-01T17:17:20Z,groq,yh-dcde560d29387579,META,2026-12-01T17:01:24Z,NONE,0.7,What Sent CoreWeave Stock Higher?
+2026-12-01T17:17:20Z,groq,yh-43cf2b60e3507f51,MU,2026-12-01T17:13:33Z,UP,0.8,"Micron Technology Sees Tighter Memory Supply Through 2028, Plans Buyback Restart"
+2026-12-01T17:17:20Z,groq,yh-60efed9a9710e462,NIO,2026-12-01T17:13:33Z,UP,0.7,What NIO (NIO) Said on Its Q3 Earnings Call
