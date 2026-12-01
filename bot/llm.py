@@ -86,7 +86,7 @@ class _Base:
     def __init__(self, session=None):
         self.s = session or requests.Session()
 
-    def _post(self, url, headers, body, retries=2):
+    def _post(self, url, headers, body, retries=3):
         last = None
         for attempt in range(retries + 1):
             r = self.s.request("POST", url, headers=headers, json=body, timeout=60)
@@ -94,17 +94,27 @@ class _Base:
                 return r.json()
             last = f"{r.status_code}: {r.text[:300]}"
             if r.status_code in (429, 500, 502, 503, 504) and attempt < retries:
-                SLEEP(5 * (attempt + 1))
+                m = re.search(r"try again in ([0-9.]+)s", r.text or "")
+                SLEEP(min(float(m.group(1)) + 1, 30) if m else 5 * (attempt + 1))
                 continue
             break
         raise LLMError(f"{self.name} -> {last}")
 
+    batch_size = config.LLM_BATCH_SIZE
+
     def classify(self, items, now):
-        out = {}
-        for i in range(0, len(items), config.LLM_BATCH_SIZE):
-            chunk = items[i:i + config.LLM_BATCH_SIZE]
-            text = self._ask(build_user_prompt(chunk, now))
+        """Valuta a blocchi. Se un blocco fallisce tiene gli altri; errore solo se falliscono tutti."""
+        out, self.errors = {}, []
+        for i in range(0, len(items), self.batch_size):
+            chunk = items[i:i + self.batch_size]
+            try:
+                text = self._ask(build_user_prompt(chunk, now))
+            except LLMError as e:
+                self.errors.append(str(e))
+                continue
             out.update(parse_results(text, {it["id"] for it in chunk}))
+        if self.errors and not out:
+            raise LLMError(self.errors[0])
         return out
 
 
@@ -132,6 +142,7 @@ class GeminiClassifier(_Base):
 
 class GroqClassifier(_Base):
     name = "groq"
+    batch_size = 15  # il piano gratis di Groq ha un limite di token al minuto basso
 
     def __init__(self, api_key, model=config.GROQ_MODEL, session=None):
         super().__init__(session)
