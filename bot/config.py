@@ -33,7 +33,7 @@ MIN_CONFIDENCE = float(_env("MIN_CONFIDENCE", "0.7"))
 POSITION_PCT = float(_env("POSITION_PCT", "0.05"))       # 5% del conto per operazione
 MAX_POSITIONS = int(_env("MAX_POSITIONS", "10"))
 ALLOW_SHORT = _env("ALLOW_SHORT", "true").lower() == "true"
-MAX_NEWS_AGE_MIN = int(_env("MAX_NEWS_AGE_MIN", "30"))   # notizie più vecchie: ignorate
+MAX_NEWS_AGE_MIN = int(_env("MAX_NEWS_AGE_MIN", "60"))   # notizie più vecchie: ignorate
 NO_NEW_TRADES_BEFORE_CLOSE_MIN = 30                      # niente nuove entrate a fine giornata
 CLOSEOUT_BEFORE_CLOSE_MIN = 25                           # chiude tutto prima della chiusura
 LLM_BATCH_SIZE = 40                                      # notizie per singola richiesta
