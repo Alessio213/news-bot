@@ -43,7 +43,12 @@ jobs:
           PRIMARY_MODEL: ${{ vars.PRIMARY_MODEL }}
           MIN_CONFIDENCE: ${{ vars.MIN_CONFIDENCE }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
-        run: python -m bot.run
+        run: |
+          if [ -z "$ALPACA_API_KEY" ] || [ -z "$ALPACA_SECRET_KEY" ]; then
+            echo "Segreti Alpaca non ancora configurati: salto questo giro."
+            exit 0
+          fi
+          python -m bot.run
 
       - name: Salva i registri
         if: always()
