@@ -8,3 +8,4 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-01T16:45:44Z,open,gemini,APP,buy,11,433.05,0.7,yh-de4bff0dd5e46843,ok,AppLovin Soars 6% on Bullish Susquehanna Initiation With $550 Price Target
 2026-12-01T16:55:31Z,open,gemini,IONQ,buy,177,28.18,0.7,yh-b857fd45b66c1bd3,ok,Nvidia and AMD Send Quantum Computing Stocks Higher With New Deal
 2026-12-01T17:17:20Z,open,gemini,MU,buy,6,718.495,0.8,yh-43cf2b60e3507f51,ok,"Micron Technology Sees Tighter Memory Supply Through 2028, Plans Buyback Restart"
+2026-12-01T17:29:38Z,open,gemini,NIO,sell,1890,2.645,0.7,yh-b1f53911f424d427,ok,Nio Revenue Surges 56% but Weak Q4 Outlook Raises Concerns
