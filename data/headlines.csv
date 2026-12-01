@@ -1625,3 +1625,65 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T18:22:24Z,groq,yh-c81a17aedce843cb,NVDA,2026-12-01T18:12:13Z,DOWN,0.6,Washington Wants Robots. Beijing Won’t Give Them Away Easily.
 2026-12-01T18:22:24Z,groq,yh-26e1508beb9bbc3d,JPM,2026-12-01T18:18:14Z,DOWN,0.7,JPMorgan has bad news for Americans waiting to buy a home
 2026-12-01T18:22:24Z,groq,yh-9a935e0dbd66e654,NVDA,2026-12-01T18:19:33Z,DOWN,0.55,Nvidia's governance issue is 'perfectly fixable' while overlooked by investors
+2026-12-01T18:25:29Z,gemini,yh-8d950d3192cc6fb4,CAT,2026-12-01T18:02:14Z,NONE,0.2,What Has The Market Missed In CAT Stock's Drop?
+2026-12-01T18:25:29Z,gemini,yh-7ec3b98cc3754378,RIOT,2026-12-01T18:02:14Z,NONE,0.3,What Moved Applied Digital Stock On Monday?
+2026-12-01T18:25:29Z,gemini,yh-71a52a8210338abe,XOM,2026-12-01T18:04:22Z,NONE,0.2,Is ExxonMobil Stock's Next Growth Already Underway?
+2026-12-01T18:25:29Z,gemini,yh-8e195cdfd5fc7165,GOOGL,2026-12-01T18:06:29Z,NONE,0.2,What Could Send Alphabet Stock Higher?
+2026-12-01T18:25:29Z,gemini,yh-0912def6e2664448,HD,2026-12-01T18:08:35Z,NONE,0.2,Should Home Depot Shareholders Be Worried Now?
+2026-12-01T18:25:29Z,gemini,yh-88491f156db6792b,COIN,2026-12-01T18:13:47Z,UP,0.75,Coinbase Stocks Jump 8.46% as Anthropic Encryption Fears Ease
+2026-12-01T18:25:29Z,gemini,yh-2eb1c77cfaa86792,MSFT,2026-12-01T18:15:47Z,DOWN,0.7,Microsoft Stocks Slip 1.77% as Amazon Takes Aim at Office With AI Apps
+2026-12-01T18:25:29Z,gemini,yh-9d0df0e184d049ca,AMD,2026-12-01T18:18:05Z,UP,0.8,AMD Stock Soars After Waymo Chooses Advanced Micro’s Processors To Power Robotaxi Fleet
+2026-12-01T18:25:29Z,gemini,yh-9d0df0e184d049ca,GOOGL,2026-12-01T18:18:05Z,NONE,0.4,AMD Stock Soars After Waymo Chooses Advanced Micro’s Processors To Power Robotaxi Fleet
+2026-12-01T18:25:29Z,gemini,yh-48556df842873f32,COIN,2026-12-01T18:19:58Z,UP,0.6,Coinbase Drops Blunt Verdict on Anthropic Quantum Threat to Bitcoin
+2026-12-01T18:25:29Z,groq,yh-8d950d3192cc6fb4,CAT,2026-12-01T18:02:14Z,NONE,0.6,What Has The Market Missed In CAT Stock's Drop?
+2026-12-01T18:25:29Z,groq,yh-7ec3b98cc3754378,RIOT,2026-12-01T18:02:14Z,NONE,0.6,What Moved Applied Digital Stock On Monday?
+2026-12-01T18:25:29Z,groq,yh-71a52a8210338abe,XOM,2026-12-01T18:04:22Z,NONE,0.6,Is ExxonMobil Stock's Next Growth Already Underway?
+2026-12-01T18:25:29Z,groq,yh-8e195cdfd5fc7165,GOOGL,2026-12-01T18:06:29Z,NONE,0.6,What Could Send Alphabet Stock Higher?
+2026-12-01T18:25:29Z,groq,yh-0912def6e2664448,HD,2026-12-01T18:08:35Z,NONE,0.6,Should Home Depot Shareholders Be Worried Now?
+2026-12-01T18:25:29Z,groq,yh-88491f156db6792b,COIN,2026-12-01T18:13:47Z,UP,0.9,Coinbase Stocks Jump 8.46% as Anthropic Encryption Fears Ease
+2026-12-01T18:25:29Z,groq,yh-2eb1c77cfaa86792,MSFT,2026-12-01T18:15:47Z,DOWN,0.85,Microsoft Stocks Slip 1.77% as Amazon Takes Aim at Office With AI Apps
+2026-12-01T18:25:29Z,groq,yh-9d0df0e184d049ca,AMD,2026-12-01T18:18:05Z,UP,0.9,AMD Stock Soars After Waymo Chooses Advanced Micro’s Processors To Power Robotaxi Fleet
+2026-12-01T18:25:29Z,groq,yh-9d0df0e184d049ca,GOOGL,2026-12-01T18:18:05Z,NONE,0.6,AMD Stock Soars After Waymo Chooses Advanced Micro’s Processors To Power Robotaxi Fleet
+2026-12-01T18:25:29Z,groq,yh-48556df842873f32,COIN,2026-12-01T18:19:58Z,NONE,0.6,Coinbase Drops Blunt Verdict on Anthropic Quantum Threat to Bitcoin
+2026-12-01T18:28:36Z,gemini,yh-82bd2e894f90646a,CSCO,2026-12-01T18:17:06Z,NONE,0.0,Fundstrat’s Tom Lee Says 2027 Could Bring a 20% Gain for the S&P 500
+2026-12-01T18:28:36Z,gemini,yh-82bd2e894f90646a,NVDA,2026-12-01T18:17:06Z,NONE,0.0,Fundstrat’s Tom Lee Says 2027 Could Bring a 20% Gain for the S&P 500
+2026-12-01T18:28:36Z,gemini,yh-82bd2e894f90646a,SOFI,2026-12-01T18:17:06Z,NONE,0.0,Fundstrat’s Tom Lee Says 2027 Could Bring a 20% Gain for the S&P 500
+2026-12-01T18:28:36Z,gemini,yh-a3a16dac03759b15,BA,2026-12-01T18:17:13Z,NONE,0.0,Archer Aviation Had a Negative November but It’s Up 6% Today: Can the Buyers Get ACHR Stock to $4 This Year?
+2026-12-01T18:28:36Z,groq,yh-82bd2e894f90646a,CSCO,2026-12-01T18:17:06Z,NONE,0.9,Fundstrat’s Tom Lee Says 2027 Could Bring a 20% Gain for the S&P 500
+2026-12-01T18:28:36Z,groq,yh-82bd2e894f90646a,NVDA,2026-12-01T18:17:06Z,NONE,0.9,Fundstrat’s Tom Lee Says 2027 Could Bring a 20% Gain for the S&P 500
+2026-12-01T18:28:36Z,groq,yh-82bd2e894f90646a,SOFI,2026-12-01T18:17:06Z,NONE,0.9,Fundstrat’s Tom Lee Says 2027 Could Bring a 20% Gain for the S&P 500
+2026-12-01T18:28:36Z,groq,yh-a3a16dac03759b15,BA,2026-12-01T18:17:13Z,NONE,0.9,Archer Aviation Had a Negative November but It’s Up 6% Today: Can the Buyers Get ACHR Stock to $4 This Year?
+2026-12-01T18:31:46Z,gemini,yh-0332ebf30c67ac1b,NVDA,2026-12-01T17:58:51Z,DOWN,0.6,Meet Tim Teter: Jensen Huang’s $14M legal ‘pit bull’ facing scrutiny over his own DC dealings
+2026-12-01T18:31:46Z,gemini,yh-fe6cdd26ac30f91f,NVDA,2026-12-01T18:20:02Z,NONE,0.5,Nvidia Stock Is Down 39%. Is It a No-Brainer Buy at $149 or a Value Trap?
+2026-12-01T18:31:46Z,gemini,yh-b313cc3844be26f6,AAPL,2026-12-01T18:23:28Z,NONE,0.5,Rising AI App Adoption Drives High-Margin Services Growth for Apple (AAPL)
+2026-12-01T18:31:46Z,gemini,yh-b313cc3844be26f6,MSTR,2026-12-01T18:23:28Z,NONE,0.8,Rising AI App Adoption Drives High-Margin Services Growth for Apple (AAPL)
+2026-12-01T18:31:46Z,gemini,yh-c0fda1e9b07816f3,NIO,2026-12-01T18:29:03Z,NONE,0.7,Sector Update: Consumer Stocks Mixed Tuesday Afternoon
+2026-12-01T18:31:46Z,groq,yh-0332ebf30c67ac1b,NVDA,2026-12-01T17:58:51Z,NONE,0.6,Meet Tim Teter: Jensen Huang’s $14M legal ‘pit bull’ facing scrutiny over his own DC dealings
+2026-12-01T18:31:46Z,groq,yh-fe6cdd26ac30f91f,NVDA,2026-12-01T18:20:02Z,NONE,0.6,Nvidia Stock Is Down 39%. Is It a No-Brainer Buy at $149 or a Value Trap?
+2026-12-01T18:31:46Z,groq,yh-b313cc3844be26f6,AAPL,2026-12-01T18:23:28Z,UP,0.75,Rising AI App Adoption Drives High-Margin Services Growth for Apple (AAPL)
+2026-12-01T18:31:46Z,groq,yh-b313cc3844be26f6,MSTR,2026-12-01T18:23:28Z,NONE,0.6,Rising AI App Adoption Drives High-Margin Services Growth for Apple (AAPL)
+2026-12-01T18:31:46Z,groq,yh-c0fda1e9b07816f3,NIO,2026-12-01T18:29:03Z,NONE,0.6,Sector Update: Consumer Stocks Mixed Tuesday Afternoon
+2026-12-01T18:34:50Z,gemini,yh-c6529b54150b9de0,NOW,2026-12-01T18:07:24Z,NONE,0.0,ServiceNow (NOW) Integrates Pay Transparency Compliance Into HR Workflows
+2026-12-01T18:34:50Z,gemini,yh-1cc3740d7fa800c3,CRM,2026-12-01T18:08:12Z,NONE,0.0,Salesforce (CRM) Could Be 34% Undervalued As Earnings Near
+2026-12-01T18:34:50Z,gemini,yh-2af651374339cd3d,SNOW,2026-12-01T18:12:09Z,NONE,0.0,Why Is Snowflake Stock Going Up?
+2026-12-01T18:34:50Z,gemini,yh-cf6484f524ca70d9,IONQ,2026-12-01T18:14:17Z,NONE,0.0,What Is The Biggest Threat To IonQ Stock Now?
+2026-12-01T18:34:50Z,gemini,yh-36a94f2c7d60f968,PM,2026-12-01T18:15:08Z,NONE,0.0,How Investors Are Reacting To Altria Group (MO) Profit From Cigarette Exports
+2026-12-01T18:34:50Z,gemini,yh-83a86b0c606475f8,PANW,2026-12-01T18:16:25Z,NONE,0.0,Could You Have Seen Palo Alto Networks' Run Coming?
+2026-12-01T18:34:50Z,gemini,yh-de2671ec0dd55cc4,AAL,2026-12-01T18:16:25Z,NONE,0.0,Is American Airlines' Next Big Thing Already Here?
+2026-12-01T18:34:50Z,gemini,yh-96fd192eaacc8d7c,TSLA,2026-12-01T18:18:32Z,NONE,0.0,Why Should Tesla Stock Holders Watch One Shrinking Number?
+2026-12-01T18:34:50Z,gemini,yh-55517c03b05d05cd,V,2026-12-01T18:20:39Z,NONE,0.0,How Much Of Visa Stock Rides On Its Bank Deals?
+2026-12-01T18:34:50Z,gemini,yh-bad040869ee6c2f5,NVDA,2026-12-01T18:24:07Z,NONE,0.0,Sector Update: Tech Stocks Gain Tuesday Afternoon
+2026-12-01T18:34:50Z,gemini,yh-78630bbf3bfc307d,NVDA,2026-12-01T18:28:28Z,NONE,0.0,Trump Dumps Bitcoin to Save Trump Media Merger
+2026-12-01T18:34:50Z,gemini,yh-31aec76c62016e3a,DDOG,2026-12-01T18:30:00Z,UP,0.6,Datadog Named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud and AI Financial Management Tools
+2026-12-01T18:34:50Z,groq,yh-c6529b54150b9de0,NOW,2026-12-01T18:07:24Z,UP,0.6,ServiceNow (NOW) Integrates Pay Transparency Compliance Into HR Workflows
+2026-12-01T18:34:50Z,groq,yh-1cc3740d7fa800c3,CRM,2026-12-01T18:08:12Z,UP,0.65,Salesforce (CRM) Could Be 34% Undervalued As Earnings Near
+2026-12-01T18:34:50Z,groq,yh-2af651374339cd3d,SNOW,2026-12-01T18:12:09Z,NONE,0.8,Why Is Snowflake Stock Going Up?
+2026-12-01T18:34:50Z,groq,yh-cf6484f524ca70d9,IONQ,2026-12-01T18:14:17Z,DOWN,0.7,What Is The Biggest Threat To IonQ Stock Now?
+2026-12-01T18:34:50Z,groq,yh-36a94f2c7d60f968,PM,2026-12-01T18:15:08Z,NONE,0.8,How Investors Are Reacting To Altria Group (MO) Profit From Cigarette Exports
+2026-12-01T18:34:50Z,groq,yh-83a86b0c606475f8,PANW,2026-12-01T18:16:25Z,UP,0.6,Could You Have Seen Palo Alto Networks' Run Coming?
+2026-12-01T18:34:50Z,groq,yh-de2671ec0dd55cc4,AAL,2026-12-01T18:16:25Z,DOWN,0.65,Is American Airlines' Next Big Thing Already Here?
+2026-12-01T18:34:50Z,groq,yh-96fd192eaacc8d7c,TSLA,2026-12-01T18:18:32Z,DOWN,0.75,Why Should Tesla Stock Holders Watch One Shrinking Number?
+2026-12-01T18:34:50Z,groq,yh-55517c03b05d05cd,V,2026-12-01T18:20:39Z,UP,0.55,How Much Of Visa Stock Rides On Its Bank Deals?
+2026-12-01T18:34:50Z,groq,yh-bad040869ee6c2f5,NVDA,2026-12-01T18:24:07Z,NONE,0.9,Sector Update: Tech Stocks Gain Tuesday Afternoon
+2026-12-01T18:34:50Z,groq,yh-78630bbf3bfc307d,NVDA,2026-12-01T18:28:28Z,NONE,0.9,Trump Dumps Bitcoin to Save Trump Media Merger
+2026-12-01T18:34:50Z,groq,yh-31aec76c62016e3a,DDOG,2026-12-01T18:30:00Z,UP,0.7,Datadog Named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud and AI Financial Management Tools
