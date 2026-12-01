@@ -2069,3 +2069,29 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T20:07:25Z,groq,yh-2a69405043eb756f,AMZN,2026-12-01T20:00:00Z,NONE,0.6,Check Point Announces Integration with Amazon Bedrock AgentCore
 2026-12-01T20:10:29Z,gemini,yh-6fa8fd73527b4627,MS,2026-12-01T20:02:17Z,UP,0.6,Morgan Stanley’s Mike Wilson Says the Stock Market Correction Is Over
 2026-12-01T20:10:29Z,groq,yh-6fa8fd73527b4627,MS,2026-12-01T20:02:17Z,NONE,0.85,Morgan Stanley’s Mike Wilson Says the Stock Market Correction Is Over
+2026-12-01T20:13:34Z,gemini,yh-73b4b387a4427130,BA,2026-12-01T19:26:49Z,UP,0.75,FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s
+2026-12-01T20:13:34Z,gemini,yh-af8c2082d87fef95,JPM,2026-12-01T20:01:03Z,NONE,0.8,JPMorgan’s top European payments stocks for 2027
+2026-12-01T20:13:34Z,gemini,yh-3ba90fe673800f23,NVDA,2026-12-01T20:04:02Z,NONE,0.9,Retirees: 3 Low-Risk Vanguard ETFs to Buy Right Now
+2026-12-01T20:13:34Z,gemini,yh-822f82450b6ff4ea,NVDA,2026-12-01T20:05:01Z,NONE,0.9,CrowdStrike Buys Zscaler. Is the Combination Worth Owning?
+2026-12-01T20:13:34Z,gemini,yh-822f82450b6ff4ea,ZS,2026-12-01T20:05:01Z,NONE,0.85,CrowdStrike Buys Zscaler. Is the Combination Worth Owning?
+2026-12-01T20:13:34Z,gemini,yh-bf16c9e619dd84b9,NVDA,2026-12-01T20:07:51Z,NONE,0.9,Why Applied Digital Stock Skyrocketed Today
+2026-12-01T20:13:34Z,groq,yh-73b4b387a4427130,BA,2026-12-01T19:26:49Z,UP,0.8,FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s
+2026-12-01T20:13:34Z,groq,yh-af8c2082d87fef95,JPM,2026-12-01T20:01:03Z,NONE,0.9,JPMorgan’s top European payments stocks for 2027
+2026-12-01T20:13:34Z,groq,yh-3ba90fe673800f23,NVDA,2026-12-01T20:04:02Z,NONE,0.95,Retirees: 3 Low-Risk Vanguard ETFs to Buy Right Now
+2026-12-01T20:13:34Z,groq,yh-822f82450b6ff4ea,NVDA,2026-12-01T20:05:01Z,NONE,0.95,CrowdStrike Buys Zscaler. Is the Combination Worth Owning?
+2026-12-01T20:13:34Z,groq,yh-822f82450b6ff4ea,ZS,2026-12-01T20:05:01Z,UP,0.85,CrowdStrike Buys Zscaler. Is the Combination Worth Owning?
+2026-12-01T20:13:34Z,groq,yh-bf16c9e619dd84b9,NVDA,2026-12-01T20:07:51Z,NONE,0.9,Why Applied Digital Stock Skyrocketed Today
+2026-12-01T20:16:39Z,gemini,yh-fc54c410110e17ee,MA,2026-12-01T20:04:57Z,NONE,0.4,How Arvest is boosting Visa’s ‘non-payment’ strategy
+2026-12-01T20:16:39Z,gemini,yh-fc54c410110e17ee,V,2026-12-01T20:04:57Z,NONE,0.4,How Arvest is boosting Visa’s ‘non-payment’ strategy
+2026-12-01T20:16:39Z,gemini,yh-cc7c0d21edf819aa,PLTR,2026-12-01T20:09:58Z,UP,0.85,"Palantir Stock (PLTR) Rises as Bernstein, Stifel Rate It a ‘Buy’; Here’s What’s Driving the Optimism"
+2026-12-01T20:16:39Z,gemini,yh-a8c380a7e5630e35,CSCO,2026-12-01T20:16:00Z,NONE,0.3,Hammerspace Powers First Super Intelligence Factory for U.S. Department of War High Performance Computing Modernization Program
+2026-12-01T20:16:39Z,groq,yh-fc54c410110e17ee,MA,2026-12-01T20:04:57Z,NONE,0.6,How Arvest is boosting Visa’s ‘non-payment’ strategy
+2026-12-01T20:16:39Z,groq,yh-fc54c410110e17ee,V,2026-12-01T20:04:57Z,UP,0.75,How Arvest is boosting Visa’s ‘non-payment’ strategy
+2026-12-01T20:16:39Z,groq,yh-cc7c0d21edf819aa,PLTR,2026-12-01T20:09:58Z,UP,0.9,"Palantir Stock (PLTR) Rises as Bernstein, Stifel Rate It a ‘Buy’; Here’s What’s Driving the Optimism"
+2026-12-01T20:16:39Z,groq,yh-a8c380a7e5630e35,CSCO,2026-12-01T20:16:00Z,UP,0.7,Hammerspace Powers First Super Intelligence Factory for U.S. Department of War High Performance Computing Modernization Program
+2026-12-01T20:19:44Z,gemini,yh-6afa28a789d921dd,GOOGL,2026-12-01T20:12:14Z,NONE,0.5,Microsoft’s Copilot Daily Users Surge 5-Fold as Outage Hits Cloud Metric
+2026-12-01T20:19:44Z,gemini,yh-6afa28a789d921dd,MSFT,2026-12-01T20:12:14Z,NONE,0.5,Microsoft’s Copilot Daily Users Surge 5-Fold as Outage Hits Cloud Metric
+2026-12-01T20:19:44Z,groq,yh-6afa28a789d921dd,GOOGL,2026-12-01T20:12:14Z,NONE,0.9,Microsoft’s Copilot Daily Users Surge 5-Fold as Outage Hits Cloud Metric
+2026-12-01T20:19:44Z,groq,yh-6afa28a789d921dd,MSFT,2026-12-01T20:12:14Z,UP,0.7,Microsoft’s Copilot Daily Users Surge 5-Fold as Outage Hits Cloud Metric
+2026-12-01T20:22:47Z,gemini,yh-9c546ffc9691e271,SOFI,2026-12-01T20:13:44Z,NONE,0.0,What Bitcoin Did the Month After Each of Its 5 Worst Months
+2026-12-01T20:22:47Z,groq,yh-9c546ffc9691e271,SOFI,2026-12-01T20:13:44Z,NONE,0.9,What Bitcoin Did the Month After Each of Its 5 Worst Months

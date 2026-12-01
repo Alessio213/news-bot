@@ -805,9 +805,29 @@
   "yh-2a69405043eb756f",
   "t:check point announces integration with amazon bedrock agentcore",
   "yh-6fa8fd73527b4627",
-  "t:morgan stanley s mike wilson says the stock market correction is over"
+  "t:morgan stanley s mike wilson says the stock market correction is over",
+  "yh-73b4b387a4427130",
+  "t:fedex orders 16 boeing 777 freighter aircraft to replace md 11s",
+  "yh-af8c2082d87fef95",
+  "t:jpmorgan s top european payments stocks for 2027",
+  "yh-3ba90fe673800f23",
+  "t:retirees 3 low risk vanguard etfs to buy right now",
+  "yh-822f82450b6ff4ea",
+  "t:crowdstrike buys zscaler is the combination worth owning",
+  "yh-bf16c9e619dd84b9",
+  "t:why applied digital stock skyrocketed today",
+  "yh-fc54c410110e17ee",
+  "t:how arvest is boosting visa s non payment strategy",
+  "yh-cc7c0d21edf819aa",
+  "t:palantir stock pltr rises as bernstein stifel rate it a buy here s what s driving the optimism",
+  "yh-a8c380a7e5630e35",
+  "t:hammerspace powers first super intelligence factory for u s department of war high performance computing modernization program",
+  "yh-6afa28a789d921dd",
+  "t:microsoft s copilot daily users surge 5 fold as outage hits cloud metric",
+  "yh-9c546ffc9691e271",
+  "t:what bitcoin did the month after each of its 5 worst months"
  ],
- "last_news_check": "2026-12-01T20:12:03Z",
+ "last_news_check": "2026-12-01T20:22:47Z",
  "open_virtual": [
   {
    "day": "2026-12-01",
@@ -1512,6 +1532,28 @@
    "entry_time": "2026-12-01T20:07:25Z",
    "entry_price": 651.255,
    "headline": "Meta Stocks Gain 2.05% as Scotiabank Upgrade Lifts Target to $750"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "ZS",
+   "label": "UP",
+   "confidence": 0.85,
+   "news_id": "yh-822f82450b6ff4ea",
+   "entry_time": "2026-12-01T20:13:34Z",
+   "entry_price": 257.87,
+   "headline": "CrowdStrike Buys Zscaler. Is the Combination Worth Owning?"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "CSCO",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-a8c380a7e5630e35",
+   "entry_time": "2026-12-01T20:16:39Z",
+   "entry_price": 101.59,
+   "headline": "Hammerspace Powers First Super Intelligence Factory for U.S. Department of War High Performance Computing Modernization Program"
   }
  ],
  "last_open_day": "2026-12-01",
@@ -1519,5 +1561,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-01T20:10:29Z"
+ "yahoo_last": "2026-12-01T20:22:47Z"
 }
