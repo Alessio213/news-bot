@@ -1731,3 +1731,61 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T18:44:05Z,groq,yh-a7caeaa0c9e7e473,AMD,2026-12-01T18:35:01Z,UP,0.9,Why AMD Stock Is Up Today
 2026-12-01T18:44:05Z,groq,yh-a7caeaa0c9e7e473,GOOGL,2026-12-01T18:35:01Z,NONE,0.95,Why AMD Stock Is Up Today
 2026-12-01T18:44:05Z,groq,yh-a7caeaa0c9e7e473,NVDA,2026-12-01T18:35:01Z,NONE,0.95,Why AMD Stock Is Up Today
+2026-12-01T18:47:14Z,gemini,yh-1998740dc27a4d61,IONQ,2026-12-01T18:22:50Z,NONE,0.0,How Big Could D-Wave Stock's Next Fall Be?
+2026-12-01T18:47:14Z,gemini,yh-1998740dc27a4d61,QBTS,2026-12-01T18:22:50Z,NONE,0.0,How Big Could D-Wave Stock's Next Fall Be?
+2026-12-01T18:47:14Z,gemini,yh-1998740dc27a4d61,RGTI,2026-12-01T18:22:50Z,NONE,0.0,How Big Could D-Wave Stock's Next Fall Be?
+2026-12-01T18:47:14Z,gemini,yh-c68e95fa74394371,RIVN,2026-12-01T18:24:57Z,NONE,0.0,Why You Need To Pay Attention To Rivian Stock?
+2026-12-01T18:47:14Z,gemini,yh-e059aa50fa92544a,CSCO,2026-12-01T18:29:08Z,NONE,0.0,Has Cisco's Story Changed Since You Bought It?
+2026-12-01T18:47:14Z,gemini,yh-77127dd78e93d8c9,QCOM,2026-12-01T18:34:17Z,UP,0.6,Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon
+2026-12-01T18:47:14Z,gemini,yh-a994e575ad4cc6bd,NVDA,2026-12-01T18:37:12Z,NONE,0.0,Bitcoin Rises From the Ashes on the Back of AI
+2026-12-01T18:47:14Z,groq,yh-1998740dc27a4d61,IONQ,2026-12-01T18:22:50Z,NONE,0.8,How Big Could D-Wave Stock's Next Fall Be?
+2026-12-01T18:47:14Z,groq,yh-1998740dc27a4d61,QBTS,2026-12-01T18:22:50Z,NONE,0.8,How Big Could D-Wave Stock's Next Fall Be?
+2026-12-01T18:47:14Z,groq,yh-1998740dc27a4d61,RGTI,2026-12-01T18:22:50Z,NONE,0.8,How Big Could D-Wave Stock's Next Fall Be?
+2026-12-01T18:47:14Z,groq,yh-c68e95fa74394371,RIVN,2026-12-01T18:24:57Z,UP,0.65,Why You Need To Pay Attention To Rivian Stock?
+2026-12-01T18:47:14Z,groq,yh-e059aa50fa92544a,CSCO,2026-12-01T18:29:08Z,NONE,0.7,Has Cisco's Story Changed Since You Bought It?
+2026-12-01T18:47:14Z,groq,yh-77127dd78e93d8c9,QCOM,2026-12-01T18:34:17Z,UP,0.7,Sonatus partners with Qualcomm on in-vehicle AI for Snapdragon
+2026-12-01T18:47:14Z,groq,yh-a994e575ad4cc6bd,NVDA,2026-12-01T18:37:12Z,NONE,0.9,Bitcoin Rises From the Ashes on the Back of AI
+2026-12-01T18:50:20Z,gemini,yh-d9799bc25a46e2ed,GOOGL,2026-12-01T18:20:21Z,NONE,0.4,"Prediction: Waymo Will “Become a Trillion-Dollar Company,” Says Scott Galloway. That’s Great News for Alphabet"
+2026-12-01T18:50:20Z,gemini,yh-d9799bc25a46e2ed,TSLA,2026-12-01T18:20:21Z,NONE,0.4,"Prediction: Waymo Will “Become a Trillion-Dollar Company,” Says Scott Galloway. That’s Great News for Alphabet"
+2026-12-01T18:50:20Z,gemini,yh-7187c313f1f52df3,HD,2026-12-01T18:47:07Z,NONE,0.0,"A $1,500 Monthly Dividend Paycheck Could Take $300,000 or $600,000"
+2026-12-01T18:50:20Z,gemini,yh-7187c313f1f52df3,MSFT,2026-12-01T18:47:07Z,NONE,0.0,"A $1,500 Monthly Dividend Paycheck Could Take $300,000 or $600,000"
+2026-12-01T18:50:20Z,gemini,yh-3d15a6bd5a829755,AMZN,2026-12-01T18:48:56Z,UP,0.6,Amazon stock pares losses during AWS keynote as it unveils new AI model and chip
+2026-12-01T18:50:20Z,groq,yh-d9799bc25a46e2ed,GOOGL,2026-12-01T18:20:21Z,NONE,0.4,"Prediction: Waymo Will “Become a Trillion-Dollar Company,” Says Scott Galloway. That’s Great News for Alphabet"
+2026-12-01T18:50:20Z,groq,yh-d9799bc25a46e2ed,TSLA,2026-12-01T18:20:21Z,DOWN,0.55,"Prediction: Waymo Will “Become a Trillion-Dollar Company,” Says Scott Galloway. That’s Great News for Alphabet"
+2026-12-01T18:50:20Z,groq,yh-7187c313f1f52df3,HD,2026-12-01T18:47:07Z,NONE,0.4,"A $1,500 Monthly Dividend Paycheck Could Take $300,000 or $600,000"
+2026-12-01T18:50:20Z,groq,yh-7187c313f1f52df3,MSFT,2026-12-01T18:47:07Z,NONE,0.4,"A $1,500 Monthly Dividend Paycheck Could Take $300,000 or $600,000"
+2026-12-01T18:50:20Z,groq,yh-3d15a6bd5a829755,AMZN,2026-12-01T18:48:56Z,UP,0.7,Amazon stock pares losses during AWS keynote as it unveils new AI model and chip
+2026-12-01T18:53:24Z,gemini,yh-08a531c5e8a040ab,NVDA,2026-12-01T18:20:11Z,UP,0.6,Nvidia CFO says ‘everything still intact’ in first public remarks since Jensen Huang’s return
+2026-12-01T18:53:24Z,gemini,yh-6ca16b8cf0e4111a,NVDA,2026-12-01T18:22:54Z,NONE,0.5,Franklin Templeton's Dudley Sees Strong Year for Stocks in 2027
+2026-12-01T18:53:24Z,gemini,yh-83a2c70b51c39fde,NVDA,2026-12-01T18:36:13Z,UP,0.65,Trump Says Nvidia's Huang Should Be Allowed to Get Back to Business
+2026-12-01T18:53:24Z,gemini,yh-df1eeb3139cf3aa3,NVDA,2026-12-01T18:37:01Z,NONE,1.0,Anthropic vs SpaceX: Which Stock Will Do Better in 2027?
+2026-12-01T18:53:24Z,gemini,yh-40dd02d7bf215388,TSM,2026-12-01T18:40:02Z,NONE,1.0,ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?
+2026-12-01T18:53:24Z,gemini,yh-7d1b8d3d25a9838b,AAPL,2026-12-01T18:47:02Z,NONE,1.0,"Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now"
+2026-12-01T18:53:24Z,gemini,yh-7d1b8d3d25a9838b,MSFT,2026-12-01T18:47:02Z,NONE,1.0,"Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now"
+2026-12-01T18:53:24Z,gemini,yh-7d1b8d3d25a9838b,NVDA,2026-12-01T18:47:02Z,NONE,1.0,"Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now"
+2026-12-01T18:53:24Z,gemini,yh-c67a9c931a21f18b,AMZN,2026-12-01T18:48:23Z,NONE,0.5,Cyber Monday was the biggest online shopping day of all time. Here's why.
+2026-12-01T18:53:24Z,gemini,yh-c67a9c931a21f18b,NKE,2026-12-01T18:48:23Z,NONE,0.5,Cyber Monday was the biggest online shopping day of all time. Here's why.
+2026-12-01T18:53:24Z,gemini,yh-c67a9c931a21f18b,WMT,2026-12-01T18:48:23Z,NONE,0.5,Cyber Monday was the biggest online shopping day of all time. Here's why.
+2026-12-01T18:53:24Z,groq,yh-08a531c5e8a040ab,NVDA,2026-12-01T18:20:11Z,UP,0.7,Nvidia CFO says ‘everything still intact’ in first public remarks since Jensen Huang’s return
+2026-12-01T18:53:24Z,groq,yh-6ca16b8cf0e4111a,NVDA,2026-12-01T18:22:54Z,NONE,0.6,Franklin Templeton's Dudley Sees Strong Year for Stocks in 2027
+2026-12-01T18:53:24Z,groq,yh-83a2c70b51c39fde,NVDA,2026-12-01T18:36:13Z,UP,0.65,Trump Says Nvidia's Huang Should Be Allowed to Get Back to Business
+2026-12-01T18:53:24Z,groq,yh-df1eeb3139cf3aa3,NVDA,2026-12-01T18:37:01Z,NONE,0.9,Anthropic vs SpaceX: Which Stock Will Do Better in 2027?
+2026-12-01T18:53:24Z,groq,yh-40dd02d7bf215388,TSM,2026-12-01T18:40:02Z,NONE,0.85,ASML vs. Taiwan Semiconductor: Which Chip Stock Is a Better Buy for 2027?
+2026-12-01T18:53:24Z,groq,yh-7d1b8d3d25a9838b,AAPL,2026-12-01T18:47:02Z,NONE,0.9,"Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now"
+2026-12-01T18:53:24Z,groq,yh-7d1b8d3d25a9838b,MSFT,2026-12-01T18:47:02Z,NONE,0.9,"Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now"
+2026-12-01T18:53:24Z,groq,yh-7d1b8d3d25a9838b,NVDA,2026-12-01T18:47:02Z,NONE,0.9,"Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now"
+2026-12-01T18:53:24Z,groq,yh-c67a9c931a21f18b,AMZN,2026-12-01T18:48:23Z,UP,0.75,Cyber Monday was the biggest online shopping day of all time. Here's why.
+2026-12-01T18:53:24Z,groq,yh-c67a9c931a21f18b,NKE,2026-12-01T18:48:23Z,UP,0.7,Cyber Monday was the biggest online shopping day of all time. Here's why.
+2026-12-01T18:53:24Z,groq,yh-c67a9c931a21f18b,WMT,2026-12-01T18:48:23Z,UP,0.7,Cyber Monday was the biggest online shopping day of all time. Here's why.
+2026-12-01T18:56:30Z,gemini,yh-bb9b88bd6e1f2e04,NVDA,2026-12-01T18:38:02Z,NONE,0.1,"Westinghouse's IPO Still Hasn't Priced. Here's What Cameco's 49% Stake Is Worth at $30 Billion, $40 Billion, and $50 Billion."
+2026-12-01T18:56:30Z,gemini,yh-3a0461f4cdfd790a,APP,2026-12-01T18:39:45Z,NONE,0.2,Is AppLovin Still The Stock You Bought?
+2026-12-01T18:56:30Z,gemini,yh-81dbadb5c43c9f2f,AMD,2026-12-01T18:41:50Z,NONE,0.2,AMD Is Down A Third. Too Early To Buy?
+2026-12-01T18:56:30Z,gemini,yh-93bd29fa59015c23,AMD,2026-12-01T18:44:28Z,NONE,0.1,"Update: US Equity Indexes Rise Amid Soaring Treasury Yields as Communication Services, Technology Gains Boost AI Trade"
+2026-12-01T18:56:30Z,gemini,yh-93bd29fa59015c23,GOOGL,2026-12-01T18:44:28Z,NONE,0.1,"Update: US Equity Indexes Rise Amid Soaring Treasury Yields as Communication Services, Technology Gains Boost AI Trade"
+2026-12-01T18:56:30Z,gemini,yh-3ae279defd53d639,COIN,2026-12-01T18:46:46Z,NONE,0.1,Sector Update: Financial Stocks Advance Tuesday Afternoon
+2026-12-01T18:56:30Z,groq,yh-bb9b88bd6e1f2e04,NVDA,2026-12-01T18:38:02Z,NONE,0.7,"Westinghouse's IPO Still Hasn't Priced. Here's What Cameco's 49% Stake Is Worth at $30 Billion, $40 Billion, and $50 Billion."
+2026-12-01T18:56:30Z,groq,yh-3a0461f4cdfd790a,APP,2026-12-01T18:39:45Z,NONE,0.7,Is AppLovin Still The Stock You Bought?
+2026-12-01T18:56:30Z,groq,yh-81dbadb5c43c9f2f,AMD,2026-12-01T18:41:50Z,NONE,0.7,AMD Is Down A Third. Too Early To Buy?
+2026-12-01T18:56:30Z,groq,yh-93bd29fa59015c23,AMD,2026-12-01T18:44:28Z,NONE,0.7,"Update: US Equity Indexes Rise Amid Soaring Treasury Yields as Communication Services, Technology Gains Boost AI Trade"
+2026-12-01T18:56:30Z,groq,yh-93bd29fa59015c23,GOOGL,2026-12-01T18:44:28Z,NONE,0.7,"Update: US Equity Indexes Rise Amid Soaring Treasury Yields as Communication Services, Technology Gains Boost AI Trade"
+2026-12-01T18:56:30Z,groq,yh-3ae279defd53d639,COIN,2026-12-01T18:46:46Z,NONE,0.7,Sector Update: Financial Stocks Advance Tuesday Afternoon
