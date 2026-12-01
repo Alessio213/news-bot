@@ -1529,3 +1529,69 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T18:00:47Z,gemini,yh-f933d9b7fbb3a80e,NVDA,2026-12-01T17:56:00Z,NONE,0.5,Nasdaq Climbs as Markets Continue to Stabilize
 2026-12-01T18:00:47Z,groq,yh-943fc3a988f17f77,NVDA,2026-12-01T17:49:00Z,NONE,0.6,Cerebras Systems shares climb on Nvidia computing alliance
 2026-12-01T18:00:47Z,groq,yh-f933d9b7fbb3a80e,NVDA,2026-12-01T17:56:00Z,NONE,0.9,Nasdaq Climbs as Markets Continue to Stabilize
+2026-12-01T18:03:53Z,gemini,yh-ae6edb80d57bc636,TXN,2026-12-01T17:44:12Z,NONE,0.0,Should Analog Devices Stock's Drop After Earnings Worry You?
+2026-12-01T18:03:53Z,gemini,yh-12f4f4435297349f,AMZN,2026-12-01T17:45:04Z,UP,0.55,Amazon is entering the AI price wars—and taking direct aim at AI giants
+2026-12-01T18:03:53Z,gemini,yh-12f4f4435297349f,META,2026-12-01T17:45:04Z,NONE,0.4,Amazon is entering the AI price wars—and taking direct aim at AI giants
+2026-12-01T18:03:53Z,gemini,yh-12f4f4435297349f,MSFT,2026-12-01T17:45:04Z,NONE,0.4,Amazon is entering the AI price wars—and taking direct aim at AI giants
+2026-12-01T18:03:53Z,gemini,yh-12f4f4435297349f,NVDA,2026-12-01T17:45:04Z,NONE,0.4,Amazon is entering the AI price wars—and taking direct aim at AI giants
+2026-12-01T18:03:53Z,gemini,yh-7cbc2f7995575203,AMD,2026-12-01T17:46:18Z,UP,0.5,Broadcom Soars 6% on Google Chip Win Call as Bernstein’s Rasgon Says “Broadcom Is Cheap”
+2026-12-01T18:03:53Z,gemini,yh-7cbc2f7995575203,AVGO,2026-12-01T17:46:18Z,UP,0.65,Broadcom Soars 6% on Google Chip Win Call as Bernstein’s Rasgon Says “Broadcom Is Cheap”
+2026-12-01T18:03:53Z,gemini,yh-7cbc2f7995575203,GOOGL,2026-12-01T17:46:18Z,NONE,0.3,Broadcom Soars 6% on Google Chip Win Call as Bernstein’s Rasgon Says “Broadcom Is Cheap”
+2026-12-01T18:03:53Z,gemini,yh-7cbc2f7995575203,MRVL,2026-12-01T17:46:18Z,UP,0.5,Broadcom Soars 6% on Google Chip Win Call as Bernstein’s Rasgon Says “Broadcom Is Cheap”
+2026-12-01T18:03:53Z,gemini,yh-089316d58d4f887b,V,2026-12-01T18:00:00Z,UP,0.55,Arvest Bank Selects Visa DPS to Power Credit Processing
+2026-12-01T18:03:53Z,groq,yh-ae6edb80d57bc636,TXN,2026-12-01T17:44:12Z,NONE,0.9,Should Analog Devices Stock's Drop After Earnings Worry You?
+2026-12-01T18:03:53Z,groq,yh-12f4f4435297349f,AMZN,2026-12-01T17:45:04Z,UP,0.75,Amazon is entering the AI price wars—and taking direct aim at AI giants
+2026-12-01T18:03:53Z,groq,yh-12f4f4435297349f,META,2026-12-01T17:45:04Z,NONE,0.9,Amazon is entering the AI price wars—and taking direct aim at AI giants
+2026-12-01T18:03:53Z,groq,yh-12f4f4435297349f,MSFT,2026-12-01T17:45:04Z,NONE,0.9,Amazon is entering the AI price wars—and taking direct aim at AI giants
+2026-12-01T18:03:53Z,groq,yh-12f4f4435297349f,NVDA,2026-12-01T17:45:04Z,NONE,0.85,Amazon is entering the AI price wars—and taking direct aim at AI giants
+2026-12-01T18:03:53Z,groq,yh-7cbc2f7995575203,AMD,2026-12-01T17:46:18Z,NONE,0.8,Broadcom Soars 6% on Google Chip Win Call as Bernstein’s Rasgon Says “Broadcom Is Cheap”
+2026-12-01T18:03:53Z,groq,yh-7cbc2f7995575203,AVGO,2026-12-01T17:46:18Z,UP,0.9,Broadcom Soars 6% on Google Chip Win Call as Bernstein’s Rasgon Says “Broadcom Is Cheap”
+2026-12-01T18:03:53Z,groq,yh-7cbc2f7995575203,GOOGL,2026-12-01T17:46:18Z,NONE,0.9,Broadcom Soars 6% on Google Chip Win Call as Bernstein’s Rasgon Says “Broadcom Is Cheap”
+2026-12-01T18:03:53Z,groq,yh-7cbc2f7995575203,MRVL,2026-12-01T17:46:18Z,NONE,0.8,Broadcom Soars 6% on Google Chip Win Call as Bernstein’s Rasgon Says “Broadcom Is Cheap”
+2026-12-01T18:03:53Z,groq,yh-089316d58d4f887b,V,2026-12-01T18:00:00Z,UP,0.85,Arvest Bank Selects Visa DPS to Power Credit Processing
+2026-12-01T18:06:59Z,gemini,yh-26d8cdd7cd52ce17,MSTR,2026-12-01T17:54:42Z,NONE,0.0,Expanded 2027 Insurance Coverage for Type 2 Patients Boosts DexCom (DXCM) Outlook
+2026-12-01T18:06:59Z,gemini,yh-d4709274acc7ba5d,AAPL,2026-12-01T18:02:14Z,NONE,0.0,VOO Is Cheap. This BNY Mellon Large-Cap ETF Charges Exactly 0.00% and Has Since 2020
+2026-12-01T18:06:59Z,gemini,yh-d4709274acc7ba5d,MSFT,2026-12-01T18:02:14Z,NONE,0.0,VOO Is Cheap. This BNY Mellon Large-Cap ETF Charges Exactly 0.00% and Has Since 2020
+2026-12-01T18:06:59Z,gemini,yh-d4709274acc7ba5d,NVDA,2026-12-01T18:02:14Z,NONE,0.0,VOO Is Cheap. This BNY Mellon Large-Cap ETF Charges Exactly 0.00% and Has Since 2020
+2026-12-01T18:06:59Z,gemini,yh-3de7da64bac6930a,GOOGL,2026-12-01T18:02:45Z,NONE,0.0,The Cursor Name Is Gone. SpaceX Just Renamed It Grok Build
+2026-12-01T18:06:59Z,gemini,yh-f4a41aacffdfdc27,MSTR,2026-12-01T18:04:47Z,NONE,0.0,Here’s What Pressured Booking Holdings (BKNG) in Q3
+2026-12-01T18:06:59Z,groq,yh-26d8cdd7cd52ce17,MSTR,2026-12-01T17:54:42Z,NONE,0.94,Expanded 2027 Insurance Coverage for Type 2 Patients Boosts DexCom (DXCM) Outlook
+2026-12-01T18:06:59Z,groq,yh-d4709274acc7ba5d,AAPL,2026-12-01T18:02:14Z,NONE,0.96,VOO Is Cheap. This BNY Mellon Large-Cap ETF Charges Exactly 0.00% and Has Since 2020
+2026-12-01T18:06:59Z,groq,yh-d4709274acc7ba5d,MSFT,2026-12-01T18:02:14Z,NONE,0.96,VOO Is Cheap. This BNY Mellon Large-Cap ETF Charges Exactly 0.00% and Has Since 2020
+2026-12-01T18:06:59Z,groq,yh-d4709274acc7ba5d,NVDA,2026-12-01T18:02:14Z,NONE,0.96,VOO Is Cheap. This BNY Mellon Large-Cap ETF Charges Exactly 0.00% and Has Since 2020
+2026-12-01T18:06:59Z,groq,yh-3de7da64bac6930a,GOOGL,2026-12-01T18:02:45Z,NONE,0.95,The Cursor Name Is Gone. SpaceX Just Renamed It Grok Build
+2026-12-01T18:06:59Z,groq,yh-f4a41aacffdfdc27,MSTR,2026-12-01T18:04:47Z,NONE,0.94,Here’s What Pressured Booking Holdings (BKNG) in Q3
+2026-12-01T18:10:05Z,gemini,yh-390677ee12fa422a,NVDA,2026-12-01T17:55:01Z,NONE,0.0,Forget AI Stocks. This Cryptocurrency Could Make You Rich.
+2026-12-01T18:10:05Z,gemini,yh-a778c3785041adc4,NVDA,2026-12-01T18:00:00Z,NONE,0.0,Gray Swan Launches Frontier Hazard Tracker to Advance Independent AI Safety Measurement
+2026-12-01T18:10:05Z,gemini,yh-3e8ce1570ee0e296,NVDA,2026-12-01T18:02:01Z,NONE,0.0,"Nvidia: Buy, Sell, or Hold Into 2027?"
+2026-12-01T18:10:05Z,gemini,yh-b4051c3a66e0b649,NVDA,2026-12-01T18:03:35Z,NONE,0.0,"SpaceX Could Get Approval for 100 Million AI Satellites, and I Still Wouldn't Buy the Stock. Here's Why."
+2026-12-01T18:10:05Z,gemini,yh-2fa7a4a4b1c1f131,AAPL,2026-12-01T18:05:01Z,NONE,0.0,"Ranking the Best ""Magnificent Seven"" Stocks to Buy for 2027. Here's My No. 2 Pick."
+2026-12-01T18:10:05Z,gemini,yh-2fa7a4a4b1c1f131,AMZN,2026-12-01T18:05:01Z,NONE,0.0,"Ranking the Best ""Magnificent Seven"" Stocks to Buy for 2027. Here's My No. 2 Pick."
+2026-12-01T18:10:05Z,gemini,yh-2fa7a4a4b1c1f131,META,2026-12-01T18:05:01Z,NONE,0.0,"Ranking the Best ""Magnificent Seven"" Stocks to Buy for 2027. Here's My No. 2 Pick."
+2026-12-01T18:10:05Z,gemini,yh-2fa7a4a4b1c1f131,MSFT,2026-12-01T18:05:01Z,UP,0.5,"Ranking the Best ""Magnificent Seven"" Stocks to Buy for 2027. Here's My No. 2 Pick."
+2026-12-01T18:10:05Z,gemini,yh-2fa7a4a4b1c1f131,NVDA,2026-12-01T18:05:01Z,NONE,0.0,"Ranking the Best ""Magnificent Seven"" Stocks to Buy for 2027. Here's My No. 2 Pick."
+2026-12-01T18:10:05Z,gemini,yh-2fa7a4a4b1c1f131,TSLA,2026-12-01T18:05:01Z,NONE,0.0,"Ranking the Best ""Magnificent Seven"" Stocks to Buy for 2027. Here's My No. 2 Pick."
+2026-12-01T18:10:05Z,groq,yh-390677ee12fa422a,NVDA,2026-12-01T17:55:01Z,NONE,0.9,Forget AI Stocks. This Cryptocurrency Could Make You Rich.
+2026-12-01T18:10:05Z,groq,yh-a778c3785041adc4,NVDA,2026-12-01T18:00:00Z,NONE,0.85,Gray Swan Launches Frontier Hazard Tracker to Advance Independent AI Safety Measurement
+2026-12-01T18:10:05Z,groq,yh-3e8ce1570ee0e296,NVDA,2026-12-01T18:02:01Z,NONE,0.8,"Nvidia: Buy, Sell, or Hold Into 2027?"
+2026-12-01T18:10:05Z,groq,yh-b4051c3a66e0b649,NVDA,2026-12-01T18:03:35Z,NONE,0.9,"SpaceX Could Get Approval for 100 Million AI Satellites, and I Still Wouldn't Buy the Stock. Here's Why."
+2026-12-01T18:10:05Z,groq,yh-2fa7a4a4b1c1f131,AAPL,2026-12-01T18:05:01Z,NONE,0.9,"Ranking the Best ""Magnificent Seven"" Stocks to Buy for 2027. Here's My No. 2 Pick."
+2026-12-01T18:10:05Z,groq,yh-2fa7a4a4b1c1f131,AMZN,2026-12-01T18:05:01Z,NONE,0.9,"Ranking the Best ""Magnificent Seven"" Stocks to Buy for 2027. Here's My No. 2 Pick."
+2026-12-01T18:10:05Z,groq,yh-2fa7a4a4b1c1f131,META,2026-12-01T18:05:01Z,NONE,0.9,"Ranking the Best ""Magnificent Seven"" Stocks to Buy for 2027. Here's My No. 2 Pick."
+2026-12-01T18:10:05Z,groq,yh-2fa7a4a4b1c1f131,MSFT,2026-12-01T18:05:01Z,UP,0.7,"Ranking the Best ""Magnificent Seven"" Stocks to Buy for 2027. Here's My No. 2 Pick."
+2026-12-01T18:10:05Z,groq,yh-2fa7a4a4b1c1f131,NVDA,2026-12-01T18:05:01Z,NONE,0.9,"Ranking the Best ""Magnificent Seven"" Stocks to Buy for 2027. Here's My No. 2 Pick."
+2026-12-01T18:10:05Z,groq,yh-2fa7a4a4b1c1f131,TSLA,2026-12-01T18:05:01Z,NONE,0.9,"Ranking the Best ""Magnificent Seven"" Stocks to Buy for 2027. Here's My No. 2 Pick."
+2026-12-01T18:13:10Z,gemini,yh-ec7ead6999c7d6fc,AAPL,2026-12-01T17:28:09Z,DOWN,0.55,Michael Burry Bets Against 10 Stocks Wall Street Considers Safe
+2026-12-01T18:13:10Z,gemini,yh-ec7ead6999c7d6fc,COST,2026-12-01T17:28:09Z,DOWN,0.55,Michael Burry Bets Against 10 Stocks Wall Street Considers Safe
+2026-12-01T18:13:10Z,gemini,yh-ec7ead6999c7d6fc,CRWD,2026-12-01T17:28:09Z,NONE,0.4,Michael Burry Bets Against 10 Stocks Wall Street Considers Safe
+2026-12-01T18:13:10Z,gemini,yh-ec7ead6999c7d6fc,PANW,2026-12-01T17:28:09Z,NONE,0.4,Michael Burry Bets Against 10 Stocks Wall Street Considers Safe
+2026-12-01T18:13:10Z,gemini,yh-daa15876178a986e,TXN,2026-12-01T17:50:34Z,NONE,0.5,Is Analog Devices Still Worth Owning After Its Drop?
+2026-12-01T18:13:10Z,gemini,yh-9365936ab8896a1d,AAPL,2026-12-01T17:56:20Z,NONE,0.4,What Could Derail Apple Stock Near Its High?
+2026-12-01T18:13:10Z,gemini,yh-13d97e476cf439d3,NVDA,2026-12-01T18:10:53Z,NONE,0.4,Nvidia's AI empire faces a 2027 stress test as investors question its neocloud customers
+2026-12-01T18:13:10Z,groq,yh-ec7ead6999c7d6fc,AAPL,2026-12-01T17:28:09Z,DOWN,0.85,Michael Burry Bets Against 10 Stocks Wall Street Considers Safe
+2026-12-01T18:13:10Z,groq,yh-ec7ead6999c7d6fc,COST,2026-12-01T17:28:09Z,DOWN,0.85,Michael Burry Bets Against 10 Stocks Wall Street Considers Safe
+2026-12-01T18:13:10Z,groq,yh-ec7ead6999c7d6fc,CRWD,2026-12-01T17:28:09Z,NONE,0.9,Michael Burry Bets Against 10 Stocks Wall Street Considers Safe
+2026-12-01T18:13:10Z,groq,yh-ec7ead6999c7d6fc,PANW,2026-12-01T17:28:09Z,NONE,0.9,Michael Burry Bets Against 10 Stocks Wall Street Considers Safe
+2026-12-01T18:13:10Z,groq,yh-daa15876178a986e,TXN,2026-12-01T17:50:34Z,NONE,0.9,Is Analog Devices Still Worth Owning After Its Drop?
+2026-12-01T18:13:10Z,groq,yh-9365936ab8896a1d,AAPL,2026-12-01T17:56:20Z,DOWN,0.65,What Could Derail Apple Stock Near Its High?
+2026-12-01T18:13:10Z,groq,yh-13d97e476cf439d3,NVDA,2026-12-01T18:10:53Z,DOWN,0.85,Nvidia's AI empire faces a 2027 stress test as investors question its neocloud customers
