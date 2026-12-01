@@ -120,7 +120,7 @@ class GeminiClassifier(_Base):
         body = {
             "systemInstruction": {"parts": [{"text": SYSTEM_PROMPT}]},
             "contents": [{"role": "user", "parts": [{"text": user_prompt}]}],
-            "generationConfig": {"temperature": 0, "responseMimeType": "application/json"},
+            "generationConfig": {"responseMimeType": "application/json"},
         }
         data = self._post(url, {"x-goog-api-key": self.key, "Content-Type": "application/json"}, body)
         try:
