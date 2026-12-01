@@ -1,0 +1,9 @@
+time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
+2026-12-01T16:45:44Z,open,gemini,ABBV,buy,17,286.385,0.8,133937610,ok,AbbVie Announces Positive Phase 2 Results for Bretisilocin in Major Depressive Disorder
+2026-12-01T16:45:44Z,open,gemini,SNAP,buy,849,5.885,0.8,yh-0e11f26878877ef7,ok,Snap Soars 9% on Wells Fargo’s Raised $7 Price Target
+2026-12-01T16:45:44Z,open,gemini,LLY,buy,3,1404.655,0.75,133937611,ok,Lilly's Foundayo® Approved in Canada for Weight Loss
+2026-12-01T16:45:44Z,open,gemini,BA,buy,29,172.225,0.75,yh-fd06ba7b5195203a,ok,FedEx orders 16 Boeing cargo jets to replace aging MD-11 fleet by 2032
+2026-12-01T16:45:44Z,open,gemini,AMD,buy,10,460.5,0.75,yh-ff59e7a8c27993d1,ok,AMD stock climbs on Waymo self-driving deal
+2026-12-01T16:45:44Z,open,gemini,PLTR,buy,27,178.77,0.7,133937616,ok,Palantir Signs Five-Year Enterprise Partnership with Italy's FIS
+2026-12-01T16:45:44Z,open,gemini,APP,buy,11,433.05,0.7,yh-de4bff0dd5e46843,ok,AppLovin Soars 6% on Bullish Susquehanna Initiation With $550 Price Target
+2026-12-01T16:55:31Z,open,gemini,IONQ,buy,177,28.18,0.7,yh-b857fd45b66c1bd3,ok,Nvidia and AMD Send Quantum Computing Stocks Higher With New Deal

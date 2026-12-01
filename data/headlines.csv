@@ -1022,3 +1022,185 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T16:42:29Z,gemini,yh-d73a2762806d8175,MSFT,2026-12-01T16:33:08Z,NONE,0.0,The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock
 2026-12-01T16:42:29Z,gemini,yh-d73a2762806d8175,NVDA,2026-12-01T16:33:08Z,NONE,0.0,The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock
 2026-12-01T16:42:29Z,gemini,yh-d73a2762806d8175,TSM,2026-12-01T16:33:08Z,UP,0.6,The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock
+2026-12-01T16:45:44Z,gemini,133937609,INTC,2026-12-01T16:01:20Z,NONE,0.4,GIGAIPC Launches New Industrial Computing Solutions Powered by Intel Core Ultra Series 3
+2026-12-01T16:45:44Z,gemini,133937610,ABBV,2026-12-01T16:01:21Z,UP,0.8,AbbVie Announces Positive Phase 2 Results for Bretisilocin in Major Depressive Disorder
+2026-12-01T16:45:44Z,gemini,133937611,LLY,2026-12-01T16:01:22Z,UP,0.75,Lilly's Foundayo® Approved in Canada for Weight Loss
+2026-12-01T16:45:44Z,gemini,133937612,WMT,2026-12-01T16:01:23Z,NONE,0.1,Walmart Canada Launches Holiday Fundraising Campaign for Children's Miracle Network
+2026-12-01T16:45:44Z,gemini,133937613,PG,2026-12-01T16:01:24Z,NONE,0.1,Old Spice Launches 'Smell Like a Legend' Campaign in Canada
+2026-12-01T16:45:44Z,gemini,133937614,AXP,2026-12-01T16:01:24Z,NONE,0.2,American Express Reaches $12 Million Settlement in TCPA Class Action Lawsuit
+2026-12-01T16:45:44Z,gemini,133937615,BAC,2026-12-01T16:01:24Z,NONE,0.1,Bank of America Announces $15 Million Commitment to (RED)
+2026-12-01T16:45:44Z,gemini,133937616,PLTR,2026-12-01T16:01:25Z,UP,0.7,Palantir Signs Five-Year Enterprise Partnership with Italy's FIS
+2026-12-01T16:45:44Z,gemini,133937625,DAL,2026-12-01T16:01:37Z,NONE,0.1,Delta Air Lines Recognized in Global Traveler's GT Tested Reader Survey
+2026-12-01T16:45:44Z,gemini,133937628,CRM,2026-12-01T16:01:43Z,UP,0.65,Salesforce Launches Missionforce Foundry Platform for Government AI
+2026-12-01T16:45:44Z,gemini,133939035,TSLA,2026-12-01T16:02:01Z,NONE,0.3,Tesla November 2026 Vehicle Registrations Show Mixed Results in Europe
+2026-12-01T16:45:44Z,gemini,133939037,MSFT,2026-12-01T16:02:02Z,NONE,0.2,Expensify Launches Direct Integration with Microsoft Dynamics 365 Business Central
+2026-12-01T16:45:44Z,gemini,133939040,MS,2026-12-01T16:02:10Z,NONE,0.1,Morgan Stanley Downgrades Zillow Group to Underweight
+2026-12-01T16:45:44Z,gemini,yh-9147c8b2ade876b0,BA,2026-12-01T15:45:50Z,NONE,0.1,"George Soros, Seth Klarman and 2 Other Famous Investors Own Honeywell Aerospace. Here’s Who Bought and Sold Recently"
+2026-12-01T16:45:44Z,gemini,yh-ace13cd2d9030dbd,NIO,2026-12-01T15:45:52Z,NONE,0.1,Asian Equities Traded in the US as American Depositary Receipts Rise in Tuesday Trading
+2026-12-01T16:45:44Z,gemini,yh-d4d4a8940c653a83,ORCL,2026-12-01T15:45:55Z,NONE,0.1,Beaten-Down Nebius Packs More December Bounce Potential Than Oracle
+2026-12-01T16:45:44Z,gemini,yh-1f294d801cab2509,IONQ,2026-12-01T15:47:00Z,NONE,0.2,Why Quantum Stocks Aren’t Sweating Anthropic’s Encryption Breakthrough
+2026-12-01T16:45:44Z,gemini,yh-1f294d801cab2509,NET,2026-12-01T15:47:00Z,NONE,0.2,Why Quantum Stocks Aren’t Sweating Anthropic’s Encryption Breakthrough
+2026-12-01T16:45:44Z,gemini,yh-1f294d801cab2509,QBTS,2026-12-01T15:47:00Z,NONE,0.2,Why Quantum Stocks Aren’t Sweating Anthropic’s Encryption Breakthrough
+2026-12-01T16:45:44Z,gemini,yh-839d86d16a3cbde3,JPM,2026-12-01T15:47:06Z,NONE,0.1,A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter
+2026-12-01T16:45:44Z,gemini,yh-920f281994e15891,AFRM,2026-12-01T15:47:37Z,NONE,0.1,"6 Big Funds Bought Affirm Last Quarter, While 7 Sold. Who’s Right?"
+2026-12-01T16:45:44Z,gemini,yh-920f281994e15891,META,2026-12-01T15:47:37Z,NONE,0.1,"6 Big Funds Bought Affirm Last Quarter, While 7 Sold. Who’s Right?"
+2026-12-01T16:45:44Z,gemini,yh-3f30d80266912607,HOOD,2026-12-01T15:48:23Z,NONE,0.2,A Robinhood Director Just Put $15 Million Into HOOD Stock Near Its 52-Week Low
+2026-12-01T16:45:44Z,gemini,yh-094200baa9ba6c62,INTC,2026-12-01T15:51:02Z,NONE,0.1,"George Soros and 6 Other Big Funds Sold Medline Last Quarter, While 8 Bought. Who’s Right?"
+2026-12-01T16:45:44Z,gemini,yh-65ec4a64c399a8aa,F,2026-12-01T15:51:05Z,DOWN,0.6,Ford to halt production at $2 billion EV plant in Germany
+2026-12-01T16:45:44Z,gemini,yh-6a05eac875384863,TMUS,2026-12-01T15:51:34Z,NONE,0.1,A $2.1 Billion Fund Bought These 3 Dividend Stocks Last Quarter
+2026-12-01T16:45:44Z,gemini,yh-6a05eac875384863,UNH,2026-12-01T15:51:34Z,NONE,0.1,A $2.1 Billion Fund Bought These 3 Dividend Stocks Last Quarter
+2026-12-01T16:45:44Z,gemini,yh-f4510ae76f92b06d,COIN,2026-12-01T15:51:34Z,NONE,0.1,Bloom Energy Up on SpaceX News; Cerebras Moves on Partnership | Stock Movers
+2026-12-01T16:45:44Z,gemini,yh-24f6f12ea7af9694,GOOGL,2026-12-01T15:52:55Z,NONE,0.1,"Ken Fisher and 9 Other Big Funds Bought Hilton Worldwide Last Quarter, While 5 Sold. Who’s Right?"
+2026-12-01T16:45:44Z,gemini,yh-d85192b2ad4b39ca,BAC,2026-12-01T15:53:39Z,NONE,0.2,"NuScale Power Rises 4% Despite Bank of America Slashing Its Target From $12 to $4; Oklo Climbs 5%, Energy Fuels Rallies 4% on Rare Earth Milestones"
+2026-12-01T16:45:44Z,gemini,yh-0e3c8c9a5b6852be,MSTR,2026-12-01T15:54:14Z,NONE,0.2,Before the bell: Crypto just did something Wall Street couldn't
+2026-12-01T16:45:44Z,gemini,yh-4bdb7fb2d0023166,MU,2026-12-01T15:56:08Z,NONE,0.1,NXP Vs Micron: Which Stock Is The Better Buy?
+2026-12-01T16:45:44Z,gemini,yh-fcde3789860f0c5e,AMAT,2026-12-01T15:56:49Z,NONE,0.1,"Bill Gates and 7 Other Big Funds Sold Waste Management Last Quarter, While 7 Bought. Who’s Right?"
+2026-12-01T16:45:44Z,gemini,yh-38c7f15f47a65bb3,MSTR,2026-12-01T15:58:13Z,DOWN,0.6,Trump Media Eyes Bitcoin Sales After Securing a $450 Million Loan
+2026-12-01T16:45:44Z,gemini,yh-38c7f15f47a65bb3,SOFI,2026-12-01T15:58:13Z,NONE,0.1,Trump Media Eyes Bitcoin Sales After Securing a $450 Million Loan
+2026-12-01T16:45:44Z,gemini,yh-0dc4930608f940bb,GM,2026-12-01T15:58:19Z,NONE,0.1,MP Materials and USA Rare Earth Climb 6% as Thailand’s Planned Mining Chemical Ban Keeps Non-China Supply in Focus; United States Antimony Surges 12%
+2026-12-01T16:45:44Z,gemini,yh-ec3c94f4514c65fa,DAL,2026-12-01T15:58:49Z,NONE,0.1,"Stanley Druckenmiller and 6 Other Big Funds Sold Delta Air Lines Last Quarter, While 7 Bought. Who’s Right?"
+2026-12-01T16:45:44Z,gemini,yh-fa6a20c262e89e44,MARA,2026-12-01T15:58:51Z,UP,0.6,Cipher Digital Soars 17% as Bitcoin Rebound Lifts Crypto Stocks
+2026-12-01T16:45:44Z,gemini,yh-ede3d06a239d899f,INTC,2026-12-01T15:59:00Z,NONE,0.1,Nvidia Gains on Trump’s Government Stake Plan as Huang Heads to Washington
+2026-12-01T16:45:44Z,gemini,yh-ede3d06a239d899f,NVDA,2026-12-01T15:59:00Z,UP,0.6,Nvidia Gains on Trump’s Government Stake Plan as Huang Heads to Washington
+2026-12-01T16:45:44Z,gemini,yh-9ebfc1ba1ea79542,AMZN,2026-12-01T15:59:00Z,NONE,0.4,Amazon Plans to Borrow $13 Billion as AI Spending Rises
+2026-12-01T16:45:44Z,gemini,yh-9ebfc1ba1ea79542,GOOGL,2026-12-01T15:59:00Z,NONE,0.5,Amazon Plans to Borrow $13 Billion as AI Spending Rises
+2026-12-01T16:45:44Z,gemini,yh-9ebfc1ba1ea79542,META,2026-12-01T15:59:00Z,NONE,0.5,Amazon Plans to Borrow $13 Billion as AI Spending Rises
+2026-12-01T16:45:44Z,gemini,yh-ddf6df938eb8283c,MSFT,2026-12-01T16:00:00Z,NONE,0.5,"env zero Announces General Availability of EZ Control, the Autonomous Cloud Control Plane, on AWS"
+2026-12-01T16:45:44Z,gemini,yh-5070e6fab20d93e7,JPM,2026-12-01T16:00:00Z,UP,0.6,JP Morgan favours airlines over logistics as supply risks return
+2026-12-01T16:45:44Z,gemini,yh-bf95902c79ba1aee,IBM,2026-12-01T16:00:00Z,UP,0.55,IBM and Red Hat Accelerate Cloud Security with Lightwell Network on AWS Marketplace
+2026-12-01T16:45:44Z,gemini,yh-08b8a67de9304900,DIS,2026-12-01T16:00:00Z,UP,0.55,Disney+ and Hulu officially merge into one streaming app
+2026-12-01T16:45:44Z,gemini,yh-77c6b697bd89bef6,MSFT,2026-12-01T16:00:15Z,NONE,0.5,IREN Stock Plunges 38% as $6 Billion Funding Gap Raises AI Growth Fears
+2026-12-01T16:45:44Z,gemini,yh-77c6b697bd89bef6,NVDA,2026-12-01T16:00:15Z,NONE,0.5,IREN Stock Plunges 38% as $6 Billion Funding Gap Raises AI Growth Fears
+2026-12-01T16:45:44Z,gemini,yh-7a9aeaf80666495a,AAPL,2026-12-01T16:01:39Z,DOWN,0.55,"Michael Burry Shorts Apple, Costco and JPMorgan as Market Risks Grow"
+2026-12-01T16:45:44Z,gemini,yh-7a9aeaf80666495a,COST,2026-12-01T16:01:39Z,DOWN,0.55,"Michael Burry Shorts Apple, Costco and JPMorgan as Market Risks Grow"
+2026-12-01T16:45:44Z,gemini,yh-7a9aeaf80666495a,CRWD,2026-12-01T16:01:39Z,NONE,0.5,"Michael Burry Shorts Apple, Costco and JPMorgan as Market Risks Grow"
+2026-12-01T16:45:44Z,gemini,yh-7a9aeaf80666495a,GE,2026-12-01T16:01:39Z,NONE,0.5,"Michael Burry Shorts Apple, Costco and JPMorgan as Market Risks Grow"
+2026-12-01T16:45:44Z,gemini,yh-7a9aeaf80666495a,KO,2026-12-01T16:01:39Z,DOWN,0.55,"Michael Burry Shorts Apple, Costco and JPMorgan as Market Risks Grow"
+2026-12-01T16:45:44Z,gemini,yh-7a9aeaf80666495a,PANW,2026-12-01T16:01:39Z,NONE,0.5,"Michael Burry Shorts Apple, Costco and JPMorgan as Market Risks Grow"
+2026-12-01T16:45:44Z,gemini,yh-16f621a0af8edd02,NVDA,2026-12-01T16:01:49Z,NONE,0.5,LVMH Changes the Guard at Louis Vuitton as Luxury Slump Drags On
+2026-12-01T16:45:44Z,gemini,yh-8a539e154575c2a0,NVDA,2026-12-01T16:02:02Z,NONE,0.5,SoundHound AI Stock: Is It a Buy While It's Trading Under $3?
+2026-12-01T16:45:44Z,gemini,yh-8a539e154575c2a0,SOUN,2026-12-01T16:02:02Z,NONE,0.5,SoundHound AI Stock: Is It a Buy While It's Trading Under $3?
+2026-12-01T16:45:44Z,gemini,yh-ce03c7b9a55fba93,PANW,2026-12-01T16:02:22Z,NONE,0.5,The One Thing To Settle Before Buying PANW Stock
+2026-12-01T16:45:44Z,gemini,yh-c4bd021f423e45a1,NVDA,2026-12-01T16:03:02Z,NONE,0.5,"This December, Download the Dip With a Tech ETF That Costs Just 0.09%"
+2026-12-01T16:45:44Z,gemini,yh-fe837d659b1065df,AVGO,2026-12-01T16:03:07Z,UP,0.65,Broadcom Stock Jumps on Potential New Google Chip Win Through 2031
+2026-12-01T16:45:44Z,gemini,yh-fe837d659b1065df,GOOGL,2026-12-01T16:03:07Z,UP,0.6,Broadcom Stock Jumps on Potential New Google Chip Win Through 2031
+2026-12-01T16:45:44Z,gemini,yh-fe837d659b1065df,NVDA,2026-12-01T16:03:07Z,NONE,0.5,Broadcom Stock Jumps on Potential New Google Chip Win Through 2031
+2026-12-01T16:45:44Z,gemini,yh-03fab0bad3e9d6c6,SOFI,2026-12-01T16:03:25Z,NONE,0.5,Could XRP Ledger Lending Lift XRP Above $1 by Year-End?
+2026-12-01T16:45:44Z,gemini,yh-6960749c3408d27c,AAPL,2026-12-01T16:04:53Z,DOWN,0.55,"Michael Burry Just Shorted Coca-Cola, A Stock Warren Buffett Has Held For More Than 35 Years. The ‘Big Short’ Investor Says Even Wall Street’s Safest Stocks Are Too Expensive"
+2026-12-01T16:45:44Z,gemini,yh-6960749c3408d27c,COST,2026-12-01T16:04:53Z,DOWN,0.55,"Michael Burry Just Shorted Coca-Cola, A Stock Warren Buffett Has Held For More Than 35 Years. The ‘Big Short’ Investor Says Even Wall Street’s Safest Stocks Are Too Expensive"
+2026-12-01T16:45:44Z,gemini,yh-6960749c3408d27c,KO,2026-12-01T16:04:53Z,DOWN,0.6,"Michael Burry Just Shorted Coca-Cola, A Stock Warren Buffett Has Held For More Than 35 Years. The ‘Big Short’ Investor Says Even Wall Street’s Safest Stocks Are Too Expensive"
+2026-12-01T16:45:44Z,gemini,yh-0cffa3b691f1584b,NVDA,2026-12-01T16:05:02Z,NONE,0.5,Looking For a Sector That's Less Volatile Than Energy and Tech? Try This One.
+2026-12-01T16:45:44Z,gemini,yh-78b1ff65fada02cd,COIN,2026-12-01T16:05:20Z,UP,0.6,Crypto breathes a sigh of relief after Anthropic's encryption disclosure
+2026-12-01T16:45:44Z,gemini,yh-1be5d1cc3cb44a64,TSLA,2026-12-01T16:05:39Z,UP,0.65,Tesla Meets Shareholders December 3 With a SpaceX Deal Pending and No Terms Yet
+2026-12-01T16:45:44Z,gemini,yh-7f46acd0e087c4b8,PLTR,2026-12-01T16:06:57Z,UP,0.65,Palantir stock climbs as Stifel starts coverage with a Buy rating
+2026-12-01T16:45:44Z,gemini,yh-b993e225448dca6f,SOFI,2026-12-01T16:07:53Z,NONE,0.5,"Trump Media Just Paid Off All $883.5 Million of Its Notes, Using Its Bitcoin as Collateral"
+2026-12-01T16:45:44Z,gemini,yh-b68265eed33a3ebd,AMZN,2026-12-01T16:08:48Z,NONE,0.5,"Bill Ackman, David Tepper and 3 Other Famous Investors Own Uber. Here’s Who Sold Recently"
+2026-12-01T16:45:44Z,gemini,yh-b68265eed33a3ebd,UBER,2026-12-01T16:08:48Z,NONE,0.5,"Bill Ackman, David Tepper and 3 Other Famous Investors Own Uber. Here’s Who Sold Recently"
+2026-12-01T16:45:44Z,gemini,yh-e51cd5e09d65df13,KO,2026-12-01T16:09:53Z,DOWN,0.55,Coca-Cola Is Knocking on $100. Here’s What Wall Street Thinks Happens Next.
+2026-12-01T16:45:44Z,gemini,yh-a5b86d7d6fb95ba5,IONQ,2026-12-01T16:10:02Z,NONE,0.5,Why I'm Not Going All In on IonQ After a Record Quarter
+2026-12-01T16:45:44Z,gemini,yh-a5b86d7d6fb95ba5,NVDA,2026-12-01T16:10:02Z,NONE,0.5,Why I'm Not Going All In on IonQ After a Record Quarter
+2026-12-01T16:45:44Z,gemini,yh-fed12d0f2235427d,NOW,2026-12-01T16:10:52Z,NONE,0.5,"Palantir Wins Buy Ratings From Bernstein, Stifel On AI Enterprise Outlook"
+2026-12-01T16:45:44Z,gemini,yh-fed12d0f2235427d,PLTR,2026-12-01T16:10:52Z,UP,0.65,"Palantir Wins Buy Ratings From Bernstein, Stifel On AI Enterprise Outlook"
+2026-12-01T16:45:44Z,gemini,yh-2d393d21a8a1f900,GOOGL,2026-12-01T16:10:59Z,NONE,0.5,"What Changed For Trade Desk Stock, And What Did Not?"
+2026-12-01T16:45:44Z,gemini,yh-2d393d21a8a1f900,META,2026-12-01T16:10:59Z,NONE,0.0,"What Changed For Trade Desk Stock, And What Did Not?"
+2026-12-01T16:45:44Z,gemini,yh-2d393d21a8a1f900,TTD,2026-12-01T16:10:59Z,NONE,0.0,"What Changed For Trade Desk Stock, And What Did Not?"
+2026-12-01T16:45:44Z,gemini,yh-ed9dbcab2a79193c,NVDA,2026-12-01T16:11:02Z,NONE,0.0,3 Absurdly Cheap Dividend Stocks to Buy in December 2026
+2026-12-01T16:45:44Z,gemini,yh-90417bc26a50f7b4,MRVL,2026-12-01T16:11:57Z,NONE,0.0,Marvell surges ahead of earnings while bearish put bets pile up
+2026-12-01T16:45:44Z,gemini,yh-4845b4cf84f6513b,SOUN,2026-12-01T16:12:15Z,NONE,0.0,SoundHound AI (SOUN) Stock Could Be Overvalued Despite Its 75% Slump
+2026-12-01T16:45:44Z,gemini,yh-26cf76c09982fb6f,QCOM,2026-12-01T16:12:27Z,NONE,0.0,"SpaceX Has Near-Term Opportunity to Monetize Starship, Oppenheimer Says"
+2026-12-01T16:45:44Z,gemini,yh-26cf76c09982fb6f,TSLA,2026-12-01T16:12:27Z,NONE,0.0,"SpaceX Has Near-Term Opportunity to Monetize Starship, Oppenheimer Says"
+2026-12-01T16:45:44Z,gemini,yh-936cd2c6066e324d,SOFI,2026-12-01T16:12:33Z,NONE,0.0,"SoFi Technologies (SOFI) Posts Strong Third Quarter Results, Is It Still 23% Below Fair Value?"
+2026-12-01T16:45:44Z,gemini,yh-35025645aeff7d3c,NVDA,2026-12-01T16:12:41Z,NONE,0.0,"Nebius Soars 12% After Making Nasdaq-100 Cut, Expanding Enterprise Reach: Nvidia Hails “A Strong Model”"
+2026-12-01T16:45:44Z,gemini,yh-7ba45351b23c689b,AVGO,2026-12-01T16:12:56Z,NONE,0.0,NVIDIA Says AI Demand Still Outstrips Supply Despite Export Controls
+2026-12-01T16:45:44Z,gemini,yh-7ba45351b23c689b,NVDA,2026-12-01T16:12:56Z,NONE,0.0,NVIDIA Says AI Demand Still Outstrips Supply Despite Export Controls
+2026-12-01T16:45:44Z,gemini,yh-200ea623a9101b1c,PYPL,2026-12-01T16:13:14Z,NONE,0.0,Block Soars 5% on Guggenheim Buy Initiation and $95 Target as $2.87 Billion Debt Raise Prices
+2026-12-01T16:45:44Z,gemini,yh-200ea623a9101b1c,XYZ,2026-12-01T16:13:14Z,NONE,0.0,Block Soars 5% on Guggenheim Buy Initiation and $95 Target as $2.87 Billion Debt Raise Prices
+2026-12-01T16:45:44Z,gemini,yh-ecd2cf8922bc6461,INTC,2026-12-01T16:13:33Z,NONE,0.0,Intel (INTC) Unveiled Core Series 2 For Real Time Edge AI
+2026-12-01T16:45:44Z,gemini,yh-de4bff0dd5e46843,APP,2026-12-01T16:13:49Z,UP,0.7,AppLovin Soars 6% on Bullish Susquehanna Initiation With $550 Price Target
+2026-12-01T16:45:44Z,gemini,yh-37e4ff60305bf5f9,TSM,2026-12-01T16:14:22Z,NONE,0.0,"Taiwan Semiconductor Manufacturing (TSM) Moved, So What Is Behind The Attention Now?"
+2026-12-01T16:45:44Z,gemini,yh-5c49dc31026ff0ac,NVDA,2026-12-01T16:14:26Z,NONE,0.0,Nebius Group (NBIS) Opens AI Cloud Sales to Partners Worldwide
+2026-12-01T16:45:44Z,gemini,yh-52d0e7af743bf260,CAT,2026-12-01T16:16:38Z,NONE,0.0,Is Cheaper Caterpillar Riskier Than Pricey Deere?
+2026-12-01T16:45:44Z,gemini,yh-52d0e7af743bf260,NVDA,2026-12-01T16:16:38Z,NONE,0.0,Is Cheaper Caterpillar Riskier Than Pricey Deere?
+2026-12-01T16:45:44Z,gemini,yh-9a6d9b16a990891d,CVX,2026-12-01T16:17:21Z,NONE,0.0,"A Roth IRA Could Save Dividend Investors $4,014 a Year in Taxes, but There’s a 5-Year Rule"
+2026-12-01T16:45:44Z,gemini,yh-9a6d9b16a990891d,PEP,2026-12-01T16:17:21Z,NONE,0.0,"A Roth IRA Could Save Dividend Investors $4,014 a Year in Taxes, but There’s a 5-Year Rule"
+2026-12-01T16:45:44Z,gemini,yh-18b4e99233791e7c,CSCO,2026-12-01T16:17:23Z,NONE,0.0,What Mattered Most In Zoom Stock's Latest Quarter?
+2026-12-01T16:45:44Z,gemini,yh-18b4e99233791e7c,GOOGL,2026-12-01T16:17:23Z,NONE,0.0,What Mattered Most In Zoom Stock's Latest Quarter?
+2026-12-01T16:45:44Z,gemini,yh-000eb286acaab926,APP,2026-12-01T16:22:43Z,NONE,0.0,These Are The Top 5 S&P 500 Stocks In An Erratic November
+2026-12-01T16:45:44Z,gemini,yh-000eb286acaab926,NVDA,2026-12-01T16:22:43Z,NONE,0.0,These Are The Top 5 S&P 500 Stocks In An Erratic November
+2026-12-01T16:45:44Z,gemini,yh-8330aedc4a82b05f,INTC,2026-12-01T16:22:59Z,NONE,0.0,President Trump eyes Nvidia next after landing a massive stake in Intel
+2026-12-01T16:45:44Z,gemini,yh-8330aedc4a82b05f,NVDA,2026-12-01T16:22:59Z,NONE,0.0,President Trump eyes Nvidia next after landing a massive stake in Intel
+2026-12-01T16:45:44Z,gemini,yh-4fba18ebdab0c81e,NVDA,2026-12-01T16:23:00Z,NONE,0.0,How big is Nvidia's China risk?
+2026-12-01T16:45:44Z,gemini,yh-0e11f26878877ef7,SNAP,2026-12-01T16:24:35Z,UP,0.8,Snap Soars 9% on Wells Fargo’s Raised $7 Price Target
+2026-12-01T16:45:44Z,gemini,yh-8b531628d99df373,NVDA,2026-12-01T16:25:02Z,NONE,0.0,Prediction: This Glorious Growth Stock Will Double in 2027
+2026-12-01T16:45:44Z,gemini,yh-0668289b51f9534e,CSCO,2026-12-01T16:27:13Z,NONE,0.0,4 Debt-Free Tech Stocks Paying Reliable Passive Income Right Now
+2026-12-01T16:45:44Z,gemini,yh-0668289b51f9534e,QCOM,2026-12-01T16:27:13Z,NONE,0.0,4 Debt-Free Tech Stocks Paying Reliable Passive Income Right Now
+2026-12-01T16:45:44Z,gemini,yh-0668289b51f9534e,TXN,2026-12-01T16:27:13Z,NONE,0.0,4 Debt-Free Tech Stocks Paying Reliable Passive Income Right Now
+2026-12-01T16:45:44Z,gemini,yh-e0860d185969ed16,NVDA,2026-12-01T16:28:18Z,DOWN,0.6,"Nvidia Overlooked Chip Smuggling Warnings as CEO's China Ties Deepened, Report Claims"
+2026-12-01T16:45:44Z,gemini,yh-fd06ba7b5195203a,BA,2026-12-01T16:28:21Z,UP,0.75,FedEx orders 16 Boeing cargo jets to replace aging MD-11 fleet by 2032
+2026-12-01T16:45:44Z,gemini,yh-6ca2453b5f7fbfac,AMZN,2026-12-01T16:30:00Z,NONE,0.0,ServiceNow brings real-time governance and management to AI agents built on AWS
+2026-12-01T16:45:44Z,gemini,yh-6ca2453b5f7fbfac,NOW,2026-12-01T16:30:00Z,NONE,0.0,ServiceNow brings real-time governance and management to AI agents built on AWS
+2026-12-01T16:45:44Z,gemini,yh-7d11a57c55416361,BAC,2026-12-01T16:30:00Z,NONE,0.0,"BofA Global Research Sees Steady Global Economic Growth in 2027, Boosted by Continued Strong AI Capex"
+2026-12-01T16:45:44Z,gemini,yh-d73a2762806d8175,AAPL,2026-12-01T16:33:08Z,NONE,0.0,The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock
+2026-12-01T16:45:44Z,gemini,yh-d73a2762806d8175,MSFT,2026-12-01T16:33:08Z,NONE,0.0,The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock
+2026-12-01T16:45:44Z,gemini,yh-d73a2762806d8175,NVDA,2026-12-01T16:33:08Z,NONE,0.4,The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock
+2026-12-01T16:45:44Z,gemini,yh-d73a2762806d8175,TSM,2026-12-01T16:33:08Z,NONE,0.4,The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock
+2026-12-01T16:45:44Z,gemini,yh-ff59e7a8c27993d1,AMD,2026-12-01T16:43:53Z,UP,0.75,AMD stock climbs on Waymo self-driving deal
+2026-12-01T16:45:44Z,gemini,yh-ff59e7a8c27993d1,GOOGL,2026-12-01T16:43:53Z,NONE,0.5,AMD stock climbs on Waymo self-driving deal
+2026-12-01T16:45:44Z,gemini,yh-ff59e7a8c27993d1,NVDA,2026-12-01T16:43:53Z,NONE,0.3,AMD stock climbs on Waymo self-driving deal
+2026-12-01T16:45:44Z,gemini,yh-ff59e7a8c27993d1,TSM,2026-12-01T16:43:53Z,NONE,0.3,AMD stock climbs on Waymo self-driving deal
+2026-12-01T16:52:22Z,gemini,yh-52e1ffd97b3f0a74,NVDA,2026-12-01T16:35:01Z,NONE,0.0,"After a 65% Loss for Situational Awareness in Q3, Leopold Aschenbrenner Just Issued a Stunning Investment Thesis"
+2026-12-01T16:52:22Z,gemini,yh-2f64ebdf0127200d,ARM,2026-12-01T16:39:17Z,NONE,0.0,Arm Holdings’ New Chip Could Change the Math on Jim Cramer’s Pick
+2026-12-01T16:52:22Z,gemini,yh-0f76495c69f72a19,MSTR,2026-12-01T16:39:18Z,NONE,0.0,Strategy Stock Is Up After Its MSCI Exit. Here's Why That Isn't Odd.
+2026-12-01T16:52:22Z,gemini,yh-0f76495c69f72a19,NVDA,2026-12-01T16:39:18Z,NONE,0.0,Strategy Stock Is Up After Its MSCI Exit. Here's Why That Isn't Odd.
+2026-12-01T16:52:22Z,gemini,yh-0146828be881a9b6,MU,2026-12-01T16:40:13Z,UP,0.65,Micron sees memory shortages deepening through 2028 as AI demand reshapes industry
+2026-12-01T16:52:22Z,gemini,yh-1d221b35e145ad30,COIN,2026-12-01T16:40:53Z,NONE,0.0,Bitcoin rebounds as Anthropic releases closely watched research
+2026-12-01T16:52:22Z,gemini,yh-276d2b8cb3b597b8,AMZN,2026-12-01T16:42:02Z,NONE,0.0,"Forget Cyber Week E-Commerce, AWS Is What Drives Amazon Stock"
+2026-12-01T16:52:22Z,gemini,yh-276d2b8cb3b597b8,NVDA,2026-12-01T16:42:02Z,NONE,0.0,"Forget Cyber Week E-Commerce, AWS Is What Drives Amazon Stock"
+2026-12-01T16:52:22Z,gemini,yh-054d0f19c42587f1,AAPL,2026-12-01T16:44:00Z,DOWN,0.55,"Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco"
+2026-12-01T16:52:22Z,gemini,yh-054d0f19c42587f1,COST,2026-12-01T16:44:00Z,DOWN,0.55,"Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco"
+2026-12-01T16:52:22Z,gemini,yh-054d0f19c42587f1,GE,2026-12-01T16:44:00Z,NONE,0.0,"Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco"
+2026-12-01T16:52:22Z,gemini,yh-054d0f19c42587f1,JPM,2026-12-01T16:44:00Z,DOWN,0.55,"Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco"
+2026-12-01T16:52:22Z,gemini,yh-054d0f19c42587f1,KO,2026-12-01T16:44:00Z,NONE,0.0,"Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco"
+2026-12-01T16:52:22Z,gemini,yh-054d0f19c42587f1,MS,2026-12-01T16:44:00Z,NONE,0.0,"Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco"
+2026-12-01T16:52:22Z,gemini,yh-7f39d7db22695aa9,NVDA,2026-12-01T16:47:02Z,NONE,0.0,3 Dividend Stocks to Buy Before 2027
+2026-12-01T16:52:22Z,gemini,yh-7f39d7db22695aa9,PG,2026-12-01T16:47:02Z,NONE,0.0,3 Dividend Stocks to Buy Before 2027
+2026-12-01T16:52:22Z,gemini,yh-981366aa7fb8a66c,NVDA,2026-12-01T16:49:38Z,NONE,0.0,Nvidia's Jensen Huang Says He Didn't Share Secrets With Alleged Chinese Spy
+2026-12-01T16:52:22Z,groq,yh-52e1ffd97b3f0a74,NVDA,2026-12-01T16:35:01Z,NONE,0.7,"After a 65% Loss for Situational Awareness in Q3, Leopold Aschenbrenner Just Issued a Stunning Investment Thesis"
+2026-12-01T16:52:22Z,groq,yh-2f64ebdf0127200d,ARM,2026-12-01T16:39:17Z,DOWN,0.8,Arm Holdings’ New Chip Could Change the Math on Jim Cramer’s Pick
+2026-12-01T16:52:22Z,groq,yh-0f76495c69f72a19,MSTR,2026-12-01T16:39:18Z,UP,0.75,Strategy Stock Is Up After Its MSCI Exit. Here's Why That Isn't Odd.
+2026-12-01T16:52:22Z,groq,yh-0f76495c69f72a19,NVDA,2026-12-01T16:39:18Z,NONE,0.8,Strategy Stock Is Up After Its MSCI Exit. Here's Why That Isn't Odd.
+2026-12-01T16:52:22Z,groq,yh-0146828be881a9b6,MU,2026-12-01T16:40:13Z,UP,0.85,Micron sees memory shortages deepening through 2028 as AI demand reshapes industry
+2026-12-01T16:52:22Z,groq,yh-1d221b35e145ad30,COIN,2026-12-01T16:40:53Z,NONE,0.7,Bitcoin rebounds as Anthropic releases closely watched research
+2026-12-01T16:52:22Z,groq,yh-276d2b8cb3b597b8,AMZN,2026-12-01T16:42:02Z,UP,0.8,"Forget Cyber Week E-Commerce, AWS Is What Drives Amazon Stock"
+2026-12-01T16:52:22Z,groq,yh-276d2b8cb3b597b8,NVDA,2026-12-01T16:42:02Z,NONE,0.8,"Forget Cyber Week E-Commerce, AWS Is What Drives Amazon Stock"
+2026-12-01T16:52:22Z,groq,yh-054d0f19c42587f1,AAPL,2026-12-01T16:44:00Z,DOWN,0.9,"Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco"
+2026-12-01T16:52:22Z,groq,yh-054d0f19c42587f1,COST,2026-12-01T16:44:00Z,DOWN,0.9,"Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco"
+2026-12-01T16:52:22Z,groq,yh-054d0f19c42587f1,GE,2026-12-01T16:44:00Z,NONE,0.8,"Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco"
+2026-12-01T16:52:22Z,groq,yh-054d0f19c42587f1,JPM,2026-12-01T16:44:00Z,DOWN,0.9,"Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco"
+2026-12-01T16:52:22Z,groq,yh-054d0f19c42587f1,KO,2026-12-01T16:44:00Z,DOWN,0.9,"Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco"
+2026-12-01T16:52:22Z,groq,yh-054d0f19c42587f1,MS,2026-12-01T16:44:00Z,NONE,0.8,"Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco"
+2026-12-01T16:52:22Z,groq,yh-7f39d7db22695aa9,NVDA,2026-12-01T16:47:02Z,NONE,0.7,3 Dividend Stocks to Buy Before 2027
+2026-12-01T16:52:22Z,groq,yh-7f39d7db22695aa9,PG,2026-12-01T16:47:02Z,NONE,0.7,3 Dividend Stocks to Buy Before 2027
+2026-12-01T16:52:22Z,groq,yh-981366aa7fb8a66c,NVDA,2026-12-01T16:49:38Z,NONE,0.75,Nvidia's Jensen Huang Says He Didn't Share Secrets With Alleged Chinese Spy
+2026-12-01T16:55:31Z,gemini,yh-6df315b849939ce3,PLTR,2026-12-01T16:34:46Z,UP,0.75,Bernstein and Stifel Start Palantir With Bullish Calls
+2026-12-01T16:55:31Z,gemini,yh-b857fd45b66c1bd3,IONQ,2026-12-01T16:36:06Z,UP,0.7,Nvidia and AMD Send Quantum Computing Stocks Higher With New Deal
+2026-12-01T16:55:31Z,gemini,yh-cbc5477ecf11d077,NFLX,2026-12-01T16:38:16Z,NONE,0.6,What Would A Short Seller Say About Netflix Stock?
+2026-12-01T16:55:31Z,gemini,yh-7bc15392daae5236,PLTR,2026-12-01T16:42:45Z,UP,0.8,Palantir Strikes Five-Year AI Deal With Bain Capital-Backed FIS To Optimize Drug Manufacturing
+2026-12-01T16:55:31Z,gemini,yh-34b0304d19e1cf4f,F,2026-12-01T16:46:00Z,DOWN,0.65,Ford plans to end vehicle production in Cologne in 2028
+2026-12-01T16:55:31Z,gemini,yh-d3c93250b0c3007d,CAT,2026-12-01T16:46:51Z,NONE,0.5,"Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)"
+2026-12-01T16:55:31Z,gemini,yh-d3c93250b0c3007d,CSCO,2026-12-01T16:46:51Z,NONE,0.5,"Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)"
+2026-12-01T16:55:31Z,gemini,yh-d3c93250b0c3007d,GOOGL,2026-12-01T16:46:51Z,NONE,0.5,"Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)"
+2026-12-01T16:55:31Z,gemini,yh-d3c93250b0c3007d,MSFT,2026-12-01T16:46:51Z,NONE,0.5,"Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)"
+2026-12-01T16:55:31Z,gemini,yh-d3c93250b0c3007d,NVDA,2026-12-01T16:46:51Z,UP,0.65,"Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)"
+2026-12-01T16:55:31Z,gemini,yh-7264e473f43263a4,NVDA,2026-12-01T16:54:33Z,NONE,0.5,Lawmakers say they want more detail from Huang as his Washington hearing gets underway
+2026-12-01T16:55:31Z,groq,yh-6df315b849939ce3,PLTR,2026-12-01T16:34:46Z,UP,0.7,Bernstein and Stifel Start Palantir With Bullish Calls
+2026-12-01T16:55:31Z,groq,yh-b857fd45b66c1bd3,IONQ,2026-12-01T16:36:06Z,UP,0.65,Nvidia and AMD Send Quantum Computing Stocks Higher With New Deal
+2026-12-01T16:55:31Z,groq,yh-cbc5477ecf11d077,NFLX,2026-12-01T16:38:16Z,DOWN,0.6,What Would A Short Seller Say About Netflix Stock?
+2026-12-01T16:55:31Z,groq,yh-7bc15392daae5236,PLTR,2026-12-01T16:42:45Z,UP,0.75,Palantir Strikes Five-Year AI Deal With Bain Capital-Backed FIS To Optimize Drug Manufacturing
+2026-12-01T16:55:31Z,groq,yh-34b0304d19e1cf4f,F,2026-12-01T16:46:00Z,DOWN,0.7,Ford plans to end vehicle production in Cologne in 2028
+2026-12-01T16:55:31Z,groq,yh-d3c93250b0c3007d,CAT,2026-12-01T16:46:51Z,NONE,0.9,"Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)"
+2026-12-01T16:55:31Z,groq,yh-d3c93250b0c3007d,CSCO,2026-12-01T16:46:51Z,NONE,0.9,"Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)"
+2026-12-01T16:55:31Z,groq,yh-d3c93250b0c3007d,GOOGL,2026-12-01T16:46:51Z,NONE,0.9,"Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)"
+2026-12-01T16:55:31Z,groq,yh-d3c93250b0c3007d,MSFT,2026-12-01T16:46:51Z,NONE,0.9,"Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)"
+2026-12-01T16:55:31Z,groq,yh-d3c93250b0c3007d,NVDA,2026-12-01T16:46:51Z,NONE,0.9,"Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)"
+2026-12-01T16:55:31Z,groq,yh-7264e473f43263a4,NVDA,2026-12-01T16:54:33Z,NONE,0.8,Lawmakers say they want more detail from Huang as his Washington hearing gets underway
