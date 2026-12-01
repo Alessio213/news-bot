@@ -2,8 +2,9 @@ name: news-bot
 
 on:
   schedule:
-    # ogni 15 minuti, lun-ven, 13:00-21:45 UTC (copre l'apertura USA con ora legale e solare)
-    - cron: "*/15 13-21 * * 1-5"
+    # ogni 15 minuti, lun-ven, 13-21 UTC (copre l'apertura USA con ora legale e solare).
+    # Minuti "strani" apposta: allo scoccare del quarto d'ora GitHub e' piu' carico e ritarda o salta i giri.
+    - cron: "7,22,37,52 13-21 * * 1-5"
   workflow_dispatch:
     inputs:
       dry_run:
