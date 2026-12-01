@@ -317,9 +317,41 @@
   "yh-1830a0e997d29485",
   "t:data center stock surges 15 even after drastic target cut on mystery deal",
   "yh-aeeaab86a1b2adf6",
-  "t:nvidia just sent cerebras systems stock soaring"
+  "t:nvidia just sent cerebras systems stock soaring",
+  "yh-376552114c580856",
+  "t:rubrik beat earnings estimates and still plunged here s how much cibr had at stake",
+  "yh-a2d9fbb00b43f390",
+  "t:fill ups jet fuel and heating oil 90 000 across these 3 oil majors pays more than 2 500 a year",
+  "yh-6ff54e4409abfc14",
+  "t:chatgpt claude and gemini neon vote on whether xrp is a buy under 1",
+  "yh-8b8e4e93ecaf6f4d",
+  "t:crowdstrike crwd lands multi billion dollar ai security deal",
+  "yh-7281d54f5cfa3861",
+  "t:why fuelcell energy exploded higher today",
+  "yh-d25a0e6708346784",
+  "t:palo alto networks panw benefited from robust results and positive outlook",
+  "yh-2e5c36be80c79328",
+  "t:sandisk vs micron which artificial intelligence ai memory stock would i buy for 2027",
+  "yh-4581aaf677dafb35",
+  "t:what google s ai push means for shareholders",
+  "yh-873ab2ac96ebf640",
+  "t:soundhound ai soun could be 31 undervalued on liveperson deal narrative",
+  "yh-c2adb12fa3dca434",
+  "t:what could lumentum holdings lite shareholders expect from the acquisition deal",
+  "yh-29ab0f3f01140853",
+  "t:could gm be the value stock your portfolio needs",
+  "yh-4b91d920d05fcd1e",
+  "t:is qualcomm stock a buy today or just cheap looking",
+  "yh-664a231fd1fc43a3",
+  "t:what mattered most in zoom s latest earnings",
+  "yh-6081e144ea848b10",
+  "t:are you overpaying for palantir stock versus its rivals",
+  "yh-90cab7eae62aebc9",
+  "t:shop stock jefferies sees shopify s cross border growth shopper trends as potential drivers",
+  "yh-529f21632fba02b0",
+  "t:dan ives warns of wild week ahead with jensen huang at capitol hill gary black says nvidia hasn t been this cheap in 10 years"
  ],
- "last_news_check": "2026-12-01T17:29:38Z",
+ "last_news_check": "2026-12-01T17:40:33Z",
  "open_virtual": [
   {
    "day": "2026-12-01",
@@ -617,6 +649,50 @@
    "entry_time": "2026-12-01T17:29:38Z",
    "entry_price": 423.66,
    "headline": "Musk Calls the 800 Million Parts Behind Tesla\u2019s Optimus Factory a \u201cStaggering Number.\u201d Tesla\u2019s Capex Will Feel It"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "gemini",
+   "symbol": "CRWD",
+   "label": "UP",
+   "confidence": 0.85,
+   "news_id": "yh-8b8e4e93ecaf6f4d",
+   "entry_time": "2026-12-01T17:35:53Z",
+   "entry_price": 232.605,
+   "headline": "CrowdStrike (CRWD) Lands Multi Billion Dollar AI Security Deal"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "CRWD",
+   "label": "UP",
+   "confidence": 0.95,
+   "news_id": "yh-8b8e4e93ecaf6f4d",
+   "entry_time": "2026-12-01T17:35:53Z",
+   "entry_price": 232.605,
+   "headline": "CrowdStrike (CRWD) Lands Multi Billion Dollar AI Security Deal"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "PANW",
+   "label": "UP",
+   "confidence": 0.9,
+   "news_id": "yh-d25a0e6708346784",
+   "entry_time": "2026-12-01T17:35:53Z",
+   "entry_price": 395.96,
+   "headline": "Palo Alto Networks (PANW)\u00a0Benefited from Robust Results and Positive Outlook"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "GOOGL",
+   "label": "UP",
+   "confidence": 0.75,
+   "news_id": "yh-4581aaf677dafb35",
+   "entry_time": "2026-12-01T17:38:59Z",
+   "entry_price": 299.535,
+   "headline": "What Google\u2019s AI Push Means For Shareholders"
   }
  ],
  "last_open_day": "2026-12-01",
@@ -624,5 +700,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-01T17:29:38Z"
+ "yahoo_last": "2026-12-01T17:38:59Z"
 }

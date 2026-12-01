@@ -1379,3 +1379,43 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T17:29:38Z,groq,yh-92fb013b060aee73,AMZN,2026-12-01T17:22:49Z,DOWN,0.75,Amazon Stocks Edge Lower After $13 Billion Convertible Note Offering
 2026-12-01T17:29:38Z,groq,yh-1830a0e997d29485,GOOGL,2026-12-01T17:23:35Z,NONE,0.9,"Data Center Stock Surges 15%, Even After Drastic Target Cut, On Mystery Deal"
 2026-12-01T17:29:38Z,groq,yh-aeeaab86a1b2adf6,NVDA,2026-12-01T17:25:34Z,UP,0.7,Nvidia Just Sent Cerebras Systems Stock Soaring
+2026-12-01T17:32:49Z,gemini,yh-376552114c580856,CRWD,2026-12-01T17:21:30Z,NONE,0.0,Rubrik Beat Earnings Estimates and Still Plunged. Here’s How Much CIBR Had at Stake
+2026-12-01T17:32:49Z,gemini,yh-a2d9fbb00b43f390,CVX,2026-12-01T17:23:10Z,NONE,0.0,"Fill-Ups, Jet Fuel and Heating Oil: $90,000 Across These 3 Oil Majors Pays More Than $2,500 a Year"
+2026-12-01T17:32:49Z,gemini,yh-a2d9fbb00b43f390,XOM,2026-12-01T17:23:10Z,NONE,0.0,"Fill-Ups, Jet Fuel and Heating Oil: $90,000 Across These 3 Oil Majors Pays More Than $2,500 a Year"
+2026-12-01T17:32:49Z,groq,yh-376552114c580856,CRWD,2026-12-01T17:21:30Z,NONE,0.6,Rubrik Beat Earnings Estimates and Still Plunged. Here’s How Much CIBR Had at Stake
+2026-12-01T17:32:49Z,groq,yh-a2d9fbb00b43f390,CVX,2026-12-01T17:23:10Z,NONE,0.7,"Fill-Ups, Jet Fuel and Heating Oil: $90,000 Across These 3 Oil Majors Pays More Than $2,500 a Year"
+2026-12-01T17:32:49Z,groq,yh-a2d9fbb00b43f390,XOM,2026-12-01T17:23:10Z,NONE,0.7,"Fill-Ups, Jet Fuel and Heating Oil: $90,000 Across These 3 Oil Majors Pays More Than $2,500 a Year"
+2026-12-01T17:35:53Z,gemini,yh-6ff54e4409abfc14,SOFI,2026-12-01T17:09:42Z,NONE,0.8,"ChatGPT, Claude and Gemini Neon Vote on Whether XRP Is a Buy Under $1"
+2026-12-01T17:35:53Z,gemini,yh-8b8e4e93ecaf6f4d,CRWD,2026-12-01T17:13:10Z,UP,0.85,CrowdStrike (CRWD) Lands Multi Billion Dollar AI Security Deal
+2026-12-01T17:35:53Z,gemini,yh-7281d54f5cfa3861,NVDA,2026-12-01T17:18:35Z,NONE,0.9,Why FuelCell Energy Exploded Higher Today
+2026-12-01T17:35:53Z,gemini,yh-d25a0e6708346784,MSTR,2026-12-01T17:22:18Z,NONE,0.9,Palo Alto Networks (PANW) Benefited from Robust Results and Positive Outlook
+2026-12-01T17:35:53Z,gemini,yh-d25a0e6708346784,PANW,2026-12-01T17:22:18Z,NONE,0.7,Palo Alto Networks (PANW) Benefited from Robust Results and Positive Outlook
+2026-12-01T17:35:53Z,gemini,yh-2e5c36be80c79328,MU,2026-12-01T17:28:02Z,NONE,0.7,Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027?
+2026-12-01T17:35:53Z,gemini,yh-2e5c36be80c79328,NVDA,2026-12-01T17:28:02Z,NONE,0.8,Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027?
+2026-12-01T17:35:53Z,groq,yh-6ff54e4409abfc14,SOFI,2026-12-01T17:09:42Z,NONE,0.9,"ChatGPT, Claude and Gemini Neon Vote on Whether XRP Is a Buy Under $1"
+2026-12-01T17:35:53Z,groq,yh-8b8e4e93ecaf6f4d,CRWD,2026-12-01T17:13:10Z,UP,0.95,CrowdStrike (CRWD) Lands Multi Billion Dollar AI Security Deal
+2026-12-01T17:35:53Z,groq,yh-7281d54f5cfa3861,NVDA,2026-12-01T17:18:35Z,NONE,0.9,Why FuelCell Energy Exploded Higher Today
+2026-12-01T17:35:53Z,groq,yh-d25a0e6708346784,MSTR,2026-12-01T17:22:18Z,NONE,0.9,Palo Alto Networks (PANW) Benefited from Robust Results and Positive Outlook
+2026-12-01T17:35:53Z,groq,yh-d25a0e6708346784,PANW,2026-12-01T17:22:18Z,UP,0.9,Palo Alto Networks (PANW) Benefited from Robust Results and Positive Outlook
+2026-12-01T17:35:53Z,groq,yh-2e5c36be80c79328,MU,2026-12-01T17:28:02Z,NONE,0.7,Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027?
+2026-12-01T17:35:53Z,groq,yh-2e5c36be80c79328,NVDA,2026-12-01T17:28:02Z,NONE,0.9,Sandisk vs. Micron: Which Artificial Intelligence (AI) Memory Stock Would I Buy for 2027?
+2026-12-01T17:38:59Z,gemini,yh-4581aaf677dafb35,GOOGL,2026-12-01T17:11:26Z,UP,0.6,What Google’s AI Push Means For Shareholders
+2026-12-01T17:38:59Z,gemini,yh-873ab2ac96ebf640,SOUN,2026-12-01T17:11:43Z,NONE,0.5,SoundHound AI (SOUN) Could Be 31% Undervalued On LivePerson Deal Narrative
+2026-12-01T17:38:59Z,gemini,yh-c2adb12fa3dca434,MRVL,2026-12-01T17:11:54Z,NONE,0.5,What Could Lumentum Holdings (LITE) Shareholders Expect From The Acquisition Deal?
+2026-12-01T17:38:59Z,gemini,yh-29ab0f3f01140853,GM,2026-12-01T17:16:11Z,NONE,0.5,Could GM Be The Value Stock Your Portfolio Needs?
+2026-12-01T17:38:59Z,gemini,yh-4b91d920d05fcd1e,AAPL,2026-12-01T17:18:16Z,NONE,0.5,"Is Qualcomm Stock A Buy Today, Or Just Cheap-Looking?"
+2026-12-01T17:38:59Z,gemini,yh-4b91d920d05fcd1e,QCOM,2026-12-01T17:18:16Z,NONE,0.5,"Is Qualcomm Stock A Buy Today, Or Just Cheap-Looking?"
+2026-12-01T17:38:59Z,gemini,yh-664a231fd1fc43a3,CSCO,2026-12-01T17:24:05Z,NONE,0.6,What Mattered Most In Zoom's Latest Earnings?
+2026-12-01T17:38:59Z,gemini,yh-6081e144ea848b10,PLTR,2026-12-01T17:24:39Z,NONE,0.5,Are You Overpaying For Palantir Stock Versus Its Rivals?
+2026-12-01T17:38:59Z,gemini,yh-90cab7eae62aebc9,SHOP,2026-12-01T17:29:23Z,UP,0.55,"SHOP Stock: Jefferies Sees Shopify’s Cross-Border Growth, Shopper Trends As Potential Drivers"
+2026-12-01T17:38:59Z,gemini,yh-529f21632fba02b0,NVDA,2026-12-01T17:34:25Z,NONE,0.5,Dan Ives Warns Of 'Wild Week Ahead' With Jensen Huang At Capitol Hill: Gary Black Says Nvidia Hasn't Been This Cheap In 10 Years
+2026-12-01T17:38:59Z,groq,yh-4581aaf677dafb35,GOOGL,2026-12-01T17:11:26Z,UP,0.75,What Google’s AI Push Means For Shareholders
+2026-12-01T17:38:59Z,groq,yh-873ab2ac96ebf640,SOUN,2026-12-01T17:11:43Z,UP,0.65,SoundHound AI (SOUN) Could Be 31% Undervalued On LivePerson Deal Narrative
+2026-12-01T17:38:59Z,groq,yh-c2adb12fa3dca434,MRVL,2026-12-01T17:11:54Z,UP,0.6,What Could Lumentum Holdings (LITE) Shareholders Expect From The Acquisition Deal?
+2026-12-01T17:38:59Z,groq,yh-29ab0f3f01140853,GM,2026-12-01T17:16:11Z,NONE,0.8,Could GM Be The Value Stock Your Portfolio Needs?
+2026-12-01T17:38:59Z,groq,yh-4b91d920d05fcd1e,AAPL,2026-12-01T17:18:16Z,NONE,0.9,"Is Qualcomm Stock A Buy Today, Or Just Cheap-Looking?"
+2026-12-01T17:38:59Z,groq,yh-4b91d920d05fcd1e,QCOM,2026-12-01T17:18:16Z,NONE,0.7,"Is Qualcomm Stock A Buy Today, Or Just Cheap-Looking?"
+2026-12-01T17:38:59Z,groq,yh-664a231fd1fc43a3,CSCO,2026-12-01T17:24:05Z,NONE,0.9,What Mattered Most In Zoom's Latest Earnings?
+2026-12-01T17:38:59Z,groq,yh-6081e144ea848b10,PLTR,2026-12-01T17:24:39Z,DOWN,0.6,Are You Overpaying For Palantir Stock Versus Its Rivals?
+2026-12-01T17:38:59Z,groq,yh-90cab7eae62aebc9,SHOP,2026-12-01T17:29:23Z,UP,0.55,"SHOP Stock: Jefferies Sees Shopify’s Cross-Border Growth, Shopper Trends As Potential Drivers"
+2026-12-01T17:38:59Z,groq,yh-529f21632fba02b0,NVDA,2026-12-01T17:34:25Z,UP,0.6,Dan Ives Warns Of 'Wild Week Ahead' With Jensen Huang At Capitol Hill: Gary Black Says Nvidia Hasn't Been This Cheap In 10 Years
