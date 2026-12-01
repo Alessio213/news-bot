@@ -2095,3 +2095,33 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T20:19:44Z,groq,yh-6afa28a789d921dd,MSFT,2026-12-01T20:12:14Z,UP,0.7,Microsoft’s Copilot Daily Users Surge 5-Fold as Outage Hits Cloud Metric
 2026-12-01T20:22:47Z,gemini,yh-9c546ffc9691e271,SOFI,2026-12-01T20:13:44Z,NONE,0.0,What Bitcoin Did the Month After Each of Its 5 Worst Months
 2026-12-01T20:22:47Z,groq,yh-9c546ffc9691e271,SOFI,2026-12-01T20:13:44Z,NONE,0.9,What Bitcoin Did the Month After Each of Its 5 Worst Months
+2026-12-01T20:25:51Z,gemini,yh-7b8412123269e52f,NVDA,2026-12-01T19:51:27Z,NONE,0.5,"Congress Doesn't Have 'Acumen' to Get Answers on Huang, Says Riggleman"
+2026-12-01T20:25:51Z,gemini,yh-3199d091a1e9b002,NVDA,2026-12-01T20:09:00Z,UP,0.6,Jensen Huang Tells Lawmakers He Shared No Sensitive Information as Trump Defends Nvidia CEO
+2026-12-01T20:25:51Z,gemini,yh-3586c16ddf2fbf27,GOOGL,2026-12-01T20:10:02Z,NONE,0.5,Is Google's Rally Getting Ahead of Reality?
+2026-12-01T20:25:51Z,gemini,yh-3586c16ddf2fbf27,NVDA,2026-12-01T20:10:02Z,NONE,0.5,Is Google's Rally Getting Ahead of Reality?
+2026-12-01T20:25:51Z,gemini,yh-cf0e305aad220ae3,JPM,2026-12-01T20:11:16Z,NONE,0.5,A 32% rebound in this beaten-down cable stock is a trade no one is taking about
+2026-12-01T20:25:51Z,gemini,yh-35c01a9d2b8624b3,NVDA,2026-12-01T20:13:00Z,NONE,0.5,Elon Musk sends strong verdict on Huang's return to Nvidia
+2026-12-01T20:25:51Z,gemini,yh-35c01a9d2b8624b3,TSLA,2026-12-01T20:13:00Z,NONE,0.5,Elon Musk sends strong verdict on Huang's return to Nvidia
+2026-12-01T20:25:51Z,gemini,yh-22d0b88cb5344b92,NVDA,2026-12-01T20:15:02Z,NONE,0.5,"Is Now the Time to Invest $1,000 in Nvidia? Here’s My Honest Answer."
+2026-12-01T20:25:51Z,gemini,yh-7af19a49e7dc892d,NVDA,2026-12-01T20:20:02Z,NONE,0.5,This Overlooked ETF Is Outperforming the Market in 2026. Here's Why I'm Doubling Down.
+2026-12-01T20:25:51Z,gemini,yh-c28a0f938cb66fda,AAPL,2026-12-01T20:23:46Z,NONE,0.5,"Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years"
+2026-12-01T20:25:51Z,gemini,yh-c28a0f938cb66fda,AMD,2026-12-01T20:23:46Z,UP,0.6,"Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years"
+2026-12-01T20:25:51Z,gemini,yh-c28a0f938cb66fda,AVGO,2026-12-01T20:23:46Z,UP,0.6,"Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years"
+2026-12-01T20:25:51Z,gemini,yh-c28a0f938cb66fda,MSFT,2026-12-01T20:23:46Z,NONE,0.5,"Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years"
+2026-12-01T20:25:51Z,gemini,yh-c28a0f938cb66fda,MU,2026-12-01T20:23:46Z,UP,0.6,"Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years"
+2026-12-01T20:25:51Z,gemini,yh-c28a0f938cb66fda,NVDA,2026-12-01T20:23:46Z,UP,0.7,"Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years"
+2026-12-01T20:25:51Z,groq,yh-7b8412123269e52f,NVDA,2026-12-01T19:51:27Z,DOWN,0.6,"Congress Doesn't Have 'Acumen' to Get Answers on Huang, Says Riggleman"
+2026-12-01T20:25:51Z,groq,yh-3199d091a1e9b002,NVDA,2026-12-01T20:09:00Z,NONE,0.8,Jensen Huang Tells Lawmakers He Shared No Sensitive Information as Trump Defends Nvidia CEO
+2026-12-01T20:25:51Z,groq,yh-3586c16ddf2fbf27,GOOGL,2026-12-01T20:10:02Z,DOWN,0.65,Is Google's Rally Getting Ahead of Reality?
+2026-12-01T20:25:51Z,groq,yh-3586c16ddf2fbf27,NVDA,2026-12-01T20:10:02Z,NONE,0.9,Is Google's Rally Getting Ahead of Reality?
+2026-12-01T20:25:51Z,groq,yh-cf0e305aad220ae3,JPM,2026-12-01T20:11:16Z,NONE,0.9,A 32% rebound in this beaten-down cable stock is a trade no one is taking about
+2026-12-01T20:25:51Z,groq,yh-35c01a9d2b8624b3,NVDA,2026-12-01T20:13:00Z,UP,0.7,Elon Musk sends strong verdict on Huang's return to Nvidia
+2026-12-01T20:25:51Z,groq,yh-35c01a9d2b8624b3,TSLA,2026-12-01T20:13:00Z,NONE,0.85,Elon Musk sends strong verdict on Huang's return to Nvidia
+2026-12-01T20:25:51Z,groq,yh-22d0b88cb5344b92,NVDA,2026-12-01T20:15:02Z,UP,0.6,"Is Now the Time to Invest $1,000 in Nvidia? Here’s My Honest Answer."
+2026-12-01T20:25:51Z,groq,yh-7af19a49e7dc892d,NVDA,2026-12-01T20:20:02Z,NONE,0.9,This Overlooked ETF Is Outperforming the Market in 2026. Here's Why I'm Doubling Down.
+2026-12-01T20:25:51Z,groq,yh-c28a0f938cb66fda,AAPL,2026-12-01T20:23:46Z,NONE,0.85,"Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years"
+2026-12-01T20:25:51Z,groq,yh-c28a0f938cb66fda,AMD,2026-12-01T20:23:46Z,NONE,0.85,"Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years"
+2026-12-01T20:25:51Z,groq,yh-c28a0f938cb66fda,AVGO,2026-12-01T20:23:46Z,NONE,0.85,"Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years"
+2026-12-01T20:25:51Z,groq,yh-c28a0f938cb66fda,MSFT,2026-12-01T20:23:46Z,NONE,0.85,"Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years"
+2026-12-01T20:25:51Z,groq,yh-c28a0f938cb66fda,MU,2026-12-01T20:23:46Z,NONE,0.85,"Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years"
+2026-12-01T20:25:51Z,groq,yh-c28a0f938cb66fda,NVDA,2026-12-01T20:23:46Z,UP,0.65,"Nvidia, Broadcom lead $500 billion rally as chips head for best start to December in nearly 30 years"
