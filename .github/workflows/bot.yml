@@ -2,13 +2,13 @@ name: news-bot
 
 on:
   schedule:
-    # ogni 15 minuti, lun-ven, 13-21 UTC (copre l'apertura USA con ora legale e solare).
-    # Minuti "strani" apposta: allo scoccare del quarto d'ora GitHub e' piu' carico e ritarda o salta i giri.
-    - cron: "7,22,37,52 13-21 * * 1-5"
+    # Ogni mezz'ora, lun-ven, 13-20 UTC. Ogni avvio fa partire un ciclo lungo (fino a ~5h40)
+    # che controlla le notizie ogni 90 secondi; se un ciclo e' gia' attivo, il nuovo aspetta in coda.
+    - cron: "3,33 13-20 * * 1-5"
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Prova a secco (valuta le notizie ma non piazza ordini)"
+        description: "Prova a secco (un solo giro, valuta le notizie ma non piazza ordini)"
         type: boolean
         default: true
 
@@ -22,7 +22,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
 
@@ -44,6 +44,8 @@ jobs:
           PRIMARY_MODEL: ${{ vars.PRIMARY_MODEL }}
           MIN_CONFIDENCE: ${{ vars.MIN_CONFIDENCE }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || false }}
+          POLL_SECONDS: "90"
+          LOOP_MINUTES: "340"
         run: |
           if [ -z "$ALPACA_API_KEY" ] || [ -z "$ALPACA_SECRET_KEY" ]; then
             echo "Segreti Alpaca non ancora configurati: salto questo giro."
@@ -53,7 +55,27 @@ jobs:
             echo "Nessuna chiave AI configurata: salto questo giro."
             exit 0
           fi
-          python -m bot.run
+          set +e
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          save() {
+            git add data
+            git diff --cached --quiet && return 0
+            git commit -q -m "bot: registri $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull -q --rebase --autostash && git push -q
+          }
+          deadline=$(( $(date +%s) + LOOP_MINUTES * 60 ))
+          last_save=$(date +%s)
+          while true; do
+            python -m bot.run
+            code=$?
+            now=$(date +%s)
+            # 10 = mercato chiuso per oggi; la prova a secco fa un solo giro
+            if [ "$code" = "10" ] || [ "$DRY_RUN" = "true" ] || [ "$now" -ge "$deadline" ]; then break; fi
+            if [ $(( now - last_save )) -ge 600 ]; then save; last_save=$now; fi
+            sleep "$POLL_SECONDS"
+          done
+          exit 0
 
       - name: Salva i registri
         if: always()
