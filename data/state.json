@@ -201,9 +201,43 @@
   "yh-d3c93250b0c3007d",
   "t:stock market today dow up nvidia jumps as jensen huang says this fintech tests entry live coverage",
   "yh-7264e473f43263a4",
-  "t:lawmakers say they want more detail from huang as his washington hearing gets underway"
+  "t:lawmakers say they want more detail from huang as his washington hearing gets underway",
+  "yh-f35f3baaa141ab64",
+  "t:cerebras jumps 20 on a multiyear nvidia partnership",
+  "yh-3dc378c910884654",
+  "t:amazon turns to a 13 billion convertible as ai spending outruns cash flow",
+  "yh-9564e775fa4582e0",
+  "t:tesla sales surge 479 in france but fall 30 in norway",
+  "yh-5ae0d08c86a4da0a",
+  "t:morgan stanley thinks the market has bottomed these 3 dividend stocks could benefit",
+  "yh-7670b30a7582a9aa",
+  "t:stocks climb as post nvidia tech rebound holds",
+  "yh-71cfbff4eb8d7a8d",
+  "t:nvidia and micron both look cheap only 1 is",
+  "yh-9a2b988a786b3ebf",
+  "t:visa mastercard required to provide detailed financial reports in uk",
+  "yh-0d49ba6e56c41bd7",
+  "t:why nvidia stock jumped today",
+  "yh-1375739dc29f6063",
+  "t:ford to stop making cars in germany after a century in historic blow to european auto industry",
+  "yh-d35fff85e9705d91",
+  "t:google searches are growing at their fastest pace in 5 years so what s going on with alphabet stock",
+  "yh-11c03e2e8aaa5d58",
+  "t:spacex just got the green light to launch 1 million ai satellites is it time to buy the stock",
+  "yh-7ee7bb7842460867",
+  "t:why did palo alto networks stock jump",
+  "yh-f35b916a60965c54",
+  "t:traversal expands ai sre workers to cover the full outer loop of software development",
+  "yh-be1186bc99fbe6ce",
+  "t:fox corporation chief financial officer steve tomsic to participate in upcoming ubs global media and communications conference 2026",
+  "yh-e9baa33bdd6c8f55",
+  "t:amazon unveils project c2 to detect software bugs ai models miss",
+  "yh-da5c1da2d95eb894",
+  "t:trump media borrowed against bitcoin to pay off its bitcoin debt",
+  "yh-9e1169669c008f12",
+  "t:jensen huang faces congress should you still bet on nvidia"
  ],
- "last_news_check": "2026-12-01T16:57:06Z",
+ "last_news_check": "2026-12-01T17:07:53Z",
  "open_virtual": [
   {
    "day": "2026-12-01",
@@ -402,6 +436,17 @@
    "entry_time": "2026-12-01T16:55:31Z",
    "entry_price": 12.155,
    "headline": "Ford plans to end vehicle production in Cologne in 2028"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "NVDA",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-7670b30a7582a9aa",
+   "entry_time": "2026-12-01T17:01:43Z",
+   "entry_price": 156.99,
+   "headline": "Stocks climb as post-Nvidia tech rebound holds"
   }
  ],
  "last_open_day": "2026-12-01",
@@ -409,5 +454,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-01T16:55:31Z"
+ "yahoo_last": "2026-12-01T17:07:53Z"
 }

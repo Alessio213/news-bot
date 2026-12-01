@@ -1204,3 +1204,63 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T16:55:31Z,groq,yh-d3c93250b0c3007d,MSFT,2026-12-01T16:46:51Z,NONE,0.9,"Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)"
 2026-12-01T16:55:31Z,groq,yh-d3c93250b0c3007d,NVDA,2026-12-01T16:46:51Z,NONE,0.9,"Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)"
 2026-12-01T16:55:31Z,groq,yh-7264e473f43263a4,NVDA,2026-12-01T16:54:33Z,NONE,0.8,Lawmakers say they want more detail from Huang as his Washington hearing gets underway
+2026-12-01T16:58:39Z,gemini,yh-f35f3baaa141ab64,NVDA,2026-12-01T16:35:49Z,UP,0.6,Cerebras Jumps 20% on a Multiyear Nvidia Partnership
+2026-12-01T16:58:39Z,gemini,yh-3dc378c910884654,AMZN,2026-12-01T16:43:45Z,DOWN,0.55,Amazon Turns to a $13 Billion Convertible as AI Spending Outruns Cash Flow
+2026-12-01T16:58:39Z,gemini,yh-9564e775fa4582e0,TSLA,2026-12-01T16:45:27Z,NONE,0.5,Tesla Sales Surge 479% in France but Fall 30% in Norway
+2026-12-01T16:58:39Z,groq,yh-f35f3baaa141ab64,NVDA,2026-12-01T16:35:49Z,NONE,0.7,Cerebras Jumps 20% on a Multiyear Nvidia Partnership
+2026-12-01T16:58:39Z,groq,yh-3dc378c910884654,AMZN,2026-12-01T16:43:45Z,DOWN,0.6,Amazon Turns to a $13 Billion Convertible as AI Spending Outruns Cash Flow
+2026-12-01T16:58:39Z,groq,yh-9564e775fa4582e0,TSLA,2026-12-01T16:45:27Z,NONE,0.65,Tesla Sales Surge 479% in France but Fall 30% in Norway
+2026-12-01T17:01:43Z,gemini,yh-5ae0d08c86a4da0a,MS,2026-12-01T16:47:42Z,NONE,0.1,Morgan Stanley Thinks the Market Has Bottomed. These 3 Dividend Stocks Could Benefit
+2026-12-01T17:01:43Z,gemini,yh-7670b30a7582a9aa,NVDA,2026-12-01T16:54:58Z,UP,0.3,Stocks climb as post-Nvidia tech rebound holds
+2026-12-01T17:01:43Z,groq,yh-5ae0d08c86a4da0a,MS,2026-12-01T16:47:42Z,NONE,0.6,Morgan Stanley Thinks the Market Has Bottomed. These 3 Dividend Stocks Could Benefit
+2026-12-01T17:01:43Z,groq,yh-7670b30a7582a9aa,NVDA,2026-12-01T16:54:58Z,UP,0.7,Stocks climb as post-Nvidia tech rebound holds
+2026-12-01T17:04:47Z,gemini,yh-71cfbff4eb8d7a8d,MU,2026-12-01T16:50:01Z,NONE,0.0,Nvidia and Micron Both Look Cheap. Only 1 Is.
+2026-12-01T17:04:47Z,gemini,yh-71cfbff4eb8d7a8d,NVDA,2026-12-01T16:50:01Z,NONE,0.0,Nvidia and Micron Both Look Cheap. Only 1 Is.
+2026-12-01T17:04:47Z,gemini,yh-9a2b988a786b3ebf,MA,2026-12-01T16:52:15Z,NONE,0.1,"Visa, Mastercard Required to Provide Detailed Financial Reports in UK"
+2026-12-01T17:04:47Z,gemini,yh-9a2b988a786b3ebf,V,2026-12-01T16:52:15Z,NONE,0.1,"Visa, Mastercard Required to Provide Detailed Financial Reports in UK"
+2026-12-01T17:04:47Z,gemini,yh-0d49ba6e56c41bd7,NVDA,2026-12-01T16:55:38Z,UP,0.6,Why Nvidia Stock Jumped Today
+2026-12-01T17:04:47Z,gemini,yh-1375739dc29f6063,F,2026-12-01T16:57:17Z,NONE,0.2,Ford to Stop Making Cars in Germany After a Century in Historic Blow to European Auto Industry
+2026-12-01T17:04:47Z,gemini,yh-d35fff85e9705d91,GOOGL,2026-12-01T16:57:26Z,NONE,0.0,Google Searches Are Growing at Their Fastest Pace in 5 Years. So What's Going on With Alphabet Stock?
+2026-12-01T17:04:47Z,gemini,yh-d35fff85e9705d91,NVDA,2026-12-01T16:57:26Z,NONE,0.0,Google Searches Are Growing at Their Fastest Pace in 5 Years. So What's Going on With Alphabet Stock?
+2026-12-01T17:04:47Z,gemini,yh-11c03e2e8aaa5d58,NVDA,2026-12-01T16:59:03Z,NONE,0.0,SpaceX Just Got the Green Light to Launch 1 Million AI Satellites. Is It Time to Buy the Stock?
+2026-12-01T17:04:47Z,groq,yh-71cfbff4eb8d7a8d,MU,2026-12-01T16:50:01Z,NONE,0.7,Nvidia and Micron Both Look Cheap. Only 1 Is.
+2026-12-01T17:04:47Z,groq,yh-71cfbff4eb8d7a8d,NVDA,2026-12-01T16:50:01Z,NONE,0.7,Nvidia and Micron Both Look Cheap. Only 1 Is.
+2026-12-01T17:04:47Z,groq,yh-9a2b988a786b3ebf,MA,2026-12-01T16:52:15Z,DOWN,0.6,"Visa, Mastercard Required to Provide Detailed Financial Reports in UK"
+2026-12-01T17:04:47Z,groq,yh-9a2b988a786b3ebf,V,2026-12-01T16:52:15Z,DOWN,0.6,"Visa, Mastercard Required to Provide Detailed Financial Reports in UK"
+2026-12-01T17:04:47Z,groq,yh-0d49ba6e56c41bd7,NVDA,2026-12-01T16:55:38Z,UP,0.65,Why Nvidia Stock Jumped Today
+2026-12-01T17:04:47Z,groq,yh-1375739dc29f6063,F,2026-12-01T16:57:17Z,DOWN,0.8,Ford to Stop Making Cars in Germany After a Century in Historic Blow to European Auto Industry
+2026-12-01T17:04:47Z,groq,yh-d35fff85e9705d91,GOOGL,2026-12-01T16:57:26Z,NONE,0.7,Google Searches Are Growing at Their Fastest Pace in 5 Years. So What's Going on With Alphabet Stock?
+2026-12-01T17:04:47Z,groq,yh-d35fff85e9705d91,NVDA,2026-12-01T16:57:26Z,NONE,0.9,Google Searches Are Growing at Their Fastest Pace in 5 Years. So What's Going on With Alphabet Stock?
+2026-12-01T17:04:47Z,groq,yh-11c03e2e8aaa5d58,NVDA,2026-12-01T16:59:03Z,NONE,0.85,SpaceX Just Got the Green Light to Launch 1 Million AI Satellites. Is It Time to Buy the Stock?
+2026-12-01T17:07:53Z,gemini,yh-7ee7bb7842460867,AMZN,2026-12-01T16:50:56Z,NONE,0.0,Why Did Palo Alto Networks Stock Jump?
+2026-12-01T17:07:53Z,gemini,yh-7ee7bb7842460867,CRWD,2026-12-01T16:50:56Z,NONE,0.0,Why Did Palo Alto Networks Stock Jump?
+2026-12-01T17:07:53Z,gemini,yh-7ee7bb7842460867,PANW,2026-12-01T16:50:56Z,NONE,0.0,Why Did Palo Alto Networks Stock Jump?
+2026-12-01T17:07:53Z,gemini,yh-f35b916a60965c54,PEP,2026-12-01T17:00:00Z,NONE,0.0,Traversal Expands AI SRE Workers to Cover the Full Outer Loop of Software Development
+2026-12-01T17:07:53Z,gemini,yh-be1186bc99fbe6ce,ROKU,2026-12-01T17:00:00Z,NONE,0.0,Fox Corporation Chief Financial Officer Steve Tomsic to Participate in Upcoming UBS Global Media and Communications Conference 2026
+2026-12-01T17:07:53Z,gemini,yh-e9baa33bdd6c8f55,AMZN,2026-12-01T17:01:21Z,UP,0.55,Amazon Unveils Project C2 to Detect Software Bugs AI Models Miss
+2026-12-01T17:07:53Z,gemini,yh-da5c1da2d95eb894,MSTR,2026-12-01T17:04:58Z,NONE,0.0,Trump Media borrowed against Bitcoin to pay off its Bitcoin debt
+2026-12-01T17:07:53Z,gemini,yh-9e1169669c008f12,AMD,2026-12-01T17:06:11Z,NONE,0.0,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,gemini,yh-9e1169669c008f12,AMZN,2026-12-01T17:06:11Z,NONE,0.0,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,gemini,yh-9e1169669c008f12,AVGO,2026-12-01T17:06:11Z,NONE,0.0,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,gemini,yh-9e1169669c008f12,CRM,2026-12-01T17:06:11Z,NONE,0.0,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,gemini,yh-9e1169669c008f12,HOOD,2026-12-01T17:06:11Z,NONE,0.0,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,gemini,yh-9e1169669c008f12,MSFT,2026-12-01T17:06:11Z,NONE,0.0,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,gemini,yh-9e1169669c008f12,NVDA,2026-12-01T17:06:11Z,DOWN,0.51,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,gemini,yh-9e1169669c008f12,TSLA,2026-12-01T17:06:11Z,NONE,0.0,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,gemini,yh-9e1169669c008f12,TSM,2026-12-01T17:06:11Z,NONE,0.0,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,groq,yh-7ee7bb7842460867,AMZN,2026-12-01T16:50:56Z,NONE,0.9,Why Did Palo Alto Networks Stock Jump?
+2026-12-01T17:07:53Z,groq,yh-7ee7bb7842460867,CRWD,2026-12-01T16:50:56Z,NONE,0.9,Why Did Palo Alto Networks Stock Jump?
+2026-12-01T17:07:53Z,groq,yh-7ee7bb7842460867,PANW,2026-12-01T16:50:56Z,NONE,0.85,Why Did Palo Alto Networks Stock Jump?
+2026-12-01T17:07:53Z,groq,yh-f35b916a60965c54,PEP,2026-12-01T17:00:00Z,UP,0.6,Traversal Expands AI SRE Workers to Cover the Full Outer Loop of Software Development
+2026-12-01T17:07:53Z,groq,yh-be1186bc99fbe6ce,ROKU,2026-12-01T17:00:00Z,NONE,0.9,Fox Corporation Chief Financial Officer Steve Tomsic to Participate in Upcoming UBS Global Media and Communications Conference 2026
+2026-12-01T17:07:53Z,groq,yh-e9baa33bdd6c8f55,AMZN,2026-12-01T17:01:21Z,UP,0.7,Amazon Unveils Project C2 to Detect Software Bugs AI Models Miss
+2026-12-01T17:07:53Z,groq,yh-da5c1da2d95eb894,MSTR,2026-12-01T17:04:58Z,NONE,0.9,Trump Media borrowed against Bitcoin to pay off its Bitcoin debt
+2026-12-01T17:07:53Z,groq,yh-9e1169669c008f12,AMD,2026-12-01T17:06:11Z,NONE,0.9,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,groq,yh-9e1169669c008f12,AMZN,2026-12-01T17:06:11Z,NONE,0.9,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,groq,yh-9e1169669c008f12,AVGO,2026-12-01T17:06:11Z,NONE,0.9,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,groq,yh-9e1169669c008f12,CRM,2026-12-01T17:06:11Z,NONE,0.9,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,groq,yh-9e1169669c008f12,HOOD,2026-12-01T17:06:11Z,NONE,0.9,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,groq,yh-9e1169669c008f12,MSFT,2026-12-01T17:06:11Z,NONE,0.9,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,groq,yh-9e1169669c008f12,NVDA,2026-12-01T17:06:11Z,NONE,0.9,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,groq,yh-9e1169669c008f12,TSLA,2026-12-01T17:06:11Z,NONE,0.9,Jensen Huang faces Congress. Should you still bet on Nvidia?
+2026-12-01T17:07:53Z,groq,yh-9e1169669c008f12,TSM,2026-12-01T17:06:11Z,NONE,0.7,Jensen Huang faces Congress. Should you still bet on Nvidia?
