@@ -1595,3 +1595,33 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T18:13:10Z,groq,yh-daa15876178a986e,TXN,2026-12-01T17:50:34Z,NONE,0.9,Is Analog Devices Still Worth Owning After Its Drop?
 2026-12-01T18:13:10Z,groq,yh-9365936ab8896a1d,AAPL,2026-12-01T17:56:20Z,DOWN,0.65,What Could Derail Apple Stock Near Its High?
 2026-12-01T18:13:10Z,groq,yh-13d97e476cf439d3,NVDA,2026-12-01T18:10:53Z,DOWN,0.85,Nvidia's AI empire faces a 2027 stress test as investors question its neocloud customers
+2026-12-01T18:16:16Z,gemini,yh-f94378db7317bbd7,MARA,2026-12-01T17:59:14Z,UP,0.75,"CleanSpark Soars 11%, Riot Platforms Up 6% as Bitcoin Rebound Lifts Crypto Miners"
+2026-12-01T18:16:16Z,gemini,yh-f94378db7317bbd7,RIOT,2026-12-01T17:59:14Z,UP,0.75,"CleanSpark Soars 11%, Riot Platforms Up 6% as Bitcoin Rebound Lifts Crypto Miners"
+2026-12-01T18:16:16Z,groq,yh-f94378db7317bbd7,MARA,2026-12-01T17:59:14Z,UP,0.8,"CleanSpark Soars 11%, Riot Platforms Up 6% as Bitcoin Rebound Lifts Crypto Miners"
+2026-12-01T18:16:16Z,groq,yh-f94378db7317bbd7,RIOT,2026-12-01T17:59:14Z,UP,0.8,"CleanSpark Soars 11%, Riot Platforms Up 6% as Bitcoin Rebound Lifts Crypto Miners"
+2026-12-01T18:19:19Z,gemini,yh-65e75c99d1d3bf20,IONQ,2026-12-01T18:03:19Z,NONE,0.4,IonQ Revenue Surged 336%. Could Its Stock Be Ready for Another Big Move?
+2026-12-01T18:19:19Z,gemini,yh-65e75c99d1d3bf20,NVDA,2026-12-01T18:03:19Z,NONE,0.9,IonQ Revenue Surged 336%. Could Its Stock Be Ready for Another Big Move?
+2026-12-01T18:19:19Z,gemini,yh-65e75c99d1d3bf20,QBTS,2026-12-01T18:03:19Z,NONE,0.5,IonQ Revenue Surged 336%. Could Its Stock Be Ready for Another Big Move?
+2026-12-01T18:19:19Z,gemini,yh-65e75c99d1d3bf20,RGTI,2026-12-01T18:03:19Z,NONE,0.5,IonQ Revenue Surged 336%. Could Its Stock Be Ready for Another Big Move?
+2026-12-01T18:19:19Z,gemini,yh-4d19439341b9f727,DIS,2026-12-01T18:07:11Z,UP,0.6,"Disney+ adds Starz, Paramount+, and live TV channels to boost engagement"
+2026-12-01T18:19:19Z,gemini,yh-6d098c7d55c1e6f9,AMD,2026-12-01T18:07:35Z,NONE,0.5,AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year?
+2026-12-01T18:19:19Z,gemini,yh-6d098c7d55c1e6f9,GOOGL,2026-12-01T18:07:35Z,NONE,0.8,AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year?
+2026-12-01T18:19:19Z,gemini,yh-6d098c7d55c1e6f9,INTC,2026-12-01T18:07:35Z,NONE,0.8,AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year?
+2026-12-01T18:19:19Z,gemini,yh-6d098c7d55c1e6f9,NVDA,2026-12-01T18:07:35Z,NONE,0.7,AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year?
+2026-12-01T18:19:19Z,gemini,yh-0624f004ed6912a9,MSTR,2026-12-01T18:15:23Z,NONE,0.9,ASML Holding (ASML): Can Its EUV Monopoly and Advanced Chip Demand Extend Its Growth Runway?
+2026-12-01T18:19:19Z,groq,yh-65e75c99d1d3bf20,IONQ,2026-12-01T18:03:19Z,DOWN,0.6,IonQ Revenue Surged 336%. Could Its Stock Be Ready for Another Big Move?
+2026-12-01T18:19:19Z,groq,yh-65e75c99d1d3bf20,NVDA,2026-12-01T18:03:19Z,NONE,0.9,IonQ Revenue Surged 336%. Could Its Stock Be Ready for Another Big Move?
+2026-12-01T18:19:19Z,groq,yh-65e75c99d1d3bf20,QBTS,2026-12-01T18:03:19Z,NONE,0.9,IonQ Revenue Surged 336%. Could Its Stock Be Ready for Another Big Move?
+2026-12-01T18:19:19Z,groq,yh-65e75c99d1d3bf20,RGTI,2026-12-01T18:03:19Z,NONE,0.9,IonQ Revenue Surged 336%. Could Its Stock Be Ready for Another Big Move?
+2026-12-01T18:19:19Z,groq,yh-4d19439341b9f727,DIS,2026-12-01T18:07:11Z,UP,0.7,"Disney+ adds Starz, Paramount+, and live TV channels to boost engagement"
+2026-12-01T18:19:19Z,groq,yh-6d098c7d55c1e6f9,AMD,2026-12-01T18:07:35Z,UP,0.75,AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year?
+2026-12-01T18:19:19Z,groq,yh-6d098c7d55c1e6f9,GOOGL,2026-12-01T18:07:35Z,NONE,0.9,AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year?
+2026-12-01T18:19:19Z,groq,yh-6d098c7d55c1e6f9,INTC,2026-12-01T18:07:35Z,NONE,0.9,AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year?
+2026-12-01T18:19:19Z,groq,yh-6d098c7d55c1e6f9,NVDA,2026-12-01T18:07:35Z,NONE,0.9,AMD Had a Negative November but It’s Up 8% Today: Can the Buyers Get AMD Stock to $600 This Year?
+2026-12-01T18:19:19Z,groq,yh-0624f004ed6912a9,MSTR,2026-12-01T18:15:23Z,NONE,0.9,ASML Holding (ASML): Can Its EUV Monopoly and Advanced Chip Demand Extend Its Growth Runway?
+2026-12-01T18:22:24Z,gemini,yh-c81a17aedce843cb,NVDA,2026-12-01T18:12:13Z,NONE,0.4,Washington Wants Robots. Beijing Won’t Give Them Away Easily.
+2026-12-01T18:22:24Z,gemini,yh-26e1508beb9bbc3d,JPM,2026-12-01T18:18:14Z,NONE,0.5,JPMorgan has bad news for Americans waiting to buy a home
+2026-12-01T18:22:24Z,gemini,yh-9a935e0dbd66e654,NVDA,2026-12-01T18:19:33Z,NONE,0.3,Nvidia's governance issue is 'perfectly fixable' while overlooked by investors
+2026-12-01T18:22:24Z,groq,yh-c81a17aedce843cb,NVDA,2026-12-01T18:12:13Z,DOWN,0.6,Washington Wants Robots. Beijing Won’t Give Them Away Easily.
+2026-12-01T18:22:24Z,groq,yh-26e1508beb9bbc3d,JPM,2026-12-01T18:18:14Z,DOWN,0.7,JPMorgan has bad news for Americans waiting to buy a home
+2026-12-01T18:22:24Z,groq,yh-9a935e0dbd66e654,NVDA,2026-12-01T18:19:33Z,DOWN,0.55,Nvidia's governance issue is 'perfectly fixable' while overlooked by investors

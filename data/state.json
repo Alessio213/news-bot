@@ -457,9 +457,25 @@
   "yh-9365936ab8896a1d",
   "t:what could derail apple stock near its high",
   "yh-13d97e476cf439d3",
-  "t:nvidia s ai empire faces a 2027 stress test as investors question its neocloud customers"
+  "t:nvidia s ai empire faces a 2027 stress test as investors question its neocloud customers",
+  "yh-f94378db7317bbd7",
+  "t:cleanspark soars 11 riot platforms up 6 as bitcoin rebound lifts crypto miners",
+  "yh-65e75c99d1d3bf20",
+  "t:ionq revenue surged 336 could its stock be ready for another big move",
+  "yh-4d19439341b9f727",
+  "t:disney adds starz paramount and live tv channels to boost engagement",
+  "yh-6d098c7d55c1e6f9",
+  "t:amd had a negative november but it s up 8 today can the buyers get amd stock to 600 this year",
+  "yh-0624f004ed6912a9",
+  "t:asml holding asml can its euv monopoly and advanced chip demand extend its growth runway",
+  "yh-c81a17aedce843cb",
+  "t:washington wants robots beijing won t give them away easily",
+  "yh-26e1508beb9bbc3d",
+  "t:jpmorgan has bad news for americans waiting to buy a home",
+  "yh-9a935e0dbd66e654",
+  "t:nvidia s governance issue is perfectly fixable while overlooked by investors"
  ],
- "last_news_check": "2026-12-01T18:13:10Z",
+ "last_news_check": "2026-12-01T18:23:58Z",
  "open_virtual": [
   {
    "day": "2026-12-01",
@@ -856,6 +872,61 @@
    "entry_time": "2026-12-01T18:10:05Z",
    "entry_price": 475.445,
    "headline": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 2 Pick."
+  },
+  {
+   "day": "2026-12-01",
+   "model": "gemini",
+   "symbol": "MARA",
+   "label": "UP",
+   "confidence": 0.75,
+   "news_id": "yh-f94378db7317bbd7",
+   "entry_time": "2026-12-01T18:16:16Z",
+   "entry_price": 6.43,
+   "headline": "CleanSpark Soars 11%, Riot Platforms Up 6% as Bitcoin Rebound Lifts Crypto Miners"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "gemini",
+   "symbol": "RIOT",
+   "label": "UP",
+   "confidence": 0.75,
+   "news_id": "yh-f94378db7317bbd7",
+   "entry_time": "2026-12-01T18:16:16Z",
+   "entry_price": 19.79,
+   "headline": "CleanSpark Soars 11%, Riot Platforms Up 6% as Bitcoin Rebound Lifts Crypto Miners"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "MARA",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-f94378db7317bbd7",
+   "entry_time": "2026-12-01T18:16:16Z",
+   "entry_price": 6.43,
+   "headline": "CleanSpark Soars 11%, Riot Platforms Up 6% as Bitcoin Rebound Lifts Crypto Miners"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "RIOT",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-f94378db7317bbd7",
+   "entry_time": "2026-12-01T18:16:16Z",
+   "entry_price": 19.79,
+   "headline": "CleanSpark Soars 11%, Riot Platforms Up 6% as Bitcoin Rebound Lifts Crypto Miners"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "DIS",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-4d19439341b9f727",
+   "entry_time": "2026-12-01T18:19:19Z",
+   "entry_price": 131.07,
+   "headline": "Disney+ adds Starz, Paramount+, and live TV channels to boost engagement"
   }
  ],
  "last_open_day": "2026-12-01",
@@ -863,5 +934,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-01T18:13:10Z"
+ "yahoo_last": "2026-12-01T18:22:24Z"
 }
