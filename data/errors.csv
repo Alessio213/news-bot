@@ -1,0 +1,2 @@
+time,where,detail
+2026-12-01T16:42:29Z,llm:groq,"groq -> 429: {""error"":{""message"":""Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m8s3pc3hent8etst743kfrqa` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 3326, Requested 5964. Please try again in 9.675s. Need more tokens? Upgrade to Dev Tier today at https://cons"
