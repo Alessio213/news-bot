@@ -709,9 +709,43 @@
   "yh-a7d43c3557969fbc",
   "t:nike now yields 4 6 but its latest dividend announcement raises concerns",
   "yh-41f99c4c77c4f2ae",
-  "t:what would it take for xrp to reach 500"
+  "t:what would it take for xrp to reach 500",
+  "yh-51900915d3dc2b49",
+  "t:what is driving micron stock",
+  "yh-8fad58316fb698c9",
+  "t:own kimberly clark stock before dec 4 to qualify for its next dividend payment here s how many shares you d need for 500 in yearly dividends",
+  "yh-9a4ea09226f0b4d7",
+  "t:update equities rise intraday as markets parse nvidia ceo huang s remarks",
+  "yh-8b1d76c5978a0ab4",
+  "t:spacex just sent bloom energy stock price soaring but you may not be too late for liftoff",
+  "yh-315ecc494c776e44",
+  "t:want to survive the stock market correction you need to hold these 3 ideas in your head at the same time",
+  "yh-5199d9f2e018e897",
+  "t:cerebras stock pares record gains as amazon poses a new threat",
+  "yh-a3d5add093e8a6c2",
+  "t:china is claiming more of the memory market what that means for micron stock",
+  "yh-1c480a6d7932b56c",
+  "t:aws expands ai push with new customer service tools",
+  "yh-b06918084c43f9b6",
+  "t:nvidia fallout raises china retaliation risk here s what to monitor",
+  "yh-8b8c9ecc6ee54f96",
+  "t:what is driving the move in coreweave stock",
+  "yh-c1d8bb192db2cf72",
+  "t:stock perps are simple to use they pose new risks to traders",
+  "yh-d43d4de94c372d49",
+  "t:lionsgate stock of the day flirts with breakout on earnings movie momentum",
+  "yh-888e9c65827c3e54",
+  "t:nvidia cfo s endorsement sends coreweave and nebius stocks soaring",
+  "yh-3394dbc9b39e9ac1",
+  "t:tesla stocks gain 2 19 as france registrations surge 478 9 in november",
+  "yh-b711c6db2ef6afa8",
+  "t:sk hynix s dram revenue is growing four times faster than micron s amid ai boom",
+  "yh-13477f8b7bff6971",
+  "t:sacks questions anthropic s approach to ai safety",
+  "yh-662a64fddb1b3ebb",
+  "t:anthropic stock swung from 115 to 74 in a week here s the price i d pay now"
  ],
- "last_news_check": "2026-12-01T19:28:58Z",
+ "last_news_check": "2026-12-01T19:39:47Z",
  "open_virtual": [
   {
    "day": "2026-12-01",
@@ -1350,6 +1384,17 @@
    "entry_time": "2026-12-01T19:27:24Z",
    "entry_price": 246.23,
    "headline": "Learn Why The Bull Case For IBM Stock Could Change Following Lightwell Marketplace Expansion"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "gemini",
+   "symbol": "TSLA",
+   "label": "UP",
+   "confidence": 0.75,
+   "news_id": "yh-3394dbc9b39e9ac1",
+   "entry_time": "2026-12-01T19:33:37Z",
+   "entry_price": 421.92,
+   "headline": "Tesla Stocks Gain 2.19% as France Registrations Surge 478.9% in November"
   }
  ],
  "last_open_day": "2026-12-01",
@@ -1357,5 +1402,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-01T19:27:24Z"
+ "yahoo_last": "2026-12-01T19:39:47Z"
 }

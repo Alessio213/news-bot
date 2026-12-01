@@ -1949,3 +1949,49 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T19:27:24Z,groq,yh-1b0a82c7fabface3,NVDA,2026-12-01T19:12:26Z,DOWN,0.55,Billionaire Duan Yongping’s H&H International Cut Its Nvidia Shares 63% to 2.3 Million
 2026-12-01T19:27:24Z,groq,yh-a7d43c3557969fbc,NKE,2026-12-01T19:17:17Z,DOWN,0.7,"Nike Now Yields 4.6%, but Its Latest Dividend Announcement Raises Concerns"
 2026-12-01T19:27:24Z,groq,yh-41f99c4c77c4f2ae,SOFI,2026-12-01T19:19:28Z,NONE,0.9,What Would It Take for XRP to Reach $500?
+2026-12-01T19:30:31Z,gemini,yh-51900915d3dc2b49,AMD,2026-12-01T19:11:09Z,NONE,0.8,What Is Driving Micron Stock?
+2026-12-01T19:30:31Z,gemini,yh-51900915d3dc2b49,INTC,2026-12-01T19:11:09Z,NONE,0.8,What Is Driving Micron Stock?
+2026-12-01T19:30:31Z,gemini,yh-51900915d3dc2b49,NVDA,2026-12-01T19:11:09Z,NONE,0.8,What Is Driving Micron Stock?
+2026-12-01T19:30:31Z,gemini,yh-51900915d3dc2b49,QCOM,2026-12-01T19:11:09Z,NONE,0.8,What Is Driving Micron Stock?
+2026-12-01T19:30:31Z,gemini,yh-8fad58316fb698c9,NVDA,2026-12-01T19:14:02Z,NONE,0.9,Own Kimberly-Clark Stock Before Dec. 4 to Qualify for Its Next Dividend Payment. Here's How Many Shares You'd Need  for $500 in Yearly Dividends.
+2026-12-01T19:30:31Z,gemini,yh-9a4ea09226f0b4d7,NVDA,2026-12-01T19:15:49Z,NONE,0.6,Update: Equities Rise Intraday as Markets Parse Nvidia CEO Huang's Remarks
+2026-12-01T19:30:31Z,gemini,yh-8b1d76c5978a0ab4,NVDA,2026-12-01T19:16:01Z,NONE,0.9,"SpaceX Just Sent Bloom Energy Stock Price Soaring, but You May Not Be Too Late for Liftoff"
+2026-12-01T19:30:31Z,gemini,yh-315ecc494c776e44,NVDA,2026-12-01T19:20:02Z,NONE,0.9,Want to Survive the Stock Market Correction? You Need to Hold These 3 Ideas in Your Head at the Same Time
+2026-12-01T19:30:31Z,groq,yh-51900915d3dc2b49,AMD,2026-12-01T19:11:09Z,NONE,0.9,What Is Driving Micron Stock?
+2026-12-01T19:30:31Z,groq,yh-51900915d3dc2b49,INTC,2026-12-01T19:11:09Z,NONE,0.9,What Is Driving Micron Stock?
+2026-12-01T19:30:31Z,groq,yh-51900915d3dc2b49,NVDA,2026-12-01T19:11:09Z,NONE,0.9,What Is Driving Micron Stock?
+2026-12-01T19:30:31Z,groq,yh-51900915d3dc2b49,QCOM,2026-12-01T19:11:09Z,NONE,0.9,What Is Driving Micron Stock?
+2026-12-01T19:30:31Z,groq,yh-8fad58316fb698c9,NVDA,2026-12-01T19:14:02Z,NONE,0.9,Own Kimberly-Clark Stock Before Dec. 4 to Qualify for Its Next Dividend Payment. Here's How Many Shares You'd Need  for $500 in Yearly Dividends.
+2026-12-01T19:30:31Z,groq,yh-9a4ea09226f0b4d7,NVDA,2026-12-01T19:15:49Z,UP,0.65,Update: Equities Rise Intraday as Markets Parse Nvidia CEO Huang's Remarks
+2026-12-01T19:30:31Z,groq,yh-8b1d76c5978a0ab4,NVDA,2026-12-01T19:16:01Z,NONE,0.9,"SpaceX Just Sent Bloom Energy Stock Price Soaring, but You May Not Be Too Late for Liftoff"
+2026-12-01T19:30:31Z,groq,yh-315ecc494c776e44,NVDA,2026-12-01T19:20:02Z,NONE,0.9,Want to Survive the Stock Market Correction? You Need to Hold These 3 Ideas in Your Head at the Same Time
+2026-12-01T19:33:37Z,gemini,yh-5199d9f2e018e897,AMZN,2026-12-01T18:35:00Z,UP,0.6,Cerebras Stock Pares Record Gains as Amazon Poses a New Threat
+2026-12-01T19:33:37Z,gemini,yh-a3d5add093e8a6c2,MU,2026-12-01T18:51:00Z,UP,0.55,China Is Claiming More of the Memory Market. What That Means for Micron Stock.
+2026-12-01T19:33:37Z,gemini,yh-1c480a6d7932b56c,AMZN,2026-12-01T19:06:43Z,UP,0.6,AWS Expands AI Push With New Customer Service Tools
+2026-12-01T19:33:37Z,gemini,yh-b06918084c43f9b6,NVDA,2026-12-01T19:09:00Z,NONE,0.5,Nvidia Fallout Raises China Retaliation Risk. Here’s What to Monitor.
+2026-12-01T19:33:37Z,gemini,yh-8b8c9ecc6ee54f96,MSFT,2026-12-01T19:15:21Z,NONE,0.5,What Is Driving The Move In CoreWeave Stock?
+2026-12-01T19:33:37Z,gemini,yh-c1d8bb192db2cf72,NVDA,2026-12-01T19:18:00Z,NONE,0.5,Stock ‘Perps’ Are Simple to Use. They Pose New Risks to Traders.
+2026-12-01T19:33:37Z,gemini,yh-c1d8bb192db2cf72,TSLA,2026-12-01T19:18:00Z,NONE,0.5,Stock ‘Perps’ Are Simple to Use. They Pose New Risks to Traders.
+2026-12-01T19:33:37Z,gemini,yh-d43d4de94c372d49,AAPL,2026-12-01T19:19:33Z,NONE,0.5,"Lionsgate, Stock Of The Day, Flirts With Breakout On Earnings, Movie Momentum"
+2026-12-01T19:33:37Z,gemini,yh-d43d4de94c372d49,DIS,2026-12-01T19:19:33Z,NONE,0.5,"Lionsgate, Stock Of The Day, Flirts With Breakout On Earnings, Movie Momentum"
+2026-12-01T19:33:37Z,gemini,yh-d43d4de94c372d49,NFLX,2026-12-01T19:19:33Z,NONE,0.5,"Lionsgate, Stock Of The Day, Flirts With Breakout On Earnings, Movie Momentum"
+2026-12-01T19:33:37Z,gemini,yh-888e9c65827c3e54,NVDA,2026-12-01T19:24:00Z,UP,0.65,Nvidia CFO’s Endorsement Sends CoreWeave and Nebius Stocks Soaring
+2026-12-01T19:33:37Z,gemini,yh-3394dbc9b39e9ac1,TSLA,2026-12-01T19:28:21Z,UP,0.75,Tesla Stocks Gain 2.19% as France Registrations Surge 478.9% in November
+2026-12-01T19:33:37Z,groq,yh-5199d9f2e018e897,AMZN,2026-12-01T18:35:00Z,NONE,0.4,Cerebras Stock Pares Record Gains as Amazon Poses a New Threat
+2026-12-01T19:33:37Z,groq,yh-a3d5add093e8a6c2,MU,2026-12-01T18:51:00Z,UP,0.7,China Is Claiming More of the Memory Market. What That Means for Micron Stock.
+2026-12-01T19:33:37Z,groq,yh-1c480a6d7932b56c,AMZN,2026-12-01T19:06:43Z,UP,0.8,AWS Expands AI Push With New Customer Service Tools
+2026-12-01T19:33:37Z,groq,yh-b06918084c43f9b6,NVDA,2026-12-01T19:09:00Z,DOWN,0.7,Nvidia Fallout Raises China Retaliation Risk. Here’s What to Monitor.
+2026-12-01T19:33:37Z,groq,yh-8b8c9ecc6ee54f96,MSFT,2026-12-01T19:15:21Z,NONE,0.9,What Is Driving The Move In CoreWeave Stock?
+2026-12-01T19:33:37Z,groq,yh-c1d8bb192db2cf72,NVDA,2026-12-01T19:18:00Z,NONE,0.9,Stock ‘Perps’ Are Simple to Use. They Pose New Risks to Traders.
+2026-12-01T19:33:37Z,groq,yh-c1d8bb192db2cf72,TSLA,2026-12-01T19:18:00Z,NONE,0.9,Stock ‘Perps’ Are Simple to Use. They Pose New Risks to Traders.
+2026-12-01T19:33:37Z,groq,yh-d43d4de94c372d49,AAPL,2026-12-01T19:19:33Z,NONE,0.95,"Lionsgate, Stock Of The Day, Flirts With Breakout On Earnings, Movie Momentum"
+2026-12-01T19:33:37Z,groq,yh-d43d4de94c372d49,DIS,2026-12-01T19:19:33Z,NONE,0.95,"Lionsgate, Stock Of The Day, Flirts With Breakout On Earnings, Movie Momentum"
+2026-12-01T19:33:37Z,groq,yh-d43d4de94c372d49,NFLX,2026-12-01T19:19:33Z,NONE,0.95,"Lionsgate, Stock Of The Day, Flirts With Breakout On Earnings, Movie Momentum"
+2026-12-01T19:33:37Z,groq,yh-888e9c65827c3e54,NVDA,2026-12-01T19:24:00Z,NONE,0.8,Nvidia CFO’s Endorsement Sends CoreWeave and Nebius Stocks Soaring
+2026-12-01T19:33:37Z,groq,yh-3394dbc9b39e9ac1,TSLA,2026-12-01T19:28:21Z,UP,0.85,Tesla Stocks Gain 2.19% as France Registrations Surge 478.9% in November
+2026-12-01T19:36:44Z,gemini,yh-b711c6db2ef6afa8,MU,2026-12-01T19:30:08Z,DOWN,0.65,SK Hynix’s DRAM Revenue Is Growing Four Times Faster Than Micron’s Amid AI Boom
+2026-12-01T19:36:44Z,groq,yh-b711c6db2ef6afa8,MU,2026-12-01T19:30:08Z,DOWN,0.78,SK Hynix’s DRAM Revenue Is Growing Four Times Faster Than Micron’s Amid AI Boom
+2026-12-01T19:39:47Z,gemini,yh-13477f8b7bff6971,NVDA,2026-12-01T19:07:33Z,NONE,0.4,Sacks Questions Anthropic's Approach to AI Safety
+2026-12-01T19:39:47Z,gemini,yh-662a64fddb1b3ebb,NVDA,2026-12-01T19:37:01Z,NONE,0.5,Anthropic Stock Swung From $115 to $74 in a Week. Here's the Price I'd Pay Now.
+2026-12-01T19:39:47Z,groq,yh-13477f8b7bff6971,NVDA,2026-12-01T19:07:33Z,DOWN,0.62,Sacks Questions Anthropic's Approach to AI Safety
+2026-12-01T19:39:47Z,groq,yh-662a64fddb1b3ebb,NVDA,2026-12-01T19:37:01Z,NONE,0.9,Anthropic Stock Swung From $115 to $74 in a Week. Here's the Price I'd Pay Now.
