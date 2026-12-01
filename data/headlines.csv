@@ -1995,3 +1995,27 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T19:39:47Z,gemini,yh-662a64fddb1b3ebb,NVDA,2026-12-01T19:37:01Z,NONE,0.5,Anthropic Stock Swung From $115 to $74 in a Week. Here's the Price I'd Pay Now.
 2026-12-01T19:39:47Z,groq,yh-13477f8b7bff6971,NVDA,2026-12-01T19:07:33Z,DOWN,0.62,Sacks Questions Anthropic's Approach to AI Safety
 2026-12-01T19:39:47Z,groq,yh-662a64fddb1b3ebb,NVDA,2026-12-01T19:37:01Z,NONE,0.9,Anthropic Stock Swung From $115 to $74 in a Week. Here's the Price I'd Pay Now.
+2026-12-01T19:42:52Z,gemini,yh-26da0f782619f9a3,MSTR,2026-12-01T19:23:45Z,NONE,0.1,"If You Ran Strategy, What Would You Fix First?"
+2026-12-01T19:42:52Z,gemini,yh-7da4cd76fdcb3320,CCL,2026-12-01T19:27:57Z,NONE,0.1,Buy Carnival Stock For Its $3 Billion Cash Flow?
+2026-12-01T19:42:52Z,groq,yh-26da0f782619f9a3,MSTR,2026-12-01T19:23:45Z,NONE,0.6,"If You Ran Strategy, What Would You Fix First?"
+2026-12-01T19:42:52Z,groq,yh-7da4cd76fdcb3320,CCL,2026-12-01T19:27:57Z,NONE,0.6,Buy Carnival Stock For Its $3 Billion Cash Flow?
+2026-12-01T19:45:55Z,gemini,yh-0c7cd3faddd21f06,AVGO,2026-12-01T19:29:48Z,UP,0.8,Broadcom Stocks Jump 5.46% as $21.7 Billion AI Quarter Looms
+2026-12-01T19:45:55Z,gemini,yh-0c7cd3faddd21f06,GOOGL,2026-12-01T19:29:48Z,NONE,0.5,Broadcom Stocks Jump 5.46% as $21.7 Billion AI Quarter Looms
+2026-12-01T19:45:55Z,gemini,yh-5050614a26c5b35a,LLY,2026-12-01T19:31:33Z,UP,0.6,Eli Lilly Makes Bold $1 Billion AI Drug Bet With Key Biotech Partner
+2026-12-01T19:45:55Z,gemini,yh-8bdee62f0d0ddbc0,NVDA,2026-12-01T19:33:54Z,UP,0.7,"Trump Backs Jensen Huang Amid Capitol Hill Scrutiny, Says The Nvidia Chief Is The ‘Babe Ruth’ Of That World"
+2026-12-01T19:45:55Z,gemini,yh-9873816c278e1d83,MSTR,2026-12-01T19:34:59Z,UP,0.7,Strategy Stocks Jump 8.05% in First Session After MSCI Index Exit
+2026-12-01T19:45:55Z,groq,yh-0c7cd3faddd21f06,AVGO,2026-12-01T19:29:48Z,UP,0.9,Broadcom Stocks Jump 5.46% as $21.7 Billion AI Quarter Looms
+2026-12-01T19:45:55Z,groq,yh-0c7cd3faddd21f06,GOOGL,2026-12-01T19:29:48Z,NONE,0.8,Broadcom Stocks Jump 5.46% as $21.7 Billion AI Quarter Looms
+2026-12-01T19:45:55Z,groq,yh-5050614a26c5b35a,LLY,2026-12-01T19:31:33Z,UP,0.75,Eli Lilly Makes Bold $1 Billion AI Drug Bet With Key Biotech Partner
+2026-12-01T19:45:55Z,groq,yh-8bdee62f0d0ddbc0,NVDA,2026-12-01T19:33:54Z,UP,0.7,"Trump Backs Jensen Huang Amid Capitol Hill Scrutiny, Says The Nvidia Chief Is The ‘Babe Ruth’ Of That World"
+2026-12-01T19:45:55Z,groq,yh-9873816c278e1d83,MSTR,2026-12-01T19:34:59Z,UP,0.85,Strategy Stocks Jump 8.05% in First Session After MSCI Index Exit
+2026-12-01T19:48:59Z,gemini,yh-5bd7b8c81787b3bf,CRWD,2026-12-01T19:42:03Z,NONE,0.5,CrowdStrike Stock Is Up 100% This Year. Time to Start Taking Profits?
+2026-12-01T19:48:59Z,gemini,yh-5bd7b8c81787b3bf,PANW,2026-12-01T19:42:03Z,NONE,0.5,CrowdStrike Stock Is Up 100% This Year. Time to Start Taking Profits?
+2026-12-01T19:48:59Z,gemini,yh-5bd7b8c81787b3bf,ZS,2026-12-01T19:42:03Z,NONE,0.5,CrowdStrike Stock Is Up 100% This Year. Time to Start Taking Profits?
+2026-12-01T19:48:59Z,gemini,yh-242df18553e2f3a0,NKE,2026-12-01T19:46:00Z,NONE,0.2,"StockX Sees Cyber Weekend Transactions Increase By Double Digits, Powered By StockX Live, StockX Listings, and Mystery Boxes"
+2026-12-01T19:48:59Z,gemini,yh-c37e5b514634ede6,META,2026-12-01T19:46:49Z,UP,0.6,Meta beats OpenAI to market with $299 Muse Charm AI gadget
+2026-12-01T19:48:59Z,groq,yh-5bd7b8c81787b3bf,CRWD,2026-12-01T19:42:03Z,NONE,0.2,CrowdStrike Stock Is Up 100% This Year. Time to Start Taking Profits?
+2026-12-01T19:48:59Z,groq,yh-5bd7b8c81787b3bf,PANW,2026-12-01T19:42:03Z,NONE,0.1,CrowdStrike Stock Is Up 100% This Year. Time to Start Taking Profits?
+2026-12-01T19:48:59Z,groq,yh-5bd7b8c81787b3bf,ZS,2026-12-01T19:42:03Z,NONE,0.1,CrowdStrike Stock Is Up 100% This Year. Time to Start Taking Profits?
+2026-12-01T19:48:59Z,groq,yh-242df18553e2f3a0,NKE,2026-12-01T19:46:00Z,NONE,0.1,"StockX Sees Cyber Weekend Transactions Increase By Double Digits, Powered By StockX Live, StockX Listings, and Mystery Boxes"
+2026-12-01T19:48:59Z,groq,yh-c37e5b514634ede6,META,2026-12-01T19:46:49Z,UP,0.7,Meta beats OpenAI to market with $299 Muse Charm AI gadget

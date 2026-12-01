@@ -743,9 +743,27 @@
   "yh-13477f8b7bff6971",
   "t:sacks questions anthropic s approach to ai safety",
   "yh-662a64fddb1b3ebb",
-  "t:anthropic stock swung from 115 to 74 in a week here s the price i d pay now"
+  "t:anthropic stock swung from 115 to 74 in a week here s the price i d pay now",
+  "yh-26da0f782619f9a3",
+  "t:if you ran strategy what would you fix first",
+  "yh-7da4cd76fdcb3320",
+  "t:buy carnival stock for its 3 billion cash flow",
+  "yh-0c7cd3faddd21f06",
+  "t:broadcom stocks jump 5 46 as 21 7 billion ai quarter looms",
+  "yh-5050614a26c5b35a",
+  "t:eli lilly makes bold 1 billion ai drug bet with key biotech partner",
+  "yh-8bdee62f0d0ddbc0",
+  "t:trump backs jensen huang amid capitol hill scrutiny says the nvidia chief is the babe ruth of that world",
+  "yh-9873816c278e1d83",
+  "t:strategy stocks jump 8 05 in first session after msci index exit",
+  "yh-5bd7b8c81787b3bf",
+  "t:crowdstrike stock is up 100 this year time to start taking profits",
+  "yh-242df18553e2f3a0",
+  "t:stockx sees cyber weekend transactions increase by double digits powered by stockx live stockx listings and mystery boxes",
+  "yh-c37e5b514634ede6",
+  "t:meta beats openai to market with 299 muse charm ai gadget"
  ],
- "last_news_check": "2026-12-01T19:39:47Z",
+ "last_news_check": "2026-12-01T19:50:33Z",
  "open_virtual": [
   {
    "day": "2026-12-01",
@@ -1395,6 +1413,50 @@
    "entry_time": "2026-12-01T19:33:37Z",
    "entry_price": 421.92,
    "headline": "Tesla Stocks Gain 2.19% as France Registrations Surge 478.9% in November"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "gemini",
+   "symbol": "AVGO",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-0c7cd3faddd21f06",
+   "entry_time": "2026-12-01T19:45:55Z",
+   "entry_price": 344.47,
+   "headline": "Broadcom Stocks Jump 5.46% as $21.7 Billion AI Quarter Looms"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "gemini",
+   "symbol": "NVDA",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-8bdee62f0d0ddbc0",
+   "entry_time": "2026-12-01T19:45:55Z",
+   "entry_price": 157.26,
+   "headline": "Trump Backs Jensen Huang Amid Capitol Hill Scrutiny, Says The Nvidia Chief Is The \u2018Babe Ruth\u2019 Of That World"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "gemini",
+   "symbol": "MSTR",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-9873816c278e1d83",
+   "entry_time": "2026-12-01T19:45:55Z",
+   "entry_price": 85.71,
+   "headline": "Strategy Stocks Jump 8.05% in First Session After MSCI Index Exit"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "LLY",
+   "label": "UP",
+   "confidence": 0.75,
+   "news_id": "yh-5050614a26c5b35a",
+   "entry_time": "2026-12-01T19:45:55Z",
+   "entry_price": 1385.645,
+   "headline": "Eli Lilly Makes Bold $1 Billion AI Drug Bet With Key Biotech Partner"
   }
  ],
  "last_open_day": "2026-12-01",
@@ -1402,5 +1464,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-01T19:39:47Z"
+ "yahoo_last": "2026-12-01T19:48:59Z"
 }
