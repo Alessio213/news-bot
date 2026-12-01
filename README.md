@@ -4,8 +4,8 @@ Esperimento di **day trading su notizie valutate da AI**, solo su conto **paper*
 
 ## Come funziona
 
-1. Ogni 15 minuti, a mercato USA aperto (15:30–22:00 ora italiana), GitHub Actions lancia il bot.
-2. Il bot scarica le notizie nuove (feed Benzinga di Alpaca) sulle 50 azioni USA più grandi.
+1. A mercato USA aperto (15:30–22:00 ora italiana) GitHub Actions tiene acceso il bot, che fa un giro ogni 90 secondi.
+2. Il bot scarica le notizie nuove (feed di Alpaca + RSS di Yahoo Finance) su 100 azioni USA: 50 grandi e 50 più volatili.
 3. Due modelli le valutano in un'unica richiesta: **Gemini** e **GPT-OSS 120B su Groq**.
    Per ogni notizia: `UP`, `DOWN` o `NONE`, con una fiducia da 0 a 1.
 4. Solo i segnali con fiducia ≥ 0,7 contano:
