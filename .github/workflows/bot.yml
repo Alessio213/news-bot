@@ -48,6 +48,10 @@ jobs:
             echo "Segreti Alpaca non ancora configurati: salto questo giro."
             exit 0
           fi
+          if [ -z "$GEMINI_API_KEY" ] && [ -z "$GROQ_API_KEY" ]; then
+            echo "Nessuna chiave AI configurata: salto questo giro."
+            exit 0
+          fi
           python -m bot.run
 
       - name: Salva i registri
