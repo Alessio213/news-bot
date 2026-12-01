@@ -1687,3 +1687,47 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T18:34:50Z,groq,yh-bad040869ee6c2f5,NVDA,2026-12-01T18:24:07Z,NONE,0.9,Sector Update: Tech Stocks Gain Tuesday Afternoon
 2026-12-01T18:34:50Z,groq,yh-78630bbf3bfc307d,NVDA,2026-12-01T18:28:28Z,NONE,0.9,Trump Dumps Bitcoin to Save Trump Media Merger
 2026-12-01T18:34:50Z,groq,yh-31aec76c62016e3a,DDOG,2026-12-01T18:30:00Z,UP,0.7,Datadog Named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud and AI Financial Management Tools
+2026-12-01T18:37:57Z,gemini,yh-5ca559167912dc9d,MU,2026-12-01T18:23:48Z,UP,0.65,Micron Stocks Gain 2.14% as $35 Billion Buyback Window Nears
+2026-12-01T18:37:57Z,gemini,yh-48247ee6f2f55503,AAPL,2026-12-01T18:26:18Z,DOWN,0.6,Apple Stocks Move Lower as OpenAI Lawsuit Expands to 481 Trade Secrets
+2026-12-01T18:37:57Z,gemini,yh-cdf2c5cdaf1eaab2,BAC,2026-12-01T18:30:56Z,NONE,0.8,"BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan"
+2026-12-01T18:37:57Z,gemini,yh-cdf2c5cdaf1eaab2,JPM,2026-12-01T18:30:56Z,NONE,0.8,"BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan"
+2026-12-01T18:37:57Z,gemini,yh-cdf2c5cdaf1eaab2,LLY,2026-12-01T18:30:56Z,NONE,0.8,"BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan"
+2026-12-01T18:37:57Z,gemini,yh-cdf2c5cdaf1eaab2,TSLA,2026-12-01T18:30:56Z,NONE,0.8,"BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan"
+2026-12-01T18:37:57Z,groq,yh-5ca559167912dc9d,MU,2026-12-01T18:23:48Z,UP,0.85,Micron Stocks Gain 2.14% as $35 Billion Buyback Window Nears
+2026-12-01T18:37:57Z,groq,yh-48247ee6f2f55503,AAPL,2026-12-01T18:26:18Z,DOWN,0.9,Apple Stocks Move Lower as OpenAI Lawsuit Expands to 481 Trade Secrets
+2026-12-01T18:37:57Z,groq,yh-cdf2c5cdaf1eaab2,BAC,2026-12-01T18:30:56Z,NONE,0.8,"BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan"
+2026-12-01T18:37:57Z,groq,yh-cdf2c5cdaf1eaab2,JPM,2026-12-01T18:30:56Z,NONE,0.75,"BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan"
+2026-12-01T18:37:57Z,groq,yh-cdf2c5cdaf1eaab2,LLY,2026-12-01T18:30:56Z,NONE,0.75,"BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan"
+2026-12-01T18:37:57Z,groq,yh-cdf2c5cdaf1eaab2,TSLA,2026-12-01T18:30:56Z,NONE,0.75,"BofA Drops Blunt Verdict on Eli Lilly, Tesla, JPMorgan"
+2026-12-01T18:41:01Z,gemini,yh-0e7a8e6262f8a400,AMD,2026-12-01T18:33:26Z,NONE,0.5,Jensen Huang Testifies Before Congress With NVIDIA Down 31% in a Month. What’s at Stake for Shareholders
+2026-12-01T18:41:01Z,gemini,yh-0e7a8e6262f8a400,AVGO,2026-12-01T18:33:26Z,NONE,0.5,Jensen Huang Testifies Before Congress With NVIDIA Down 31% in a Month. What’s at Stake for Shareholders
+2026-12-01T18:41:01Z,gemini,yh-0e7a8e6262f8a400,NVDA,2026-12-01T18:33:26Z,DOWN,0.55,Jensen Huang Testifies Before Congress With NVIDIA Down 31% in a Month. What’s at Stake for Shareholders
+2026-12-01T18:41:01Z,groq,yh-0e7a8e6262f8a400,AMD,2026-12-01T18:33:26Z,NONE,0.9,Jensen Huang Testifies Before Congress With NVIDIA Down 31% in a Month. What’s at Stake for Shareholders
+2026-12-01T18:41:01Z,groq,yh-0e7a8e6262f8a400,AVGO,2026-12-01T18:33:26Z,NONE,0.9,Jensen Huang Testifies Before Congress With NVIDIA Down 31% in a Month. What’s at Stake for Shareholders
+2026-12-01T18:41:01Z,groq,yh-0e7a8e6262f8a400,NVDA,2026-12-01T18:33:26Z,DOWN,0.7,Jensen Huang Testifies Before Congress With NVIDIA Down 31% in a Month. What’s at Stake for Shareholders
+2026-12-01T18:44:05Z,gemini,yh-ff24cfaa4f215e89,XOM,2026-12-01T17:59:40Z,NONE,0.4,Exxon's Windfall Oil Profits Reward Its CEO's Contrarian Bets
+2026-12-01T18:44:05Z,gemini,yh-b951fb804c61b4ac,NVDA,2026-12-01T18:25:02Z,NONE,0.3,Why Bitcoin Is Bouncing Back Today
+2026-12-01T18:44:05Z,gemini,yh-08676f5ca00e3df4,AMD,2026-12-01T18:27:12Z,UP,0.7,AMD's Waymo Deal Is Bigger Than It Looks
+2026-12-01T18:44:05Z,gemini,yh-08676f5ca00e3df4,GOOGL,2026-12-01T18:27:12Z,NONE,0.5,AMD's Waymo Deal Is Bigger Than It Looks
+2026-12-01T18:44:05Z,gemini,yh-08676f5ca00e3df4,INTC,2026-12-01T18:27:12Z,NONE,0.5,AMD's Waymo Deal Is Bigger Than It Looks
+2026-12-01T18:44:05Z,gemini,yh-08676f5ca00e3df4,NVDA,2026-12-01T18:27:12Z,NONE,0.5,AMD's Waymo Deal Is Bigger Than It Looks
+2026-12-01T18:44:05Z,gemini,yh-0f51d18a6165a02e,MRVL,2026-12-01T18:30:02Z,NONE,0.3,Astera Labs vs. Marvell Technology: Which Technology Stock Is a Better Buy for 2027?
+2026-12-01T18:44:05Z,gemini,yh-966bb15e7da0d411,AMZN,2026-12-01T18:31:28Z,UP,0.6,Cerebras shares dip after Amazon unveils rival AI inference chip
+2026-12-01T18:44:05Z,gemini,yh-87d3ae0d0c9f27b0,AVGO,2026-12-01T18:33:02Z,NONE,0.4,Not Nvidia. Not Broadcom. This AI Infrastructure Stock Will Be 2027's Biggest Winner.
+2026-12-01T18:44:05Z,gemini,yh-87d3ae0d0c9f27b0,NVDA,2026-12-01T18:33:02Z,NONE,0.4,Not Nvidia. Not Broadcom. This AI Infrastructure Stock Will Be 2027's Biggest Winner.
+2026-12-01T18:44:05Z,gemini,yh-a7caeaa0c9e7e473,AMD,2026-12-01T18:35:01Z,UP,0.7,Why AMD Stock Is Up Today
+2026-12-01T18:44:05Z,gemini,yh-a7caeaa0c9e7e473,GOOGL,2026-12-01T18:35:01Z,NONE,0.4,Why AMD Stock Is Up Today
+2026-12-01T18:44:05Z,gemini,yh-a7caeaa0c9e7e473,NVDA,2026-12-01T18:35:01Z,NONE,0.4,Why AMD Stock Is Up Today
+2026-12-01T18:44:05Z,groq,yh-ff24cfaa4f215e89,XOM,2026-12-01T17:59:40Z,UP,0.75,Exxon's Windfall Oil Profits Reward Its CEO's Contrarian Bets
+2026-12-01T18:44:05Z,groq,yh-b951fb804c61b4ac,NVDA,2026-12-01T18:25:02Z,NONE,0.9,Why Bitcoin Is Bouncing Back Today
+2026-12-01T18:44:05Z,groq,yh-08676f5ca00e3df4,AMD,2026-12-01T18:27:12Z,UP,0.9,AMD's Waymo Deal Is Bigger Than It Looks
+2026-12-01T18:44:05Z,groq,yh-08676f5ca00e3df4,GOOGL,2026-12-01T18:27:12Z,NONE,0.95,AMD's Waymo Deal Is Bigger Than It Looks
+2026-12-01T18:44:05Z,groq,yh-08676f5ca00e3df4,INTC,2026-12-01T18:27:12Z,NONE,0.95,AMD's Waymo Deal Is Bigger Than It Looks
+2026-12-01T18:44:05Z,groq,yh-08676f5ca00e3df4,NVDA,2026-12-01T18:27:12Z,NONE,0.95,AMD's Waymo Deal Is Bigger Than It Looks
+2026-12-01T18:44:05Z,groq,yh-0f51d18a6165a02e,MRVL,2026-12-01T18:30:02Z,NONE,0.9,Astera Labs vs. Marvell Technology: Which Technology Stock Is a Better Buy for 2027?
+2026-12-01T18:44:05Z,groq,yh-966bb15e7da0d411,AMZN,2026-12-01T18:31:28Z,UP,0.6,Cerebras shares dip after Amazon unveils rival AI inference chip
+2026-12-01T18:44:05Z,groq,yh-87d3ae0d0c9f27b0,AVGO,2026-12-01T18:33:02Z,NONE,0.95,Not Nvidia. Not Broadcom. This AI Infrastructure Stock Will Be 2027's Biggest Winner.
+2026-12-01T18:44:05Z,groq,yh-87d3ae0d0c9f27b0,NVDA,2026-12-01T18:33:02Z,NONE,0.95,Not Nvidia. Not Broadcom. This AI Infrastructure Stock Will Be 2027's Biggest Winner.
+2026-12-01T18:44:05Z,groq,yh-a7caeaa0c9e7e473,AMD,2026-12-01T18:35:01Z,UP,0.9,Why AMD Stock Is Up Today
+2026-12-01T18:44:05Z,groq,yh-a7caeaa0c9e7e473,GOOGL,2026-12-01T18:35:01Z,NONE,0.95,Why AMD Stock Is Up Today
+2026-12-01T18:44:05Z,groq,yh-a7caeaa0c9e7e473,NVDA,2026-12-01T18:35:01Z,NONE,0.95,Why AMD Stock Is Up Today

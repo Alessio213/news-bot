@@ -527,9 +527,31 @@
   "yh-78630bbf3bfc307d",
   "t:trump dumps bitcoin to save trump media merger",
   "yh-31aec76c62016e3a",
-  "t:datadog named a leader in the 2026 gartner magic quadrant for cloud and ai financial management tools"
+  "t:datadog named a leader in the 2026 gartner magic quadrant for cloud and ai financial management tools",
+  "yh-5ca559167912dc9d",
+  "t:micron stocks gain 2 14 as 35 billion buyback window nears",
+  "yh-48247ee6f2f55503",
+  "t:apple stocks move lower as openai lawsuit expands to 481 trade secrets",
+  "yh-cdf2c5cdaf1eaab2",
+  "t:bofa drops blunt verdict on eli lilly tesla jpmorgan",
+  "yh-0e7a8e6262f8a400",
+  "t:jensen huang testifies before congress with nvidia down 31 in a month what s at stake for shareholders",
+  "yh-ff24cfaa4f215e89",
+  "t:exxon s windfall oil profits reward its ceo s contrarian bets",
+  "yh-b951fb804c61b4ac",
+  "t:why bitcoin is bouncing back today",
+  "yh-08676f5ca00e3df4",
+  "t:amd s waymo deal is bigger than it looks",
+  "yh-0f51d18a6165a02e",
+  "t:astera labs vs marvell technology which technology stock is a better buy for 2027",
+  "yh-966bb15e7da0d411",
+  "t:cerebras shares dip after amazon unveils rival ai inference chip",
+  "yh-87d3ae0d0c9f27b0",
+  "t:not nvidia not broadcom this ai infrastructure stock will be 2027 s biggest winner",
+  "yh-a7caeaa0c9e7e473",
+  "t:why amd stock is up today"
  ],
- "last_news_check": "2026-12-01T18:34:50Z",
+ "last_news_check": "2026-12-01T18:45:42Z",
  "open_virtual": [
   {
    "day": "2026-12-01",
@@ -1036,6 +1058,17 @@
    "entry_time": "2026-12-01T18:34:50Z",
    "entry_price": 182.395,
    "headline": "Datadog Named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Cloud and AI Financial Management Tools"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "XOM",
+   "label": "UP",
+   "confidence": 0.75,
+   "news_id": "yh-ff24cfaa4f215e89",
+   "entry_time": "2026-12-01T18:44:05Z",
+   "entry_price": 162.29,
+   "headline": "Exxon's Windfall Oil Profits Reward Its CEO's Contrarian Bets"
   }
  ],
  "last_open_day": "2026-12-01",
@@ -1043,5 +1076,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-01T18:34:50Z"
+ "yahoo_last": "2026-12-01T18:44:05Z"
 }
