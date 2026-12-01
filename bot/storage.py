@@ -17,7 +17,7 @@ HEADERS = {
 
 DEFAULT_STATE = {"seen_ids": [], "last_news_check": None, "open_virtual": [],
                  "last_open_day": None, "last_closeout_day": None,
-                 "start_day": None, "start_equity": None, "start_spy": None}
+                 "start_day": None, "start_equity": None, "start_spy": None, "yahoo_last": None}
 
 
 def _path(name, data_dir=None):
@@ -34,7 +34,7 @@ def load_state(data_dir=None):
 
 def save_state(state, data_dir=None):
     os.makedirs(data_dir or config.DATA_DIR, exist_ok=True)
-    state["seen_ids"] = state["seen_ids"][-5000:]
+    state["seen_ids"] = state["seen_ids"][-10000:]
     with open(_path("state.json", data_dir), "w") as f:
         json.dump(state, f, indent=1)
 
