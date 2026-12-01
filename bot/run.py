@@ -1,5 +1,6 @@
-"""Un giro del bot: lo lancia GitHub Actions ogni 15 minuti."""
+"""Un giro del bot. Il workflow lo ripete ogni 90 secondi circa durante la seduta."""
 import os
+import re
 import sys
 from datetime import timedelta
 
@@ -8,11 +9,19 @@ from .alpaca import Alpaca, AlpacaError
 from .llm import GeminiClassifier, GroqClassifier, build_items
 from .strategy import plan_orders, strong_signals, virtual_return
 from .util import iso, ny_day, parse_ts, utcnow
+from .yahoo import YahooNews
+
+
+def _title_key(headline):
+    t = re.sub(r"[^a-z0-9]+", " ", (headline or "").lower()).strip()
+    return "t:" + t if t else None
 
 
 class Bot:
-    def __init__(self, alpaca, classifiers, now=None, dry_run=False, data_dir=None, log=print):
+    def __init__(self, alpaca, classifiers, now=None, dry_run=False, data_dir=None, log=print, yahoo=None):
         self.a = alpaca
+        self.yahoo = yahoo                 # seconda fonte di notizie (facoltativa)
+        self.status = "ok"                 # "closed" / "pre_open" quando il mercato è chiuso
         self.models = classifiers          # {"gemini": ..., "groq": ...}
         self.now = now or utcnow()
         self.dry = dry_run
@@ -47,6 +56,9 @@ class Bot:
                 else:
                     self.process_news(allow_new=mins_to_close > config.NO_NEW_TRADES_BEFORE_CLOSE_MIN)
             else:
+                nxt = clock.get("next_open")
+                mins_to_open = (parse_ts(nxt) - self.now).total_seconds() / 60 if nxt else 1e9
+                self.status = "pre_open" if mins_to_open <= config.PRE_OPEN_WAIT_MIN else "closed"
                 pending = self.state.get("last_open_day")
                 if pending and self.state.get("last_closeout_day") != pending:
                     self.closeout(pending)
@@ -86,12 +98,28 @@ class Bot:
         # non riparto dall'ultimo controllo; i doppioni li toglie seen_ids.
         since = self.now - timedelta(minutes=lookback_min or config.MAX_NEWS_AGE_MIN)
         news = self.a.news(config.UNIVERSE, iso(since))
+        n_alpaca, n_yahoo = len(news), 0
+        if self.yahoo and self._yahoo_due():
+            ynews, yerr = self.yahoo.news(config.UNIVERSE, since)
+            n_yahoo = len(ynews)
+            if yerr:
+                self._err("yahoo", f"{len(yerr)} feed non letti, es. {yerr[0]}")
+            news = news + ynews
+            self.state["yahoo_last"] = iso(self.now)
+        # Doppioni: stesso id, oppure stesso titolo arrivato da un'altra fonte.
         seen = set(self.state["seen_ids"])
-        fresh = [n for n in news if str(n["id"]) not in seen]
-        self.state["seen_ids"].extend(str(n["id"]) for n in fresh)
+        fresh = []
+        for n in news:
+            keys = [k for k in (str(n["id"]), _title_key(n.get("headline"))) if k]
+            if any(k in seen for k in keys):
+                continue
+            seen.update(keys)
+            self.state["seen_ids"].extend(keys)
+            fresh.append(n)
         self.state["last_news_check"] = iso(self.now)
         items = build_items(fresh, config.UNIVERSE)
-        self.log(f"Notizie nuove: {len(fresh)} | voci da valutare: {len(items)}")
+        self.log(f"Notizie nuove: {len(fresh)} (in finestra: Alpaca {n_alpaca}, Yahoo {n_yahoo}) "
+                 f"| voci da valutare: {len(items)}")
         if not items:
             return
 
@@ -125,6 +153,10 @@ class Bot:
             self.log(f"Modello principale non disponibile: uso {primary} per gli ordini.")
         if primary:
             self._trade(signals[primary], prices, primary, allow_new)
+
+    def _yahoo_due(self):
+        last = self.state.get("yahoo_last")
+        return self.dry or not last or (self.now - parse_ts(last)).total_seconds() >= config.YAHOO_EVERY_MIN * 60
 
     def _open_virtual(self, signals, prices):
         today = ny_day(self.now)
@@ -228,10 +260,14 @@ def main(argv=None):
         print("Manca almeno una chiave tra GEMINI_API_KEY e GROQ_API_KEY.")
         return 1
     alpaca = Alpaca(os.environ.get("ALPACA_API_KEY"), os.environ.get("ALPACA_SECRET_KEY"))
-    print(f"Avvio {'(PROVA A SECCO, nessun ordine)' if dry else ''} | modelli: {', '.join(models)}")
-    bot = Bot(alpaca, models, dry_run=dry)
+    print(f"[{iso(utcnow())}] Avvio {'(PROVA A SECCO, nessun ordine)' if dry else ''}"
+          f"| modelli: {', '.join(models)}")
+    bot = Bot(alpaca, models, dry_run=dry, yahoo=YahooNews() if config.YAHOO_NEWS else None)
     bot.run()
-    return 1 if any(e["where"] == "alpaca" for e in bot.errors) else 0
+    if any(e["where"] == "alpaca" for e in bot.errors):
+        return 1
+    # Codici per il ciclo del workflow: 10 = chiuso per oggi (esci), 11 = apre a breve (aspetta)
+    return {"closed": 10, "pre_open": 11}.get(bot.status, 0)
 
 
 if __name__ == "__main__":
