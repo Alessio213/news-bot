@@ -1419,3 +1419,67 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T17:38:59Z,groq,yh-6081e144ea848b10,PLTR,2026-12-01T17:24:39Z,DOWN,0.6,Are You Overpaying For Palantir Stock Versus Its Rivals?
 2026-12-01T17:38:59Z,groq,yh-90cab7eae62aebc9,SHOP,2026-12-01T17:29:23Z,UP,0.55,"SHOP Stock: Jefferies Sees Shopify’s Cross-Border Growth, Shopper Trends As Potential Drivers"
 2026-12-01T17:38:59Z,groq,yh-529f21632fba02b0,NVDA,2026-12-01T17:34:25Z,UP,0.6,Dan Ives Warns Of 'Wild Week Ahead' With Jensen Huang At Capitol Hill: Gary Black Says Nvidia Hasn't Been This Cheap In 10 Years
+2026-12-01T17:42:07Z,gemini,yh-9fba0d3fef6d2c26,NVDA,2026-12-01T17:25:51Z,UP,0.65,Cerebras Stocks Soar 26.67% on Multiyear Nvidia Inference Partnership
+2026-12-01T17:42:07Z,gemini,yh-87ee5cb3cc01a486,NVDA,2026-12-01T17:30:11Z,DOWN,0.55,"Jensen Huang Denies Sharing Secrets With Suspected Spy, Warns Chip Curbs Could Help Huawei"
+2026-12-01T17:42:07Z,gemini,yh-020b2940a4eaed01,NVDA,2026-12-01T17:32:00Z,NONE,0.5,DDN Infinia Selected to Help Validate the New NVIDIA Reference Architecture for Data Processing to Support Enterprise AI Agents
+2026-12-01T17:42:07Z,gemini,yh-0eac88cddeb987ef,HD,2026-12-01T17:34:26Z,NONE,0.4,"Dow Jones Leader Home Depot, Ulta Beauty, Viking, Live Nation In Or Near Buy Zones"
+2026-12-01T17:42:07Z,groq,yh-9fba0d3fef6d2c26,NVDA,2026-12-01T17:25:51Z,UP,0.6,Cerebras Stocks Soar 26.67% on Multiyear Nvidia Inference Partnership
+2026-12-01T17:42:07Z,groq,yh-87ee5cb3cc01a486,NVDA,2026-12-01T17:30:11Z,DOWN,0.7,"Jensen Huang Denies Sharing Secrets With Suspected Spy, Warns Chip Curbs Could Help Huawei"
+2026-12-01T17:42:07Z,groq,yh-020b2940a4eaed01,NVDA,2026-12-01T17:32:00Z,UP,0.65,DDN Infinia Selected to Help Validate the New NVIDIA Reference Architecture for Data Processing to Support Enterprise AI Agents
+2026-12-01T17:42:07Z,groq,yh-0eac88cddeb987ef,HD,2026-12-01T17:34:26Z,UP,0.6,"Dow Jones Leader Home Depot, Ulta Beauty, Viking, Live Nation In Or Near Buy Zones"
+2026-12-01T17:45:15Z,gemini,yh-3829d5f0c50ac712,AMD,2026-12-01T17:33:12Z,UP,0.85,AMD shares surge 8% as Waymo taps chipmaker for autonomous driving platform
+2026-12-01T17:45:15Z,gemini,yh-3829d5f0c50ac712,GOOGL,2026-12-01T17:33:12Z,NONE,0.5,AMD shares surge 8% as Waymo taps chipmaker for autonomous driving platform
+2026-12-01T17:45:15Z,gemini,yh-3829d5f0c50ac712,INTC,2026-12-01T17:33:12Z,NONE,0.6,AMD shares surge 8% as Waymo taps chipmaker for autonomous driving platform
+2026-12-01T17:45:15Z,gemini,yh-d50c68095fb096d9,META,2026-12-01T17:36:33Z,NONE,0.4,Early Adoption of Muse AI Assistant Expands Meta Platforms (META) Revenue Beyond Advertising
+2026-12-01T17:45:15Z,gemini,yh-d50c68095fb096d9,MSTR,2026-12-01T17:36:33Z,NONE,0.5,Early Adoption of Muse AI Assistant Expands Meta Platforms (META) Revenue Beyond Advertising
+2026-12-01T17:45:15Z,gemini,yh-17257c990baf4171,MSTR,2026-12-01T17:37:35Z,NONE,0.5,"Claude AI Predicts When Bitcoin Could Get Back to $100,000"
+2026-12-01T17:45:15Z,gemini,yh-17257c990baf4171,SOFI,2026-12-01T17:37:35Z,NONE,0.5,"Claude AI Predicts When Bitcoin Could Get Back to $100,000"
+2026-12-01T17:45:15Z,gemini,yh-c68e02e8c981e448,AMZN,2026-12-01T17:38:00Z,NONE,0.4,OptiSigns and Amazon Signage Announce Hardware and Software Partnership
+2026-12-01T17:45:15Z,gemini,yh-66e80b9091cb134b,INTC,2026-12-01T17:44:11Z,NONE,0.5,"Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst"
+2026-12-01T17:45:15Z,gemini,yh-66e80b9091cb134b,NVDA,2026-12-01T17:44:11Z,NONE,0.4,"Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst"
+2026-12-01T17:45:15Z,groq,yh-3829d5f0c50ac712,AMD,2026-12-01T17:33:12Z,UP,0.95,AMD shares surge 8% as Waymo taps chipmaker for autonomous driving platform
+2026-12-01T17:45:15Z,groq,yh-3829d5f0c50ac712,GOOGL,2026-12-01T17:33:12Z,NONE,0.8,AMD shares surge 8% as Waymo taps chipmaker for autonomous driving platform
+2026-12-01T17:45:15Z,groq,yh-3829d5f0c50ac712,INTC,2026-12-01T17:33:12Z,NONE,0.7,AMD shares surge 8% as Waymo taps chipmaker for autonomous driving platform
+2026-12-01T17:45:15Z,groq,yh-d50c68095fb096d9,META,2026-12-01T17:36:33Z,UP,0.75,Early Adoption of Muse AI Assistant Expands Meta Platforms (META) Revenue Beyond Advertising
+2026-12-01T17:45:15Z,groq,yh-d50c68095fb096d9,MSTR,2026-12-01T17:36:33Z,NONE,0.8,Early Adoption of Muse AI Assistant Expands Meta Platforms (META) Revenue Beyond Advertising
+2026-12-01T17:45:15Z,groq,yh-17257c990baf4171,MSTR,2026-12-01T17:37:35Z,NONE,0.9,"Claude AI Predicts When Bitcoin Could Get Back to $100,000"
+2026-12-01T17:45:15Z,groq,yh-17257c990baf4171,SOFI,2026-12-01T17:37:35Z,NONE,0.9,"Claude AI Predicts When Bitcoin Could Get Back to $100,000"
+2026-12-01T17:45:15Z,groq,yh-c68e02e8c981e448,AMZN,2026-12-01T17:38:00Z,UP,0.7,OptiSigns and Amazon Signage Announce Hardware and Software Partnership
+2026-12-01T17:45:15Z,groq,yh-66e80b9091cb134b,INTC,2026-12-01T17:44:11Z,NONE,0.85,"Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst"
+2026-12-01T17:45:15Z,groq,yh-66e80b9091cb134b,NVDA,2026-12-01T17:44:11Z,UP,0.8,"Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst"
+2026-12-01T17:48:23Z,gemini,yh-a7ea9d57dab0935e,AMD,2026-12-01T17:31:02Z,NONE,0.0,Nvidia vs AMD: What's the Better Chip Stock to Buy Before the End of 2026?
+2026-12-01T17:48:23Z,gemini,yh-a7ea9d57dab0935e,NVDA,2026-12-01T17:31:02Z,NONE,0.0,Nvidia vs AMD: What's the Better Chip Stock to Buy Before the End of 2026?
+2026-12-01T17:48:23Z,gemini,yh-8a8d63ee464bc30e,GOOGL,2026-12-01T17:35:02Z,NONE,0.0,Alphabet Is 27% Off Its High. Here's the Math Behind Buying It.
+2026-12-01T17:48:23Z,gemini,yh-4199952477186049,AMZN,2026-12-01T17:36:27Z,DOWN,0.6,Update: Amazon Plans $13 Billion Convertible Notes Offering Due 2030
+2026-12-01T17:48:23Z,gemini,yh-2c4892db68ec2403,NVDA,2026-12-01T17:38:01Z,NONE,0.0,Should You Buy UiPath While It's Under $13? The Answer Might Surprise You.
+2026-12-01T17:48:23Z,gemini,yh-2c4892db68ec2403,PATH,2026-12-01T17:38:01Z,NONE,0.0,Should You Buy UiPath While It's Under $13? The Answer Might Surprise You.
+2026-12-01T17:48:23Z,gemini,yh-78ea47861962fe88,NVDA,2026-12-01T17:42:01Z,NONE,0.0,Should You Buy Anthropic Right Now?
+2026-12-01T17:48:23Z,gemini,yh-ed05efe175fff3d2,NVDA,2026-12-01T17:42:54Z,NONE,0.0,"Update: Communication Services, Technology Push US Equity Indexes Higher Amid Soaring Treasury Yields"
+2026-12-01T17:48:23Z,groq,yh-a7ea9d57dab0935e,AMD,2026-12-01T17:31:02Z,NONE,0.6,Nvidia vs AMD: What's the Better Chip Stock to Buy Before the End of 2026?
+2026-12-01T17:48:23Z,groq,yh-a7ea9d57dab0935e,NVDA,2026-12-01T17:31:02Z,NONE,0.6,Nvidia vs AMD: What's the Better Chip Stock to Buy Before the End of 2026?
+2026-12-01T17:48:23Z,groq,yh-8a8d63ee464bc30e,GOOGL,2026-12-01T17:35:02Z,UP,0.55,Alphabet Is 27% Off Its High. Here's the Math Behind Buying It.
+2026-12-01T17:48:23Z,groq,yh-4199952477186049,AMZN,2026-12-01T17:36:27Z,NONE,0.6,Update: Amazon Plans $13 Billion Convertible Notes Offering Due 2030
+2026-12-01T17:48:23Z,groq,yh-2c4892db68ec2403,NVDA,2026-12-01T17:38:01Z,NONE,0.6,Should You Buy UiPath While It's Under $13? The Answer Might Surprise You.
+2026-12-01T17:48:23Z,groq,yh-2c4892db68ec2403,PATH,2026-12-01T17:38:01Z,DOWN,0.7,Should You Buy UiPath While It's Under $13? The Answer Might Surprise You.
+2026-12-01T17:48:23Z,groq,yh-78ea47861962fe88,NVDA,2026-12-01T17:42:01Z,NONE,0.6,Should You Buy Anthropic Right Now?
+2026-12-01T17:48:23Z,groq,yh-ed05efe175fff3d2,NVDA,2026-12-01T17:42:54Z,NONE,0.6,"Update: Communication Services, Technology Push US Equity Indexes Higher Amid Soaring Treasury Yields"
+2026-12-01T17:51:28Z,gemini,yh-f62cb3ce6f0722cb,GE,2026-12-01T17:26:44Z,NONE,0.0,Is GE Aerospace Stock Priced Right Versus Its Rivals?
+2026-12-01T17:51:28Z,gemini,yh-7eb74c65abad9088,COIN,2026-12-01T17:28:49Z,NONE,0.0,Should You Trim Or Add To Your Coinbase Position?
+2026-12-01T17:51:28Z,gemini,yh-b57a3389a9fbb178,META,2026-12-01T17:31:00Z,NONE,0.0,Should I Buy Meta Stock Now?
+2026-12-01T17:51:28Z,gemini,yh-24e290b83bc2f107,SMCI,2026-12-01T17:33:08Z,NONE,0.0,Should You Sell Cheap Super Micro Stock Now?
+2026-12-01T17:51:28Z,gemini,yh-9573ec7dbc69153c,MU,2026-12-01T17:35:13Z,NONE,0.0,Did The Market Read Micron Stock Right?
+2026-12-01T17:51:28Z,gemini,yh-c3d36b1cde000c4e,AMD,2026-12-01T17:39:00Z,NONE,0.0,"Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today’s Market"
+2026-12-01T17:51:28Z,gemini,yh-c3d36b1cde000c4e,MRVL,2026-12-01T17:39:00Z,NONE,0.0,"Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today’s Market"
+2026-12-01T17:51:28Z,gemini,yh-c3d36b1cde000c4e,NVDA,2026-12-01T17:39:00Z,UP,0.6,"Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today’s Market"
+2026-12-01T17:51:28Z,gemini,yh-015850d412f284fe,CRM,2026-12-01T17:40:17Z,NONE,0.0,9 Big Funds Sold Snowflake Last Quarter. Should You Follow Them Before Earnings?
+2026-12-01T17:51:28Z,gemini,yh-3d14f5d6a4968e42,NVDA,2026-12-01T17:49:26Z,NONE,0.0,Nvidia Clashes With Politics As Mr. Huang Goes To Washington
+2026-12-01T17:51:28Z,groq,yh-f62cb3ce6f0722cb,GE,2026-12-01T17:26:44Z,NONE,0.8,Is GE Aerospace Stock Priced Right Versus Its Rivals?
+2026-12-01T17:51:28Z,groq,yh-7eb74c65abad9088,COIN,2026-12-01T17:28:49Z,NONE,0.8,Should You Trim Or Add To Your Coinbase Position?
+2026-12-01T17:51:28Z,groq,yh-b57a3389a9fbb178,META,2026-12-01T17:31:00Z,NONE,0.8,Should I Buy Meta Stock Now?
+2026-12-01T17:51:28Z,groq,yh-24e290b83bc2f107,SMCI,2026-12-01T17:33:08Z,NONE,0.8,Should You Sell Cheap Super Micro Stock Now?
+2026-12-01T17:51:28Z,groq,yh-9573ec7dbc69153c,MU,2026-12-01T17:35:13Z,NONE,0.8,Did The Market Read Micron Stock Right?
+2026-12-01T17:51:28Z,groq,yh-c3d36b1cde000c4e,AMD,2026-12-01T17:39:00Z,NONE,0.7,"Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today’s Market"
+2026-12-01T17:51:28Z,groq,yh-c3d36b1cde000c4e,MRVL,2026-12-01T17:39:00Z,NONE,0.7,"Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today’s Market"
+2026-12-01T17:51:28Z,groq,yh-c3d36b1cde000c4e,NVDA,2026-12-01T17:39:00Z,UP,0.75,"Nvidia, Cerebras, Bloom Energy, Anthropic, Marvell, and More Stocks That Explain Today’s Market"
+2026-12-01T17:51:28Z,groq,yh-015850d412f284fe,CRM,2026-12-01T17:40:17Z,NONE,0.8,9 Big Funds Sold Snowflake Last Quarter. Should You Follow Them Before Earnings?
+2026-12-01T17:51:28Z,groq,yh-3d14f5d6a4968e42,NVDA,2026-12-01T17:49:26Z,NONE,0.6,Nvidia Clashes With Politics As Mr. Huang Goes To Washington
