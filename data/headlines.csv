@@ -2019,3 +2019,27 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T19:48:59Z,groq,yh-5bd7b8c81787b3bf,ZS,2026-12-01T19:42:03Z,NONE,0.1,CrowdStrike Stock Is Up 100% This Year. Time to Start Taking Profits?
 2026-12-01T19:48:59Z,groq,yh-242df18553e2f3a0,NKE,2026-12-01T19:46:00Z,NONE,0.1,"StockX Sees Cyber Weekend Transactions Increase By Double Digits, Powered By StockX Live, StockX Listings, and Mystery Boxes"
 2026-12-01T19:48:59Z,groq,yh-c37e5b514634ede6,META,2026-12-01T19:46:49Z,UP,0.7,Meta beats OpenAI to market with $299 Muse Charm AI gadget
+2026-12-01T19:52:05Z,gemini,yh-ac88ae3cf61ee23c,NVDA,2026-12-01T19:39:01Z,NONE,0.9,Why Rubrik Stock Fell 16% Today
+2026-12-01T19:52:05Z,gemini,yh-444fa2dda241c7ca,NVDA,2026-12-01T19:39:29Z,DOWN,0.6,Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now?
+2026-12-01T19:52:05Z,gemini,yh-31a0afc2c321ca1a,NVDA,2026-12-01T19:40:02Z,NONE,0.8,Anthropic Just Cut Prices. Here's Why That's Good News.
+2026-12-01T19:52:05Z,groq,yh-ac88ae3cf61ee23c,NVDA,2026-12-01T19:39:01Z,NONE,0.2,Why Rubrik Stock Fell 16% Today
+2026-12-01T19:52:05Z,groq,yh-444fa2dda241c7ca,NVDA,2026-12-01T19:39:29Z,DOWN,0.65,Nvidia Stock Falls Below $160: Is It a Bargain Buy Right Now?
+2026-12-01T19:52:05Z,groq,yh-31a0afc2c321ca1a,NVDA,2026-12-01T19:40:02Z,NONE,0.2,Anthropic Just Cut Prices. Here's Why That's Good News.
+2026-12-01T19:55:08Z,gemini,yh-3452e3723f2964c3,CRM,2026-12-01T19:34:17Z,NONE,0.8,Can Cheap Salesforce Stock Hit $290?
+2026-12-01T19:55:08Z,groq,yh-3452e3723f2964c3,CRM,2026-12-01T19:34:17Z,NONE,0.7,Can Cheap Salesforce Stock Hit $290?
+2026-12-01T20:01:13Z,gemini,yh-b40d9bec840ac351,NVDA,2026-12-01T19:25:39Z,NONE,0.5,Nvidia's Huang Says Affair Didn't Compromise National Security
+2026-12-01T20:01:13Z,gemini,yh-b3bd1560f8b56644,F,2026-12-01T19:47:17Z,NONE,0.5,Ford Now Yields 6.2%. These 3 Consumer Dividend Stocks Stand Out in December
+2026-12-01T20:01:13Z,gemini,yh-eb4bb1d0874c89f2,NVDA,2026-12-01T19:56:01Z,NONE,0.5,SpaceX's AI Plans Could Be Worth Nearly 7 Times Bloom Energy's 2025 Revenue
+2026-12-01T20:01:13Z,gemini,yh-0b927799656ee0aa,AMD,2026-12-01T19:56:46Z,NONE,0.5,NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50?
+2026-12-01T20:01:13Z,gemini,yh-0b927799656ee0aa,AVGO,2026-12-01T19:56:46Z,NONE,0.5,NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50?
+2026-12-01T20:01:13Z,gemini,yh-0b927799656ee0aa,INTC,2026-12-01T19:56:46Z,NONE,0.5,NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50?
+2026-12-01T20:01:13Z,gemini,yh-0b927799656ee0aa,NVDA,2026-12-01T19:56:46Z,NONE,0.5,NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50?
+2026-12-01T20:01:13Z,gemini,yh-0b2a4b7b1a05788c,NVDA,2026-12-01T20:00:00Z,NONE,0.5,The billionaire founder discount is real. Just ask Lululemon and Nvidia shareholders.
+2026-12-01T20:01:13Z,groq,yh-b40d9bec840ac351,NVDA,2026-12-01T19:25:39Z,DOWN,0.6,Nvidia's Huang Says Affair Didn't Compromise National Security
+2026-12-01T20:01:13Z,groq,yh-b3bd1560f8b56644,F,2026-12-01T19:47:17Z,UP,0.55,Ford Now Yields 6.2%. These 3 Consumer Dividend Stocks Stand Out in December
+2026-12-01T20:01:13Z,groq,yh-eb4bb1d0874c89f2,NVDA,2026-12-01T19:56:01Z,NONE,0.9,SpaceX's AI Plans Could Be Worth Nearly 7 Times Bloom Energy's 2025 Revenue
+2026-12-01T20:01:13Z,groq,yh-0b927799656ee0aa,AMD,2026-12-01T19:56:46Z,NONE,0.95,NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50?
+2026-12-01T20:01:13Z,groq,yh-0b927799656ee0aa,AVGO,2026-12-01T19:56:46Z,NONE,0.95,NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50?
+2026-12-01T20:01:13Z,groq,yh-0b927799656ee0aa,INTC,2026-12-01T19:56:46Z,NONE,0.95,NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50?
+2026-12-01T20:01:13Z,groq,yh-0b927799656ee0aa,NVDA,2026-12-01T19:56:46Z,NONE,0.8,NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50?
+2026-12-01T20:01:13Z,groq,yh-0b2a4b7b1a05788c,NVDA,2026-12-01T20:00:00Z,NONE,0.85,The billionaire founder discount is real. Just ask Lululemon and Nvidia shareholders.
