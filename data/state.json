@@ -687,9 +687,31 @@
   "yh-8cba206053bf1a11",
   "t:palantir technologies vs synopsys which technology stock is a better buy for 2027",
   "yh-f10e6d667a64b780",
-  "t:amazon s ai chip rival to nvidia is coming in 2027 aws ceo matt garman"
+  "t:amazon s ai chip rival to nvidia is coming in 2027 aws ceo matt garman",
+  "yh-f4e5156121dfa036",
+  "t:is the airplane unit carrying boeing stock",
+  "yh-48a20f55d8ec6cfd",
+  "t:oracle s ceo says growth is strong true",
+  "yh-36b908ce369e03d8",
+  "t:home depot ceo targets 700 billion pro market with ai and faster delivery",
+  "yh-742115e5404e781c",
+  "t:jensen huang tells us lawmakers he does not believe he leaked secrets to suspected spy",
+  "yh-d631f5d67fc1fbe3",
+  "t:learn why the bull case for ibm stock could change following lightwell marketplace expansion",
+  "yh-bed28625ce43bdcb",
+  "t:netflix nflx hires pamela abdy and michael de luca for new film label",
+  "yh-e99a1d09413a11c5",
+  "t:is abbott laboratories abt cheap after its new fda approval",
+  "yh-71274a6b26e45984",
+  "t:did earnings beat just shift airbnb s abnb investment narrative",
+  "yh-1b0a82c7fabface3",
+  "t:billionaire duan yongping s h h international cut its nvidia shares 63 to 2 3 million",
+  "yh-a7d43c3557969fbc",
+  "t:nike now yields 4 6 but its latest dividend announcement raises concerns",
+  "yh-41f99c4c77c4f2ae",
+  "t:what would it take for xrp to reach 500"
  ],
- "last_news_check": "2026-12-01T19:18:09Z",
+ "last_news_check": "2026-12-01T19:28:58Z",
  "open_virtual": [
   {
    "day": "2026-12-01",
@@ -1295,6 +1317,39 @@
    "entry_time": "2026-12-01T19:08:59Z",
    "entry_price": 109.61,
    "headline": "Oracle Stocks Move Lower as Fiscal Q2 Closes Ahead of Earnings"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "HD",
+   "label": "UP",
+   "confidence": 0.72,
+   "news_id": "yh-36b908ce369e03d8",
+   "entry_time": "2026-12-01T19:24:21Z",
+   "entry_price": 357.89,
+   "headline": "Home Depot CEO Targets $700 Billion Pro Market With AI and Faster Delivery"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "ABNB",
+   "label": "UP",
+   "confidence": 0.75,
+   "news_id": "yh-71274a6b26e45984",
+   "entry_time": "2026-12-01T19:27:24Z",
+   "entry_price": 184.4,
+   "headline": "Did Earnings Beat Just Shift Airbnb's (ABNB) Investment Narrative?"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "IBM",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-d631f5d67fc1fbe3",
+   "entry_time": "2026-12-01T19:27:24Z",
+   "entry_price": 246.23,
+   "headline": "Learn Why The Bull Case For IBM Stock Could Change Following Lightwell Marketplace Expansion"
   }
  ],
  "last_open_day": "2026-12-01",
@@ -1302,5 +1357,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-01T19:18:09Z"
+ "yahoo_last": "2026-12-01T19:27:24Z"
 }

@@ -1927,3 +1927,25 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T19:18:09Z,groq,yh-8cba206053bf1a11,PLTR,2026-12-01T19:09:02Z,UP,0.85,Palantir Technologies vs. Synopsys: Which Technology Stock Is a Better Buy for 2027?
 2026-12-01T19:18:09Z,groq,yh-f10e6d667a64b780,AMZN,2026-12-01T19:15:33Z,UP,0.7,Amazon's AI chip rival to Nvidia is coming in 2027: AWS CEO Matt Garman
 2026-12-01T19:18:09Z,groq,yh-f10e6d667a64b780,NVDA,2026-12-01T19:15:33Z,DOWN,0.6,Amazon's AI chip rival to Nvidia is coming in 2027: AWS CEO Matt Garman
+2026-12-01T19:21:17Z,gemini,yh-f4e5156121dfa036,BA,2026-12-01T18:58:38Z,NONE,0.1,Is The Airplane Unit Carrying Boeing Stock?
+2026-12-01T19:21:17Z,gemini,yh-48a20f55d8ec6cfd,ORCL,2026-12-01T19:04:53Z,NONE,0.1,Oracle's CEO Says Growth Is Strong. True?
+2026-12-01T19:21:17Z,groq,yh-f4e5156121dfa036,BA,2026-12-01T18:58:38Z,NONE,0.6,Is The Airplane Unit Carrying Boeing Stock?
+2026-12-01T19:21:17Z,groq,yh-48a20f55d8ec6cfd,ORCL,2026-12-01T19:04:53Z,NONE,0.6,Oracle's CEO Says Growth Is Strong. True?
+2026-12-01T19:24:21Z,gemini,yh-36b908ce369e03d8,HD,2026-12-01T19:12:17Z,UP,0.55,Home Depot CEO Targets $700 Billion Pro Market With AI and Faster Delivery
+2026-12-01T19:24:21Z,gemini,yh-742115e5404e781c,NVDA,2026-12-01T19:17:47Z,NONE,0.6,Jensen Huang tells US lawmakers he 'does not believe' he leaked secrets to suspected spy
+2026-12-01T19:24:21Z,groq,yh-36b908ce369e03d8,HD,2026-12-01T19:12:17Z,UP,0.72,Home Depot CEO Targets $700 Billion Pro Market With AI and Faster Delivery
+2026-12-01T19:24:21Z,groq,yh-742115e5404e781c,NVDA,2026-12-01T19:17:47Z,NONE,0.6,Jensen Huang tells US lawmakers he 'does not believe' he leaked secrets to suspected spy
+2026-12-01T19:27:24Z,gemini,yh-d631f5d67fc1fbe3,IBM,2026-12-01T19:09:06Z,NONE,0.2,Learn Why The Bull Case For IBM Stock Could Change Following Lightwell Marketplace Expansion
+2026-12-01T19:27:24Z,gemini,yh-bed28625ce43bdcb,NFLX,2026-12-01T19:10:04Z,NONE,0.2,Netflix (NFLX) Hires Pamela Abdy And Michael De Luca For New Film Label
+2026-12-01T19:27:24Z,gemini,yh-e99a1d09413a11c5,ABT,2026-12-01T19:10:58Z,NONE,0.2,Is Abbott Laboratories (ABT) Cheap After Its New FDA Approval?
+2026-12-01T19:27:24Z,gemini,yh-71274a6b26e45984,ABNB,2026-12-01T19:11:17Z,NONE,0.3,Did Earnings Beat Just Shift Airbnb's (ABNB) Investment Narrative?
+2026-12-01T19:27:24Z,gemini,yh-1b0a82c7fabface3,NVDA,2026-12-01T19:12:26Z,DOWN,0.4,Billionaire Duan Yongping’s H&H International Cut Its Nvidia Shares 63% to 2.3 Million
+2026-12-01T19:27:24Z,gemini,yh-a7d43c3557969fbc,NKE,2026-12-01T19:17:17Z,DOWN,0.4,"Nike Now Yields 4.6%, but Its Latest Dividend Announcement Raises Concerns"
+2026-12-01T19:27:24Z,gemini,yh-41f99c4c77c4f2ae,SOFI,2026-12-01T19:19:28Z,NONE,0.1,What Would It Take for XRP to Reach $500?
+2026-12-01T19:27:24Z,groq,yh-d631f5d67fc1fbe3,IBM,2026-12-01T19:09:06Z,UP,0.7,Learn Why The Bull Case For IBM Stock Could Change Following Lightwell Marketplace Expansion
+2026-12-01T19:27:24Z,groq,yh-bed28625ce43bdcb,NFLX,2026-12-01T19:10:04Z,UP,0.6,Netflix (NFLX) Hires Pamela Abdy And Michael De Luca For New Film Label
+2026-12-01T19:27:24Z,groq,yh-e99a1d09413a11c5,ABT,2026-12-01T19:10:58Z,UP,0.65,Is Abbott Laboratories (ABT) Cheap After Its New FDA Approval?
+2026-12-01T19:27:24Z,groq,yh-71274a6b26e45984,ABNB,2026-12-01T19:11:17Z,UP,0.75,Did Earnings Beat Just Shift Airbnb's (ABNB) Investment Narrative?
+2026-12-01T19:27:24Z,groq,yh-1b0a82c7fabface3,NVDA,2026-12-01T19:12:26Z,DOWN,0.55,Billionaire Duan Yongping’s H&H International Cut Its Nvidia Shares 63% to 2.3 Million
+2026-12-01T19:27:24Z,groq,yh-a7d43c3557969fbc,NKE,2026-12-01T19:17:17Z,DOWN,0.7,"Nike Now Yields 4.6%, but Its Latest Dividend Announcement Raises Concerns"
+2026-12-01T19:27:24Z,groq,yh-41f99c4c77c4f2ae,SOFI,2026-12-01T19:19:28Z,NONE,0.9,What Would It Take for XRP to Reach $500?
