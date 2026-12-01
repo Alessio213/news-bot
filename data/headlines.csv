@@ -2043,3 +2043,29 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T20:01:13Z,groq,yh-0b927799656ee0aa,INTC,2026-12-01T19:56:46Z,NONE,0.95,NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50?
 2026-12-01T20:01:13Z,groq,yh-0b927799656ee0aa,NVDA,2026-12-01T19:56:46Z,NONE,0.8,NVIDIA Is Testing the $150 Floor. Could NVDA Stock Break Below the 52-Week Low of $124.50?
 2026-12-01T20:01:13Z,groq,yh-0b2a4b7b1a05788c,NVDA,2026-12-01T20:00:00Z,NONE,0.85,The billionaire founder discount is real. Just ask Lululemon and Nvidia shareholders.
+2026-12-01T20:02:49Z,gemini,134316622,AMZN,2026-12-01T20:01:32Z,NONE,0.2,OptiSigns Collaborates with Amazon for New Signage Display
+2026-12-01T20:02:49Z,gemini,134316623,JPM,2026-12-01T20:01:32Z,NONE,0.2,J.P. Morgan Asset Management Launches AI-Powered 'Insights IQ' Tool
+2026-12-01T20:02:49Z,gemini,134316624,MU,2026-12-01T20:01:34Z,UP,0.6,Micron CEO Provides Market Outlook and Updates on Long-Term Supply Agreements
+2026-12-01T20:02:49Z,gemini,134316626,MRVL,2026-12-01T20:01:40Z,NONE,0.1,Marvell Technology Scheduled to Report Quarterly Earnings
+2026-12-01T20:02:49Z,gemini,134316627,NFLX,2026-12-01T20:01:49Z,NONE,0.3,Pakistan Telecommunication Authority Requests Netflix to Block Indian Content
+2026-12-01T20:02:49Z,groq,134316622,AMZN,2026-12-01T20:01:32Z,NONE,0.7,OptiSigns Collaborates with Amazon for New Signage Display
+2026-12-01T20:02:49Z,groq,134316623,JPM,2026-12-01T20:01:32Z,NONE,0.8,J.P. Morgan Asset Management Launches AI-Powered 'Insights IQ' Tool
+2026-12-01T20:02:49Z,groq,134316624,MU,2026-12-01T20:01:34Z,UP,0.75,Micron CEO Provides Market Outlook and Updates on Long-Term Supply Agreements
+2026-12-01T20:02:49Z,groq,134316626,MRVL,2026-12-01T20:01:40Z,NONE,0.9,Marvell Technology Scheduled to Report Quarterly Earnings
+2026-12-01T20:02:49Z,groq,134316627,NFLX,2026-12-01T20:01:49Z,NONE,0.8,Pakistan Telecommunication Authority Requests Netflix to Block Indian Content
+2026-12-01T20:04:22Z,gemini,134318366,MS,2026-12-01T20:02:26Z,NONE,0.0,Morgan Stanley Adjusts Price Target on Dyne Therapeutics
+2026-12-01T20:04:22Z,gemini,yh-ac883084bfad24fb,JNJ,2026-12-01T19:51:12Z,NONE,0.0,"Protagonist Therapeutics' Icotyde Crohn's Disease Potential Intact, Truist Says"
+2026-12-01T20:04:22Z,groq,134318366,MS,2026-12-01T20:02:26Z,NONE,0.85,Morgan Stanley Adjusts Price Target on Dyne Therapeutics
+2026-12-01T20:04:22Z,groq,yh-ac883084bfad24fb,JNJ,2026-12-01T19:51:12Z,NONE,0.85,"Protagonist Therapeutics' Icotyde Crohn's Disease Potential Intact, Truist Says"
+2026-12-01T20:07:25Z,gemini,yh-2e5b93388977552f,NVDA,2026-12-01T19:41:57Z,UP,0.75,Nebius Stocks Jump 12.54% on Multiyear GPU Deal and Partner Expansion
+2026-12-01T20:07:25Z,gemini,yh-1f6fc7ffde14fc3b,NIO,2026-12-01T19:46:48Z,DOWN,0.8,Nio stock sinks. Why investors are ignoring the earnings beat
+2026-12-01T20:07:25Z,gemini,yh-5792428b03ebf26b,META,2026-12-01T19:47:53Z,UP,0.75,Meta Stocks Gain 2.05% as Scotiabank Upgrade Lifts Target to $750
+2026-12-01T20:07:25Z,gemini,yh-7152b71155ff7357,PLTR,2026-12-01T19:48:55Z,UP,0.8,Palantir Stocks Jump 5.67% as Bernstein Sets $274 Price Target
+2026-12-01T20:07:25Z,gemini,yh-2a69405043eb756f,AMZN,2026-12-01T20:00:00Z,NONE,0.6,Check Point Announces Integration with Amazon Bedrock AgentCore
+2026-12-01T20:07:25Z,groq,yh-2e5b93388977552f,NVDA,2026-12-01T19:41:57Z,UP,0.65,Nebius Stocks Jump 12.54% on Multiyear GPU Deal and Partner Expansion
+2026-12-01T20:07:25Z,groq,yh-1f6fc7ffde14fc3b,NIO,2026-12-01T19:46:48Z,DOWN,0.8,Nio stock sinks. Why investors are ignoring the earnings beat
+2026-12-01T20:07:25Z,groq,yh-5792428b03ebf26b,META,2026-12-01T19:47:53Z,UP,0.85,Meta Stocks Gain 2.05% as Scotiabank Upgrade Lifts Target to $750
+2026-12-01T20:07:25Z,groq,yh-7152b71155ff7357,PLTR,2026-12-01T19:48:55Z,UP,0.8,Palantir Stocks Jump 5.67% as Bernstein Sets $274 Price Target
+2026-12-01T20:07:25Z,groq,yh-2a69405043eb756f,AMZN,2026-12-01T20:00:00Z,NONE,0.6,Check Point Announces Integration with Amazon Bedrock AgentCore
+2026-12-01T20:10:29Z,gemini,yh-6fa8fd73527b4627,MS,2026-12-01T20:02:17Z,UP,0.6,Morgan Stanley’s Mike Wilson Says the Stock Market Correction Is Over
+2026-12-01T20:10:29Z,groq,yh-6fa8fd73527b4627,MS,2026-12-01T20:02:17Z,NONE,0.85,Morgan Stanley’s Mike Wilson Says the Stock Market Correction Is Over

@@ -779,9 +779,35 @@
   "yh-0b927799656ee0aa",
   "t:nvidia is testing the 150 floor could nvda stock break below the 52 week low of 124 50",
   "yh-0b2a4b7b1a05788c",
-  "t:the billionaire founder discount is real just ask lululemon and nvidia shareholders"
+  "t:the billionaire founder discount is real just ask lululemon and nvidia shareholders",
+  "134316622",
+  "t:optisigns collaborates with amazon for new signage display",
+  "134316623",
+  "t:j p morgan asset management launches ai powered insights iq tool",
+  "134316624",
+  "t:micron ceo provides market outlook and updates on long term supply agreements",
+  "134316626",
+  "t:marvell technology scheduled to report quarterly earnings",
+  "134316627",
+  "t:pakistan telecommunication authority requests netflix to block indian content",
+  "134318366",
+  "t:morgan stanley adjusts price target on dyne therapeutics",
+  "yh-ac883084bfad24fb",
+  "t:protagonist therapeutics icotyde crohn s disease potential intact truist says",
+  "yh-2e5b93388977552f",
+  "t:nebius stocks jump 12 54 on multiyear gpu deal and partner expansion",
+  "yh-1f6fc7ffde14fc3b",
+  "t:nio stock sinks why investors are ignoring the earnings beat",
+  "yh-5792428b03ebf26b",
+  "t:meta stocks gain 2 05 as scotiabank upgrade lifts target to 750",
+  "yh-7152b71155ff7357",
+  "t:palantir stocks jump 5 67 as bernstein sets 274 price target",
+  "yh-2a69405043eb756f",
+  "t:check point announces integration with amazon bedrock agentcore",
+  "yh-6fa8fd73527b4627",
+  "t:morgan stanley s mike wilson says the stock market correction is over"
  ],
- "last_news_check": "2026-12-01T20:01:13Z",
+ "last_news_check": "2026-12-01T20:12:03Z",
  "open_virtual": [
   {
    "day": "2026-12-01",
@@ -1475,6 +1501,17 @@
    "entry_time": "2026-12-01T19:45:55Z",
    "entry_price": 1385.645,
    "headline": "Eli Lilly Makes Bold $1 Billion AI Drug Bet With Key Biotech Partner"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "gemini",
+   "symbol": "META",
+   "label": "UP",
+   "confidence": 0.75,
+   "news_id": "yh-5792428b03ebf26b",
+   "entry_time": "2026-12-01T20:07:25Z",
+   "entry_price": 651.255,
+   "headline": "Meta Stocks Gain 2.05% as Scotiabank Upgrade Lifts Target to $750"
   }
  ],
  "last_open_day": "2026-12-01",
@@ -1482,5 +1519,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-01T20:01:13Z"
+ "yahoo_last": "2026-12-01T20:10:29Z"
 }
