@@ -32,6 +32,10 @@ class Bot:
             clock = self.a.clock()
             today = ny_day(self.now)
             mins_to_close = (parse_ts(clock["next_close"]) - self.now).total_seconds() / 60
+            if self.dry:
+                self.log("Prova a secco: valuto le notizie delle ultime 6 ore, nessun ordine.")
+                self.process_news(allow_new=False, lookback_min=360, record_virtual=False)
+                return
             if clock["is_open"]:
                 prev_open_day = self.state.get("last_open_day")
                 self.state["last_open_day"] = today
@@ -46,16 +50,14 @@ class Bot:
                 pending = self.state.get("last_open_day")
                 if pending and self.state.get("last_closeout_day") != pending:
                     self.closeout(pending)
-                elif self.dry:
-                    self.log("Mercato chiuso: prova a secco sulle notizie delle ultime 6 ore.")
-                    self.process_news(allow_new=False, lookback_min=360, record_virtual=False)
                 else:
                     self.log("Mercato chiuso: niente da fare.")
         except AlpacaError as e:
             self._err("alpaca", e)
         finally:
             storage.append("errors.csv", self.errors, self.dd)
-            storage.save_state(self.state, self.dd)
+            if not self.dry:  # la prova a secco non tocca lo stato del bot vero
+                storage.save_state(self.state, self.dd)
 
     def _init_start(self, today):
         if self.state.get("start_equity") is not None or self.dry:
