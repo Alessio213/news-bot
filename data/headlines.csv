@@ -1887,3 +1887,43 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-01T19:05:51Z,groq,yh-20e7cde8fd807959,AVGO,2026-12-01T19:03:00Z,NONE,0.9,Morgan Stanley benches Nvidia for Broadcom before earnings
 2026-12-01T19:05:51Z,groq,yh-20e7cde8fd807959,GOOGL,2026-12-01T19:03:00Z,NONE,0.9,Morgan Stanley benches Nvidia for Broadcom before earnings
 2026-12-01T19:05:51Z,groq,yh-20e7cde8fd807959,MS,2026-12-01T19:03:00Z,NONE,0.9,Morgan Stanley benches Nvidia for Broadcom before earnings
+2026-12-01T19:08:59Z,gemini,yh-68d76e9fee3d5950,NVDA,2026-12-01T18:47:55Z,NONE,0.0,Glass House Stock Doubles as Co-Founder Takes Over as CEO
+2026-12-01T19:08:59Z,gemini,yh-6e390125876ca68c,AVGO,2026-12-01T18:50:15Z,NONE,0.0,How Much Of The S&P 500's Gain Is AI?
+2026-12-01T19:08:59Z,gemini,yh-6e390125876ca68c,GOOGL,2026-12-01T18:50:15Z,NONE,0.0,How Much Of The S&P 500's Gain Is AI?
+2026-12-01T19:08:59Z,gemini,yh-6e390125876ca68c,META,2026-12-01T18:50:15Z,NONE,0.0,How Much Of The S&P 500's Gain Is AI?
+2026-12-01T19:08:59Z,gemini,yh-6e390125876ca68c,MSFT,2026-12-01T18:50:15Z,NONE,0.0,How Much Of The S&P 500's Gain Is AI?
+2026-12-01T19:08:59Z,gemini,yh-6e390125876ca68c,NVDA,2026-12-01T18:50:15Z,NONE,0.0,How Much Of The S&P 500's Gain Is AI?
+2026-12-01T19:08:59Z,gemini,yh-c9da5e8d6d49c6f4,ORCL,2026-12-01T18:56:41Z,DOWN,0.6,Oracle Stocks Move Lower as Fiscal Q2 Closes Ahead of Earnings
+2026-12-01T19:08:59Z,groq,yh-68d76e9fee3d5950,NVDA,2026-12-01T18:47:55Z,NONE,0.8,Glass House Stock Doubles as Co-Founder Takes Over as CEO
+2026-12-01T19:08:59Z,groq,yh-6e390125876ca68c,AVGO,2026-12-01T18:50:15Z,NONE,0.85,How Much Of The S&P 500's Gain Is AI?
+2026-12-01T19:08:59Z,groq,yh-6e390125876ca68c,GOOGL,2026-12-01T18:50:15Z,NONE,0.85,How Much Of The S&P 500's Gain Is AI?
+2026-12-01T19:08:59Z,groq,yh-6e390125876ca68c,META,2026-12-01T18:50:15Z,NONE,0.85,How Much Of The S&P 500's Gain Is AI?
+2026-12-01T19:08:59Z,groq,yh-6e390125876ca68c,MSFT,2026-12-01T18:50:15Z,NONE,0.85,How Much Of The S&P 500's Gain Is AI?
+2026-12-01T19:08:59Z,groq,yh-6e390125876ca68c,NVDA,2026-12-01T18:50:15Z,NONE,0.85,How Much Of The S&P 500's Gain Is AI?
+2026-12-01T19:08:59Z,groq,yh-c9da5e8d6d49c6f4,ORCL,2026-12-01T18:56:41Z,DOWN,0.75,Oracle Stocks Move Lower as Fiscal Q2 Closes Ahead of Earnings
+2026-12-01T19:12:03Z,gemini,yh-62a2dcf44725d45e,MRVL,2026-12-01T18:55:40Z,NONE,0.5,Marvell Stocks Jump 5.26% Hours Before Q3 Results and Lumentum Update
+2026-12-01T19:12:03Z,gemini,yh-b148065ea4fa0d11,COIN,2026-12-01T19:04:02Z,NONE,0.8,ETHBEAT Launches a Liquid Staking Risk Dashboard
+2026-12-01T19:12:03Z,gemini,yh-14843d1312729644,GOOGL,2026-12-01T19:05:40Z,NONE,0.6,Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA
+2026-12-01T19:12:03Z,gemini,yh-14843d1312729644,TSLA,2026-12-01T19:05:40Z,NONE,0.6,Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA
+2026-12-01T19:12:03Z,groq,yh-62a2dcf44725d45e,MRVL,2026-12-01T18:55:40Z,UP,0.9,Marvell Stocks Jump 5.26% Hours Before Q3 Results and Lumentum Update
+2026-12-01T19:12:03Z,groq,yh-b148065ea4fa0d11,COIN,2026-12-01T19:04:02Z,NONE,0.7,ETHBEAT Launches a Liquid Staking Risk Dashboard
+2026-12-01T19:12:03Z,groq,yh-14843d1312729644,GOOGL,2026-12-01T19:05:40Z,NONE,0.8,Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA
+2026-12-01T19:12:03Z,groq,yh-14843d1312729644,TSLA,2026-12-01T19:05:40Z,UP,0.8,Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA
+2026-12-01T19:18:09Z,gemini,yh-371410c008547a11,NVDA,2026-12-01T19:01:02Z,NONE,0.0,Anthropic or SpaceX? Here's the Stock I'd Buy After the Biggest IPOs in History
+2026-12-01T19:18:09Z,gemini,yh-3b098d320f1d9476,NVDA,2026-12-01T19:01:19Z,UP,0.6,Cerebras Stock Surges on Nvidia Deal. Is It Too Late to Buy the Stock?
+2026-12-01T19:18:09Z,gemini,yh-d3a31d5f14391f79,ABNB,2026-12-01T19:05:02Z,NONE,0.0,Thanksgiving Travel Stocks to Buy & Avoid
+2026-12-01T19:18:09Z,gemini,yh-d3a31d5f14391f79,NVDA,2026-12-01T19:05:02Z,NONE,0.0,Thanksgiving Travel Stocks to Buy & Avoid
+2026-12-01T19:18:09Z,gemini,yh-0cc6f5fbbd7d4b35,NVDA,2026-12-01T19:05:02Z,NONE,0.0,Why Credit Bureaus Like Equifax and TransUnion Make Money in Good Times and Bad
+2026-12-01T19:18:09Z,gemini,yh-d39d8762f2d25e6b,NVDA,2026-12-01T19:07:13Z,NONE,0.0,Top Midday Gainers
+2026-12-01T19:18:09Z,gemini,yh-8cba206053bf1a11,PLTR,2026-12-01T19:09:02Z,NONE,0.0,Palantir Technologies vs. Synopsys: Which Technology Stock Is a Better Buy for 2027?
+2026-12-01T19:18:09Z,gemini,yh-f10e6d667a64b780,AMZN,2026-12-01T19:15:33Z,NONE,0.0,Amazon's AI chip rival to Nvidia is coming in 2027: AWS CEO Matt Garman
+2026-12-01T19:18:09Z,gemini,yh-f10e6d667a64b780,NVDA,2026-12-01T19:15:33Z,DOWN,0.5,Amazon's AI chip rival to Nvidia is coming in 2027: AWS CEO Matt Garman
+2026-12-01T19:18:09Z,groq,yh-371410c008547a11,NVDA,2026-12-01T19:01:02Z,NONE,0.8,Anthropic or SpaceX? Here's the Stock I'd Buy After the Biggest IPOs in History
+2026-12-01T19:18:09Z,groq,yh-3b098d320f1d9476,NVDA,2026-12-01T19:01:19Z,NONE,0.7,Cerebras Stock Surges on Nvidia Deal. Is It Too Late to Buy the Stock?
+2026-12-01T19:18:09Z,groq,yh-d3a31d5f14391f79,ABNB,2026-12-01T19:05:02Z,NONE,0.8,Thanksgiving Travel Stocks to Buy & Avoid
+2026-12-01T19:18:09Z,groq,yh-d3a31d5f14391f79,NVDA,2026-12-01T19:05:02Z,NONE,0.9,Thanksgiving Travel Stocks to Buy & Avoid
+2026-12-01T19:18:09Z,groq,yh-0cc6f5fbbd7d4b35,NVDA,2026-12-01T19:05:02Z,NONE,0.9,Why Credit Bureaus Like Equifax and TransUnion Make Money in Good Times and Bad
+2026-12-01T19:18:09Z,groq,yh-d39d8762f2d25e6b,NVDA,2026-12-01T19:07:13Z,NONE,0.9,Top Midday Gainers
+2026-12-01T19:18:09Z,groq,yh-8cba206053bf1a11,PLTR,2026-12-01T19:09:02Z,UP,0.85,Palantir Technologies vs. Synopsys: Which Technology Stock Is a Better Buy for 2027?
+2026-12-01T19:18:09Z,groq,yh-f10e6d667a64b780,AMZN,2026-12-01T19:15:33Z,UP,0.7,Amazon's AI chip rival to Nvidia is coming in 2027: AWS CEO Matt Garman
+2026-12-01T19:18:09Z,groq,yh-f10e6d667a64b780,NVDA,2026-12-01T19:15:33Z,DOWN,0.6,Amazon's AI chip rival to Nvidia is coming in 2027: AWS CEO Matt Garman

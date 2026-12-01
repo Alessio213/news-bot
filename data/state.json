@@ -661,9 +661,35 @@
   "yh-4cbb00dfed27041e",
   "t:nvidia stock faces volatile week with huang testimony but new export rules are the real risk chip expert says",
   "yh-20e7cde8fd807959",
-  "t:morgan stanley benches nvidia for broadcom before earnings"
+  "t:morgan stanley benches nvidia for broadcom before earnings",
+  "yh-68d76e9fee3d5950",
+  "t:glass house stock doubles as co founder takes over as ceo",
+  "yh-6e390125876ca68c",
+  "t:how much of the s p 500 s gain is ai",
+  "yh-c9da5e8d6d49c6f4",
+  "t:oracle stocks move lower as fiscal q2 closes ahead of earnings",
+  "yh-62a2dcf44725d45e",
+  "t:marvell stocks jump 5 26 hours before q3 results and lumentum update",
+  "yh-b148065ea4fa0d11",
+  "t:ethbeat launches a liquid staking risk dashboard",
+  "yh-14843d1312729644",
+  "t:robotaxi fleet key reason tesla will command premium in spacex merger bofa",
+  "yh-371410c008547a11",
+  "t:anthropic or spacex here s the stock i d buy after the biggest ipos in history",
+  "yh-3b098d320f1d9476",
+  "t:cerebras stock surges on nvidia deal is it too late to buy the stock",
+  "yh-d3a31d5f14391f79",
+  "t:thanksgiving travel stocks to buy avoid",
+  "yh-0cc6f5fbbd7d4b35",
+  "t:why credit bureaus like equifax and transunion make money in good times and bad",
+  "yh-d39d8762f2d25e6b",
+  "t:top midday gainers",
+  "yh-8cba206053bf1a11",
+  "t:palantir technologies vs synopsys which technology stock is a better buy for 2027",
+  "yh-f10e6d667a64b780",
+  "t:amazon s ai chip rival to nvidia is coming in 2027 aws ceo matt garman"
  ],
- "last_news_check": "2026-12-01T19:07:27Z",
+ "last_news_check": "2026-12-01T19:18:09Z",
  "open_virtual": [
   {
    "day": "2026-12-01",
@@ -1258,6 +1284,17 @@
    "entry_time": "2026-12-01T19:05:51Z",
    "entry_price": 154.55,
    "headline": "Why Marvell Stock Is Up Today"
+  },
+  {
+   "day": "2026-12-01",
+   "model": "groq",
+   "symbol": "ORCL",
+   "label": "DOWN",
+   "confidence": 0.75,
+   "news_id": "yh-c9da5e8d6d49c6f4",
+   "entry_time": "2026-12-01T19:08:59Z",
+   "entry_price": 109.61,
+   "headline": "Oracle Stocks Move Lower as Fiscal Q2 Closes Ahead of Earnings"
   }
  ],
  "last_open_day": "2026-12-01",
@@ -1265,5 +1302,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-01T19:05:51Z"
+ "yahoo_last": "2026-12-01T19:18:09Z"
 }
