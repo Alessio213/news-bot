@@ -3099,3 +3099,23 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T17:08:19Z,gemini,yh-781af9a960788bb9,COIN,2026-12-02T16:48:15Z,NONE,0.7,Is Coinbase Stock Stronger Than It Looks?
 2026-12-02T17:08:19Z,groq,yh-f307ca17bcbc87ca,MRVL,2026-12-02T16:41:54Z,NONE,0.9,Why Did Coherent Stock Move?
 2026-12-02T17:08:19Z,groq,yh-781af9a960788bb9,COIN,2026-12-02T16:48:15Z,UP,0.7,Is Coinbase Stock Stronger Than It Looks?
+2026-12-02T17:11:24Z,gemini,yh-aeabf9824478495b,MRVL,2026-12-02T16:49:39Z,DOWN,0.85,Gitlab Rises on Earnings; Okta Falls on Outlook | Stock Movers
+2026-12-02T17:11:24Z,groq,yh-aeabf9824478495b,MRVL,2026-12-02T16:49:39Z,DOWN,0.78,Gitlab Rises on Earnings; Okta Falls on Outlook | Stock Movers
+2026-12-02T17:14:26Z,gemini,yh-f2159cf401f4563d,MU,2026-12-02T16:59:51Z,NONE,0.0,Wall Street’s AI Wunderkind Lost 67% in One Month. His Latest 167-Page Manifesto Reveals He’s Still Betting Big on AI.
+2026-12-02T17:14:26Z,gemini,yh-f2159cf401f4563d,NVDA,2026-12-02T16:59:51Z,NONE,0.0,Wall Street’s AI Wunderkind Lost 67% in One Month. His Latest 167-Page Manifesto Reveals He’s Still Betting Big on AI.
+2026-12-02T17:14:26Z,gemini,yh-e169ecb1c4176575,SMCI,2026-12-02T17:03:02Z,NONE,0.0,Supermicro Just Reported $19.9 Billion in Quarterly Sales. Its Growth Story Is Far From Over
+2026-12-02T17:14:26Z,gemini,yh-0989ee61e2f7600d,AMD,2026-12-02T17:03:15Z,NONE,0.0,Chip Stocks Just Had Their Best Start to December Since 1997
+2026-12-02T17:14:26Z,gemini,yh-0989ee61e2f7600d,AVGO,2026-12-02T17:03:15Z,NONE,0.0,Chip Stocks Just Had Their Best Start to December Since 1997
+2026-12-02T17:14:26Z,gemini,yh-0989ee61e2f7600d,NVDA,2026-12-02T17:03:15Z,NONE,0.0,Chip Stocks Just Had Their Best Start to December Since 1997
+2026-12-02T17:14:26Z,gemini,yh-9962ea22771cc9df,APP,2026-12-02T17:09:06Z,NONE,0.0,Competition Concerns Weighed on AppLovin’s (APP) Performance in Q3
+2026-12-02T17:14:26Z,gemini,yh-9962ea22771cc9df,MSTR,2026-12-02T17:09:06Z,NONE,0.0,Competition Concerns Weighed on AppLovin’s (APP) Performance in Q3
+2026-12-02T17:14:26Z,groq,yh-f2159cf401f4563d,MU,2026-12-02T16:59:51Z,NONE,0.6,Wall Street’s AI Wunderkind Lost 67% in One Month. His Latest 167-Page Manifesto Reveals He’s Still Betting Big on AI.
+2026-12-02T17:14:26Z,groq,yh-f2159cf401f4563d,NVDA,2026-12-02T16:59:51Z,DOWN,0.65,Wall Street’s AI Wunderkind Lost 67% in One Month. His Latest 167-Page Manifesto Reveals He’s Still Betting Big on AI.
+2026-12-02T17:14:26Z,groq,yh-e169ecb1c4176575,SMCI,2026-12-02T17:03:02Z,NONE,0.55,Supermicro Just Reported $19.9 Billion in Quarterly Sales. Its Growth Story Is Far From Over
+2026-12-02T17:14:26Z,groq,yh-0989ee61e2f7600d,AMD,2026-12-02T17:03:15Z,UP,0.8,Chip Stocks Just Had Their Best Start to December Since 1997
+2026-12-02T17:14:26Z,groq,yh-0989ee61e2f7600d,AVGO,2026-12-02T17:03:15Z,UP,0.8,Chip Stocks Just Had Their Best Start to December Since 1997
+2026-12-02T17:14:26Z,groq,yh-0989ee61e2f7600d,NVDA,2026-12-02T17:03:15Z,UP,0.85,Chip Stocks Just Had Their Best Start to December Since 1997
+2026-12-02T17:14:26Z,groq,yh-9962ea22771cc9df,APP,2026-12-02T17:09:06Z,DOWN,0.75,Competition Concerns Weighed on AppLovin’s (APP) Performance in Q3
+2026-12-02T17:14:26Z,groq,yh-9962ea22771cc9df,MSTR,2026-12-02T17:09:06Z,NONE,0.9,Competition Concerns Weighed on AppLovin’s (APP) Performance in Q3
+2026-12-02T17:17:31Z,gemini,yh-9f60a4d689630277,INTC,2026-12-02T17:04:01Z,NONE,0.8,Why Did Intel Stock Jump?
+2026-12-02T17:17:31Z,groq,yh-9f60a4d689630277,INTC,2026-12-02T17:04:01Z,NONE,0.7,Why Did Intel Stock Jump?

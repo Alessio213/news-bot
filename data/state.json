@@ -1517,9 +1517,21 @@
   "yh-f307ca17bcbc87ca",
   "t:why did coherent stock move",
   "yh-781af9a960788bb9",
-  "t:is coinbase stock stronger than it looks"
+  "t:is coinbase stock stronger than it looks",
+  "yh-aeabf9824478495b",
+  "t:gitlab rises on earnings okta falls on outlook stock movers",
+  "yh-f2159cf401f4563d",
+  "t:wall street s ai wunderkind lost 67 in one month his latest 167 page manifesto reveals he s still betting big on ai",
+  "yh-e169ecb1c4176575",
+  "t:supermicro just reported 19 9 billion in quarterly sales its growth story is far from over",
+  "yh-0989ee61e2f7600d",
+  "t:chip stocks just had their best start to december since 1997",
+  "yh-9962ea22771cc9df",
+  "t:competition concerns weighed on applovin s app performance in q3",
+  "yh-9f60a4d689630277",
+  "t:why did intel stock jump"
  ],
- "last_news_check": "2026-12-02T17:08:19Z",
+ "last_news_check": "2026-12-02T17:19:05Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -2015,6 +2027,17 @@
    "entry_time": "2026-12-02T17:08:19Z",
    "entry_price": 109.06,
    "headline": "Is Coinbase Stock Stronger Than It Looks?"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "APP",
+   "label": "DOWN",
+   "confidence": 0.75,
+   "news_id": "yh-9962ea22771cc9df",
+   "entry_time": "2026-12-02T17:14:26Z",
+   "entry_price": 423.03,
+   "headline": "Competition Concerns Weighed on AppLovin\u2019s (APP) Performance in Q3"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -2022,5 +2045,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T17:08:19Z"
+ "yahoo_last": "2026-12-02T17:17:31Z"
 }
