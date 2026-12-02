@@ -3270,3 +3270,37 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T17:51:26Z,groq,yh-46f0d9407583ea1d,INTC,2026-12-02T17:36:57Z,DOWN,0.6,What Did Texas Instruments Do That Intel Did Not?
 2026-12-02T17:51:26Z,groq,yh-46f0d9407583ea1d,TXN,2026-12-02T17:36:57Z,UP,0.6,What Did Texas Instruments Do That Intel Did Not?
 2026-12-02T17:51:26Z,groq,yh-090f63315396353b,AAPL,2026-12-02T17:39:02Z,NONE,0.9,Giving Apple Stock This December? Skip The Gains Tax
+2026-12-02T17:54:34Z,gemini,yh-ef63ebeb3421fda8,NVDA,2026-12-02T17:18:25Z,NONE,0.4,Huang Makes Surprise Appearance at Nvidia GTC Event in Washington
+2026-12-02T17:54:34Z,gemini,yh-447dc9cf534cb466,NVDA,2026-12-02T17:37:37Z,DOWN,0.6,Nvidia CEO Huang Makes Surprise Appearance at GTC Expo
+2026-12-02T17:54:34Z,gemini,yh-6320a3909fd7b1bc,NVDA,2026-12-02T17:40:25Z,DOWN,0.7,Update: US Equity Indexes Mixed as Big-Tech Retreats Following Nvidia CEO's Congressional Testimony
+2026-12-02T17:54:34Z,gemini,yh-e003d303490cbef8,NVDA,2026-12-02T17:53:28Z,NONE,0.5,Nvidia CEO Jensen Huang’s brief appearance was the biggest news from GTC DC
+2026-12-02T17:54:34Z,groq,yh-ef63ebeb3421fda8,NVDA,2026-12-02T17:18:25Z,NONE,0.6,Huang Makes Surprise Appearance at Nvidia GTC Event in Washington
+2026-12-02T17:54:34Z,groq,yh-447dc9cf534cb466,NVDA,2026-12-02T17:37:37Z,DOWN,0.55,Nvidia CEO Huang Makes Surprise Appearance at GTC Expo
+2026-12-02T17:54:34Z,groq,yh-6320a3909fd7b1bc,NVDA,2026-12-02T17:40:25Z,DOWN,0.7,Update: US Equity Indexes Mixed as Big-Tech Retreats Following Nvidia CEO's Congressional Testimony
+2026-12-02T17:54:34Z,groq,yh-e003d303490cbef8,NVDA,2026-12-02T17:53:28Z,NONE,0.6,Nvidia CEO Jensen Huang’s brief appearance was the biggest news from GTC DC
+2026-12-02T17:57:38Z,gemini,yh-dffde3490a731746,BAC,2026-12-02T17:44:13Z,NONE,0.0,"BofA’s 2027 Outlook Projects Steady Global Growth, But Uneven Paths for Apparel Sourcing"
+2026-12-02T17:57:38Z,gemini,yh-91f531c8472a77ae,ORCL,2026-12-02T17:45:10Z,NONE,0.0,Bloom Energy’s 2027 Bull Case: A 4.3GW SpaceX Catalyst Could Turn Today’s ~$220 Price Into $350
+2026-12-02T17:57:38Z,gemini,yh-596aad82839e30d7,ORCL,2026-12-02T17:45:16Z,NONE,0.0,Bloom Energy’s 138% Growth Attacks the Real AI Bottleneck—While Vertiv Just Cools What Already Has Power
+2026-12-02T17:57:38Z,gemini,yh-433d95a7cc20f5d9,CRWD,2026-12-02T17:45:29Z,NONE,0.0,Rubrik Drops Nearly 20% in a Month: One Pro Says 40% Gains Coming as Multiple Post-Earnings Readjustments Arrive
+2026-12-02T17:57:38Z,gemini,yh-433d95a7cc20f5d9,ZS,2026-12-02T17:45:29Z,NONE,0.0,Rubrik Drops Nearly 20% in a Month: One Pro Says 40% Gains Coming as Multiple Post-Earnings Readjustments Arrive
+2026-12-02T17:57:38Z,gemini,yh-cf59190aa97b7c1d,CSCO,2026-12-02T17:47:07Z,NONE,0.0,Cisco Is Up 34% This Year While IBM Is Down 14%. Here’s How Their Dividends Compare
+2026-12-02T17:57:38Z,gemini,yh-cf59190aa97b7c1d,IBM,2026-12-02T17:47:07Z,NONE,0.0,Cisco Is Up 34% This Year While IBM Is Down 14%. Here’s How Their Dividends Compare
+2026-12-02T17:57:38Z,gemini,yh-4ca56ee29d6858e6,AAPL,2026-12-02T17:54:15Z,NONE,0.0,MP Materials Is Still Down 19% This Year. Can MP Stock Get Back to $70 in 2027?
+2026-12-02T17:57:38Z,gemini,yh-4ca56ee29d6858e6,GM,2026-12-02T17:54:15Z,NONE,0.0,MP Materials Is Still Down 19% This Year. Can MP Stock Get Back to $70 in 2027?
+2026-12-02T17:57:38Z,groq,yh-dffde3490a731746,BAC,2026-12-02T17:44:13Z,NONE,0.7,"BofA’s 2027 Outlook Projects Steady Global Growth, But Uneven Paths for Apparel Sourcing"
+2026-12-02T17:57:38Z,groq,yh-91f531c8472a77ae,ORCL,2026-12-02T17:45:10Z,NONE,0.9,Bloom Energy’s 2027 Bull Case: A 4.3GW SpaceX Catalyst Could Turn Today’s ~$220 Price Into $350
+2026-12-02T17:57:38Z,groq,yh-596aad82839e30d7,ORCL,2026-12-02T17:45:16Z,NONE,0.9,Bloom Energy’s 138% Growth Attacks the Real AI Bottleneck—While Vertiv Just Cools What Already Has Power
+2026-12-02T17:57:38Z,groq,yh-433d95a7cc20f5d9,CRWD,2026-12-02T17:45:29Z,NONE,0.9,Rubrik Drops Nearly 20% in a Month: One Pro Says 40% Gains Coming as Multiple Post-Earnings Readjustments Arrive
+2026-12-02T17:57:38Z,groq,yh-433d95a7cc20f5d9,ZS,2026-12-02T17:45:29Z,NONE,0.9,Rubrik Drops Nearly 20% in a Month: One Pro Says 40% Gains Coming as Multiple Post-Earnings Readjustments Arrive
+2026-12-02T17:57:38Z,groq,yh-cf59190aa97b7c1d,CSCO,2026-12-02T17:47:07Z,NONE,0.8,Cisco Is Up 34% This Year While IBM Is Down 14%. Here’s How Their Dividends Compare
+2026-12-02T17:57:38Z,groq,yh-cf59190aa97b7c1d,IBM,2026-12-02T17:47:07Z,NONE,0.8,Cisco Is Up 34% This Year While IBM Is Down 14%. Here’s How Their Dividends Compare
+2026-12-02T17:57:38Z,groq,yh-4ca56ee29d6858e6,AAPL,2026-12-02T17:54:15Z,NONE,0.9,MP Materials Is Still Down 19% This Year. Can MP Stock Get Back to $70 in 2027?
+2026-12-02T17:57:38Z,groq,yh-4ca56ee29d6858e6,GM,2026-12-02T17:54:15Z,NONE,0.9,MP Materials Is Still Down 19% This Year. Can MP Stock Get Back to $70 in 2027?
+2026-12-02T18:00:43Z,gemini,yh-1a7d280d9649f846,NVDA,2026-12-02T17:42:02Z,NONE,0.8,Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243.
+2026-12-02T18:00:43Z,gemini,yh-74fa50239e8cf403,MSTR,2026-12-02T17:47:01Z,NONE,0.9,Strong Demand and Bookings Momentum Drove Nutanix (NTNX) in Q3
+2026-12-02T18:00:43Z,gemini,yh-45caec1cfbcf8dfc,NVDA,2026-12-02T17:49:54Z,NONE,0.9,"Cracker Barrel Old Country Store, Inc. Q1 2027 Earnings Call Summary"
+2026-12-02T18:00:43Z,gemini,yh-aa4015ae2990d5a3,LLY,2026-12-02T17:51:44Z,UP,0.85,"Eli Lilly Stocks Rise 2.34% as UBS Lifts Target to $1,720"
+2026-12-02T18:00:43Z,groq,yh-1a7d280d9649f846,NVDA,2026-12-02T17:42:02Z,NONE,0.7,Will Nvidia Stock Go Back Up? Here's the Math on a Return to $243.
+2026-12-02T18:00:43Z,groq,yh-74fa50239e8cf403,MSTR,2026-12-02T17:47:01Z,NONE,0.9,Strong Demand and Bookings Momentum Drove Nutanix (NTNX) in Q3
+2026-12-02T18:00:43Z,groq,yh-45caec1cfbcf8dfc,NVDA,2026-12-02T17:49:54Z,NONE,0.9,"Cracker Barrel Old Country Store, Inc. Q1 2027 Earnings Call Summary"
+2026-12-02T18:00:43Z,groq,yh-aa4015ae2990d5a3,LLY,2026-12-02T17:51:44Z,UP,0.85,"Eli Lilly Stocks Rise 2.34% as UBS Lifts Target to $1,720"

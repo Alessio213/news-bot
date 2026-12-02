@@ -1651,9 +1651,37 @@
   "yh-46f0d9407583ea1d",
   "t:what did texas instruments do that intel did not",
   "yh-090f63315396353b",
-  "t:giving apple stock this december skip the gains tax"
+  "t:giving apple stock this december skip the gains tax",
+  "yh-ef63ebeb3421fda8",
+  "t:huang makes surprise appearance at nvidia gtc event in washington",
+  "yh-447dc9cf534cb466",
+  "t:nvidia ceo huang makes surprise appearance at gtc expo",
+  "yh-6320a3909fd7b1bc",
+  "t:update us equity indexes mixed as big tech retreats following nvidia ceo s congressional testimony",
+  "yh-e003d303490cbef8",
+  "t:nvidia ceo jensen huang s brief appearance was the biggest news from gtc dc",
+  "yh-dffde3490a731746",
+  "t:bofa s 2027 outlook projects steady global growth but uneven paths for apparel sourcing",
+  "yh-91f531c8472a77ae",
+  "t:bloom energy s 2027 bull case a 4 3gw spacex catalyst could turn today s 220 price into 350",
+  "yh-596aad82839e30d7",
+  "t:bloom energy s 138 growth attacks the real ai bottleneck while vertiv just cools what already has power",
+  "yh-433d95a7cc20f5d9",
+  "t:rubrik drops nearly 20 in a month one pro says 40 gains coming as multiple post earnings readjustments arrive",
+  "yh-cf59190aa97b7c1d",
+  "t:cisco is up 34 this year while ibm is down 14 here s how their dividends compare",
+  "yh-4ca56ee29d6858e6",
+  "t:mp materials is still down 19 this year can mp stock get back to 70 in 2027",
+  "yh-1a7d280d9649f846",
+  "t:will nvidia stock go back up here s the math on a return to 243",
+  "yh-74fa50239e8cf403",
+  "t:strong demand and bookings momentum drove nutanix ntnx in q3",
+  "yh-45caec1cfbcf8dfc",
+  "t:cracker barrel old country store inc q1 2027 earnings call summary",
+  "yh-aa4015ae2990d5a3",
+  "t:eli lilly stocks rise 2 34 as ubs lifts target to 1 720"
  ],
- "last_news_check": "2026-12-02T17:51:26Z",
+ "last_news_check": "2026-12-02T18:02:19Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -2226,6 +2254,17 @@
    "entry_time": "2026-12-02T17:36:04Z",
    "entry_price": 142.8,
    "headline": "PepsiCo beverage headwinds deepen as Regal switches pouring rights to Coke"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "gemini",
+   "symbol": "LLY",
+   "label": "UP",
+   "confidence": 0.85,
+   "news_id": "yh-aa4015ae2990d5a3",
+   "entry_time": "2026-12-02T18:00:43Z",
+   "entry_price": 1407.425,
+   "headline": "Eli Lilly Stocks Rise 2.34% as UBS Lifts Target to $1,720"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -2233,5 +2272,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T17:51:26Z"
+ "yahoo_last": "2026-12-02T18:00:43Z"
 }

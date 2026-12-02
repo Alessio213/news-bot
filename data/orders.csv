@@ -20,3 +20,4 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-02T16:05:59Z,open,gemini,NIO,sell,1973,2.535,0.8,yh-32b0ee45ec1560e3,ok,"Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady"
 2026-12-02T17:29:49Z,open,gemini,SHOP,buy,35,142.175,0.75,yh-489160704a99cc5a,ok,Shopify Merchants “Smashed Records” With $18.1 Billion in Black Friday Weekend Sales
 2026-12-02T17:36:04Z,close,gemini,MRVL,,,,0.7,yh-324a9730d6440499,ok,Marvell (MRVL) Q3 2027 Earnings Call Transcript
+2026-12-02T18:00:43Z,open,gemini,LLY,buy,3,1407.425,0.85,yh-aa4015ae2990d5a3,ok,"Eli Lilly Stocks Rise 2.34% as UBS Lifts Target to $1,720"
