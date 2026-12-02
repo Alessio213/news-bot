@@ -3522,3 +3522,17 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T19:17:30Z,groq,yh-55b2091dde309b89,INTC,2026-12-02T19:03:02Z,NONE,0.75,Why Is Intel Stock Dropping Today?
 2026-12-02T19:17:30Z,groq,yh-55b2091dde309b89,TSLA,2026-12-02T19:03:02Z,NONE,0.9,Why Is Intel Stock Dropping Today?
 2026-12-02T19:17:30Z,groq,yh-4942d97457eb0a19,NVDA,2026-12-02T19:07:44Z,NONE,0.85,MongoDB Stock Price Falls as More Developers Let AI Pick Their Database
+2026-12-02T19:20:35Z,gemini,yh-f310fca32b485906,NVDA,2026-12-02T19:04:00Z,NONE,0.2,Jensen Huang Makes Surprise Appearance at Nvidia Conference
+2026-12-02T19:20:35Z,groq,yh-f310fca32b485906,NVDA,2026-12-02T19:04:00Z,UP,0.65,Jensen Huang Makes Surprise Appearance at Nvidia Conference
+2026-12-02T19:26:39Z,gemini,yh-a82ed7fb4d8738ef,COIN,2026-12-02T18:37:00Z,NONE,0.1,Kalshi Halts Sports Trading for Under-21s in New York
+2026-12-02T19:26:39Z,gemini,yh-88969ebb8bb5ccb2,KO,2026-12-02T19:12:21Z,NONE,0.2,Coca-Cola Eyes Balanced Growth in 2027 as CFO Warns of Potential Pivots
+2026-12-02T19:26:39Z,gemini,yh-554b44972cf23b95,KO,2026-12-02T19:17:08Z,NONE,0.2,America’s Largest Coca-Cola Bottler Just Doubled Its Dividend
+2026-12-02T19:26:39Z,gemini,yh-554b44972cf23b95,PEP,2026-12-02T19:17:08Z,NONE,0.1,America’s Largest Coca-Cola Bottler Just Doubled Its Dividend
+2026-12-02T19:26:39Z,gemini,yh-d8adae355a1c13e2,AMZN,2026-12-02T19:18:33Z,NONE,0.1,"The Children's Place is closing stores after bankruptcy filing, including 8 in Tennessee"
+2026-12-02T19:26:39Z,gemini,yh-9ed14c61b39b4022,CRM,2026-12-02T19:19:00Z,NONE,0.1,Salesforce’s Earnings Need to Prove AI Won’t Eat Its Lunch
+2026-12-02T19:26:39Z,groq,yh-a82ed7fb4d8738ef,COIN,2026-12-02T18:37:00Z,NONE,0.9,Kalshi Halts Sports Trading for Under-21s in New York
+2026-12-02T19:26:39Z,groq,yh-88969ebb8bb5ccb2,KO,2026-12-02T19:12:21Z,NONE,0.8,Coca-Cola Eyes Balanced Growth in 2027 as CFO Warns of Potential Pivots
+2026-12-02T19:26:39Z,groq,yh-554b44972cf23b95,KO,2026-12-02T19:17:08Z,NONE,0.85,America’s Largest Coca-Cola Bottler Just Doubled Its Dividend
+2026-12-02T19:26:39Z,groq,yh-554b44972cf23b95,PEP,2026-12-02T19:17:08Z,NONE,0.9,America’s Largest Coca-Cola Bottler Just Doubled Its Dividend
+2026-12-02T19:26:39Z,groq,yh-d8adae355a1c13e2,AMZN,2026-12-02T19:18:33Z,NONE,0.95,"The Children's Place is closing stores after bankruptcy filing, including 8 in Tennessee"
+2026-12-02T19:26:39Z,groq,yh-9ed14c61b39b4022,CRM,2026-12-02T19:19:00Z,DOWN,0.7,Salesforce’s Earnings Need to Prove AI Won’t Eat Its Lunch

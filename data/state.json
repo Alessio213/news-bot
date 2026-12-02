@@ -1835,9 +1835,21 @@
   "yh-55b2091dde309b89",
   "t:why is intel stock dropping today",
   "yh-4942d97457eb0a19",
-  "t:mongodb stock price falls as more developers let ai pick their database"
+  "t:mongodb stock price falls as more developers let ai pick their database",
+  "yh-f310fca32b485906",
+  "t:jensen huang makes surprise appearance at nvidia conference",
+  "yh-a82ed7fb4d8738ef",
+  "t:kalshi halts sports trading for under 21s in new york",
+  "yh-88969ebb8bb5ccb2",
+  "t:coca cola eyes balanced growth in 2027 as cfo warns of potential pivots",
+  "yh-554b44972cf23b95",
+  "t:america s largest coca cola bottler just doubled its dividend",
+  "yh-d8adae355a1c13e2",
+  "t:the children s place is closing stores after bankruptcy filing including 8 in tennessee",
+  "yh-9ed14c61b39b4022",
+  "t:salesforce s earnings need to prove ai won t eat its lunch"
  ],
- "last_news_check": "2026-12-02T19:17:30Z",
+ "last_news_check": "2026-12-02T19:28:13Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -2472,5 +2484,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T19:17:30Z"
+ "yahoo_last": "2026-12-02T19:26:39Z"
 }
