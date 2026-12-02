@@ -3212,3 +3212,61 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T17:39:09Z,gemini,yh-6029c0f7a0c26440,KO,2026-12-02T17:27:41Z,NONE,0.9,How Warren Buffett Helped Inspire GuruFocus
 2026-12-02T17:39:09Z,groq,yh-4c1be71f2bd38ff1,BA,2026-12-02T17:24:20Z,DOWN,0.65,A Memo To Boeing's Airplane Team About Its Losses
 2026-12-02T17:39:09Z,groq,yh-6029c0f7a0c26440,KO,2026-12-02T17:27:41Z,NONE,0.9,How Warren Buffett Helped Inspire GuruFocus
+2026-12-02T17:42:13Z,gemini,yh-9925eb38e57929ec,TMUS,2026-12-02T17:17:58Z,NONE,0.1,Is T-Mobile Stock Now A Different Bet?
+2026-12-02T17:42:13Z,gemini,yh-21f6268e41c58ddd,CCL,2026-12-02T17:26:27Z,NONE,0.1,Still Waiting For Carnival Stock To Come Back?
+2026-12-02T17:42:13Z,groq,yh-9925eb38e57929ec,TMUS,2026-12-02T17:17:58Z,NONE,0.7,Is T-Mobile Stock Now A Different Bet?
+2026-12-02T17:42:13Z,groq,yh-21f6268e41c58ddd,CCL,2026-12-02T17:26:27Z,NONE,0.7,Still Waiting For Carnival Stock To Come Back?
+2026-12-02T17:45:16Z,gemini,yh-b73cf1775ce46ae7,MU,2026-12-02T16:49:00Z,NONE,0.0,Can the Tech Sector Keep Rallying Without Nvidia?
+2026-12-02T17:45:16Z,gemini,yh-d7c8b8e50eb0f923,AAPL,2026-12-02T16:59:00Z,NONE,0.0,Wall Street Is Betting Big on 2027. What Would Warren Buffett Do?
+2026-12-02T17:45:16Z,gemini,yh-7ea9976280f10fa5,SNOW,2026-12-02T17:08:00Z,UP,0.6,"Snowflake Stock Is Primed for a Breakout After Earnings, Analysts Say"
+2026-12-02T17:45:16Z,gemini,yh-27319dea49591b86,AAPL,2026-12-02T17:15:00Z,NONE,0.0,"Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett"
+2026-12-02T17:45:16Z,gemini,yh-27319dea49591b86,ABNB,2026-12-02T17:15:00Z,NONE,0.0,"Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett"
+2026-12-02T17:45:16Z,gemini,yh-27319dea49591b86,JPM,2026-12-02T17:15:00Z,NONE,0.0,"Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett"
+2026-12-02T17:45:16Z,gemini,yh-b75da764859e8858,NVDA,2026-12-02T17:33:00Z,NONE,0.0,Cerebras stock soars as Nvidia turns rival into AI partner
+2026-12-02T17:45:16Z,gemini,yh-4f1a52652cb2fcb0,MRVL,2026-12-02T17:36:00Z,DOWN,0.5,"Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market"
+2026-12-02T17:45:16Z,gemini,yh-4f1a52652cb2fcb0,NVDA,2026-12-02T17:36:00Z,DOWN,0.6,"Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market"
+2026-12-02T17:45:16Z,gemini,yh-3b5a92edc959a663,NVDA,2026-12-02T17:38:45Z,DOWN,0.5,Nvidia CEO Jensen Huang Revealed that JD Vance Personally Pushed for His Reinstatement: Democratic Lawmaker
+2026-12-02T17:45:16Z,gemini,yh-386f983e977fd6a3,INTC,2026-12-02T17:42:00Z,DOWN,0.6,Intel Stock Gets Snagged in Report of Delay at Elon Musk’s Chip-Making Operation
+2026-12-02T17:45:16Z,gemini,yh-386f983e977fd6a3,TSLA,2026-12-02T17:42:00Z,NONE,0.0,Intel Stock Gets Snagged in Report of Delay at Elon Musk’s Chip-Making Operation
+2026-12-02T17:45:16Z,groq,yh-b73cf1775ce46ae7,MU,2026-12-02T16:49:00Z,NONE,0.85,Can the Tech Sector Keep Rallying Without Nvidia?
+2026-12-02T17:45:16Z,groq,yh-d7c8b8e50eb0f923,AAPL,2026-12-02T16:59:00Z,NONE,0.85,Wall Street Is Betting Big on 2027. What Would Warren Buffett Do?
+2026-12-02T17:45:16Z,groq,yh-7ea9976280f10fa5,SNOW,2026-12-02T17:08:00Z,UP,0.7,"Snowflake Stock Is Primed for a Breakout After Earnings, Analysts Say"
+2026-12-02T17:45:16Z,groq,yh-27319dea49591b86,AAPL,2026-12-02T17:15:00Z,NONE,0.9,"Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett"
+2026-12-02T17:45:16Z,groq,yh-27319dea49591b86,ABNB,2026-12-02T17:15:00Z,NONE,0.9,"Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett"
+2026-12-02T17:45:16Z,groq,yh-27319dea49591b86,JPM,2026-12-02T17:15:00Z,NONE,0.9,"Tim Cook, Jamie Dimon, Bill Gates, and More Pay Tribute to Warren Buffett"
+2026-12-02T17:45:16Z,groq,yh-b75da764859e8858,NVDA,2026-12-02T17:33:00Z,NONE,0.75,Cerebras stock soars as Nvidia turns rival into AI partner
+2026-12-02T17:45:16Z,groq,yh-4f1a52652cb2fcb0,MRVL,2026-12-02T17:36:00Z,NONE,0.8,"Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market"
+2026-12-02T17:45:16Z,groq,yh-4f1a52652cb2fcb0,NVDA,2026-12-02T17:36:00Z,DOWN,0.75,"Nvidia, Marvell, Astera Labs, Berkshire, MongoDB, and More Stocks That Explain Today’s Market"
+2026-12-02T17:45:16Z,groq,yh-3b5a92edc959a663,NVDA,2026-12-02T17:38:45Z,DOWN,0.65,Nvidia CEO Jensen Huang Revealed that JD Vance Personally Pushed for His Reinstatement: Democratic Lawmaker
+2026-12-02T17:45:16Z,groq,yh-386f983e977fd6a3,INTC,2026-12-02T17:42:00Z,DOWN,0.7,Intel Stock Gets Snagged in Report of Delay at Elon Musk’s Chip-Making Operation
+2026-12-02T17:45:16Z,groq,yh-386f983e977fd6a3,TSLA,2026-12-02T17:42:00Z,NONE,0.9,Intel Stock Gets Snagged in Report of Delay at Elon Musk’s Chip-Making Operation
+2026-12-02T17:48:21Z,gemini,yh-a77881bc0005afbd,F,2026-12-02T16:51:00Z,DOWN,0.8,Ford Stock Is Down. Two Things Are Weighing on It.
+2026-12-02T17:48:21Z,gemini,yh-45c8e89312293492,TSM,2026-12-02T17:33:46Z,NONE,0.6,TSMC Stock: My Price Target After Its 51% Revenue Growth
+2026-12-02T17:48:21Z,gemini,yh-682c79d6a16721f8,DIS,2026-12-02T17:35:02Z,NONE,0.7,"Walt Disney vs. Netflix: Netflix Is Growing Faster, but Disney Is Cheaper. Which Stock Wins in 2027?"
+2026-12-02T17:48:21Z,gemini,yh-682c79d6a16721f8,NFLX,2026-12-02T17:35:02Z,NONE,0.7,"Walt Disney vs. Netflix: Netflix Is Growing Faster, but Disney Is Cheaper. Which Stock Wins in 2027?"
+2026-12-02T17:48:21Z,gemini,yh-35967f1dc7addc1f,NVDA,2026-12-02T17:37:02Z,DOWN,0.7,Why Nvidia Stock Is Down Today
+2026-12-02T17:48:21Z,gemini,yh-ec2a041c2cebca47,MSTR,2026-12-02T17:38:57Z,NONE,0.9,Transitory Headwinds Give Way to Stronger Earnings Growth for NRG Energy (NRG)
+2026-12-02T17:48:21Z,gemini,yh-aa04487200012698,AAPL,2026-12-02T17:42:28Z,NONE,0.6,Apple Stock Is Up 5 Months Straight. Time to Take Profits?
+2026-12-02T17:48:21Z,gemini,yh-abbeb6d2c6397570,KO,2026-12-02T17:43:06Z,UP,0.6,"Coca-Cola To Bring Its Beverage Brands To 7,600 Cinema Screens Across 9 Countries Under New Global Deal"
+2026-12-02T17:48:21Z,groq,yh-a77881bc0005afbd,F,2026-12-02T16:51:00Z,DOWN,0.7,Ford Stock Is Down. Two Things Are Weighing on It.
+2026-12-02T17:48:21Z,groq,yh-45c8e89312293492,TSM,2026-12-02T17:33:46Z,NONE,0.8,TSMC Stock: My Price Target After Its 51% Revenue Growth
+2026-12-02T17:48:21Z,groq,yh-682c79d6a16721f8,DIS,2026-12-02T17:35:02Z,NONE,0.85,"Walt Disney vs. Netflix: Netflix Is Growing Faster, but Disney Is Cheaper. Which Stock Wins in 2027?"
+2026-12-02T17:48:21Z,groq,yh-682c79d6a16721f8,NFLX,2026-12-02T17:35:02Z,NONE,0.85,"Walt Disney vs. Netflix: Netflix Is Growing Faster, but Disney Is Cheaper. Which Stock Wins in 2027?"
+2026-12-02T17:48:21Z,groq,yh-35967f1dc7addc1f,NVDA,2026-12-02T17:37:02Z,DOWN,0.75,Why Nvidia Stock Is Down Today
+2026-12-02T17:48:21Z,groq,yh-ec2a041c2cebca47,MSTR,2026-12-02T17:38:57Z,NONE,0.9,Transitory Headwinds Give Way to Stronger Earnings Growth for NRG Energy (NRG)
+2026-12-02T17:48:21Z,groq,yh-aa04487200012698,AAPL,2026-12-02T17:42:28Z,NONE,0.8,Apple Stock Is Up 5 Months Straight. Time to Take Profits?
+2026-12-02T17:48:21Z,groq,yh-abbeb6d2c6397570,KO,2026-12-02T17:43:06Z,UP,0.7,"Coca-Cola To Bring Its Beverage Brands To 7,600 Cinema Screens Across 9 Countries Under New Global Deal"
+2026-12-02T17:51:26Z,gemini,yh-fd6ceb9b085340bd,INTC,2026-12-02T17:05:36Z,NONE,0.8,Good News for Nvidia: Incoming Intel Chair Is “A Lot Less Interested in Jensen Huang” Than Alice Huang
+2026-12-02T17:51:26Z,gemini,yh-fd6ceb9b085340bd,NVDA,2026-12-02T17:05:36Z,UP,0.4,Good News for Nvidia: Incoming Intel Chair Is “A Lot Less Interested in Jensen Huang” Than Alice Huang
+2026-12-02T17:51:26Z,gemini,yh-82fd7010b9b4166d,RGTI,2026-12-02T17:30:38Z,NONE,0.9,Is It Too Early To Buy Rigetti Computing Stock?
+2026-12-02T17:51:26Z,gemini,yh-9de801571a8e3675,COIN,2026-12-02T17:34:52Z,NONE,0.8,Why Did Coinbase Stock Jump?
+2026-12-02T17:51:26Z,gemini,yh-46f0d9407583ea1d,INTC,2026-12-02T17:36:57Z,NONE,0.9,What Did Texas Instruments Do That Intel Did Not?
+2026-12-02T17:51:26Z,gemini,yh-46f0d9407583ea1d,TXN,2026-12-02T17:36:57Z,NONE,0.9,What Did Texas Instruments Do That Intel Did Not?
+2026-12-02T17:51:26Z,gemini,yh-090f63315396353b,AAPL,2026-12-02T17:39:02Z,NONE,0.9,Giving Apple Stock This December? Skip The Gains Tax
+2026-12-02T17:51:26Z,groq,yh-fd6ceb9b085340bd,INTC,2026-12-02T17:05:36Z,NONE,0.8,Good News for Nvidia: Incoming Intel Chair Is “A Lot Less Interested in Jensen Huang” Than Alice Huang
+2026-12-02T17:51:26Z,groq,yh-fd6ceb9b085340bd,NVDA,2026-12-02T17:05:36Z,UP,0.7,Good News for Nvidia: Incoming Intel Chair Is “A Lot Less Interested in Jensen Huang” Than Alice Huang
+2026-12-02T17:51:26Z,groq,yh-82fd7010b9b4166d,RGTI,2026-12-02T17:30:38Z,NONE,0.85,Is It Too Early To Buy Rigetti Computing Stock?
+2026-12-02T17:51:26Z,groq,yh-9de801571a8e3675,COIN,2026-12-02T17:34:52Z,UP,0.75,Why Did Coinbase Stock Jump?
+2026-12-02T17:51:26Z,groq,yh-46f0d9407583ea1d,INTC,2026-12-02T17:36:57Z,DOWN,0.6,What Did Texas Instruments Do That Intel Did Not?
+2026-12-02T17:51:26Z,groq,yh-46f0d9407583ea1d,TXN,2026-12-02T17:36:57Z,UP,0.6,What Did Texas Instruments Do That Intel Did Not?
+2026-12-02T17:51:26Z,groq,yh-090f63315396353b,AAPL,2026-12-02T17:39:02Z,NONE,0.9,Giving Apple Stock This December? Skip The Gains Tax
