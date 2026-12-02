@@ -3041,3 +3041,23 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T16:46:37Z,gemini,yh-a116e0655ab36f1a,NVDA,2026-12-02T16:41:24Z,DOWN,0.55,"Nvidia's Jensen Huang Seems Oblivious to National Security Concerns, US Lawmakers Say"
 2026-12-02T16:46:37Z,groq,yh-cfce0f976c3d96b8,WMT,2026-12-02T16:20:15Z,NONE,0.6,What Would Thinner Margins Do To Walmart Stock?
 2026-12-02T16:46:37Z,groq,yh-a116e0655ab36f1a,NVDA,2026-12-02T16:41:24Z,DOWN,0.7,"Nvidia's Jensen Huang Seems Oblivious to National Security Concerns, US Lawmakers Say"
+2026-12-02T16:52:43Z,gemini,yh-20338766c2d4c873,SNOW,2026-12-02T16:47:00Z,UP,0.6,"Data Is King, and Snowflake Is Where It Lives"
+2026-12-02T16:52:43Z,groq,yh-20338766c2d4c873,SNOW,2026-12-02T16:47:00Z,UP,0.75,"Data Is King, and Snowflake Is Where It Lives"
+2026-12-02T16:55:46Z,gemini,yh-2a8a135a9a51ec32,INTC,2026-12-02T16:05:30Z,NONE,0.5,"Scott Galloway: “Nvidia Has Been Nationalized.” Trump’s Team Now Weighs a Stake, and Intel Shows What Comes Next"
+2026-12-02T16:55:46Z,gemini,yh-2a8a135a9a51ec32,NVDA,2026-12-02T16:05:30Z,NONE,0.5,"Scott Galloway: “Nvidia Has Been Nationalized.” Trump’s Team Now Weighs a Stake, and Intel Shows What Comes Next"
+2026-12-02T16:55:46Z,gemini,yh-09a7c82381514b01,BAC,2026-12-02T16:20:39Z,NONE,0.6,Moynihan: Commercial Lending “Grew in Every Client Segment.” So Why Did Bank of America’s FICC Revenue Fall 17%?
+2026-12-02T16:55:46Z,gemini,yh-04718dc334e0d717,XOM,2026-12-02T16:30:58Z,NONE,0.8,"Fuel Is 3% Of Spending, A Third Of Inflation"
+2026-12-02T16:55:46Z,gemini,yh-7fe7a97f2913cedc,PANW,2026-12-02T16:35:08Z,DOWN,0.6,Should One Number Scare You About PANW Stock?
+2026-12-02T16:55:46Z,gemini,yh-b16b6d0506ca617f,TSLA,2026-12-02T16:37:16Z,DOWN,0.6,Should Tesla Stock Holders Sell Over One Worrying Number?
+2026-12-02T16:55:46Z,gemini,yh-bd144301d5328e5c,NIO,2026-12-02T16:41:33Z,DOWN,0.9,Nio Sinks 6% on HSBC Downgrade as Price Target Is Slashed to $3 From $6.40
+2026-12-02T16:55:46Z,gemini,yh-1c72258ef2803693,AMZN,2026-12-02T16:52:15Z,UP,0.6,Amazon AWS CEO Matt Garman says the AI crunch is getting worse: 'Far more demand' than supply
+2026-12-02T16:55:46Z,gemini,yh-6e0744a195023a5c,F,2026-12-02T16:52:25Z,DOWN,0.85,Ford stock drops after 700K cars recalled for possible carbon monoxide leaks
+2026-12-02T16:55:46Z,groq,yh-2a8a135a9a51ec32,INTC,2026-12-02T16:05:30Z,NONE,0.6,"Scott Galloway: “Nvidia Has Been Nationalized.” Trump’s Team Now Weighs a Stake, and Intel Shows What Comes Next"
+2026-12-02T16:55:46Z,groq,yh-2a8a135a9a51ec32,NVDA,2026-12-02T16:05:30Z,DOWN,0.65,"Scott Galloway: “Nvidia Has Been Nationalized.” Trump’s Team Now Weighs a Stake, and Intel Shows What Comes Next"
+2026-12-02T16:55:46Z,groq,yh-09a7c82381514b01,BAC,2026-12-02T16:20:39Z,DOWN,0.7,Moynihan: Commercial Lending “Grew in Every Client Segment.” So Why Did Bank of America’s FICC Revenue Fall 17%?
+2026-12-02T16:55:46Z,groq,yh-04718dc334e0d717,XOM,2026-12-02T16:30:58Z,NONE,0.8,"Fuel Is 3% Of Spending, A Third Of Inflation"
+2026-12-02T16:55:46Z,groq,yh-7fe7a97f2913cedc,PANW,2026-12-02T16:35:08Z,DOWN,0.75,Should One Number Scare You About PANW Stock?
+2026-12-02T16:55:46Z,groq,yh-b16b6d0506ca617f,TSLA,2026-12-02T16:37:16Z,DOWN,0.8,Should Tesla Stock Holders Sell Over One Worrying Number?
+2026-12-02T16:55:46Z,groq,yh-bd144301d5328e5c,NIO,2026-12-02T16:41:33Z,DOWN,0.9,Nio Sinks 6% on HSBC Downgrade as Price Target Is Slashed to $3 From $6.40
+2026-12-02T16:55:46Z,groq,yh-1c72258ef2803693,AMZN,2026-12-02T16:52:15Z,UP,0.7,Amazon AWS CEO Matt Garman says the AI crunch is getting worse: 'Far more demand' than supply
+2026-12-02T16:55:46Z,groq,yh-6e0744a195023a5c,F,2026-12-02T16:52:25Z,DOWN,0.85,Ford stock drops after 700K cars recalled for possible carbon monoxide leaks
