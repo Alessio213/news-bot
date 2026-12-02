@@ -1871,9 +1871,11 @@
   "yh-aadd9160229f20ef",
   "t:meet the dividend king yielding more than twice as much as the s p 500 it has raised its payout for 50 straight years",
   "yh-bb3367d223933c2a",
-  "t:tech layoffs are huge and getting huger"
+  "t:tech layoffs are huge and getting huger",
+  "yh-7959dc898eeedd57",
+  "t:sbux stock hits 20 month high cfo says starbucks is open to acquisitions but there s nothing we need to do today"
  ],
- "last_news_check": "2026-12-02T19:38:55Z",
+ "last_news_check": "2026-12-02T19:43:33Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -2519,5 +2521,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T19:38:55Z"
+ "yahoo_last": "2026-12-02T19:42:00Z"
 }

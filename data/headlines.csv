@@ -3572,3 +3572,5 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T19:38:55Z,groq,yh-bb3367d223933c2a,META,2026-12-02T19:33:32Z,NONE,0.9,Tech Layoffs Are Huge And Getting Huger
 2026-12-02T19:38:55Z,groq,yh-bb3367d223933c2a,MSFT,2026-12-02T19:33:32Z,DOWN,0.6,Tech Layoffs Are Huge And Getting Huger
 2026-12-02T19:38:55Z,groq,yh-bb3367d223933c2a,ORCL,2026-12-02T19:33:32Z,DOWN,0.6,Tech Layoffs Are Huge And Getting Huger
+2026-12-02T19:42:00Z,gemini,yh-7959dc898eeedd57,MS,2026-12-02T19:29:33Z,NONE,1.0,"SBUX Stock Hits 20-Month High: CFO Says Starbucks Is Open To Acquisitions, But There’s 'Nothing We Need To Do Today'"
+2026-12-02T19:42:00Z,groq,yh-7959dc898eeedd57,MS,2026-12-02T19:29:33Z,NONE,0.9,"SBUX Stock Hits 20-Month High: CFO Says Starbucks Is Open To Acquisitions, But There’s 'Nothing We Need To Do Today'"
