@@ -1095,9 +1095,39 @@
   "yh-cb5264db1a3b0bd1",
   "t:coherent director stephen pagliuca bought about 50 million of stock in three days is it time to buy",
   "yh-311c832779db8bfb",
-  "t:nvidia leads chip stocks lower after a 2 trillion rebound as washington scrutiny builds alphacheck"
+  "t:nvidia leads chip stocks lower after a 2 trillion rebound as washington scrutiny builds alphacheck",
+  "yh-9835de5ff8e9eea9",
+  "t:president trump wants the government to buy nvidia stock here s what happened to intel after it did",
+  "yh-75f388a0e31ade81",
+  "t:smh vs soxx nvidia is the tiebreaker right now",
+  "yh-f6d10374890d74ff",
+  "t:j p morgan s top forestry packaging picks for 2027",
+  "yh-3f5cabde570123f8",
+  "t:buffett s foresight big wins and rare flops built his legacy",
+  "yh-a396c1b41c101c49",
+  "t:has buying the dip in draftkings stock paid off",
+  "yh-ac057ff01bfeeac9",
+  "t:how much could you lose in archer aviation stock",
+  "yh-e6baaeb06c68100f",
+  "t:target downgraded amgen upgraded wall street s top analyst calls",
+  "yh-f28d1a67721c02e8",
+  "t:tech stock rebound stalls after us lawmakers grill nvidia chief",
+  "yh-ca3bfbc0f4645b3b",
+  "t:nvidia and spacex will launch a vera rubin into orbit in 2027 nomura already calls spacex its largest customer",
+  "yh-1ec90787d0030bc0",
+  "t:roblox just gained 35 in a month while the nasdaq fell take profits or buy more",
+  "yh-8c595e13ca6a824e",
+  "t:what could lift ibm stock",
+  "yh-f7f13c3a06a6151b",
+  "t:mongodb sinks 15 on slowing customer adds despite beat and raise citi flags unexpected softness",
+  "yh-81bee59a369180d7",
+  "t:warren buffett dies at 96 greg abel is already preparing to exit kraft heinz",
+  "yh-99054aef7c4da9cb",
+  "t:jamie dimon reveals what most investors get wrong about warren buffett",
+  "yh-5d0ea25db1630a63",
+  "t:amazon debuts open weight a i model"
  ],
- "last_news_check": "2026-12-02T14:46:49Z",
+ "last_news_check": "2026-12-02T14:57:34Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -1329,6 +1359,17 @@
    "entry_time": "2026-12-02T14:42:09Z",
    "entry_price": 180.93,
    "headline": "How Risky Is Datadog Stock Now?"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "RBLX",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-1ec90787d0030bc0",
+   "entry_time": "2026-12-02T14:54:30Z",
+   "entry_price": 56.83,
+   "headline": "Roblox Just Gained 35% in a Month While the Nasdaq Fell: Take Profits, or Buy More?"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -1336,5 +1377,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T14:45:15Z"
+ "yahoo_last": "2026-12-02T14:57:34Z"
 }

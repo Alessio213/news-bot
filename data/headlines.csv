@@ -2479,3 +2479,43 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T14:45:15Z,groq,yh-311c832779db8bfb,MU,2026-12-02T14:43:28Z,DOWN,0.65,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
 2026-12-02T14:45:15Z,groq,yh-311c832779db8bfb,NVDA,2026-12-02T14:43:28Z,DOWN,0.85,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
 2026-12-02T14:45:15Z,groq,yh-311c832779db8bfb,TSM,2026-12-02T14:43:28Z,DOWN,0.65,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:48:20Z,gemini,yh-9835de5ff8e9eea9,INTC,2026-12-02T14:34:02Z,NONE,0.8,President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.
+2026-12-02T14:48:20Z,gemini,yh-9835de5ff8e9eea9,NVDA,2026-12-02T14:34:02Z,NONE,0.7,President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.
+2026-12-02T14:48:20Z,gemini,yh-75f388a0e31ade81,NVDA,2026-12-02T14:35:02Z,NONE,0.9,SMH vs. SOXX: Nvidia is the Tiebreaker Right Now
+2026-12-02T14:48:20Z,gemini,yh-f6d10374890d74ff,JPM,2026-12-02T14:35:44Z,NONE,0.9,J.P. Morgan’s Top Forestry & Packaging Picks for 2027
+2026-12-02T14:48:20Z,groq,yh-9835de5ff8e9eea9,INTC,2026-12-02T14:34:02Z,NONE,0.6,President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.
+2026-12-02T14:48:20Z,groq,yh-9835de5ff8e9eea9,NVDA,2026-12-02T14:34:02Z,NONE,0.7,President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.
+2026-12-02T14:48:20Z,groq,yh-75f388a0e31ade81,NVDA,2026-12-02T14:35:02Z,UP,0.65,SMH vs. SOXX: Nvidia is the Tiebreaker Right Now
+2026-12-02T14:48:20Z,groq,yh-f6d10374890d74ff,JPM,2026-12-02T14:35:44Z,NONE,0.8,J.P. Morgan’s Top Forestry & Packaging Picks for 2027
+2026-12-02T14:51:25Z,gemini,yh-3f5cabde570123f8,AXP,2026-12-02T14:31:34Z,NONE,0.0,"Buffett’s Foresight, Big Wins and Rare Flops Built His Legacy"
+2026-12-02T14:51:25Z,gemini,yh-a396c1b41c101c49,DKNG,2026-12-02T14:33:15Z,NONE,0.0,Has Buying The Dip In DraftKings Stock Paid Off?
+2026-12-02T14:51:25Z,gemini,yh-ac057ff01bfeeac9,BA,2026-12-02T14:37:28Z,NONE,0.0,How Much Could You Lose In Archer Aviation Stock?
+2026-12-02T14:51:25Z,gemini,yh-e6baaeb06c68100f,AVGO,2026-12-02T14:42:45Z,NONE,0.0,"Target downgraded, Amgen upgraded: Wall Street's top analyst calls"
+2026-12-02T14:51:25Z,gemini,yh-e6baaeb06c68100f,MRVL,2026-12-02T14:42:45Z,NONE,0.0,"Target downgraded, Amgen upgraded: Wall Street's top analyst calls"
+2026-12-02T14:51:25Z,gemini,yh-e6baaeb06c68100f,NIO,2026-12-02T14:42:45Z,NONE,0.0,"Target downgraded, Amgen upgraded: Wall Street's top analyst calls"
+2026-12-02T14:51:25Z,gemini,yh-e6baaeb06c68100f,NVDA,2026-12-02T14:42:45Z,NONE,0.0,"Target downgraded, Amgen upgraded: Wall Street's top analyst calls"
+2026-12-02T14:51:25Z,gemini,yh-f28d1a67721c02e8,NVDA,2026-12-02T14:46:23Z,DOWN,0.75,Tech stock rebound stalls after US lawmakers grill Nvidia chief
+2026-12-02T14:51:25Z,groq,yh-3f5cabde570123f8,AXP,2026-12-02T14:31:34Z,NONE,0.8,"Buffett’s Foresight, Big Wins and Rare Flops Built His Legacy"
+2026-12-02T14:51:25Z,groq,yh-a396c1b41c101c49,DKNG,2026-12-02T14:33:15Z,NONE,0.7,Has Buying The Dip In DraftKings Stock Paid Off?
+2026-12-02T14:51:25Z,groq,yh-ac057ff01bfeeac9,BA,2026-12-02T14:37:28Z,NONE,0.9,How Much Could You Lose In Archer Aviation Stock?
+2026-12-02T14:51:25Z,groq,yh-e6baaeb06c68100f,AVGO,2026-12-02T14:42:45Z,NONE,0.9,"Target downgraded, Amgen upgraded: Wall Street's top analyst calls"
+2026-12-02T14:51:25Z,groq,yh-e6baaeb06c68100f,MRVL,2026-12-02T14:42:45Z,NONE,0.9,"Target downgraded, Amgen upgraded: Wall Street's top analyst calls"
+2026-12-02T14:51:25Z,groq,yh-e6baaeb06c68100f,NIO,2026-12-02T14:42:45Z,NONE,0.9,"Target downgraded, Amgen upgraded: Wall Street's top analyst calls"
+2026-12-02T14:51:25Z,groq,yh-e6baaeb06c68100f,NVDA,2026-12-02T14:42:45Z,NONE,0.9,"Target downgraded, Amgen upgraded: Wall Street's top analyst calls"
+2026-12-02T14:51:25Z,groq,yh-f28d1a67721c02e8,NVDA,2026-12-02T14:46:23Z,DOWN,0.85,Tech stock rebound stalls after US lawmakers grill Nvidia chief
+2026-12-02T14:54:30Z,gemini,yh-ca3bfbc0f4645b3b,NVDA,2026-12-02T14:05:37Z,UP,0.6,Nvidia and SpaceX Will Launch a Vera Rubin Into Orbit in 2027. Nomura Already Calls SpaceX Its Largest Customer
+2026-12-02T14:54:30Z,gemini,yh-1ec90787d0030bc0,GOOGL,2026-12-02T14:21:15Z,NONE,0.5,"Roblox Just Gained 35% in a Month While the Nasdaq Fell: Take Profits, or Buy More?"
+2026-12-02T14:54:30Z,gemini,yh-1ec90787d0030bc0,RBLX,2026-12-02T14:21:15Z,NONE,0.4,"Roblox Just Gained 35% in a Month While the Nasdaq Fell: Take Profits, or Buy More?"
+2026-12-02T14:54:30Z,gemini,yh-8c595e13ca6a824e,IBM,2026-12-02T14:27:48Z,NONE,0.8,What Could Lift IBM Stock?
+2026-12-02T14:54:30Z,gemini,yh-f7f13c3a06a6151b,DDOG,2026-12-02T14:38:51Z,NONE,0.5,MongoDB Sinks 15% on Slowing Customer Adds Despite Beat-and-Raise: Citi Flags “Unexpected Softness”
+2026-12-02T14:54:30Z,gemini,yh-81bee59a369180d7,KO,2026-12-02T14:40:34Z,DOWN,0.5,Warren Buffett Dies at 96. Greg Abel Is Already Preparing to Exit Kraft Heinz
+2026-12-02T14:54:30Z,groq,yh-ca3bfbc0f4645b3b,NVDA,2026-12-02T14:05:37Z,UP,0.7,Nvidia and SpaceX Will Launch a Vera Rubin Into Orbit in 2027. Nomura Already Calls SpaceX Its Largest Customer
+2026-12-02T14:54:30Z,groq,yh-1ec90787d0030bc0,GOOGL,2026-12-02T14:21:15Z,NONE,0.9,"Roblox Just Gained 35% in a Month While the Nasdaq Fell: Take Profits, or Buy More?"
+2026-12-02T14:54:30Z,groq,yh-1ec90787d0030bc0,RBLX,2026-12-02T14:21:15Z,UP,0.8,"Roblox Just Gained 35% in a Month While the Nasdaq Fell: Take Profits, or Buy More?"
+2026-12-02T14:54:30Z,groq,yh-8c595e13ca6a824e,IBM,2026-12-02T14:27:48Z,NONE,0.85,What Could Lift IBM Stock?
+2026-12-02T14:54:30Z,groq,yh-f7f13c3a06a6151b,DDOG,2026-12-02T14:38:51Z,NONE,0.9,MongoDB Sinks 15% on Slowing Customer Adds Despite Beat-and-Raise: Citi Flags “Unexpected Softness”
+2026-12-02T14:54:30Z,groq,yh-81bee59a369180d7,KO,2026-12-02T14:40:34Z,NONE,0.9,Warren Buffett Dies at 96. Greg Abel Is Already Preparing to Exit Kraft Heinz
+2026-12-02T14:57:34Z,gemini,yh-99054aef7c4da9cb,JPM,2026-12-02T14:45:10Z,NONE,0.1,Jamie Dimon Reveals What Most Investors Get Wrong About Warren Buffett
+2026-12-02T14:57:34Z,gemini,yh-5d0ea25db1630a63,AMZN,2026-12-02T14:50:00Z,UP,0.6,Amazon Debuts Open Weight A.I. Model
+2026-12-02T14:57:34Z,groq,yh-99054aef7c4da9cb,JPM,2026-12-02T14:45:10Z,NONE,0.6,Jamie Dimon Reveals What Most Investors Get Wrong About Warren Buffett
+2026-12-02T14:57:34Z,groq,yh-5d0ea25db1630a63,AMZN,2026-12-02T14:50:00Z,UP,0.65,Amazon Debuts Open Weight A.I. Model
