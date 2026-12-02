@@ -3358,3 +3358,17 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T18:13:02Z,groq,yh-f1118763cadf840a,INTC,2026-12-02T18:06:53Z,NONE,0.7,Is Nvidia the AI stock still worth 'betting the farm' on?
 2026-12-02T18:13:02Z,groq,yh-f1118763cadf840a,NVDA,2026-12-02T18:06:53Z,NONE,0.6,Is Nvidia the AI stock still worth 'betting the farm' on?
 2026-12-02T18:13:02Z,groq,yh-f1118763cadf840a,ORCL,2026-12-02T18:06:53Z,NONE,0.6,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:16:10Z,gemini,yh-fb26278fda74dd02,KO,2026-12-02T17:34:32Z,NONE,0.0,Titans of Business Mourn Warren Buffett
+2026-12-02T18:16:10Z,gemini,yh-896774e3cd2c04cb,NVDA,2026-12-02T18:11:12Z,NONE,0.0,"Exchange-Traded Funds Rise, US Equities Mixed After Midday"
+2026-12-02T18:16:10Z,gemini,yh-07f6f86b06a54592,AVGO,2026-12-02T18:12:42Z,NONE,0.5,Bank of America resets Broadcom price target ahead of earnings
+2026-12-02T18:16:10Z,gemini,yh-07f6f86b06a54592,BAC,2026-12-02T18:12:42Z,NONE,0.0,Bank of America resets Broadcom price target ahead of earnings
+2026-12-02T18:16:10Z,gemini,yh-07f6f86b06a54592,GOOGL,2026-12-02T18:12:42Z,NONE,0.0,Bank of America resets Broadcom price target ahead of earnings
+2026-12-02T18:16:10Z,groq,yh-fb26278fda74dd02,KO,2026-12-02T17:34:32Z,NONE,0.7,Titans of Business Mourn Warren Buffett
+2026-12-02T18:16:10Z,groq,yh-896774e3cd2c04cb,NVDA,2026-12-02T18:11:12Z,NONE,0.8,"Exchange-Traded Funds Rise, US Equities Mixed After Midday"
+2026-12-02T18:16:10Z,groq,yh-07f6f86b06a54592,AVGO,2026-12-02T18:12:42Z,NONE,0.75,Bank of America resets Broadcom price target ahead of earnings
+2026-12-02T18:16:10Z,groq,yh-07f6f86b06a54592,BAC,2026-12-02T18:12:42Z,NONE,0.8,Bank of America resets Broadcom price target ahead of earnings
+2026-12-02T18:16:10Z,groq,yh-07f6f86b06a54592,GOOGL,2026-12-02T18:12:42Z,NONE,0.8,Bank of America resets Broadcom price target ahead of earnings
+2026-12-02T18:22:16Z,gemini,yh-9863c9b7b7d4e032,NVDA,2026-12-02T18:05:02Z,NONE,0.1,Prediction: A Bear Market Is Coming. Here's What Investors Should Do Based on 100 Years of History.
+2026-12-02T18:22:16Z,gemini,yh-caab360548a555b3,MRVL,2026-12-02T18:10:53Z,NONE,0.4,"Marvell's Stock Price Staggered on Earnings Report, but Its Competitive Edge May Be Growing"
+2026-12-02T18:22:16Z,groq,yh-9863c9b7b7d4e032,NVDA,2026-12-02T18:05:02Z,NONE,0.9,Prediction: A Bear Market Is Coming. Here's What Investors Should Do Based on 100 Years of History.
+2026-12-02T18:22:16Z,groq,yh-caab360548a555b3,MRVL,2026-12-02T18:10:53Z,DOWN,0.8,"Marvell's Stock Price Staggered on Earnings Report, but Its Competitive Edge May Be Growing"

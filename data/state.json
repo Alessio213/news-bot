@@ -1707,9 +1707,19 @@
   "yh-f66c0c10364ffe11",
   "t:nio stock extends selloff after weak q3 results analysts flag margin pressure underwhelming outlook",
   "yh-f1118763cadf840a",
-  "t:is nvidia the ai stock still worth betting the farm on"
+  "t:is nvidia the ai stock still worth betting the farm on",
+  "yh-fb26278fda74dd02",
+  "t:titans of business mourn warren buffett",
+  "yh-896774e3cd2c04cb",
+  "t:exchange traded funds rise us equities mixed after midday",
+  "yh-07f6f86b06a54592",
+  "t:bank of america resets broadcom price target ahead of earnings",
+  "yh-9863c9b7b7d4e032",
+  "t:prediction a bear market is coming here s what investors should do based on 100 years of history",
+  "yh-caab360548a555b3",
+  "t:marvell s stock price staggered on earnings report but its competitive edge may be growing"
  ],
- "last_news_check": "2026-12-02T18:13:02Z",
+ "last_news_check": "2026-12-02T18:23:49Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -2300,5 +2310,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T18:13:02Z"
+ "yahoo_last": "2026-12-02T18:22:16Z"
 }
