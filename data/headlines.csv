@@ -3304,3 +3304,57 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T18:00:43Z,groq,yh-74fa50239e8cf403,MSTR,2026-12-02T17:47:01Z,NONE,0.9,Strong Demand and Bookings Momentum Drove Nutanix (NTNX) in Q3
 2026-12-02T18:00:43Z,groq,yh-45caec1cfbcf8dfc,NVDA,2026-12-02T17:49:54Z,NONE,0.9,"Cracker Barrel Old Country Store, Inc. Q1 2027 Earnings Call Summary"
 2026-12-02T18:00:43Z,groq,yh-aa4015ae2990d5a3,LLY,2026-12-02T17:51:44Z,UP,0.85,"Eli Lilly Stocks Rise 2.34% as UBS Lifts Target to $1,720"
+2026-12-02T18:03:51Z,gemini,135156742,AAL,2026-12-02T18:02:06Z,DOWN,0.6,Anglo American Reports Water Discharge Incident at Chile Mine
+2026-12-02T18:03:51Z,gemini,yh-b429a4cde062f00f,BAC,2026-12-02T17:42:00Z,NONE,0.8,"Shopify’s Black Friday strength points to strong fourth quarter, says BofA"
+2026-12-02T18:03:51Z,gemini,yh-b429a4cde062f00f,SHOP,2026-12-02T17:42:00Z,UP,0.65,"Shopify’s Black Friday strength points to strong fourth quarter, says BofA"
+2026-12-02T18:03:51Z,gemini,yh-f8469adec0d03330,MRVL,2026-12-02T17:58:19Z,DOWN,0.65,"Marvell Technology Faces Dilution Risk From Lumentum Deal, BofA Says"
+2026-12-02T18:03:51Z,gemini,yh-3149f1a3bbc54b2e,UNH,2026-12-02T18:00:00Z,NONE,0.9,UnitedHealth Group Expands Commitment to Continue to Build Georgia’s Healthcare Workforce
+2026-12-02T18:03:51Z,groq,135156742,AAL,2026-12-02T18:02:06Z,NONE,0.9,Anglo American Reports Water Discharge Incident at Chile Mine
+2026-12-02T18:03:51Z,groq,yh-b429a4cde062f00f,BAC,2026-12-02T17:42:00Z,NONE,0.9,"Shopify’s Black Friday strength points to strong fourth quarter, says BofA"
+2026-12-02T18:03:51Z,groq,yh-b429a4cde062f00f,SHOP,2026-12-02T17:42:00Z,UP,0.7,"Shopify’s Black Friday strength points to strong fourth quarter, says BofA"
+2026-12-02T18:03:51Z,groq,yh-f8469adec0d03330,MRVL,2026-12-02T17:58:19Z,DOWN,0.65,"Marvell Technology Faces Dilution Risk From Lumentum Deal, BofA Says"
+2026-12-02T18:03:51Z,groq,yh-3149f1a3bbc54b2e,UNH,2026-12-02T18:00:00Z,NONE,0.6,UnitedHealth Group Expands Commitment to Continue to Build Georgia’s Healthcare Workforce
+2026-12-02T18:06:55Z,gemini,yh-c87085fa2db4ca93,NVDA,2026-12-02T18:05:10Z,DOWN,0.85,Nvidia subpoenaed by DOJ in chip investigation
+2026-12-02T18:06:55Z,groq,yh-c87085fa2db4ca93,NVDA,2026-12-02T18:05:10Z,DOWN,0.7,Nvidia subpoenaed by DOJ in chip investigation
+2026-12-02T18:09:58Z,gemini,yh-4cad1503671b2721,AMZN,2026-12-02T17:45:52Z,NONE,0.4,Amazon slashes jobs just a day after booking the Eagles for glitzy AI conference
+2026-12-02T18:09:58Z,gemini,yh-695758a8914aaa91,MA,2026-12-02T17:58:35Z,NONE,0.5,Buy-Now-Pay-Later Sezzle Eyes Breakout As Holiday Shopping Picks Up
+2026-12-02T18:09:58Z,gemini,yh-695758a8914aaa91,V,2026-12-02T17:58:35Z,NONE,0.5,Buy-Now-Pay-Later Sezzle Eyes Breakout As Holiday Shopping Picks Up
+2026-12-02T18:09:58Z,gemini,yh-78cd967ebcef8737,NVDA,2026-12-02T18:02:02Z,NONE,0.4,Why Sandisk Stock Is Down Today
+2026-12-02T18:09:58Z,gemini,yh-be035cc56537b56d,AAPL,2026-12-02T18:02:30Z,NONE,0.6,Berkshire Hathaway Doubled in the Past Five Years. Could BRK Stock Repeat That Feat in the Next Five Years?
+2026-12-02T18:09:58Z,gemini,yh-be035cc56537b56d,AXP,2026-12-02T18:02:30Z,NONE,0.6,Berkshire Hathaway Doubled in the Past Five Years. Could BRK Stock Repeat That Feat in the Next Five Years?
+2026-12-02T18:09:58Z,gemini,yh-be035cc56537b56d,GOOGL,2026-12-02T18:02:30Z,NONE,0.6,Berkshire Hathaway Doubled in the Past Five Years. Could BRK Stock Repeat That Feat in the Next Five Years?
+2026-12-02T18:09:58Z,gemini,yh-be035cc56537b56d,KO,2026-12-02T18:02:30Z,NONE,0.6,Berkshire Hathaway Doubled in the Past Five Years. Could BRK Stock Repeat That Feat in the Next Five Years?
+2026-12-02T18:09:58Z,groq,yh-4cad1503671b2721,AMZN,2026-12-02T17:45:52Z,DOWN,0.65,Amazon slashes jobs just a day after booking the Eagles for glitzy AI conference
+2026-12-02T18:09:58Z,groq,yh-695758a8914aaa91,MA,2026-12-02T17:58:35Z,NONE,0.95,Buy-Now-Pay-Later Sezzle Eyes Breakout As Holiday Shopping Picks Up
+2026-12-02T18:09:58Z,groq,yh-695758a8914aaa91,V,2026-12-02T17:58:35Z,NONE,0.95,Buy-Now-Pay-Later Sezzle Eyes Breakout As Holiday Shopping Picks Up
+2026-12-02T18:09:58Z,groq,yh-78cd967ebcef8737,NVDA,2026-12-02T18:02:02Z,NONE,0.95,Why Sandisk Stock Is Down Today
+2026-12-02T18:09:58Z,groq,yh-be035cc56537b56d,AAPL,2026-12-02T18:02:30Z,NONE,0.95,Berkshire Hathaway Doubled in the Past Five Years. Could BRK Stock Repeat That Feat in the Next Five Years?
+2026-12-02T18:09:58Z,groq,yh-be035cc56537b56d,AXP,2026-12-02T18:02:30Z,NONE,0.95,Berkshire Hathaway Doubled in the Past Five Years. Could BRK Stock Repeat That Feat in the Next Five Years?
+2026-12-02T18:09:58Z,groq,yh-be035cc56537b56d,GOOGL,2026-12-02T18:02:30Z,NONE,0.95,Berkshire Hathaway Doubled in the Past Five Years. Could BRK Stock Repeat That Feat in the Next Five Years?
+2026-12-02T18:09:58Z,groq,yh-be035cc56537b56d,KO,2026-12-02T18:02:30Z,NONE,0.95,Berkshire Hathaway Doubled in the Past Five Years. Could BRK Stock Repeat That Feat in the Next Five Years?
+2026-12-02T18:13:02Z,gemini,yh-24f92fba82932bc6,PANW,2026-12-02T17:49:32Z,NONE,0.0,The One Question To Settle Before Buying PANW Stock
+2026-12-02T18:13:02Z,gemini,yh-b301a0a4243df21a,AMD,2026-12-02T17:51:38Z,NONE,0.0,What Just Happened To AMD Stock?
+2026-12-02T18:13:02Z,gemini,yh-1b5b2cdf21510bbb,MSFT,2026-12-02T17:55:51Z,NONE,0.0,"If You Ran Strategy, What Would You Do?"
+2026-12-02T18:13:02Z,gemini,yh-1b5b2cdf21510bbb,MSTR,2026-12-02T17:55:51Z,NONE,0.0,"If You Ran Strategy, What Would You Do?"
+2026-12-02T18:13:02Z,gemini,yh-1b5b2cdf21510bbb,ORCL,2026-12-02T17:55:51Z,NONE,0.0,"If You Ran Strategy, What Would You Do?"
+2026-12-02T18:13:02Z,gemini,yh-f66c0c10364ffe11,NIO,2026-12-02T18:04:46Z,DOWN,0.85,"NIO Stock Extends Selloff After ‘Weak’ Q3 Results: Analysts Flag Margin Pressure, Underwhelming Outlook"
+2026-12-02T18:13:02Z,gemini,yh-f1118763cadf840a,AMAT,2026-12-02T18:06:53Z,NONE,0.0,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:13:02Z,gemini,yh-f1118763cadf840a,AMD,2026-12-02T18:06:53Z,NONE,0.0,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:13:02Z,gemini,yh-f1118763cadf840a,AVGO,2026-12-02T18:06:53Z,NONE,0.0,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:13:02Z,gemini,yh-f1118763cadf840a,CSCO,2026-12-02T18:06:53Z,NONE,0.0,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:13:02Z,gemini,yh-f1118763cadf840a,INTC,2026-12-02T18:06:53Z,NONE,0.0,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:13:02Z,gemini,yh-f1118763cadf840a,NVDA,2026-12-02T18:06:53Z,NONE,0.0,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:13:02Z,gemini,yh-f1118763cadf840a,ORCL,2026-12-02T18:06:53Z,NONE,0.0,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:13:02Z,groq,yh-24f92fba82932bc6,PANW,2026-12-02T17:49:32Z,NONE,0.6,The One Question To Settle Before Buying PANW Stock
+2026-12-02T18:13:02Z,groq,yh-b301a0a4243df21a,AMD,2026-12-02T17:51:38Z,NONE,0.7,What Just Happened To AMD Stock?
+2026-12-02T18:13:02Z,groq,yh-1b5b2cdf21510bbb,MSFT,2026-12-02T17:55:51Z,NONE,0.7,"If You Ran Strategy, What Would You Do?"
+2026-12-02T18:13:02Z,groq,yh-1b5b2cdf21510bbb,MSTR,2026-12-02T17:55:51Z,NONE,0.6,"If You Ran Strategy, What Would You Do?"
+2026-12-02T18:13:02Z,groq,yh-1b5b2cdf21510bbb,ORCL,2026-12-02T17:55:51Z,NONE,0.6,"If You Ran Strategy, What Would You Do?"
+2026-12-02T18:13:02Z,groq,yh-f66c0c10364ffe11,NIO,2026-12-02T18:04:46Z,DOWN,0.9,"NIO Stock Extends Selloff After ‘Weak’ Q3 Results: Analysts Flag Margin Pressure, Underwhelming Outlook"
+2026-12-02T18:13:02Z,groq,yh-f1118763cadf840a,AMAT,2026-12-02T18:06:53Z,NONE,0.7,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:13:02Z,groq,yh-f1118763cadf840a,AMD,2026-12-02T18:06:53Z,NONE,0.7,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:13:02Z,groq,yh-f1118763cadf840a,AVGO,2026-12-02T18:06:53Z,NONE,0.7,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:13:02Z,groq,yh-f1118763cadf840a,CSCO,2026-12-02T18:06:53Z,NONE,0.7,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:13:02Z,groq,yh-f1118763cadf840a,INTC,2026-12-02T18:06:53Z,NONE,0.7,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:13:02Z,groq,yh-f1118763cadf840a,NVDA,2026-12-02T18:06:53Z,NONE,0.6,Is Nvidia the AI stock still worth 'betting the farm' on?
+2026-12-02T18:13:02Z,groq,yh-f1118763cadf840a,ORCL,2026-12-02T18:06:53Z,NONE,0.6,Is Nvidia the AI stock still worth 'betting the farm' on?
