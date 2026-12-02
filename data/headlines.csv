@@ -2629,3 +2629,41 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T15:16:11Z,groq,yh-4d730dfc30925c37,GOOGL,2026-12-02T15:13:39Z,DOWN,0.75,Google's AI race: 3 risks to its bullish AI case
 2026-12-02T15:19:15Z,gemini,yh-17f317034184dfe6,GOOGL,2026-12-02T15:15:00Z,NONE,1.0,TD Bank Group Appoints Jason Cowles Chief AI Officer
 2026-12-02T15:19:15Z,groq,yh-17f317034184dfe6,GOOGL,2026-12-02T15:15:00Z,NONE,0.9,TD Bank Group Appoints Jason Cowles Chief AI Officer
+2026-12-02T15:22:20Z,gemini,yh-8e19e67e4c733c09,IBM,2026-12-02T14:30:00Z,NONE,0.0,Your Next Raise Might Be Decided by AI. Here’s Why Most Employees Are OK With That.
+2026-12-02T15:22:20Z,gemini,yh-bee822f3ee7a118d,UBER,2026-12-02T14:50:26Z,NONE,0.0,Uber rival Bolt to acquire Bird and Spin assets in North American expansion
+2026-12-02T15:22:20Z,gemini,yh-fc5bb2f6d9e4b1d4,AMZN,2026-12-02T15:08:20Z,DOWN,0.6,Amazon Is Selling Its First Convertible Bonds Since the Dot-Com Era
+2026-12-02T15:22:20Z,gemini,yh-fc5bb2f6d9e4b1d4,GOOGL,2026-12-02T15:08:20Z,NONE,0.0,Amazon Is Selling Its First Convertible Bonds Since the Dot-Com Era
+2026-12-02T15:22:20Z,gemini,yh-fc5bb2f6d9e4b1d4,ORCL,2026-12-02T15:08:20Z,NONE,0.0,Amazon Is Selling Its First Convertible Bonds Since the Dot-Com Era
+2026-12-02T15:22:20Z,gemini,yh-2807f16d23e67ec2,JPM,2026-12-02T15:10:28Z,NONE,0.0,The Fed May Try to Shock Markets With a Half-Point Hike. Here’s What Stocks Did After the Last Surprises.
+2026-12-02T15:22:20Z,gemini,yh-979eab955ac17fae,AXP,2026-12-02T15:13:47Z,UP,0.6,Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout
+2026-12-02T15:22:20Z,gemini,yh-979eab955ac17fae,BA,2026-12-02T15:13:47Z,NONE,0.0,Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout
+2026-12-02T15:22:20Z,gemini,yh-979eab955ac17fae,DAL,2026-12-02T15:13:47Z,UP,0.6,Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout
+2026-12-02T15:22:20Z,gemini,yh-597f3e1ea1adebbb,NVDA,2026-12-02T15:16:43Z,NONE,0.0,The S&P 500 Briefly Fell Into a Correction. Here's What History Says Happens Next.
+2026-12-02T15:22:20Z,gemini,yh-f3fc598b8a437cc0,AXP,2026-12-02T15:17:03Z,NONE,0.0,"$1 Million in These 4 Berkshire Dividend Stocks Could Pay $20,650 a Year Tax-Free in a Roth IRA"
+2026-12-02T15:22:20Z,gemini,yh-f3fc598b8a437cc0,BAC,2026-12-02T15:17:03Z,NONE,0.0,"$1 Million in These 4 Berkshire Dividend Stocks Could Pay $20,650 a Year Tax-Free in a Roth IRA"
+2026-12-02T15:22:20Z,gemini,yh-f3fc598b8a437cc0,CVX,2026-12-02T15:17:03Z,NONE,0.0,"$1 Million in These 4 Berkshire Dividend Stocks Could Pay $20,650 a Year Tax-Free in a Roth IRA"
+2026-12-02T15:22:20Z,groq,yh-8e19e67e4c733c09,IBM,2026-12-02T14:30:00Z,NONE,0.8,Your Next Raise Might Be Decided by AI. Here’s Why Most Employees Are OK With That.
+2026-12-02T15:22:20Z,groq,yh-bee822f3ee7a118d,UBER,2026-12-02T14:50:26Z,NONE,0.6,Uber rival Bolt to acquire Bird and Spin assets in North American expansion
+2026-12-02T15:22:20Z,groq,yh-fc5bb2f6d9e4b1d4,AMZN,2026-12-02T15:08:20Z,DOWN,0.7,Amazon Is Selling Its First Convertible Bonds Since the Dot-Com Era
+2026-12-02T15:22:20Z,groq,yh-fc5bb2f6d9e4b1d4,GOOGL,2026-12-02T15:08:20Z,NONE,0.9,Amazon Is Selling Its First Convertible Bonds Since the Dot-Com Era
+2026-12-02T15:22:20Z,groq,yh-fc5bb2f6d9e4b1d4,ORCL,2026-12-02T15:08:20Z,NONE,0.9,Amazon Is Selling Its First Convertible Bonds Since the Dot-Com Era
+2026-12-02T15:22:20Z,groq,yh-2807f16d23e67ec2,JPM,2026-12-02T15:10:28Z,NONE,0.7,The Fed May Try to Shock Markets With a Half-Point Hike. Here’s What Stocks Did After the Last Surprises.
+2026-12-02T15:22:20Z,groq,yh-979eab955ac17fae,AXP,2026-12-02T15:13:47Z,UP,0.85,Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout
+2026-12-02T15:22:20Z,groq,yh-979eab955ac17fae,BA,2026-12-02T15:13:47Z,NONE,0.9,Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout
+2026-12-02T15:22:20Z,groq,yh-979eab955ac17fae,DAL,2026-12-02T15:13:47Z,UP,0.75,Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout
+2026-12-02T15:22:20Z,groq,yh-597f3e1ea1adebbb,NVDA,2026-12-02T15:16:43Z,NONE,0.9,The S&P 500 Briefly Fell Into a Correction. Here's What History Says Happens Next.
+2026-12-02T15:22:20Z,groq,yh-f3fc598b8a437cc0,AXP,2026-12-02T15:17:03Z,NONE,0.8,"$1 Million in These 4 Berkshire Dividend Stocks Could Pay $20,650 a Year Tax-Free in a Roth IRA"
+2026-12-02T15:22:20Z,groq,yh-f3fc598b8a437cc0,BAC,2026-12-02T15:17:03Z,NONE,0.8,"$1 Million in These 4 Berkshire Dividend Stocks Could Pay $20,650 a Year Tax-Free in a Roth IRA"
+2026-12-02T15:22:20Z,groq,yh-f3fc598b8a437cc0,CVX,2026-12-02T15:17:03Z,NONE,0.8,"$1 Million in These 4 Berkshire Dividend Stocks Could Pay $20,650 a Year Tax-Free in a Roth IRA"
+2026-12-02T15:28:28Z,gemini,yh-419546dd97ad3e29,NVDA,2026-12-02T15:12:42Z,DOWN,0.85,Warning for Nvidia Investors: Huang Admits Chips Were Diverted to China. Lawmakers Call It “Willful Blindness”
+2026-12-02T15:28:28Z,gemini,yh-419546dd97ad3e29,SMCI,2026-12-02T15:12:42Z,NONE,0.5,Warning for Nvidia Investors: Huang Admits Chips Were Diverted to China. Lawmakers Call It “Willful Blindness”
+2026-12-02T15:28:28Z,gemini,yh-bcacd3306713469a,F,2026-12-02T15:16:00Z,NONE,0.9,"Washington, D.C. Auto Show Announces 2027 Show Lineup, New Experiences, and Tickets On Sale"
+2026-12-02T15:28:28Z,gemini,yh-0d00a5f973af3c6f,INTC,2026-12-02T15:19:44Z,NONE,0.6,"Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing"
+2026-12-02T15:28:28Z,gemini,yh-0d00a5f973af3c6f,TSLA,2026-12-02T15:19:44Z,NONE,0.4,"Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing"
+2026-12-02T15:28:28Z,gemini,yh-0d00a5f973af3c6f,TSM,2026-12-02T15:19:44Z,NONE,0.6,"Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing"
+2026-12-02T15:28:28Z,groq,yh-419546dd97ad3e29,NVDA,2026-12-02T15:12:42Z,DOWN,0.86,Warning for Nvidia Investors: Huang Admits Chips Were Diverted to China. Lawmakers Call It “Willful Blindness”
+2026-12-02T15:28:28Z,groq,yh-419546dd97ad3e29,SMCI,2026-12-02T15:12:42Z,NONE,0.71,Warning for Nvidia Investors: Huang Admits Chips Were Diverted to China. Lawmakers Call It “Willful Blindness”
+2026-12-02T15:28:28Z,groq,yh-bcacd3306713469a,F,2026-12-02T15:16:00Z,NONE,0.78,"Washington, D.C. Auto Show Announces 2027 Show Lineup, New Experiences, and Tickets On Sale"
+2026-12-02T15:28:28Z,groq,yh-0d00a5f973af3c6f,INTC,2026-12-02T15:19:44Z,NONE,0.75,"Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing"
+2026-12-02T15:28:28Z,groq,yh-0d00a5f973af3c6f,TSLA,2026-12-02T15:19:44Z,DOWN,0.81,"Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing"
+2026-12-02T15:28:28Z,groq,yh-0d00a5f973af3c6f,TSM,2026-12-02T15:19:44Z,NONE,0.74,"Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing"
