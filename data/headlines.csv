@@ -2667,3 +2667,59 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T15:28:28Z,groq,yh-0d00a5f973af3c6f,INTC,2026-12-02T15:19:44Z,NONE,0.75,"Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing"
 2026-12-02T15:28:28Z,groq,yh-0d00a5f973af3c6f,TSLA,2026-12-02T15:19:44Z,DOWN,0.81,"Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing"
 2026-12-02T15:28:28Z,groq,yh-0d00a5f973af3c6f,TSM,2026-12-02T15:19:44Z,NONE,0.74,"Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing"
+2026-12-02T15:31:35Z,gemini,yh-b893691135b5cb2b,XOM,2026-12-02T15:12:41Z,NONE,0.0,Which ETFs Really Separate Oil And Gas Exposure From Tanker Risk?
+2026-12-02T15:31:35Z,gemini,yh-85f0fa440c3f48df,NVDA,2026-12-02T15:14:01Z,DOWN,0.6,Nvidia (NVDA) Begins Sweeping Governance And Compliance Overhaul
+2026-12-02T15:31:35Z,gemini,yh-4d3e50f502043aec,AMZN,2026-12-02T15:14:44Z,NONE,0.0,Amazon Trainium Deal Could Reshape The Case For Astera Labs Stock
+2026-12-02T15:31:35Z,gemini,yh-ee8a20a8fcd88f65,NVDA,2026-12-02T15:14:45Z,DOWN,0.5,Nvidia's Top Lawyer Faces Lawmakers on Capitol Hill
+2026-12-02T15:31:35Z,gemini,yh-2ee4aace7cbb8161,NVDA,2026-12-02T15:15:12Z,NONE,0.0,3 Defense Stocks Retail Investors Are Checking After Nvidia National Security Questions
+2026-12-02T15:31:35Z,gemini,yh-8ee84faf2cea7dab,GS,2026-12-02T15:30:56Z,NONE,0.0,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,gemini,yh-8ee84faf2cea7dab,KO,2026-12-02T15:30:56Z,NONE,0.0,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,gemini,yh-8ee84faf2cea7dab,MRVL,2026-12-02T15:30:56Z,NONE,0.0,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,gemini,yh-8ee84faf2cea7dab,MSFT,2026-12-02T15:30:56Z,NONE,0.0,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,gemini,yh-8ee84faf2cea7dab,NVDA,2026-12-02T15:30:56Z,NONE,0.0,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,gemini,yh-8ee84faf2cea7dab,PYPL,2026-12-02T15:30:56Z,NONE,0.0,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,gemini,yh-8ee84faf2cea7dab,TSM,2026-12-02T15:30:56Z,NONE,0.0,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,gemini,yh-8ee84faf2cea7dab,XYZ,2026-12-02T15:30:56Z,NONE,0.0,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,groq,yh-b893691135b5cb2b,XOM,2026-12-02T15:12:41Z,NONE,0.9,Which ETFs Really Separate Oil And Gas Exposure From Tanker Risk?
+2026-12-02T15:31:35Z,groq,yh-85f0fa440c3f48df,NVDA,2026-12-02T15:14:01Z,DOWN,0.7,Nvidia (NVDA) Begins Sweeping Governance And Compliance Overhaul
+2026-12-02T15:31:35Z,groq,yh-4d3e50f502043aec,AMZN,2026-12-02T15:14:44Z,UP,0.6,Amazon Trainium Deal Could Reshape The Case For Astera Labs Stock
+2026-12-02T15:31:35Z,groq,yh-ee8a20a8fcd88f65,NVDA,2026-12-02T15:14:45Z,DOWN,0.65,Nvidia's Top Lawyer Faces Lawmakers on Capitol Hill
+2026-12-02T15:31:35Z,groq,yh-2ee4aace7cbb8161,NVDA,2026-12-02T15:15:12Z,DOWN,0.6,3 Defense Stocks Retail Investors Are Checking After Nvidia National Security Questions
+2026-12-02T15:31:35Z,groq,yh-8ee84faf2cea7dab,GS,2026-12-02T15:30:56Z,NONE,0.9,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,groq,yh-8ee84faf2cea7dab,KO,2026-12-02T15:30:56Z,NONE,0.9,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,groq,yh-8ee84faf2cea7dab,MRVL,2026-12-02T15:30:56Z,NONE,0.9,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,groq,yh-8ee84faf2cea7dab,MSFT,2026-12-02T15:30:56Z,NONE,0.9,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,groq,yh-8ee84faf2cea7dab,NVDA,2026-12-02T15:30:56Z,NONE,0.9,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,groq,yh-8ee84faf2cea7dab,PYPL,2026-12-02T15:30:56Z,NONE,0.9,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,groq,yh-8ee84faf2cea7dab,TSM,2026-12-02T15:30:56Z,NONE,0.9,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:31:35Z,groq,yh-8ee84faf2cea7dab,XYZ,2026-12-02T15:30:56Z,NONE,0.9,Warren Buffett dies at 96: What the greatest investor taught us
+2026-12-02T15:34:50Z,gemini,yh-3ca6a654f23622e2,MSFT,2026-12-02T15:09:58Z,NONE,0.8,Could Microsoft Stock Fall To $340 In A Year?
+2026-12-02T15:34:50Z,gemini,yh-f23cecb1b22dba1a,COST,2026-12-02T15:19:59Z,NONE,0.9,Warren Buffett Invested In BYD In 2008. It Netted Him A Fortune.
+2026-12-02T15:34:50Z,gemini,yh-cb5cd63d635fa058,CRM,2026-12-02T15:24:00Z,NONE,0.6,Basis Connects CRM Data from Salesforce and HubSpot Directly to Programmatic Advertising
+2026-12-02T15:34:50Z,gemini,yh-a322bcbecc41aec6,JPM,2026-12-02T15:28:00Z,NONE,0.7,Early Payments Data Shows Black Friday Retail Sales Up 5.8% From Last Year
+2026-12-02T15:34:50Z,gemini,yh-a322bcbecc41aec6,MA,2026-12-02T15:28:00Z,NONE,0.7,Early Payments Data Shows Black Friday Retail Sales Up 5.8% From Last Year
+2026-12-02T15:34:50Z,gemini,yh-a322bcbecc41aec6,V,2026-12-02T15:28:00Z,NONE,0.7,Early Payments Data Shows Black Friday Retail Sales Up 5.8% From Last Year
+2026-12-02T15:34:50Z,gemini,yh-f2d750d96825b60e,MSFT,2026-12-02T15:28:08Z,NONE,0.9,GitLab Stock Soars 28% After Earnings Crush Its Own Guidance
+2026-12-02T15:34:50Z,groq,yh-3ca6a654f23622e2,MSFT,2026-12-02T15:09:58Z,NONE,0.85,Could Microsoft Stock Fall To $340 In A Year?
+2026-12-02T15:34:50Z,groq,yh-f23cecb1b22dba1a,COST,2026-12-02T15:19:59Z,NONE,0.9,Warren Buffett Invested In BYD In 2008. It Netted Him A Fortune.
+2026-12-02T15:34:50Z,groq,yh-cb5cd63d635fa058,CRM,2026-12-02T15:24:00Z,UP,0.66,Basis Connects CRM Data from Salesforce and HubSpot Directly to Programmatic Advertising
+2026-12-02T15:34:50Z,groq,yh-a322bcbecc41aec6,JPM,2026-12-02T15:28:00Z,NONE,0.88,Early Payments Data Shows Black Friday Retail Sales Up 5.8% From Last Year
+2026-12-02T15:34:50Z,groq,yh-a322bcbecc41aec6,MA,2026-12-02T15:28:00Z,NONE,0.88,Early Payments Data Shows Black Friday Retail Sales Up 5.8% From Last Year
+2026-12-02T15:34:50Z,groq,yh-a322bcbecc41aec6,V,2026-12-02T15:28:00Z,NONE,0.88,Early Payments Data Shows Black Friday Retail Sales Up 5.8% From Last Year
+2026-12-02T15:34:50Z,groq,yh-f2d750d96825b60e,MSFT,2026-12-02T15:28:08Z,NONE,0.9,GitLab Stock Soars 28% After Earnings Crush Its Own Guidance
+2026-12-02T15:37:55Z,gemini,yh-14feba1585f6ec8e,MU,2026-12-02T15:05:46Z,NONE,0.8,Why Is Micron Stock Up So Much?
+2026-12-02T15:37:55Z,gemini,yh-14feba1585f6ec8e,NVDA,2026-12-02T15:05:46Z,NONE,0.9,Why Is Micron Stock Up So Much?
+2026-12-02T15:37:55Z,gemini,yh-fd76468852527050,SMCI,2026-12-02T15:16:32Z,NONE,0.8,How Much Risk Is Left In Super Micro Stock?
+2026-12-02T15:37:55Z,gemini,yh-f3d7529be7e93a82,ORCL,2026-12-02T15:20:38Z,NONE,0.9,Bloom Energy Just Gained 43% in a Week. Is SpaceX’s 4.3GW Plan Really That Good?
+2026-12-02T15:37:55Z,gemini,yh-a2ebb8c9a503c27e,PYPL,2026-12-02T15:23:24Z,NONE,0.9,Are you getting another payment from these recent FTC settlements?
+2026-12-02T15:37:55Z,gemini,yh-b392a9a1a8599109,META,2026-12-02T15:26:47Z,NONE,0.6,Update: Market Chatter: CoreWeave to Raise $4.3 Billion Through Loan Backed by Meta Contract
+2026-12-02T15:37:55Z,groq,yh-14feba1585f6ec8e,MU,2026-12-02T15:05:46Z,NONE,0.2,Why Is Micron Stock Up So Much?
+2026-12-02T15:37:55Z,groq,yh-14feba1585f6ec8e,NVDA,2026-12-02T15:05:46Z,NONE,0.2,Why Is Micron Stock Up So Much?
+2026-12-02T15:37:55Z,groq,yh-fd76468852527050,SMCI,2026-12-02T15:16:32Z,DOWN,0.7,How Much Risk Is Left In Super Micro Stock?
+2026-12-02T15:37:55Z,groq,yh-f3d7529be7e93a82,ORCL,2026-12-02T15:20:38Z,NONE,0.2,Bloom Energy Just Gained 43% in a Week. Is SpaceX’s 4.3GW Plan Really That Good?
+2026-12-02T15:37:55Z,groq,yh-a2ebb8c9a503c27e,PYPL,2026-12-02T15:23:24Z,NONE,0.2,Are you getting another payment from these recent FTC settlements?
+2026-12-02T15:37:55Z,groq,yh-b392a9a1a8599109,META,2026-12-02T15:26:47Z,UP,0.6,Update: Market Chatter: CoreWeave to Raise $4.3 Billion Through Loan Backed by Meta Contract
+2026-12-02T15:41:01Z,gemini,yh-bc877fb4c1f79e04,INTC,2026-12-02T15:30:26Z,NONE,1.0,BC-Most Active Stocks
+2026-12-02T15:41:01Z,gemini,yh-bc877fb4c1f79e04,NVDA,2026-12-02T15:30:26Z,NONE,1.0,BC-Most Active Stocks
+2026-12-02T15:41:01Z,groq,yh-bc877fb4c1f79e04,INTC,2026-12-02T15:30:26Z,NONE,0.9,BC-Most Active Stocks
+2026-12-02T15:41:01Z,groq,yh-bc877fb4c1f79e04,NVDA,2026-12-02T15:30:26Z,NONE,0.9,BC-Most Active Stocks

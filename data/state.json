@@ -1217,9 +1217,43 @@
   "yh-bcacd3306713469a",
   "t:washington d c auto show announces 2027 show lineup new experiences and tickets on sale",
   "yh-0d00a5f973af3c6f",
-  "t:market chatter tesla spacex joint venture terafab faces delays to kickstart chip manufacturing"
+  "t:market chatter tesla spacex joint venture terafab faces delays to kickstart chip manufacturing",
+  "yh-b893691135b5cb2b",
+  "t:which etfs really separate oil and gas exposure from tanker risk",
+  "yh-85f0fa440c3f48df",
+  "t:nvidia nvda begins sweeping governance and compliance overhaul",
+  "yh-4d3e50f502043aec",
+  "t:amazon trainium deal could reshape the case for astera labs stock",
+  "yh-ee8a20a8fcd88f65",
+  "t:nvidia s top lawyer faces lawmakers on capitol hill",
+  "yh-2ee4aace7cbb8161",
+  "t:3 defense stocks retail investors are checking after nvidia national security questions",
+  "yh-8ee84faf2cea7dab",
+  "t:warren buffett dies at 96 what the greatest investor taught us",
+  "yh-3ca6a654f23622e2",
+  "t:could microsoft stock fall to 340 in a year",
+  "yh-f23cecb1b22dba1a",
+  "t:warren buffett invested in byd in 2008 it netted him a fortune",
+  "yh-cb5cd63d635fa058",
+  "t:basis connects crm data from salesforce and hubspot directly to programmatic advertising",
+  "yh-a322bcbecc41aec6",
+  "t:early payments data shows black friday retail sales up 5 8 from last year",
+  "yh-f2d750d96825b60e",
+  "t:gitlab stock soars 28 after earnings crush its own guidance",
+  "yh-14feba1585f6ec8e",
+  "t:why is micron stock up so much",
+  "yh-fd76468852527050",
+  "t:how much risk is left in super micro stock",
+  "yh-f3d7529be7e93a82",
+  "t:bloom energy just gained 43 in a week is spacex s 4 3gw plan really that good",
+  "yh-a2ebb8c9a503c27e",
+  "t:are you getting another payment from these recent ftc settlements",
+  "yh-b392a9a1a8599109",
+  "t:update market chatter coreweave to raise 4 3 billion through loan backed by meta contract",
+  "yh-bc877fb4c1f79e04",
+  "t:bc most active stocks"
  ],
- "last_news_check": "2026-12-02T15:30:02Z",
+ "last_news_check": "2026-12-02T15:41:01Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -1539,6 +1573,17 @@
    "entry_time": "2026-12-02T15:22:20Z",
    "entry_price": 82.67,
    "headline": "Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "SMCI",
+   "label": "DOWN",
+   "confidence": 0.7,
+   "news_id": "yh-fd76468852527050",
+   "entry_time": "2026-12-02T15:37:55Z",
+   "entry_price": 25.37,
+   "headline": "How Much Risk Is Left In Super Micro Stock?"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -1546,5 +1591,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T15:28:28Z"
+ "yahoo_last": "2026-12-02T15:41:01Z"
 }
