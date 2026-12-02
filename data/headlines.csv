@@ -2961,3 +2961,41 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T16:21:35Z,groq,yh-5c88074cc3cfd798,PG,2026-12-02T16:15:00Z,UP,0.55,Pepto Bismol Teams Up with Cincinnati Bengals’ Dexter Lawrence to Tackle Gameday ‘Uh-Oh’ Stomach Moments
 2026-12-02T16:24:41Z,gemini,yh-9341afe4445e5192,GOOGL,2026-12-02T16:19:00Z,NONE,1.0,How much Alphabet stock does Google founder Sergey Brin actually own?
 2026-12-02T16:24:41Z,groq,yh-9341afe4445e5192,GOOGL,2026-12-02T16:19:00Z,NONE,0.8,How much Alphabet stock does Google founder Sergey Brin actually own?
+2026-12-02T16:27:47Z,gemini,yh-b0dae0995e8f8115,NVDA,2026-12-02T16:14:32Z,NONE,0.5,"SpaceX, Nvidia Partnership Deepens With Orbit-Ready AI Platform. But What Will It Cost?"
+2026-12-02T16:27:47Z,gemini,yh-09887918f2ef05f3,ABBV,2026-12-02T16:14:58Z,UP,0.6,"AbbVie Plans Phase III Depression Drug Trial, Eyes Obesity Expansion and SKYRIZI Growth"
+2026-12-02T16:27:47Z,gemini,yh-ed6b3a38676fecb2,AAPL,2026-12-02T16:19:00Z,NONE,1.0,ANSI Board of Directors Names Volunteer Leaders for 2027
+2026-12-02T16:27:47Z,gemini,yh-ed6b3a38676fecb2,V,2026-12-02T16:19:00Z,NONE,1.0,ANSI Board of Directors Names Volunteer Leaders for 2027
+2026-12-02T16:27:47Z,gemini,yh-e89809a899ce6b13,NVDA,2026-12-02T16:21:01Z,NONE,0.8,Is Nvidia a Buy at $157? Here's My Honest Take.
+2026-12-02T16:27:47Z,groq,yh-b0dae0995e8f8115,NVDA,2026-12-02T16:14:32Z,UP,0.7,"SpaceX, Nvidia Partnership Deepens With Orbit-Ready AI Platform. But What Will It Cost?"
+2026-12-02T16:27:47Z,groq,yh-09887918f2ef05f3,ABBV,2026-12-02T16:14:58Z,UP,0.6,"AbbVie Plans Phase III Depression Drug Trial, Eyes Obesity Expansion and SKYRIZI Growth"
+2026-12-02T16:27:47Z,groq,yh-ed6b3a38676fecb2,AAPL,2026-12-02T16:19:00Z,NONE,1.0,ANSI Board of Directors Names Volunteer Leaders for 2027
+2026-12-02T16:27:47Z,groq,yh-ed6b3a38676fecb2,V,2026-12-02T16:19:00Z,NONE,1.0,ANSI Board of Directors Names Volunteer Leaders for 2027
+2026-12-02T16:27:47Z,groq,yh-e89809a899ce6b13,NVDA,2026-12-02T16:21:01Z,NONE,0.8,Is Nvidia a Buy at $157? Here's My Honest Take.
+2026-12-02T16:30:52Z,gemini,yh-302c3738bd1e32dc,NVDA,2026-12-02T16:15:00Z,NONE,0.0,AZIO AI Holdings (AZIO) Executes First Enterprise GPU Cloud Compute Services Agreement
+2026-12-02T16:30:52Z,gemini,yh-6549adcefe9e85fa,BAC,2026-12-02T16:16:25Z,NONE,0.0,JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It
+2026-12-02T16:30:52Z,gemini,yh-6549adcefe9e85fa,JPM,2026-12-02T16:16:25Z,NONE,0.0,JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It
+2026-12-02T16:30:52Z,gemini,yh-6549adcefe9e85fa,KO,2026-12-02T16:16:25Z,NONE,0.0,JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It
+2026-12-02T16:30:52Z,gemini,yh-5e73509ea255d006,AXP,2026-12-02T16:17:09Z,NONE,0.0,5 Warren Buffett Dividend Stocks That Earn Far More Than They Pay Out
+2026-12-02T16:30:52Z,gemini,yh-5e73509ea255d006,BAC,2026-12-02T16:17:09Z,NONE,0.0,5 Warren Buffett Dividend Stocks That Earn Far More Than They Pay Out
+2026-12-02T16:30:52Z,gemini,yh-e3c71c3264ecccf4,AMZN,2026-12-02T16:22:59Z,NONE,0.0,Target's Bold Store Makeover Fuels Remarkable Stock Rally
+2026-12-02T16:30:52Z,gemini,yh-e3c71c3264ecccf4,COST,2026-12-02T16:22:59Z,NONE,0.0,Target's Bold Store Makeover Fuels Remarkable Stock Rally
+2026-12-02T16:30:52Z,gemini,yh-e3c71c3264ecccf4,WMT,2026-12-02T16:22:59Z,NONE,0.0,Target's Bold Store Makeover Fuels Remarkable Stock Rally
+2026-12-02T16:30:52Z,gemini,yh-3411032f936556da,NVDA,2026-12-02T16:30:00Z,NONE,0.0,Why Amazon could be a bigger threat to Nvidia than AMD or Google
+2026-12-02T16:30:52Z,groq,yh-302c3738bd1e32dc,NVDA,2026-12-02T16:15:00Z,NONE,0.9,AZIO AI Holdings (AZIO) Executes First Enterprise GPU Cloud Compute Services Agreement
+2026-12-02T16:30:52Z,groq,yh-6549adcefe9e85fa,BAC,2026-12-02T16:16:25Z,NONE,0.9,JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It
+2026-12-02T16:30:52Z,groq,yh-6549adcefe9e85fa,JPM,2026-12-02T16:16:25Z,NONE,0.85,JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It
+2026-12-02T16:30:52Z,groq,yh-6549adcefe9e85fa,KO,2026-12-02T16:16:25Z,NONE,0.85,JPMorgan Sees 3 Rate Hikes Starting in December. 4 Dividend Stocks With the Pricing Power to Handle It
+2026-12-02T16:30:52Z,groq,yh-5e73509ea255d006,AXP,2026-12-02T16:17:09Z,NONE,0.8,5 Warren Buffett Dividend Stocks That Earn Far More Than They Pay Out
+2026-12-02T16:30:52Z,groq,yh-5e73509ea255d006,BAC,2026-12-02T16:17:09Z,NONE,0.8,5 Warren Buffett Dividend Stocks That Earn Far More Than They Pay Out
+2026-12-02T16:30:52Z,groq,yh-e3c71c3264ecccf4,AMZN,2026-12-02T16:22:59Z,NONE,0.9,Target's Bold Store Makeover Fuels Remarkable Stock Rally
+2026-12-02T16:30:52Z,groq,yh-e3c71c3264ecccf4,COST,2026-12-02T16:22:59Z,NONE,0.9,Target's Bold Store Makeover Fuels Remarkable Stock Rally
+2026-12-02T16:30:52Z,groq,yh-e3c71c3264ecccf4,WMT,2026-12-02T16:22:59Z,NONE,0.9,Target's Bold Store Makeover Fuels Remarkable Stock Rally
+2026-12-02T16:30:52Z,groq,yh-3411032f936556da,NVDA,2026-12-02T16:30:00Z,DOWN,0.7,Why Amazon could be a bigger threat to Nvidia than AMD or Google
+2026-12-02T16:34:15Z,gemini,yh-20b197eb45615116,XYZ,2026-12-02T15:45:03Z,NONE,0.5,Inside Block’s $1.6B legal spending
+2026-12-02T16:34:15Z,gemini,yh-397d875079fc0433,XOM,2026-12-02T16:07:24Z,NONE,0.7,Is ExxonMobil's Next Big Thing Already Here?
+2026-12-02T16:34:15Z,gemini,yh-4af5d1a7edfb543b,BAC,2026-12-02T16:29:00Z,NONE,0.8,FRN Variable Rate Fix
+2026-12-02T16:34:15Z,gemini,yh-475bc99554e51c21,AMZN,2026-12-02T16:30:00Z,NONE,0.6,Qlik Expands Data Modernization on AWS with AWS EMR and AWS Athena
+2026-12-02T16:34:15Z,groq,yh-20b197eb45615116,XYZ,2026-12-02T15:45:03Z,DOWN,0.7,Inside Block’s $1.6B legal spending
+2026-12-02T16:34:15Z,groq,yh-397d875079fc0433,XOM,2026-12-02T16:07:24Z,NONE,0.6,Is ExxonMobil's Next Big Thing Already Here?
+2026-12-02T16:34:15Z,groq,yh-4af5d1a7edfb543b,BAC,2026-12-02T16:29:00Z,NONE,0.8,FRN Variable Rate Fix
+2026-12-02T16:34:15Z,groq,yh-475bc99554e51c21,AMZN,2026-12-02T16:30:00Z,UP,0.55,Qlik Expands Data Modernization on AWS with AWS EMR and AWS Athena

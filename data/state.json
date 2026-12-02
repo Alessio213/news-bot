@@ -1415,9 +1415,35 @@
   "yh-5c88074cc3cfd798",
   "t:pepto bismol teams up with cincinnati bengals dexter lawrence to tackle gameday uh oh stomach moments",
   "yh-9341afe4445e5192",
-  "t:how much alphabet stock does google founder sergey brin actually own"
+  "t:how much alphabet stock does google founder sergey brin actually own",
+  "yh-b0dae0995e8f8115",
+  "t:spacex nvidia partnership deepens with orbit ready ai platform but what will it cost",
+  "yh-09887918f2ef05f3",
+  "t:abbvie plans phase iii depression drug trial eyes obesity expansion and skyrizi growth",
+  "yh-ed6b3a38676fecb2",
+  "t:ansi board of directors names volunteer leaders for 2027",
+  "yh-e89809a899ce6b13",
+  "t:is nvidia a buy at 157 here s my honest take",
+  "yh-302c3738bd1e32dc",
+  "t:azio ai holdings azio executes first enterprise gpu cloud compute services agreement",
+  "yh-6549adcefe9e85fa",
+  "t:jpmorgan sees 3 rate hikes starting in december 4 dividend stocks with the pricing power to handle it",
+  "yh-5e73509ea255d006",
+  "t:5 warren buffett dividend stocks that earn far more than they pay out",
+  "yh-e3c71c3264ecccf4",
+  "t:target s bold store makeover fuels remarkable stock rally",
+  "yh-3411032f936556da",
+  "t:why amazon could be a bigger threat to nvidia than amd or google",
+  "yh-20b197eb45615116",
+  "t:inside block s 1 6b legal spending",
+  "yh-397d875079fc0433",
+  "t:is exxonmobil s next big thing already here",
+  "yh-4af5d1a7edfb543b",
+  "t:frn variable rate fix",
+  "yh-475bc99554e51c21",
+  "t:qlik expands data modernization on aws with aws emr and aws athena"
  ],
- "last_news_check": "2026-12-02T16:24:41Z",
+ "last_news_check": "2026-12-02T16:35:52Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -1858,6 +1884,17 @@
    "entry_time": "2026-12-02T16:18:29Z",
    "entry_price": 184.35,
    "headline": "Airbnb\u2019s CEO Is Cashing Out $44 Million. Should Airbnb Stock Investors Worry?"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "XYZ",
+   "label": "DOWN",
+   "confidence": 0.7,
+   "news_id": "yh-20b197eb45615116",
+   "entry_time": "2026-12-02T16:34:15Z",
+   "entry_price": 81.615,
+   "headline": "Inside Block\u2019s $1.6B legal spending"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -1865,5 +1902,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T16:24:41Z"
+ "yahoo_last": "2026-12-02T16:34:15Z"
 }
