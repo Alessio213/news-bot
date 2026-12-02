@@ -2569,3 +2569,63 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T15:06:50Z,groq,yh-1245e2cc93a22bca,MSFT,2026-12-02T15:00:00Z,NONE,0.9,Procentrix Accelerates Federal Growth Strategy with Purchase of HumanIT
 2026-12-02T15:06:50Z,groq,yh-c9882107235c6ceb,AMZN,2026-12-02T15:00:00Z,NONE,0.8,"Caylent Launches Caylent AgentCare™ to Keep Enterprise AI Agents Reliable, Safe, and Cost-Efficient"
 2026-12-02T15:06:50Z,groq,yh-15f90c125ffc5f95,MRVL,2026-12-02T15:06:11Z,DOWN,0.8,Marvell stock sinks on Q4 sales outlook: Earnings takeaways
+2026-12-02T15:09:59Z,gemini,yh-7814c1b29c0a43fa,NIO,2026-12-02T14:51:05Z,NONE,0.4,Nio Q3 Earnings: 3 Key Takeaways for Long-Term Investors
+2026-12-02T15:09:59Z,gemini,yh-0d3982ba2f7dc7ce,MU,2026-12-02T14:59:02Z,NONE,0.3,Not Micron. Not Sandisk. This Artificial Intelligence (AI) Chip Stock Will Be the Biggest Winner of the Memory Boom in 2027
+2026-12-02T15:09:59Z,gemini,yh-bb9ed363d6b113d5,AVGO,2026-12-02T15:00:45Z,NONE,0.2,"Summit Insights downgrades Marvell, sees risk from shift to co-packaged optics"
+2026-12-02T15:09:59Z,gemini,yh-bb9ed363d6b113d5,MRVL,2026-12-02T15:00:45Z,DOWN,0.7,"Summit Insights downgrades Marvell, sees risk from shift to co-packaged optics"
+2026-12-02T15:09:59Z,gemini,yh-bb9ed363d6b113d5,NVDA,2026-12-02T15:00:45Z,NONE,0.2,"Summit Insights downgrades Marvell, sees risk from shift to co-packaged optics"
+2026-12-02T15:09:59Z,gemini,yh-00932cb0db86c0ba,GM,2026-12-02T15:02:23Z,NONE,0.1,"United States Antimony Rises 5% as Critical Minerals Extend Week’s Rebound; Critical Metals Jumps 8%, USA Rare Earth Gains 6%"
+2026-12-02T15:09:59Z,gemini,yh-4f349683569080b5,MCD,2026-12-02T15:03:20Z,NONE,0.1,Chipotle Mexican Grill vs. McDonald's: Which Stock Is a Better Buy?
+2026-12-02T15:09:59Z,gemini,yh-998126d371e7636e,ARM,2026-12-02T15:04:27Z,NONE,0.2,Arm’s Server Market Share Could Top 60%. Here’s What That Means for Investors
+2026-12-02T15:09:59Z,gemini,yh-d7f1c826028cc3d8,MSFT,2026-12-02T15:07:32Z,NONE,0.1,MongoDB Earnings Beat But Stock Slides. Here's Why.
+2026-12-02T15:09:59Z,gemini,yh-d7f1c826028cc3d8,ORCL,2026-12-02T15:07:32Z,NONE,0.1,MongoDB Earnings Beat But Stock Slides. Here's Why.
+2026-12-02T15:09:59Z,groq,yh-7814c1b29c0a43fa,NIO,2026-12-02T14:51:05Z,UP,0.6,Nio Q3 Earnings: 3 Key Takeaways for Long-Term Investors
+2026-12-02T15:09:59Z,groq,yh-0d3982ba2f7dc7ce,MU,2026-12-02T14:59:02Z,NONE,0.9,Not Micron. Not Sandisk. This Artificial Intelligence (AI) Chip Stock Will Be the Biggest Winner of the Memory Boom in 2027
+2026-12-02T15:09:59Z,groq,yh-bb9ed363d6b113d5,AVGO,2026-12-02T15:00:45Z,NONE,0.95,"Summit Insights downgrades Marvell, sees risk from shift to co-packaged optics"
+2026-12-02T15:09:59Z,groq,yh-bb9ed363d6b113d5,MRVL,2026-12-02T15:00:45Z,DOWN,0.85,"Summit Insights downgrades Marvell, sees risk from shift to co-packaged optics"
+2026-12-02T15:09:59Z,groq,yh-bb9ed363d6b113d5,NVDA,2026-12-02T15:00:45Z,NONE,0.9,"Summit Insights downgrades Marvell, sees risk from shift to co-packaged optics"
+2026-12-02T15:09:59Z,groq,yh-00932cb0db86c0ba,GM,2026-12-02T15:02:23Z,NONE,0.95,"United States Antimony Rises 5% as Critical Minerals Extend Week’s Rebound; Critical Metals Jumps 8%, USA Rare Earth Gains 6%"
+2026-12-02T15:09:59Z,groq,yh-4f349683569080b5,MCD,2026-12-02T15:03:20Z,NONE,0.9,Chipotle Mexican Grill vs. McDonald's: Which Stock Is a Better Buy?
+2026-12-02T15:09:59Z,groq,yh-998126d371e7636e,ARM,2026-12-02T15:04:27Z,UP,0.55,Arm’s Server Market Share Could Top 60%. Here’s What That Means for Investors
+2026-12-02T15:09:59Z,groq,yh-d7f1c826028cc3d8,MSFT,2026-12-02T15:07:32Z,NONE,0.95,MongoDB Earnings Beat But Stock Slides. Here's Why.
+2026-12-02T15:09:59Z,groq,yh-d7f1c826028cc3d8,ORCL,2026-12-02T15:07:32Z,NONE,0.95,MongoDB Earnings Beat But Stock Slides. Here's Why.
+2026-12-02T15:13:05Z,gemini,yh-b1fa7651ac4762c5,GE,2026-12-02T14:50:34Z,NONE,0.0,Is GE Aerospace Priced Right Against Its Peers?
+2026-12-02T15:13:05Z,gemini,yh-69578b896c882c5a,AMD,2026-12-02T14:58:12Z,DOWN,0.6,"NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips"
+2026-12-02T15:13:05Z,gemini,yh-69578b896c882c5a,AVGO,2026-12-02T14:58:12Z,NONE,0.0,"NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips"
+2026-12-02T15:13:05Z,gemini,yh-69578b896c882c5a,INTC,2026-12-02T14:58:12Z,DOWN,0.6,"NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips"
+2026-12-02T15:13:05Z,gemini,yh-69578b896c882c5a,NVDA,2026-12-02T14:58:12Z,DOWN,0.7,"NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips"
+2026-12-02T15:13:05Z,gemini,yh-69578b896c882c5a,TSM,2026-12-02T14:58:12Z,NONE,0.0,"NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips"
+2026-12-02T15:13:05Z,gemini,yh-05a6c901881f935c,AMZN,2026-12-02T15:00:00Z,NONE,0.0,Tatari Closes Amazon Measurement Gap for TV Advertisers With New Sales Reporting
+2026-12-02T15:13:05Z,gemini,yh-5a3491488e25c48d,GM,2026-12-02T15:00:00Z,NONE,0.0,Fluent Adds Leaders Across Retail and AdTech to Commerce Media Board of Advisors
+2026-12-02T15:13:05Z,gemini,yh-78dd3a2a42cc0f6c,AAPL,2026-12-02T15:03:30Z,NONE,0.0,"His Brokerage Will Sell His Oldest Apple Shares First Unless He Changes One Setting. On a $50,000 Sale, That Setting Is the Difference Between a $41,000 Taxable Gain and a $6,000 One"
+2026-12-02T15:13:05Z,gemini,yh-6e8e68766aec4d30,ORCL,2026-12-02T15:05:00Z,NONE,0.0,Bloom Energy Just Rallied 45% in a Week: Is $300 or $150 Next for BE Stock?
+2026-12-02T15:13:05Z,gemini,yh-7c93bdb86ab82260,NVDA,2026-12-02T15:10:27Z,DOWN,0.5,White House says Lutnick will appear in a 'rescheduled hearing' after he backed out of testimony next week
+2026-12-02T15:13:05Z,groq,yh-b1fa7651ac4762c5,GE,2026-12-02T14:50:34Z,NONE,0.6,Is GE Aerospace Priced Right Against Its Peers?
+2026-12-02T15:13:05Z,groq,yh-69578b896c882c5a,AMD,2026-12-02T14:58:12Z,DOWN,0.7,"NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips"
+2026-12-02T15:13:05Z,groq,yh-69578b896c882c5a,AVGO,2026-12-02T14:58:12Z,NONE,0.8,"NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips"
+2026-12-02T15:13:05Z,groq,yh-69578b896c882c5a,INTC,2026-12-02T14:58:12Z,DOWN,0.75,"NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips"
+2026-12-02T15:13:05Z,groq,yh-69578b896c882c5a,NVDA,2026-12-02T14:58:12Z,DOWN,0.85,"NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips"
+2026-12-02T15:13:05Z,groq,yh-69578b896c882c5a,TSM,2026-12-02T14:58:12Z,NONE,0.8,"NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips"
+2026-12-02T15:13:05Z,groq,yh-05a6c901881f935c,AMZN,2026-12-02T15:00:00Z,NONE,0.7,Tatari Closes Amazon Measurement Gap for TV Advertisers With New Sales Reporting
+2026-12-02T15:13:05Z,groq,yh-5a3491488e25c48d,GM,2026-12-02T15:00:00Z,NONE,0.8,Fluent Adds Leaders Across Retail and AdTech to Commerce Media Board of Advisors
+2026-12-02T15:13:05Z,groq,yh-78dd3a2a42cc0f6c,AAPL,2026-12-02T15:03:30Z,NONE,0.9,"His Brokerage Will Sell His Oldest Apple Shares First Unless He Changes One Setting. On a $50,000 Sale, That Setting Is the Difference Between a $41,000 Taxable Gain and a $6,000 One"
+2026-12-02T15:13:05Z,groq,yh-6e8e68766aec4d30,ORCL,2026-12-02T15:05:00Z,NONE,0.9,Bloom Energy Just Rallied 45% in a Week: Is $300 or $150 Next for BE Stock?
+2026-12-02T15:13:05Z,groq,yh-7c93bdb86ab82260,NVDA,2026-12-02T15:10:27Z,DOWN,0.7,White House says Lutnick will appear in a 'rescheduled hearing' after he backed out of testimony next week
+2026-12-02T15:16:11Z,gemini,yh-9f26194ec6cf44cf,AMZN,2026-12-02T14:50:38Z,DOWN,0.6,"Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway"
+2026-12-02T15:16:11Z,gemini,yh-9f26194ec6cf44cf,GOOGL,2026-12-02T14:50:38Z,NONE,1.0,"Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway"
+2026-12-02T15:16:11Z,gemini,yh-9f26194ec6cf44cf,META,2026-12-02T14:50:38Z,NONE,1.0,"Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway"
+2026-12-02T15:16:11Z,gemini,yh-9f26194ec6cf44cf,ORCL,2026-12-02T14:50:38Z,NONE,1.0,"Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway"
+2026-12-02T15:16:11Z,gemini,yh-38604ddad2a75e13,MRVL,2026-12-02T15:00:24Z,DOWN,0.65,Marvell Has Slumped Since June: Why KeyBanc Still Sees 132% Upside
+2026-12-02T15:16:11Z,gemini,yh-49b29f3b43a77f23,AAPL,2026-12-02T15:02:13Z,NONE,0.5,OpenAI accuses Apple of sabotaging its hardware plans by flexing its supply chain muscle
+2026-12-02T15:16:11Z,gemini,yh-b486752501c5f87f,SNOW,2026-12-02T15:06:41Z,NONE,0.5,"Snowflake Just Gained 11% in a Week. Can Its Dec. 2 Report Clear Product Revenue Whispers of “42%, 43%”?"
+2026-12-02T15:16:11Z,gemini,yh-4d730dfc30925c37,GOOGL,2026-12-02T15:13:39Z,NONE,0.6,Google's AI race: 3 risks to its bullish AI case
+2026-12-02T15:16:11Z,groq,yh-9f26194ec6cf44cf,AMZN,2026-12-02T14:50:38Z,DOWN,0.75,"Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway"
+2026-12-02T15:16:11Z,groq,yh-9f26194ec6cf44cf,GOOGL,2026-12-02T14:50:38Z,NONE,0.9,"Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway"
+2026-12-02T15:16:11Z,groq,yh-9f26194ec6cf44cf,META,2026-12-02T14:50:38Z,NONE,0.9,"Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway"
+2026-12-02T15:16:11Z,groq,yh-9f26194ec6cf44cf,ORCL,2026-12-02T14:50:38Z,NONE,0.9,"Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway"
+2026-12-02T15:16:11Z,groq,yh-38604ddad2a75e13,MRVL,2026-12-02T15:00:24Z,NONE,0.6,Marvell Has Slumped Since June: Why KeyBanc Still Sees 132% Upside
+2026-12-02T15:16:11Z,groq,yh-49b29f3b43a77f23,AAPL,2026-12-02T15:02:13Z,DOWN,0.8,OpenAI accuses Apple of sabotaging its hardware plans by flexing its supply chain muscle
+2026-12-02T15:16:11Z,groq,yh-b486752501c5f87f,SNOW,2026-12-02T15:06:41Z,UP,0.7,"Snowflake Just Gained 11% in a Week. Can Its Dec. 2 Report Clear Product Revenue Whispers of “42%, 43%”?"
+2026-12-02T15:16:11Z,groq,yh-4d730dfc30925c37,GOOGL,2026-12-02T15:13:39Z,DOWN,0.75,Google's AI race: 3 risks to its bullish AI case
+2026-12-02T15:19:15Z,gemini,yh-17f317034184dfe6,GOOGL,2026-12-02T15:15:00Z,NONE,1.0,TD Bank Group Appoints Jason Cowles Chief AI Officer
+2026-12-02T15:19:15Z,groq,yh-17f317034184dfe6,GOOGL,2026-12-02T15:15:00Z,NONE,0.9,TD Bank Group Appoints Jason Cowles Chief AI Officer
