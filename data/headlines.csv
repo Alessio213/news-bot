@@ -2429,3 +2429,53 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T14:35:39Z,groq,yh-f7885da3bc715109,GS,2026-12-02T14:30:00Z,NONE,0.85,T. ROWE PRICE EXPLORES WHAT INVESTORS CAN LEARN FROM MODERNA CEO'S LONG-TERM BET ON MRNA AND THE NEXT FRONTIER IN CANCER TREATMENT
 2026-12-02T14:35:39Z,groq,yh-06162eec9c85cef5,MSFT,2026-12-02T14:33:35Z,NONE,0.85,IREN’s $20 Billion Backlog Could Change Its Stock Outlook
 2026-12-02T14:35:39Z,groq,yh-06162eec9c85cef5,NVDA,2026-12-02T14:33:35Z,NONE,0.85,IREN’s $20 Billion Backlog Could Change Its Stock Outlook
+2026-12-02T14:39:02Z,gemini,yh-ce54ffc147eed24f,AMZN,2026-12-02T14:22:01Z,UP,0.8,"Amazon Stock Clear Key Level As Analysts Offer Bullish Views On AI Chips, Ergo Model"
+2026-12-02T14:39:02Z,gemini,yh-869e60d40b3fa7e6,AMZN,2026-12-02T14:23:55Z,UP,0.85,"AMZN Stock Rises Pre-Market: Rosenblatt Sees AWS Margins Nearing 40% By 2028, Encouraged By Trainium Progress"
+2026-12-02T14:39:02Z,gemini,yh-869e60d40b3fa7e6,NVDA,2026-12-02T14:23:55Z,NONE,0.4,"AMZN Stock Rises Pre-Market: Rosenblatt Sees AWS Margins Nearing 40% By 2028, Encouraged By Trainium Progress"
+2026-12-02T14:39:02Z,gemini,yh-a9b07770674ead67,TSLA,2026-12-02T14:26:01Z,DOWN,0.55,"Tesla’s China-Made EV Sales Snap 12-Month Growth Streak In November, But 2026 Volumes So Far Already Exceed FY2025 Deliveries"
+2026-12-02T14:39:02Z,gemini,yh-b614fbefcf41d9d6,MSFT,2026-12-02T14:28:20Z,NONE,0.6,"OpenAI Is Burning $45 Billion This Year, 80% More Than It Planned"
+2026-12-02T14:39:02Z,gemini,yh-5e460cd39ffd6301,IBM,2026-12-02T14:30:00Z,NONE,0.7,US Cybersecurity Market Surges to $98.11 billion at a CAGR 7.1% by 2030 | Report by MarketsandMarkets™
+2026-12-02T14:39:02Z,gemini,yh-258073630b82e5c3,ORCL,2026-12-02T14:31:00Z,NONE,0.7,"Pharmacovigilance Market Size, Share and Forecast Report (2026-2035) Forecasts Growth from $8.79 Billion (2025) to $25.64 Billion by 2035, Profiling IQVIA, ICON, Parexel, Oracle, ArisGlobal & Other Key Players"
+2026-12-02T14:39:02Z,gemini,yh-82c09e0480b61aeb,AAPL,2026-12-02T14:33:44Z,NONE,0.9,"What $1,000 in Bitcoin Since Buffett’s Rat Poison Remark Is Worth Now"
+2026-12-02T14:39:02Z,gemini,yh-82c09e0480b61aeb,GOOGL,2026-12-02T14:33:44Z,NONE,0.9,"What $1,000 in Bitcoin Since Buffett’s Rat Poison Remark Is Worth Now"
+2026-12-02T14:39:02Z,groq,yh-ce54ffc147eed24f,AMZN,2026-12-02T14:22:01Z,UP,0.7,"Amazon Stock Clear Key Level As Analysts Offer Bullish Views On AI Chips, Ergo Model"
+2026-12-02T14:39:02Z,groq,yh-869e60d40b3fa7e6,AMZN,2026-12-02T14:23:55Z,UP,0.75,"AMZN Stock Rises Pre-Market: Rosenblatt Sees AWS Margins Nearing 40% By 2028, Encouraged By Trainium Progress"
+2026-12-02T14:39:02Z,groq,yh-869e60d40b3fa7e6,NVDA,2026-12-02T14:23:55Z,NONE,0.9,"AMZN Stock Rises Pre-Market: Rosenblatt Sees AWS Margins Nearing 40% By 2028, Encouraged By Trainium Progress"
+2026-12-02T14:39:02Z,groq,yh-a9b07770674ead67,TSLA,2026-12-02T14:26:01Z,DOWN,0.55,"Tesla’s China-Made EV Sales Snap 12-Month Growth Streak In November, But 2026 Volumes So Far Already Exceed FY2025 Deliveries"
+2026-12-02T14:39:02Z,groq,yh-b614fbefcf41d9d6,MSFT,2026-12-02T14:28:20Z,DOWN,0.6,"OpenAI Is Burning $45 Billion This Year, 80% More Than It Planned"
+2026-12-02T14:39:02Z,groq,yh-5e460cd39ffd6301,IBM,2026-12-02T14:30:00Z,NONE,0.9,US Cybersecurity Market Surges to $98.11 billion at a CAGR 7.1% by 2030 | Report by MarketsandMarkets™
+2026-12-02T14:39:02Z,groq,yh-258073630b82e5c3,ORCL,2026-12-02T14:31:00Z,NONE,0.9,"Pharmacovigilance Market Size, Share and Forecast Report (2026-2035) Forecasts Growth from $8.79 Billion (2025) to $25.64 Billion by 2035, Profiling IQVIA, ICON, Parexel, Oracle, ArisGlobal & Other Key Players"
+2026-12-02T14:39:02Z,groq,yh-82c09e0480b61aeb,AAPL,2026-12-02T14:33:44Z,NONE,0.95,"What $1,000 in Bitcoin Since Buffett’s Rat Poison Remark Is Worth Now"
+2026-12-02T14:39:02Z,groq,yh-82c09e0480b61aeb,GOOGL,2026-12-02T14:33:44Z,NONE,0.95,"What $1,000 in Bitcoin Since Buffett’s Rat Poison Remark Is Worth Now"
+2026-12-02T14:42:09Z,gemini,yh-5f15bdfe49c86b80,DDOG,2026-12-02T14:18:40Z,NONE,0.2,How Risky Is Datadog Stock Now?
+2026-12-02T14:42:09Z,gemini,yh-f30ba7d502b945c2,PM,2026-12-02T14:23:35Z,NONE,0.1,Can You Make Money Off Philip Morris Stock Now?
+2026-12-02T14:42:09Z,gemini,yh-a9f0ad3bc2312ee7,AXP,2026-12-02T14:25:45Z,NONE,0.1,Bank of America Has a 455.9 Million-Share Problem as Abel Unwinds Buffett’s Stakes
+2026-12-02T14:42:09Z,gemini,yh-39c530bcbcbcc6b6,AVGO,2026-12-02T14:26:16Z,NONE,0.2,Broadcom’s OpenAI Chips Are Being Financed “in the High Teens.” Here’s How Much Rides on It
+2026-12-02T14:42:09Z,gemini,yh-6b05141c162e7ab7,TSM,2026-12-02T14:27:19Z,NONE,0.1,"10 Big Funds Bought Charles Schwab Last Quarter, While 11 Sold. Who’s Right?"
+2026-12-02T14:42:09Z,gemini,yh-eba19c0485b3cdc0,JPM,2026-12-02T14:32:42Z,NONE,0.2,A $28 Billion Fund Bought These 3 Dividend Stocks Last Quarter
+2026-12-02T14:42:09Z,gemini,yh-943cfb6491a124a4,ORCL,2026-12-02T14:32:47Z,NONE,0.1,Bill Ackman Warns: “The Fed Is About to Make Another Mistake” as Fed Governor Pushes for 50 Basis Point Hike
+2026-12-02T14:42:09Z,gemini,yh-b1d341790064268b,NVDA,2026-12-02T14:33:02Z,NONE,0.1,CleanSpark Says Its Georgia AI Build Is Fully Funded. Texas Is Where Steve Eisman’s “Big Trouble” Call Could Stick
+2026-12-02T14:42:09Z,gemini,yh-cb5264db1a3b0bd1,NVDA,2026-12-02T14:33:10Z,NONE,0.1,Coherent Director Stephen Pagliuca Bought About $50 Million of Stock in Three Days. Is It Time to Buy?
+2026-12-02T14:42:09Z,groq,yh-5f15bdfe49c86b80,DDOG,2026-12-02T14:18:40Z,DOWN,0.7,How Risky Is Datadog Stock Now?
+2026-12-02T14:42:09Z,groq,yh-f30ba7d502b945c2,PM,2026-12-02T14:23:35Z,NONE,0.9,Can You Make Money Off Philip Morris Stock Now?
+2026-12-02T14:42:09Z,groq,yh-a9f0ad3bc2312ee7,AXP,2026-12-02T14:25:45Z,NONE,0.95,Bank of America Has a 455.9 Million-Share Problem as Abel Unwinds Buffett’s Stakes
+2026-12-02T14:42:09Z,groq,yh-39c530bcbcbcc6b6,AVGO,2026-12-02T14:26:16Z,NONE,0.9,Broadcom’s OpenAI Chips Are Being Financed “in the High Teens.” Here’s How Much Rides on It
+2026-12-02T14:42:09Z,groq,yh-6b05141c162e7ab7,TSM,2026-12-02T14:27:19Z,NONE,0.85,"10 Big Funds Bought Charles Schwab Last Quarter, While 11 Sold. Who’s Right?"
+2026-12-02T14:42:09Z,groq,yh-eba19c0485b3cdc0,JPM,2026-12-02T14:32:42Z,UP,0.75,A $28 Billion Fund Bought These 3 Dividend Stocks Last Quarter
+2026-12-02T14:42:09Z,groq,yh-943cfb6491a124a4,ORCL,2026-12-02T14:32:47Z,NONE,0.9,Bill Ackman Warns: “The Fed Is About to Make Another Mistake” as Fed Governor Pushes for 50 Basis Point Hike
+2026-12-02T14:42:09Z,groq,yh-b1d341790064268b,NVDA,2026-12-02T14:33:02Z,NONE,0.95,CleanSpark Says Its Georgia AI Build Is Fully Funded. Texas Is Where Steve Eisman’s “Big Trouble” Call Could Stick
+2026-12-02T14:42:09Z,groq,yh-cb5264db1a3b0bd1,NVDA,2026-12-02T14:33:10Z,NONE,0.95,Coherent Director Stephen Pagliuca Bought About $50 Million of Stock in Three Days. Is It Time to Buy?
+2026-12-02T14:45:15Z,gemini,yh-311c832779db8bfb,AMD,2026-12-02T14:43:28Z,DOWN,0.6,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:45:15Z,gemini,yh-311c832779db8bfb,ARM,2026-12-02T14:43:28Z,DOWN,0.6,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:45:15Z,gemini,yh-311c832779db8bfb,AVGO,2026-12-02T14:43:28Z,DOWN,0.6,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:45:15Z,gemini,yh-311c832779db8bfb,MRVL,2026-12-02T14:43:28Z,DOWN,0.6,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:45:15Z,gemini,yh-311c832779db8bfb,MU,2026-12-02T14:43:28Z,DOWN,0.6,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:45:15Z,gemini,yh-311c832779db8bfb,NVDA,2026-12-02T14:43:28Z,DOWN,0.65,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:45:15Z,gemini,yh-311c832779db8bfb,TSM,2026-12-02T14:43:28Z,DOWN,0.6,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:45:15Z,groq,yh-311c832779db8bfb,AMD,2026-12-02T14:43:28Z,DOWN,0.65,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:45:15Z,groq,yh-311c832779db8bfb,ARM,2026-12-02T14:43:28Z,DOWN,0.65,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:45:15Z,groq,yh-311c832779db8bfb,AVGO,2026-12-02T14:43:28Z,DOWN,0.65,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:45:15Z,groq,yh-311c832779db8bfb,MRVL,2026-12-02T14:43:28Z,DOWN,0.65,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:45:15Z,groq,yh-311c832779db8bfb,MU,2026-12-02T14:43:28Z,DOWN,0.65,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:45:15Z,groq,yh-311c832779db8bfb,NVDA,2026-12-02T14:43:28Z,DOWN,0.85,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck
+2026-12-02T14:45:15Z,groq,yh-311c832779db8bfb,TSM,2026-12-02T14:43:28Z,DOWN,0.65,Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck

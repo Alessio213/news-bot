@@ -14,3 +14,4 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-02T14:30:30Z,open,gemini,NVDA,sell,32,152.22,0.75,yh-442a08c86a941adc,ok,Huang acknowledges AI chips have been diverted to China in congressional hearing
 2026-12-02T14:35:39Z,open,gemini,PANW,buy,12,394.555,0.85,134935055,ok,Palo Alto Networks Reports Strong Fiscal Q1 2026 Results
 2026-12-02T14:35:39Z,open,gemini,ZS,sell,19,253.43,0.75,yh-849226873627c48c,ok,"Citizens JMP Just Downgraded Zscaler, and It’s Not About Its 20% Revenue Growth"
+2026-12-02T14:39:02Z,open,gemini,AMZN,buy,18,264.41,0.85,yh-869e60d40b3fa7e6,ok,"AMZN Stock Rises Pre-Market: Rosenblatt Sees AWS Margins Nearing 40% By 2028, Encouraged By Trainium Progress"

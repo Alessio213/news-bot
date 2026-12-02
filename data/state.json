@@ -1061,9 +1061,43 @@
   "yh-f7885da3bc715109",
   "t:t rowe price explores what investors can learn from moderna ceo s long term bet on mrna and the next frontier in cancer treatment",
   "yh-06162eec9c85cef5",
-  "t:iren s 20 billion backlog could change its stock outlook"
+  "t:iren s 20 billion backlog could change its stock outlook",
+  "yh-ce54ffc147eed24f",
+  "t:amazon stock clear key level as analysts offer bullish views on ai chips ergo model",
+  "yh-869e60d40b3fa7e6",
+  "t:amzn stock rises pre market rosenblatt sees aws margins nearing 40 by 2028 encouraged by trainium progress",
+  "yh-a9b07770674ead67",
+  "t:tesla s china made ev sales snap 12 month growth streak in november but 2026 volumes so far already exceed fy2025 deliveries",
+  "yh-b614fbefcf41d9d6",
+  "t:openai is burning 45 billion this year 80 more than it planned",
+  "yh-5e460cd39ffd6301",
+  "t:us cybersecurity market surges to 98 11 billion at a cagr 7 1 by 2030 report by marketsandmarkets",
+  "yh-258073630b82e5c3",
+  "t:pharmacovigilance market size share and forecast report 2026 2035 forecasts growth from 8 79 billion 2025 to 25 64 billion by 2035 profiling iqvia icon parexel oracle arisglobal other key players",
+  "yh-82c09e0480b61aeb",
+  "t:what 1 000 in bitcoin since buffett s rat poison remark is worth now",
+  "yh-5f15bdfe49c86b80",
+  "t:how risky is datadog stock now",
+  "yh-f30ba7d502b945c2",
+  "t:can you make money off philip morris stock now",
+  "yh-a9f0ad3bc2312ee7",
+  "t:bank of america has a 455 9 million share problem as abel unwinds buffett s stakes",
+  "yh-39c530bcbcbcc6b6",
+  "t:broadcom s openai chips are being financed in the high teens here s how much rides on it",
+  "yh-6b05141c162e7ab7",
+  "t:10 big funds bought charles schwab last quarter while 11 sold who s right",
+  "yh-eba19c0485b3cdc0",
+  "t:a 28 billion fund bought these 3 dividend stocks last quarter",
+  "yh-943cfb6491a124a4",
+  "t:bill ackman warns the fed is about to make another mistake as fed governor pushes for 50 basis point hike",
+  "yh-b1d341790064268b",
+  "t:cleanspark says its georgia ai build is fully funded texas is where steve eisman s big trouble call could stick",
+  "yh-cb5264db1a3b0bd1",
+  "t:coherent director stephen pagliuca bought about 50 million of stock in three days is it time to buy",
+  "yh-311c832779db8bfb",
+  "t:nvidia leads chip stocks lower after a 2 trillion rebound as washington scrutiny builds alphacheck"
  ],
- "last_news_check": "2026-12-02T14:35:39Z",
+ "last_news_check": "2026-12-02T14:46:49Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -1273,6 +1307,28 @@
    "entry_time": "2026-12-02T14:35:39Z",
    "entry_price": 324.91,
    "headline": "Will Bond Rigging Settlement Change JPMorgan Stock Narrative"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "gemini",
+   "symbol": "AMZN",
+   "label": "UP",
+   "confidence": 0.85,
+   "news_id": "yh-869e60d40b3fa7e6",
+   "entry_time": "2026-12-02T14:39:02Z",
+   "entry_price": 264.41,
+   "headline": "AMZN Stock Rises Pre-Market: Rosenblatt Sees AWS Margins Nearing 40% By 2028, Encouraged By Trainium Progress"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "DDOG",
+   "label": "DOWN",
+   "confidence": 0.7,
+   "news_id": "yh-5f15bdfe49c86b80",
+   "entry_time": "2026-12-02T14:42:09Z",
+   "entry_price": 180.93,
+   "headline": "How Risky Is Datadog Stock Now?"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -1280,5 +1336,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T14:35:39Z"
+ "yahoo_last": "2026-12-02T14:45:15Z"
 }
