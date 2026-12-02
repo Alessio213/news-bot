@@ -3061,3 +3061,41 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T16:55:46Z,groq,yh-bd144301d5328e5c,NIO,2026-12-02T16:41:33Z,DOWN,0.9,Nio Sinks 6% on HSBC Downgrade as Price Target Is Slashed to $3 From $6.40
 2026-12-02T16:55:46Z,groq,yh-1c72258ef2803693,AMZN,2026-12-02T16:52:15Z,UP,0.7,Amazon AWS CEO Matt Garman says the AI crunch is getting worse: 'Far more demand' than supply
 2026-12-02T16:55:46Z,groq,yh-6e0744a195023a5c,F,2026-12-02T16:52:25Z,DOWN,0.85,Ford stock drops after 700K cars recalled for possible carbon monoxide leaks
+2026-12-02T17:02:01Z,gemini,yh-c9bc7c631630b386,AMZN,2026-12-02T16:48:52Z,NONE,0.0,Amazon releases free AI model aimed at Anthropic
+2026-12-02T17:02:01Z,gemini,yh-ceae57edd88b2d0f,AAPL,2026-12-02T16:50:02Z,NONE,0.0,Warren Buffett's Lesson From Holding On as Apple's Stock Price Soared
+2026-12-02T17:02:01Z,gemini,yh-ceae57edd88b2d0f,NVDA,2026-12-02T16:50:02Z,NONE,0.0,Warren Buffett's Lesson From Holding On as Apple's Stock Price Soared
+2026-12-02T17:02:01Z,gemini,yh-56f19bba3fcc77a1,AMD,2026-12-02T16:52:21Z,NONE,0.0,Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?
+2026-12-02T17:02:01Z,gemini,yh-56f19bba3fcc77a1,INTC,2026-12-02T16:52:21Z,DOWN,0.6,Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?
+2026-12-02T17:02:01Z,gemini,yh-56f19bba3fcc77a1,NVDA,2026-12-02T16:52:21Z,DOWN,0.7,Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?
+2026-12-02T17:02:01Z,gemini,yh-1fe92529862d1bb1,BA,2026-12-02T16:53:06Z,NONE,0.0,"Air Taxi Maker Completes Deal For Boeing's Drone, VTOL Subsidiaries"
+2026-12-02T17:02:01Z,gemini,yh-fb9fad4210fa3be5,BA,2026-12-02T16:53:32Z,NONE,0.0,"Joby Aviation Slides 5% as Air Taxi Stocks Retreat; EHang Drops 5%, Archer Aviation Declines 2% Despite Closing Boeing’s Wisk Deal"
+2026-12-02T17:02:01Z,gemini,yh-71e1b8b6cd31adea,SHOP,2026-12-02T16:54:20Z,NONE,0.0,Etsy vs. Shopify: Which Stock Is a Better Buy for 2027?
+2026-12-02T17:02:01Z,gemini,yh-455b456121a917cd,AAPL,2026-12-02T17:00:00Z,NONE,0.0,Warren Buffett's greatest lesson for bitcoin holders
+2026-12-02T17:02:01Z,gemini,yh-455b456121a917cd,HOOD,2026-12-02T17:00:00Z,NONE,0.0,Warren Buffett's greatest lesson for bitcoin holders
+2026-12-02T17:02:01Z,groq,yh-c9bc7c631630b386,AMZN,2026-12-02T16:48:52Z,UP,0.6,Amazon releases free AI model aimed at Anthropic
+2026-12-02T17:02:01Z,groq,yh-ceae57edd88b2d0f,AAPL,2026-12-02T16:50:02Z,NONE,0.9,Warren Buffett's Lesson From Holding On as Apple's Stock Price Soared
+2026-12-02T17:02:01Z,groq,yh-ceae57edd88b2d0f,NVDA,2026-12-02T16:50:02Z,NONE,0.9,Warren Buffett's Lesson From Holding On as Apple's Stock Price Soared
+2026-12-02T17:02:01Z,groq,yh-56f19bba3fcc77a1,AMD,2026-12-02T16:52:21Z,NONE,0.9,Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?
+2026-12-02T17:02:01Z,groq,yh-56f19bba3fcc77a1,INTC,2026-12-02T16:52:21Z,NONE,0.8,Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?
+2026-12-02T17:02:01Z,groq,yh-56f19bba3fcc77a1,NVDA,2026-12-02T16:52:21Z,DOWN,0.55,Intel Is Down 58% From Its 52-Week High. Is INTC Stock Destined to Double in 2027?
+2026-12-02T17:02:01Z,groq,yh-1fe92529862d1bb1,BA,2026-12-02T16:53:06Z,UP,0.6,"Air Taxi Maker Completes Deal For Boeing's Drone, VTOL Subsidiaries"
+2026-12-02T17:02:01Z,groq,yh-fb9fad4210fa3be5,BA,2026-12-02T16:53:32Z,NONE,0.7,"Joby Aviation Slides 5% as Air Taxi Stocks Retreat; EHang Drops 5%, Archer Aviation Declines 2% Despite Closing Boeing’s Wisk Deal"
+2026-12-02T17:02:01Z,groq,yh-71e1b8b6cd31adea,SHOP,2026-12-02T16:54:20Z,NONE,0.9,Etsy vs. Shopify: Which Stock Is a Better Buy for 2027?
+2026-12-02T17:02:01Z,groq,yh-455b456121a917cd,AAPL,2026-12-02T17:00:00Z,NONE,0.9,Warren Buffett's greatest lesson for bitcoin holders
+2026-12-02T17:02:01Z,groq,yh-455b456121a917cd,HOOD,2026-12-02T17:00:00Z,NONE,0.9,Warren Buffett's greatest lesson for bitcoin holders
+2026-12-02T17:05:14Z,gemini,yh-0dc62a567e2501fe,NVDA,2026-12-02T16:20:08Z,UP,0.6,Jensen Huang makes surprise appearance at Nvidia’s biggest conference
+2026-12-02T17:05:14Z,gemini,yh-8e200c320b88b58b,NVDA,2026-12-02T16:40:03Z,DOWN,0.55,NVDA: December 3 Could Be a Crucial Date for Nvidia Stock Fans
+2026-12-02T17:05:14Z,gemini,yh-a0a9827261716659,META,2026-12-02T16:41:45Z,NONE,0.4,Scotiabank Makes Surprising U-Turn on Meta Stock
+2026-12-02T17:05:14Z,gemini,yh-42be822de59c9d0d,AMZN,2026-12-02T16:55:34Z,NONE,0.3,Amazon Revives Bold Financing Strategy Not Used Since 2000
+2026-12-02T17:05:14Z,gemini,yh-eb492fd2f4c6218c,MSFT,2026-12-02T16:57:42Z,NONE,0.4,IREN stock gets a tough reality check from Wall Street
+2026-12-02T17:05:14Z,gemini,yh-eb492fd2f4c6218c,NVDA,2026-12-02T16:57:42Z,NONE,0.5,IREN stock gets a tough reality check from Wall Street
+2026-12-02T17:05:14Z,groq,yh-0dc62a567e2501fe,NVDA,2026-12-02T16:20:08Z,NONE,0.6,Jensen Huang makes surprise appearance at Nvidia’s biggest conference
+2026-12-02T17:05:14Z,groq,yh-8e200c320b88b58b,NVDA,2026-12-02T16:40:03Z,DOWN,0.7,NVDA: December 3 Could Be a Crucial Date for Nvidia Stock Fans
+2026-12-02T17:05:14Z,groq,yh-a0a9827261716659,META,2026-12-02T16:41:45Z,NONE,0.6,Scotiabank Makes Surprising U-Turn on Meta Stock
+2026-12-02T17:05:14Z,groq,yh-42be822de59c9d0d,AMZN,2026-12-02T16:55:34Z,NONE,0.6,Amazon Revives Bold Financing Strategy Not Used Since 2000
+2026-12-02T17:05:14Z,groq,yh-eb492fd2f4c6218c,MSFT,2026-12-02T16:57:42Z,NONE,0.7,IREN stock gets a tough reality check from Wall Street
+2026-12-02T17:05:14Z,groq,yh-eb492fd2f4c6218c,NVDA,2026-12-02T16:57:42Z,NONE,0.7,IREN stock gets a tough reality check from Wall Street
+2026-12-02T17:08:19Z,gemini,yh-f307ca17bcbc87ca,MRVL,2026-12-02T16:41:54Z,NONE,0.8,Why Did Coherent Stock Move?
+2026-12-02T17:08:19Z,gemini,yh-781af9a960788bb9,COIN,2026-12-02T16:48:15Z,NONE,0.7,Is Coinbase Stock Stronger Than It Looks?
+2026-12-02T17:08:19Z,groq,yh-f307ca17bcbc87ca,MRVL,2026-12-02T16:41:54Z,NONE,0.9,Why Did Coherent Stock Move?
+2026-12-02T17:08:19Z,groq,yh-781af9a960788bb9,COIN,2026-12-02T16:48:15Z,UP,0.7,Is Coinbase Stock Stronger Than It Looks?

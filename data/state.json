@@ -1489,9 +1489,37 @@
   "yh-1c72258ef2803693",
   "t:amazon aws ceo matt garman says the ai crunch is getting worse far more demand than supply",
   "yh-6e0744a195023a5c",
-  "t:ford stock drops after 700k cars recalled for possible carbon monoxide leaks"
+  "t:ford stock drops after 700k cars recalled for possible carbon monoxide leaks",
+  "yh-c9bc7c631630b386",
+  "t:amazon releases free ai model aimed at anthropic",
+  "yh-ceae57edd88b2d0f",
+  "t:warren buffett s lesson from holding on as apple s stock price soared",
+  "yh-56f19bba3fcc77a1",
+  "t:intel is down 58 from its 52 week high is intc stock destined to double in 2027",
+  "yh-1fe92529862d1bb1",
+  "t:air taxi maker completes deal for boeing s drone vtol subsidiaries",
+  "yh-fb9fad4210fa3be5",
+  "t:joby aviation slides 5 as air taxi stocks retreat ehang drops 5 archer aviation declines 2 despite closing boeing s wisk deal",
+  "yh-71e1b8b6cd31adea",
+  "t:etsy vs shopify which stock is a better buy for 2027",
+  "yh-455b456121a917cd",
+  "t:warren buffett s greatest lesson for bitcoin holders",
+  "yh-0dc62a567e2501fe",
+  "t:jensen huang makes surprise appearance at nvidia s biggest conference",
+  "yh-8e200c320b88b58b",
+  "t:nvda december 3 could be a crucial date for nvidia stock fans",
+  "yh-a0a9827261716659",
+  "t:scotiabank makes surprising u turn on meta stock",
+  "yh-42be822de59c9d0d",
+  "t:amazon revives bold financing strategy not used since 2000",
+  "yh-eb492fd2f4c6218c",
+  "t:iren stock gets a tough reality check from wall street",
+  "yh-f307ca17bcbc87ca",
+  "t:why did coherent stock move",
+  "yh-781af9a960788bb9",
+  "t:is coinbase stock stronger than it looks"
  ],
- "last_news_check": "2026-12-02T16:57:27Z",
+ "last_news_check": "2026-12-02T17:08:19Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -1976,6 +2004,17 @@
    "entry_time": "2026-12-02T16:55:46Z",
    "entry_price": 48.92,
    "headline": "Moynihan: Commercial Lending \u201cGrew in Every Client Segment.\u201d So Why Did Bank of America\u2019s FICC Revenue Fall 17%?"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "COIN",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-781af9a960788bb9",
+   "entry_time": "2026-12-02T17:08:19Z",
+   "entry_price": 109.06,
+   "headline": "Is Coinbase Stock Stronger Than It Looks?"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -1983,5 +2022,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T16:55:46Z"
+ "yahoo_last": "2026-12-02T17:08:19Z"
 }
