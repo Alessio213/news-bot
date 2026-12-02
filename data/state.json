@@ -1763,9 +1763,29 @@
   "yh-b54fb6bd6da5add6",
   "t:johnson johnson jnj the business problems that troubled buffett",
   "yh-1d803ceb6781489b",
-  "t:walmart wmt why buffett moved on from the retail giant"
+  "t:walmart wmt why buffett moved on from the retail giant",
+  "yh-04931d9e6715c49d",
+  "t:what just happened to constellation energy stock",
+  "yh-2059920a4239ceca",
+  "t:sector update consumer stocks rise in afternoon trading",
+  "yh-85dfabdeeb0f652b",
+  "t:austin campbell says ibm may have had it right with hyperledger as dtcc spreads across chains",
+  "yh-f9bb838446a544d8",
+  "t:sector update healthcare stocks gain wednesday afternoon",
+  "yh-be4c7345c2d2d7d2",
+  "t:claritas rx names healthcare technology executive kevin riley president",
+  "yh-e74e896a65ebd28e",
+  "t:history says steer clear of oracle stock in december",
+  "yh-c2f174c5a9428380",
+  "t:want 6 700 in passive income invest 50 000 in each of these 4 dividend stocks",
+  "yh-574058c8b916783f",
+  "t:marvell 3 key takeaways for long term investors",
+  "yh-29708fd316c7d3c8",
+  "t:3 dividend stocks to gift yourself this holiday season and hold forever",
+  "yh-bbd268e52192a577",
+  "t:after falling 37 in 2026 is rivian rivn stock a buy for 2027"
  ],
- "last_news_check": "2026-12-02T18:45:20Z",
+ "last_news_check": "2026-12-02T18:56:02Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -2371,6 +2391,17 @@
    "entry_time": "2026-12-02T18:43:46Z",
    "entry_price": 267.58,
    "headline": "Johnson & Johnson (JNJ): The Business Problems That Troubled Buffett"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "IBM",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-85dfabdeeb0f652b",
+   "entry_time": "2026-12-02T18:46:52Z",
+   "entry_price": 251.92,
+   "headline": "Austin Campbell Says IBM May Have Had It Right With Hyperledger as DTCC Spreads Across Chains"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -2378,5 +2409,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T18:43:46Z"
+ "yahoo_last": "2026-12-02T18:56:02Z"
 }

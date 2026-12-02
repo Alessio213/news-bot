@@ -3446,3 +3446,23 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T18:43:46Z,groq,yh-60c31e3221c71ce3,WMT,2026-12-02T18:33:58Z,UP,0.6,"Walmart, Not Nvidia, Is the Biggest Holding in This S&P 500 ETF. It Weights Companies by Sales"
 2026-12-02T18:43:46Z,groq,yh-b54fb6bd6da5add6,JNJ,2026-12-02T18:35:02Z,DOWN,0.7,Johnson & Johnson (JNJ): The Business Problems That Troubled Buffett
 2026-12-02T18:43:46Z,groq,yh-1d803ceb6781489b,WMT,2026-12-02T18:36:26Z,DOWN,0.65,Walmart (WMT): Why Buffett Moved On From the Retail Giant
+2026-12-02T18:46:52Z,gemini,yh-04931d9e6715c49d,MRVL,2026-12-02T18:25:24Z,NONE,0.0,What Just Happened To Constellation Energy Stock?
+2026-12-02T18:46:52Z,gemini,yh-2059920a4239ceca,AMZN,2026-12-02T18:39:44Z,NONE,0.0,Sector Update: Consumer Stocks Rise in Afternoon Trading
+2026-12-02T18:46:52Z,gemini,yh-85dfabdeeb0f652b,IBM,2026-12-02T18:40:00Z,NONE,0.0,Austin Campbell Says IBM May Have Had It Right With Hyperledger as DTCC Spreads Across Chains
+2026-12-02T18:46:52Z,gemini,yh-f9bb838446a544d8,LLY,2026-12-02T18:43:23Z,NONE,0.0,Sector Update: Healthcare Stocks Gain Wednesday Afternoon
+2026-12-02T18:46:52Z,groq,yh-04931d9e6715c49d,MRVL,2026-12-02T18:25:24Z,NONE,0.9,What Just Happened To Constellation Energy Stock?
+2026-12-02T18:46:52Z,groq,yh-2059920a4239ceca,AMZN,2026-12-02T18:39:44Z,UP,0.6,Sector Update: Consumer Stocks Rise in Afternoon Trading
+2026-12-02T18:46:52Z,groq,yh-85dfabdeeb0f652b,IBM,2026-12-02T18:40:00Z,UP,0.7,Austin Campbell Says IBM May Have Had It Right With Hyperledger as DTCC Spreads Across Chains
+2026-12-02T18:46:52Z,groq,yh-f9bb838446a544d8,LLY,2026-12-02T18:43:23Z,NONE,0.8,Sector Update: Healthcare Stocks Gain Wednesday Afternoon
+2026-12-02T18:49:55Z,gemini,yh-be4c7345c2d2d7d2,CRM,2026-12-02T18:37:00Z,NONE,0.0,Claritas Rx Names Healthcare Technology Executive Kevin Riley President
+2026-12-02T18:49:55Z,gemini,yh-e74e896a65ebd28e,ORCL,2026-12-02T18:41:46Z,NONE,0.0,History Says Steer Clear of Oracle Stock in December
+2026-12-02T18:49:55Z,groq,yh-be4c7345c2d2d7d2,CRM,2026-12-02T18:37:00Z,NONE,0.9,Claritas Rx Names Healthcare Technology Executive Kevin Riley President
+2026-12-02T18:49:55Z,groq,yh-e74e896a65ebd28e,ORCL,2026-12-02T18:41:46Z,DOWN,0.7,History Says Steer Clear of Oracle Stock in December
+2026-12-02T18:52:59Z,gemini,yh-c2f174c5a9428380,ABT,2026-12-02T18:47:11Z,NONE,0.0,"Want $6,700 In Passive Income? Invest $50,000 In Each of These 4 Dividend Stocks"
+2026-12-02T18:52:59Z,groq,yh-c2f174c5a9428380,ABT,2026-12-02T18:47:11Z,NONE,0.8,"Want $6,700 In Passive Income? Invest $50,000 In Each of These 4 Dividend Stocks"
+2026-12-02T18:56:02Z,gemini,yh-574058c8b916783f,MRVL,2026-12-02T18:43:27Z,NONE,0.0,Marvell: 3 Key Takeaways for Long-Term Investors
+2026-12-02T18:56:02Z,gemini,yh-29708fd316c7d3c8,PG,2026-12-02T18:50:02Z,NONE,0.0,3 Dividend Stocks to Gift Yourself This Holiday Season and Hold Forever
+2026-12-02T18:56:02Z,gemini,yh-bbd268e52192a577,RIVN,2026-12-02T18:50:02Z,NONE,0.0,"After Falling 37% in 2026, Is Rivian (RIVN) Stock a Buy for 2027?"
+2026-12-02T18:56:02Z,groq,yh-574058c8b916783f,MRVL,2026-12-02T18:43:27Z,NONE,0.4,Marvell: 3 Key Takeaways for Long-Term Investors
+2026-12-02T18:56:02Z,groq,yh-29708fd316c7d3c8,PG,2026-12-02T18:50:02Z,NONE,0.6,3 Dividend Stocks to Gift Yourself This Holiday Season and Hold Forever
+2026-12-02T18:56:02Z,groq,yh-bbd268e52192a577,RIVN,2026-12-02T18:50:02Z,NONE,0.55,"After Falling 37% in 2026, Is Rivian (RIVN) Stock a Buy for 2027?"
