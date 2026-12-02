@@ -3508,3 +3508,17 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T19:05:18Z,groq,135228889,GM,2026-12-02T19:03:34Z,UP,0.62,General Motors Announces Plans for Over 30 Vehicle Launches in South America by 2030
 2026-12-02T19:05:18Z,groq,yh-07582de56bba4ecb,AMZN,2026-12-02T18:50:57Z,NONE,0.81,Twitch CEO Dan Clancy steps down after four years
 2026-12-02T19:05:18Z,groq,yh-0e884bdad3cb2ecc,GOOGL,2026-12-02T18:51:34Z,NONE,0.9,"Discovery Loop, founded by ex-Google AI researchers, raises $1.2 billion"
+2026-12-02T19:08:23Z,gemini,yh-913bbd6ac35455e2,GOOGL,2026-12-02T19:07:19Z,UP,0.6,Google rolls out faster voice and translation models ahead of smart glasses launch
+2026-12-02T19:08:23Z,groq,yh-913bbd6ac35455e2,GOOGL,2026-12-02T19:07:19Z,UP,0.73,Google rolls out faster voice and translation models ahead of smart glasses launch
+2026-12-02T19:11:25Z,gemini,yh-4c7f50279ff7c0e0,AMZN,2026-12-02T19:00:10Z,DOWN,0.6,Amazon Taps $13 Billion in Convertible Debt as Zoltan Pozsar Warns AI Boom Is Financing Its Own Collapse
+2026-12-02T19:11:25Z,gemini,yh-793df41b37b26027,PYPL,2026-12-02T19:08:15Z,NONE,0.5,Roundtable 100 analysts rank Duolingo above PayPal
+2026-12-02T19:11:25Z,groq,yh-4c7f50279ff7c0e0,AMZN,2026-12-02T19:00:10Z,DOWN,0.55,Amazon Taps $13 Billion in Convertible Debt as Zoltan Pozsar Warns AI Boom Is Financing Its Own Collapse
+2026-12-02T19:11:25Z,groq,yh-793df41b37b26027,PYPL,2026-12-02T19:08:15Z,DOWN,0.6,Roundtable 100 analysts rank Duolingo above PayPal
+2026-12-02T19:17:30Z,gemini,yh-8bf163786394f764,KO,2026-12-02T19:03:01Z,NONE,0.1,Warren Buffett's Smartest Move After the 1987 Crash Is a Lesson for This Market Sell-Off
+2026-12-02T19:17:30Z,gemini,yh-55b2091dde309b89,INTC,2026-12-02T19:03:02Z,NONE,0.2,Why Is Intel Stock Dropping Today?
+2026-12-02T19:17:30Z,gemini,yh-55b2091dde309b89,TSLA,2026-12-02T19:03:02Z,NONE,0.1,Why Is Intel Stock Dropping Today?
+2026-12-02T19:17:30Z,gemini,yh-4942d97457eb0a19,NVDA,2026-12-02T19:07:44Z,NONE,0.1,MongoDB Stock Price Falls as More Developers Let AI Pick Their Database
+2026-12-02T19:17:30Z,groq,yh-8bf163786394f764,KO,2026-12-02T19:03:01Z,NONE,0.8,Warren Buffett's Smartest Move After the 1987 Crash Is a Lesson for This Market Sell-Off
+2026-12-02T19:17:30Z,groq,yh-55b2091dde309b89,INTC,2026-12-02T19:03:02Z,NONE,0.75,Why Is Intel Stock Dropping Today?
+2026-12-02T19:17:30Z,groq,yh-55b2091dde309b89,TSLA,2026-12-02T19:03:02Z,NONE,0.9,Why Is Intel Stock Dropping Today?
+2026-12-02T19:17:30Z,groq,yh-4942d97457eb0a19,NVDA,2026-12-02T19:07:44Z,NONE,0.85,MongoDB Stock Price Falls as More Developers Let AI Pick Their Database

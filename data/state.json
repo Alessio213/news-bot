@@ -1823,9 +1823,21 @@
   "yh-07582de56bba4ecb",
   "t:twitch ceo dan clancy steps down after four years",
   "yh-0e884bdad3cb2ecc",
-  "t:discovery loop founded by ex google ai researchers raises 1 2 billion"
+  "t:discovery loop founded by ex google ai researchers raises 1 2 billion",
+  "yh-913bbd6ac35455e2",
+  "t:google rolls out faster voice and translation models ahead of smart glasses launch",
+  "yh-4c7f50279ff7c0e0",
+  "t:amazon taps 13 billion in convertible debt as zoltan pozsar warns ai boom is financing its own collapse",
+  "yh-793df41b37b26027",
+  "t:roundtable 100 analysts rank duolingo above paypal",
+  "yh-8bf163786394f764",
+  "t:warren buffett s smartest move after the 1987 crash is a lesson for this market sell off",
+  "yh-55b2091dde309b89",
+  "t:why is intel stock dropping today",
+  "yh-4942d97457eb0a19",
+  "t:mongodb stock price falls as more developers let ai pick their database"
  ],
- "last_news_check": "2026-12-02T19:06:51Z",
+ "last_news_check": "2026-12-02T19:17:30Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -2460,5 +2472,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T19:05:18Z"
+ "yahoo_last": "2026-12-02T19:17:30Z"
 }
