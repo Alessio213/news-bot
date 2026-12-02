@@ -3466,3 +3466,45 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T18:56:02Z,groq,yh-574058c8b916783f,MRVL,2026-12-02T18:43:27Z,NONE,0.4,Marvell: 3 Key Takeaways for Long-Term Investors
 2026-12-02T18:56:02Z,groq,yh-29708fd316c7d3c8,PG,2026-12-02T18:50:02Z,NONE,0.6,3 Dividend Stocks to Gift Yourself This Holiday Season and Hold Forever
 2026-12-02T18:56:02Z,groq,yh-bbd268e52192a577,RIVN,2026-12-02T18:50:02Z,NONE,0.55,"After Falling 37% in 2026, Is Rivian (RIVN) Stock a Buy for 2027?"
+2026-12-02T18:59:07Z,gemini,yh-e1b4fc881766c350,NVDA,2026-12-02T18:55:47Z,NONE,0.8,Update: US Equity Indexes Mixed Amid Rotation Into Defensive Sectors While Treasury Yields Rise With Crude Oil
+2026-12-02T18:59:07Z,groq,yh-e1b4fc881766c350,NVDA,2026-12-02T18:55:47Z,NONE,0.9,Update: US Equity Indexes Mixed Amid Rotation Into Defensive Sectors While Treasury Yields Rise With Crude Oil
+2026-12-02T19:02:10Z,gemini,135226245,JNJ,2026-12-02T19:01:18Z,NONE,0.0,Johnson & Johnson Innovative Medicine Reports Results from 'Officina delle Competenze' Project in Italy
+2026-12-02T19:02:10Z,gemini,135226247,MU,2026-12-02T19:01:21Z,NONE,0.0,Micron Technology Named a Top 25 Patent Holder in IFI S&P 100 Ranking
+2026-12-02T19:02:10Z,gemini,135226248,CRWD,2026-12-02T19:01:22Z,NONE,0.0,CrowdStrike Named a Leader in 2026 Gartner Magic Quadrants for ISOC and SIEM
+2026-12-02T19:02:10Z,gemini,135226255,PG,2026-12-02T19:01:29Z,NONE,0.0,Pepto Bismol Announces Partnership with NFL Player Dexter Lawrence
+2026-12-02T19:02:10Z,gemini,135226258,AMZN,2026-12-02T19:01:31Z,NONE,0.0,PointFive Signs Business Plan Agreement with AWS
+2026-12-02T19:02:10Z,gemini,135226259,AMZN,2026-12-02T19:01:31Z,NONE,0.0,Tatari Integrates Amazon Sales Measurement for TV Advertisers
+2026-12-02T19:02:10Z,gemini,135226260,MSFT,2026-12-02T19:01:32Z,NONE,0.0,Microsoft Evaluates Energy Investments in Mexico for Data Center Operations
+2026-12-02T19:02:10Z,gemini,135226261,NFLX,2026-12-02T19:01:33Z,NONE,0.0,"Netflix Resolves Global Intellectual Property Dispute with DivX, LLC"
+2026-12-02T19:02:10Z,gemini,135226262,COIN,2026-12-02T19:01:33Z,NONE,0.0,Virtune Completes Quarterly Rebalancing of Coinbase 50 Index ETP
+2026-12-02T19:02:10Z,gemini,135226266,F,2026-12-02T19:01:36Z,DOWN,0.65,"Ford Recalls Over 704,000 SUVs Over Carbon Monoxide Leak Risk"
+2026-12-02T19:02:10Z,gemini,135226270,PEP,2026-12-02T19:01:38Z,DOWN,0.55,Regal Entertainment to Switch from PepsiCo to Coca-Cola
+2026-12-02T19:02:10Z,gemini,yh-2c9207c0a458b605,MSTR,2026-12-02T18:31:32Z,NONE,0.0,Wall Street Is Rethinking Its Crypto Strategy Heading Into 2027
+2026-12-02T19:02:10Z,gemini,yh-b56cacc791d20277,AMD,2026-12-02T18:35:12Z,UP,0.7,Waymo signs multiyear AMD deal for autonomous driving compute
+2026-12-02T19:02:10Z,gemini,yh-b56cacc791d20277,GOOGL,2026-12-02T18:35:12Z,NONE,0.0,Waymo signs multiyear AMD deal for autonomous driving compute
+2026-12-02T19:02:10Z,gemini,yh-e683712c4ead72f5,BAC,2026-12-02T18:44:00Z,NONE,0.0,"Box’s growth acceleration strengthens AI investment case, says BofA"
+2026-12-02T19:02:10Z,gemini,yh-b2bcd9453fcb2b57,F,2026-12-02T18:53:41Z,NONE,0.0,How investors should think about niche ETFs
+2026-12-02T19:02:10Z,groq,135226245,JNJ,2026-12-02T19:01:18Z,NONE,0.75,Johnson & Johnson Innovative Medicine Reports Results from 'Officina delle Competenze' Project in Italy
+2026-12-02T19:02:10Z,groq,135226247,MU,2026-12-02T19:01:21Z,UP,0.6,Micron Technology Named a Top 25 Patent Holder in IFI S&P 100 Ranking
+2026-12-02T19:02:10Z,groq,135226248,CRWD,2026-12-02T19:01:22Z,UP,0.75,CrowdStrike Named a Leader in 2026 Gartner Magic Quadrants for ISOC and SIEM
+2026-12-02T19:02:10Z,groq,135226255,PG,2026-12-02T19:01:29Z,NONE,0.8,Pepto Bismol Announces Partnership with NFL Player Dexter Lawrence
+2026-12-02T19:02:10Z,groq,135226258,AMZN,2026-12-02T19:01:31Z,NONE,0.85,PointFive Signs Business Plan Agreement with AWS
+2026-12-02T19:02:10Z,groq,135226259,AMZN,2026-12-02T19:01:31Z,UP,0.55,Tatari Integrates Amazon Sales Measurement for TV Advertisers
+2026-12-02T19:02:10Z,groq,135226260,MSFT,2026-12-02T19:01:32Z,NONE,0.8,Microsoft Evaluates Energy Investments in Mexico for Data Center Operations
+2026-12-02T19:02:10Z,groq,135226261,NFLX,2026-12-02T19:01:33Z,UP,0.7,"Netflix Resolves Global Intellectual Property Dispute with DivX, LLC"
+2026-12-02T19:02:10Z,groq,135226262,COIN,2026-12-02T19:01:33Z,NONE,0.9,Virtune Completes Quarterly Rebalancing of Coinbase 50 Index ETP
+2026-12-02T19:02:10Z,groq,135226266,F,2026-12-02T19:01:36Z,DOWN,0.8,"Ford Recalls Over 704,000 SUVs Over Carbon Monoxide Leak Risk"
+2026-12-02T19:02:10Z,groq,135226270,PEP,2026-12-02T19:01:38Z,DOWN,0.7,Regal Entertainment to Switch from PepsiCo to Coca-Cola
+2026-12-02T19:02:10Z,groq,yh-2c9207c0a458b605,MSTR,2026-12-02T18:31:32Z,NONE,0.85,Wall Street Is Rethinking Its Crypto Strategy Heading Into 2027
+2026-12-02T19:02:10Z,groq,yh-b56cacc791d20277,AMD,2026-12-02T18:35:12Z,UP,0.75,Waymo signs multiyear AMD deal for autonomous driving compute
+2026-12-02T19:02:10Z,groq,yh-b56cacc791d20277,GOOGL,2026-12-02T18:35:12Z,NONE,0.85,Waymo signs multiyear AMD deal for autonomous driving compute
+2026-12-02T19:02:10Z,groq,yh-e683712c4ead72f5,BAC,2026-12-02T18:44:00Z,NONE,0.9,"Box’s growth acceleration strengthens AI investment case, says BofA"
+2026-12-02T19:02:10Z,groq,yh-b2bcd9453fcb2b57,F,2026-12-02T18:53:41Z,NONE,0.9,How investors should think about niche ETFs
+2026-12-02T19:03:47Z,gemini,135227583,META,2026-12-02T19:02:22Z,NONE,0.3,Meta Deepens Instagram Integration in Facebook Dating and Adds AI Assistant Features
+2026-12-02T19:03:47Z,groq,135227583,META,2026-12-02T19:02:22Z,UP,0.65,Meta Deepens Instagram Integration in Facebook Dating and Adds AI Assistant Features
+2026-12-02T19:05:18Z,gemini,135228889,GM,2026-12-02T19:03:34Z,UP,0.55,General Motors Announces Plans for Over 30 Vehicle Launches in South America by 2030
+2026-12-02T19:05:18Z,gemini,yh-07582de56bba4ecb,AMZN,2026-12-02T18:50:57Z,NONE,0.4,Twitch CEO Dan Clancy steps down after four years
+2026-12-02T19:05:18Z,gemini,yh-0e884bdad3cb2ecc,GOOGL,2026-12-02T18:51:34Z,NONE,0.6,"Discovery Loop, founded by ex-Google AI researchers, raises $1.2 billion"
+2026-12-02T19:05:18Z,groq,135228889,GM,2026-12-02T19:03:34Z,UP,0.62,General Motors Announces Plans for Over 30 Vehicle Launches in South America by 2030
+2026-12-02T19:05:18Z,groq,yh-07582de56bba4ecb,AMZN,2026-12-02T18:50:57Z,NONE,0.81,Twitch CEO Dan Clancy steps down after four years
+2026-12-02T19:05:18Z,groq,yh-0e884bdad3cb2ecc,GOOGL,2026-12-02T18:51:34Z,NONE,0.9,"Discovery Loop, founded by ex-Google AI researchers, raises $1.2 billion"
