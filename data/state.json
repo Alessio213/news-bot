@@ -1847,9 +1847,33 @@
   "yh-d8adae355a1c13e2",
   "t:the children s place is closing stores after bankruptcy filing including 8 in tennessee",
   "yh-9ed14c61b39b4022",
-  "t:salesforce s earnings need to prove ai won t eat its lunch"
+  "t:salesforce s earnings need to prove ai won t eat its lunch",
+  "yh-bf208f67ed90d047",
+  "t:if you d invested 1 000 in bloom energy 8 years ago here s what you d have today",
+  "yh-e93376cd73610336",
+  "t:realty income yields 5 2 and cuts you 12 checks a year here s why it s a buy in december",
+  "yh-005785b76cf1a44d",
+  "t:okta s record deals highlight accelerating growth",
+  "yh-063d89a2812240b3",
+  "t:what to watch when broadcom reports on dec 9",
+  "yh-7cfd9202325bf2fa",
+  "t:here s how many shares of nvidia you d need for 10 000 in dividends",
+  "yh-a754164820ba62b4",
+  "t:berkshire could drop 99 and still beat the s p buffett s lesson",
+  "yh-b8ba9b475c3c0970",
+  "t:top midday decliners",
+  "yh-15326b5bbf061a78",
+  "t:ai partnership altering the investment case for palantir stock pltr",
+  "yh-2f0742bfc0f3548b",
+  "t:microsoft msft is under fresh pressure in ai office software",
+  "yh-e04ad0399a771129",
+  "t:jensen huang admitted there s turmoil at nvidia should investors worry",
+  "yh-aadd9160229f20ef",
+  "t:meet the dividend king yielding more than twice as much as the s p 500 it has raised its payout for 50 straight years",
+  "yh-bb3367d223933c2a",
+  "t:tech layoffs are huge and getting huger"
  ],
- "last_news_check": "2026-12-02T19:28:13Z",
+ "last_news_check": "2026-12-02T19:38:55Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -2477,6 +2501,17 @@
    "entry_time": "2026-12-02T19:02:10Z",
    "entry_price": 463.86,
    "headline": "Waymo signs multiyear AMD deal for autonomous driving compute"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "PLTR",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-15326b5bbf061a78",
+   "entry_time": "2026-12-02T19:35:52Z",
+   "entry_price": 182.13,
+   "headline": "AI Partnership Altering The Investment Case For Palantir Stock (PLTR)?"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -2484,5 +2519,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T19:26:39Z"
+ "yahoo_last": "2026-12-02T19:38:55Z"
 }
