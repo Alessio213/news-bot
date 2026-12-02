@@ -3180,3 +3180,35 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T17:29:49Z,groq,yh-3f42229b5744df88,BABA,2026-12-02T17:19:49Z,NONE,0.9,Top Midday Stories: Huang Acknowledges Nvidia Chip Diversions to China; 'Oracle of Omaha' Warren Buffett Dies at 96
 2026-12-02T17:29:49Z,groq,yh-3f42229b5744df88,NVDA,2026-12-02T17:19:49Z,NONE,0.8,Top Midday Stories: Huang Acknowledges Nvidia Chip Diversions to China; 'Oracle of Omaha' Warren Buffett Dies at 96
 2026-12-02T17:29:49Z,groq,yh-672910442f10eeb2,MA,2026-12-02T17:27:03Z,NONE,0.85,"Black Friday Sales Growth Mainly Driven by Inflation, Wedbush Says"
+2026-12-02T17:32:58Z,gemini,135120891,COST,2026-12-02T17:31:54Z,NONE,0.8,Costain Group PLC CEO Exercises and Retains Share Options
+2026-12-02T17:32:58Z,gemini,yh-d1020ffb016f8cfc,QBTS,2026-12-02T17:12:15Z,UP,0.6,D Wave Quantum (QBTS) Enters Biological Discovery Through A New Partnership
+2026-12-02T17:32:58Z,gemini,yh-9cb86dbdc5884440,LLY,2026-12-02T17:12:29Z,NONE,0.9,Why ETFs Could Make Sense For Eli Lilly Investors Now
+2026-12-02T17:32:58Z,gemini,yh-ce5128b14f589a6c,AMD,2026-12-02T17:13:39Z,UP,0.6,Advanced Micro Devices (AMD) Expands AI Push With Helios Rack And New EPYC Servers
+2026-12-02T17:32:58Z,gemini,yh-73ae4ef763e715c8,PEP,2026-12-02T17:17:22Z,NONE,0.7,What Does PepsiCo (PEP) Efficiency Plan Mean For Growth And Margins?
+2026-12-02T17:32:58Z,gemini,yh-22eaebd21d650233,AMZN,2026-12-02T17:18:25Z,NONE,0.7,Blackstone Trust Plans $720M CMBS for Amazon Data Centers
+2026-12-02T17:32:58Z,gemini,yh-f9a966cae42c1211,COIN,2026-12-02T17:28:11Z,NONE,0.9,Coinbase has some love advice for crypto investors
+2026-12-02T17:32:58Z,groq,135120891,COST,2026-12-02T17:31:54Z,NONE,0.2,Costain Group PLC CEO Exercises and Retains Share Options
+2026-12-02T17:32:58Z,groq,yh-d1020ffb016f8cfc,QBTS,2026-12-02T17:12:15Z,UP,0.7,D Wave Quantum (QBTS) Enters Biological Discovery Through A New Partnership
+2026-12-02T17:32:58Z,groq,yh-9cb86dbdc5884440,LLY,2026-12-02T17:12:29Z,NONE,0.9,Why ETFs Could Make Sense For Eli Lilly Investors Now
+2026-12-02T17:32:58Z,groq,yh-ce5128b14f589a6c,AMD,2026-12-02T17:13:39Z,UP,0.8,Advanced Micro Devices (AMD) Expands AI Push With Helios Rack And New EPYC Servers
+2026-12-02T17:32:58Z,groq,yh-73ae4ef763e715c8,PEP,2026-12-02T17:17:22Z,UP,0.6,What Does PepsiCo (PEP) Efficiency Plan Mean For Growth And Margins?
+2026-12-02T17:32:58Z,groq,yh-22eaebd21d650233,AMZN,2026-12-02T17:18:25Z,NONE,0.8,Blackstone Trust Plans $720M CMBS for Amazon Data Centers
+2026-12-02T17:32:58Z,groq,yh-f9a966cae42c1211,COIN,2026-12-02T17:28:11Z,NONE,0.9,Coinbase has some love advice for crypto investors
+2026-12-02T17:36:04Z,gemini,yh-208558d51b6301a7,MU,2026-12-02T17:22:26Z,NONE,0.4,Micron Stock Just Had Its Worst November Since 2008. Time to Buy the Dip?
+2026-12-02T17:36:04Z,gemini,yh-97d733af089a0c4e,KO,2026-12-02T17:23:13Z,UP,0.65,PepsiCo beverage headwinds deepen as Regal switches pouring rights to Coke
+2026-12-02T17:36:04Z,gemini,yh-97d733af089a0c4e,PEP,2026-12-02T17:23:13Z,DOWN,0.65,PepsiCo beverage headwinds deepen as Regal switches pouring rights to Coke
+2026-12-02T17:36:04Z,gemini,yh-aedfce46e154c717,MSTR,2026-12-02T17:23:39Z,NONE,0.0,Renaissance Investment Management Sold Copart (CPRT) Amid Rising Competition
+2026-12-02T17:36:04Z,gemini,yh-720229477ccaeaae,TSLA,2026-12-02T17:25:02Z,NONE,0.1,Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced
+2026-12-02T17:36:04Z,gemini,yh-324a9730d6440499,MRVL,2026-12-02T17:29:02Z,UP,0.7,Marvell (MRVL) Q3 2027 Earnings Call Transcript
+2026-12-02T17:36:04Z,gemini,yh-1c315add4d59c502,MSTR,2026-12-02T17:31:23Z,NONE,0.0,Jabil (JBL) Declined in Q3 Despite a Favorable Earnings Report
+2026-12-02T17:36:04Z,groq,yh-208558d51b6301a7,MU,2026-12-02T17:22:26Z,DOWN,0.7,Micron Stock Just Had Its Worst November Since 2008. Time to Buy the Dip?
+2026-12-02T17:36:04Z,groq,yh-97d733af089a0c4e,KO,2026-12-02T17:23:13Z,UP,0.75,PepsiCo beverage headwinds deepen as Regal switches pouring rights to Coke
+2026-12-02T17:36:04Z,groq,yh-97d733af089a0c4e,PEP,2026-12-02T17:23:13Z,DOWN,0.8,PepsiCo beverage headwinds deepen as Regal switches pouring rights to Coke
+2026-12-02T17:36:04Z,groq,yh-aedfce46e154c717,MSTR,2026-12-02T17:23:39Z,NONE,0.9,Renaissance Investment Management Sold Copart (CPRT) Amid Rising Competition
+2026-12-02T17:36:04Z,groq,yh-720229477ccaeaae,TSLA,2026-12-02T17:25:02Z,NONE,0.85,Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced
+2026-12-02T17:36:04Z,groq,yh-324a9730d6440499,MRVL,2026-12-02T17:29:02Z,UP,0.85,Marvell (MRVL) Q3 2027 Earnings Call Transcript
+2026-12-02T17:36:04Z,groq,yh-1c315add4d59c502,MSTR,2026-12-02T17:31:23Z,NONE,0.9,Jabil (JBL) Declined in Q3 Despite a Favorable Earnings Report
+2026-12-02T17:39:09Z,gemini,yh-4c1be71f2bd38ff1,BA,2026-12-02T17:24:20Z,DOWN,0.6,A Memo To Boeing's Airplane Team About Its Losses
+2026-12-02T17:39:09Z,gemini,yh-6029c0f7a0c26440,KO,2026-12-02T17:27:41Z,NONE,0.9,How Warren Buffett Helped Inspire GuruFocus
+2026-12-02T17:39:09Z,groq,yh-4c1be71f2bd38ff1,BA,2026-12-02T17:24:20Z,DOWN,0.65,A Memo To Boeing's Airplane Team About Its Losses
+2026-12-02T17:39:09Z,groq,yh-6029c0f7a0c26440,KO,2026-12-02T17:27:41Z,NONE,0.9,How Warren Buffett Helped Inspire GuruFocus

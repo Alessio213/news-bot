@@ -1577,9 +1577,39 @@
   "yh-3f42229b5744df88",
   "t:top midday stories huang acknowledges nvidia chip diversions to china oracle of omaha warren buffett dies at 96",
   "yh-672910442f10eeb2",
-  "t:black friday sales growth mainly driven by inflation wedbush says"
+  "t:black friday sales growth mainly driven by inflation wedbush says",
+  "135120891",
+  "t:costain group plc ceo exercises and retains share options",
+  "yh-d1020ffb016f8cfc",
+  "t:d wave quantum qbts enters biological discovery through a new partnership",
+  "yh-9cb86dbdc5884440",
+  "t:why etfs could make sense for eli lilly investors now",
+  "yh-ce5128b14f589a6c",
+  "t:advanced micro devices amd expands ai push with helios rack and new epyc servers",
+  "yh-73ae4ef763e715c8",
+  "t:what does pepsico pep efficiency plan mean for growth and margins",
+  "yh-22eaebd21d650233",
+  "t:blackstone trust plans 720m cmbs for amazon data centers",
+  "yh-f9a966cae42c1211",
+  "t:coinbase has some love advice for crypto investors",
+  "yh-208558d51b6301a7",
+  "t:micron stock just had its worst november since 2008 time to buy the dip",
+  "yh-97d733af089a0c4e",
+  "t:pepsico beverage headwinds deepen as regal switches pouring rights to coke",
+  "yh-aedfce46e154c717",
+  "t:renaissance investment management sold copart cprt amid rising competition",
+  "yh-720229477ccaeaae",
+  "t:prediction this is what tesla stock will do the day a spacex merger is announced",
+  "yh-324a9730d6440499",
+  "t:marvell mrvl q3 2027 earnings call transcript",
+  "yh-1c315add4d59c502",
+  "t:jabil jbl declined in q3 despite a favorable earnings report",
+  "yh-4c1be71f2bd38ff1",
+  "t:a memo to boeing s airplane team about its losses",
+  "yh-6029c0f7a0c26440",
+  "t:how warren buffett helped inspire gurufocus"
  ],
- "last_news_check": "2026-12-02T17:29:49Z",
+ "last_news_check": "2026-12-02T17:40:41Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -2130,6 +2160,28 @@
    "entry_time": "2026-12-02T17:29:49Z",
    "entry_price": 142.175,
    "headline": "Shopify Merchants \u201cSmashed Records\u201d With $18.1 Billion in Black Friday Weekend Sales"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "QBTS",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-d1020ffb016f8cfc",
+   "entry_time": "2026-12-02T17:32:58Z",
+   "entry_price": 8.97,
+   "headline": "D Wave Quantum (QBTS) Enters Biological Discovery Through A New Partnership"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "PEP",
+   "label": "DOWN",
+   "confidence": 0.8,
+   "news_id": "yh-97d733af089a0c4e",
+   "entry_time": "2026-12-02T17:36:04Z",
+   "entry_price": 142.8,
+   "headline": "PepsiCo beverage headwinds deepen as Regal switches pouring rights to Coke"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -2137,5 +2189,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T17:29:49Z"
+ "yahoo_last": "2026-12-02T17:39:09Z"
 }
