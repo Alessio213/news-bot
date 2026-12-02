@@ -2749,3 +2749,71 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T15:50:17Z,groq,yh-300a77691af56097,NVDA,2026-12-02T15:29:27Z,DOWN,0.85,Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of “Willful Blindness”
 2026-12-02T15:50:17Z,groq,yh-857eddbdeb252c86,NIO,2026-12-02T15:42:30Z,NONE,0.9,Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading
 2026-12-02T15:50:17Z,groq,yh-3cc004700b321a82,NVDA,2026-12-02T15:45:06Z,NONE,0.6,Leopold Aschenbrenner Predicts AI Could Destroy Nvidia and ASML. Joseph Carlson Says He's Overlooking One Crucial Thing
+2026-12-02T15:53:26Z,gemini,yh-26a1a6b3a16fb7c3,AXP,2026-12-02T14:58:19Z,NONE,0.0,The personal values that made Warren Buffett so beloved
+2026-12-02T15:53:26Z,gemini,yh-cbc1ba516964dfc2,NVDA,2026-12-02T15:09:51Z,DOWN,0.6,Nvidia's Huang Acknowledges Chips Diverted to China
+2026-12-02T15:53:26Z,gemini,yh-2554fe1a9be9ca63,NVDA,2026-12-02T15:45:15Z,DOWN,0.5,CEO Jensen Huang Reportedly Just Made a Startling Revelation. Here’s How It Could Impact Nvidia Stock
+2026-12-02T15:53:26Z,gemini,yh-75ea9620f1e1a97c,NVDA,2026-12-02T15:46:48Z,NONE,0.0,Nvidia Falls After CEO's Marathon Interview With Lawmakers
+2026-12-02T15:53:26Z,gemini,yh-77c26db866b98e74,NVDA,2026-12-02T15:51:30Z,NONE,0.0,What Nvidia's Jensen Huang can learn from Warren Buffett about succession planning
+2026-12-02T15:53:26Z,groq,yh-26a1a6b3a16fb7c3,AXP,2026-12-02T14:58:19Z,NONE,0.8,The personal values that made Warren Buffett so beloved
+2026-12-02T15:53:26Z,groq,yh-cbc1ba516964dfc2,NVDA,2026-12-02T15:09:51Z,DOWN,0.85,Nvidia's Huang Acknowledges Chips Diverted to China
+2026-12-02T15:53:26Z,groq,yh-2554fe1a9be9ca63,NVDA,2026-12-02T15:45:15Z,DOWN,0.6,CEO Jensen Huang Reportedly Just Made a Startling Revelation. Here’s How It Could Impact Nvidia Stock
+2026-12-02T15:53:26Z,groq,yh-75ea9620f1e1a97c,NVDA,2026-12-02T15:46:48Z,DOWN,0.9,Nvidia Falls After CEO's Marathon Interview With Lawmakers
+2026-12-02T15:53:26Z,groq,yh-77c26db866b98e74,NVDA,2026-12-02T15:51:30Z,NONE,0.8,What Nvidia's Jensen Huang can learn from Warren Buffett about succession planning
+2026-12-02T15:56:30Z,gemini,yh-258e2f174c008b3a,NVDA,2026-12-02T15:37:57Z,NONE,1.0,Macy’s Fixed Stores Did Worse Than The Ones It Didn’t Fix
+2026-12-02T15:56:30Z,gemini,yh-c3d4c193d7bf26a5,INTC,2026-12-02T15:40:59Z,NONE,0.8,USA Inc. could become Nvidia's next big shareholder
+2026-12-02T15:56:30Z,gemini,yh-c3d4c193d7bf26a5,NVDA,2026-12-02T15:40:59Z,NONE,0.6,USA Inc. could become Nvidia's next big shareholder
+2026-12-02T15:56:30Z,gemini,yh-fbbc5f0dcd0197d8,GOOGL,2026-12-02T15:42:02Z,NONE,1.0,Alphabet Has 95% of Its Investment Portfolio in 1 Incredible AI Stock
+2026-12-02T15:56:30Z,gemini,yh-5eccb8bb35921cd6,F,2026-12-02T15:44:31Z,DOWN,0.75,"Ford recalls 700,000 vehicles due to potential deadly toxic fumes"
+2026-12-02T15:56:30Z,gemini,yh-6e7c195c21ae848b,AMD,2026-12-02T15:45:01Z,NONE,1.0,AMD Dipped 10% Lower Over 6 Months: One Analyst Predicts 50% Gains to Come Within the Next Year
+2026-12-02T15:56:30Z,gemini,yh-6e7c195c21ae848b,INTC,2026-12-02T15:45:01Z,NONE,1.0,AMD Dipped 10% Lower Over 6 Months: One Analyst Predicts 50% Gains to Come Within the Next Year
+2026-12-02T15:56:30Z,gemini,yh-6e7c195c21ae848b,NVDA,2026-12-02T15:45:01Z,NONE,1.0,AMD Dipped 10% Lower Over 6 Months: One Analyst Predicts 50% Gains to Come Within the Next Year
+2026-12-02T15:56:30Z,gemini,yh-31078e0379f21a28,AMD,2026-12-02T15:45:50Z,NONE,1.0,Cerebras Racks Own High-Speed Inference While AMD Scales $8.55B in Data-Center Sales
+2026-12-02T15:56:30Z,gemini,yh-2c1973cba3985e22,AMZN,2026-12-02T15:48:21Z,NONE,1.0,"Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price"
+2026-12-02T15:56:30Z,gemini,yh-2c1973cba3985e22,NVDA,2026-12-02T15:48:21Z,NONE,1.0,"Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price"
+2026-12-02T15:56:30Z,gemini,yh-ea031c48f24a36bc,INTC,2026-12-02T15:53:38Z,UP,0.65,"Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says"
+2026-12-02T15:56:30Z,gemini,yh-ea031c48f24a36bc,NVDA,2026-12-02T15:53:38Z,NONE,1.0,"Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says"
+2026-12-02T15:56:30Z,gemini,yh-ea031c48f24a36bc,TSLA,2026-12-02T15:53:38Z,NONE,0.7,"Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says"
+2026-12-02T15:56:30Z,groq,yh-258e2f174c008b3a,NVDA,2026-12-02T15:37:57Z,NONE,0.9,Macy’s Fixed Stores Did Worse Than The Ones It Didn’t Fix
+2026-12-02T15:56:30Z,groq,yh-c3d4c193d7bf26a5,INTC,2026-12-02T15:40:59Z,NONE,0.85,USA Inc. could become Nvidia's next big shareholder
+2026-12-02T15:56:30Z,groq,yh-c3d4c193d7bf26a5,NVDA,2026-12-02T15:40:59Z,UP,0.6,USA Inc. could become Nvidia's next big shareholder
+2026-12-02T15:56:30Z,groq,yh-fbbc5f0dcd0197d8,GOOGL,2026-12-02T15:42:02Z,UP,0.65,Alphabet Has 95% of Its Investment Portfolio in 1 Incredible AI Stock
+2026-12-02T15:56:30Z,groq,yh-5eccb8bb35921cd6,F,2026-12-02T15:44:31Z,DOWN,0.9,"Ford recalls 700,000 vehicles due to potential deadly toxic fumes"
+2026-12-02T15:56:30Z,groq,yh-6e7c195c21ae848b,AMD,2026-12-02T15:45:01Z,NONE,0.7,AMD Dipped 10% Lower Over 6 Months: One Analyst Predicts 50% Gains to Come Within the Next Year
+2026-12-02T15:56:30Z,groq,yh-6e7c195c21ae848b,INTC,2026-12-02T15:45:01Z,NONE,0.9,AMD Dipped 10% Lower Over 6 Months: One Analyst Predicts 50% Gains to Come Within the Next Year
+2026-12-02T15:56:30Z,groq,yh-6e7c195c21ae848b,NVDA,2026-12-02T15:45:01Z,NONE,0.9,AMD Dipped 10% Lower Over 6 Months: One Analyst Predicts 50% Gains to Come Within the Next Year
+2026-12-02T15:56:30Z,groq,yh-31078e0379f21a28,AMD,2026-12-02T15:45:50Z,UP,0.7,Cerebras Racks Own High-Speed Inference While AMD Scales $8.55B in Data-Center Sales
+2026-12-02T15:56:30Z,groq,yh-2c1973cba3985e22,AMZN,2026-12-02T15:48:21Z,NONE,0.9,"Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price"
+2026-12-02T15:56:30Z,groq,yh-2c1973cba3985e22,NVDA,2026-12-02T15:48:21Z,NONE,0.75,"Cerebras Stock Jumps 17% on an Nvidia Deal, but It’s Still Far Below Its $185 IPO Price"
+2026-12-02T15:56:30Z,groq,yh-ea031c48f24a36bc,INTC,2026-12-02T15:53:38Z,UP,0.65,"Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says"
+2026-12-02T15:56:30Z,groq,yh-ea031c48f24a36bc,NVDA,2026-12-02T15:53:38Z,NONE,0.9,"Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says"
+2026-12-02T15:56:30Z,groq,yh-ea031c48f24a36bc,TSLA,2026-12-02T15:53:38Z,NONE,0.7,"Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says"
+2026-12-02T15:59:37Z,gemini,yh-f3842affb0acba83,MCD,2026-12-02T15:38:35Z,NONE,0.0,"Gas, Beef, Coffee: Prices Most Likely To Fall Next"
+2026-12-02T15:59:37Z,gemini,yh-f3842affb0acba83,XOM,2026-12-02T15:38:35Z,NONE,0.0,"Gas, Beef, Coffee: Prices Most Likely To Fall Next"
+2026-12-02T15:59:37Z,gemini,yh-57fb7fb0f0aab58f,UNH,2026-12-02T15:40:42Z,NONE,0.0,Health Care Prices Rose 51%. Why Did Bills Double?
+2026-12-02T15:59:37Z,gemini,yh-97a3f9543ac63e45,META,2026-12-02T15:42:49Z,NONE,0.0,Do You Really Understand Meta Stock's Risk?
+2026-12-02T15:59:37Z,gemini,yh-bbe4601cc442b4b6,AMD,2026-12-02T15:48:58Z,DOWN,0.6,Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines
+2026-12-02T15:59:37Z,gemini,yh-bbe4601cc442b4b6,INTC,2026-12-02T15:48:58Z,DOWN,0.7,Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines
+2026-12-02T15:59:37Z,gemini,yh-bbe4601cc442b4b6,NVDA,2026-12-02T15:48:58Z,DOWN,0.7,Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines
+2026-12-02T15:59:37Z,groq,yh-f3842affb0acba83,MCD,2026-12-02T15:38:35Z,NONE,0.6,"Gas, Beef, Coffee: Prices Most Likely To Fall Next"
+2026-12-02T15:59:37Z,groq,yh-f3842affb0acba83,XOM,2026-12-02T15:38:35Z,NONE,0.6,"Gas, Beef, Coffee: Prices Most Likely To Fall Next"
+2026-12-02T15:59:37Z,groq,yh-57fb7fb0f0aab58f,UNH,2026-12-02T15:40:42Z,NONE,0.6,Health Care Prices Rose 51%. Why Did Bills Double?
+2026-12-02T15:59:37Z,groq,yh-97a3f9543ac63e45,META,2026-12-02T15:42:49Z,NONE,0.6,Do You Really Understand Meta Stock's Risk?
+2026-12-02T15:59:37Z,groq,yh-bbe4601cc442b4b6,AMD,2026-12-02T15:48:58Z,NONE,0.6,Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines
+2026-12-02T15:59:37Z,groq,yh-bbe4601cc442b4b6,INTC,2026-12-02T15:48:58Z,DOWN,0.9,Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines
+2026-12-02T15:59:37Z,groq,yh-bbe4601cc442b4b6,NVDA,2026-12-02T15:48:58Z,DOWN,0.9,Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines
+2026-12-02T16:02:42Z,gemini,135023632,MSFT,2026-12-02T16:01:39Z,NONE,0.0,Lunit Showcases FMS Integration with Microsoft Dragon Copilot
+2026-12-02T16:02:42Z,gemini,135023634,LLY,2026-12-02T16:01:44Z,UP,0.55,FDA Approves Illumina's TruSight Oncology Comprehensive Kit for Retevmo
+2026-12-02T16:02:42Z,gemini,135023635,TMUS,2026-12-02T16:01:49Z,NONE,0.0,"T-Mobile Launches ""Joy of Connection"" Holiday Community Program"
+2026-12-02T16:02:42Z,gemini,135023637,AMD,2026-12-02T16:01:50Z,UP,0.6,AMD CTO Discusses Supply Chain and 2027 Outlook
+2026-12-02T16:02:42Z,gemini,135023642,QCOM,2026-12-02T16:01:55Z,NONE,0.0,Qualcomm CDR (CAD Hedged) Declares Ex-Dividend Date
+2026-12-02T16:02:42Z,gemini,yh-71dd6e5400a4783b,ORCL,2026-12-02T15:06:47Z,NONE,0.0,Sam Altman Wants “Limits on How Smart Superintelligence Can Get.” That’s a Warning for Nvidia
+2026-12-02T16:02:42Z,gemini,yh-374a37252658f290,HOOD,2026-12-02T15:45:29Z,NONE,0.0,"AMC’s Adam Aron Tells SEC ‘Silence Is Not Consent’ on Stock Tokens, Renews Robinhood Attack"
+2026-12-02T16:02:42Z,gemini,yh-fe07ab793595788b,TSLA,2026-12-02T16:00:00Z,NONE,0.0,"PLT energia, Project Indigo BESS (Texas) complete financing led by MUFG and Captona"
+2026-12-02T16:02:42Z,groq,135023632,MSFT,2026-12-02T16:01:39Z,UP,0.55,Lunit Showcases FMS Integration with Microsoft Dragon Copilot
+2026-12-02T16:02:42Z,groq,135023634,LLY,2026-12-02T16:01:44Z,UP,0.8,FDA Approves Illumina's TruSight Oncology Comprehensive Kit for Retevmo
+2026-12-02T16:02:42Z,groq,135023635,TMUS,2026-12-02T16:01:49Z,NONE,0.9,"T-Mobile Launches ""Joy of Connection"" Holiday Community Program"
+2026-12-02T16:02:42Z,groq,135023637,AMD,2026-12-02T16:01:50Z,UP,0.7,AMD CTO Discusses Supply Chain and 2027 Outlook
+2026-12-02T16:02:42Z,groq,135023642,QCOM,2026-12-02T16:01:55Z,NONE,0.8,Qualcomm CDR (CAD Hedged) Declares Ex-Dividend Date
+2026-12-02T16:02:42Z,groq,yh-71dd6e5400a4783b,ORCL,2026-12-02T15:06:47Z,NONE,0.95,Sam Altman Wants “Limits on How Smart Superintelligence Can Get.” That’s a Warning for Nvidia
+2026-12-02T16:02:42Z,groq,yh-374a37252658f290,HOOD,2026-12-02T15:45:29Z,DOWN,0.65,"AMC’s Adam Aron Tells SEC ‘Silence Is Not Consent’ on Stock Tokens, Renews Robinhood Attack"
+2026-12-02T16:02:42Z,groq,yh-fe07ab793595788b,TSLA,2026-12-02T16:00:00Z,NONE,0.9,"PLT energia, Project Indigo BESS (Texas) complete financing led by MUFG and Captona"
