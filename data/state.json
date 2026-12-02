@@ -1717,9 +1717,33 @@
   "yh-9863c9b7b7d4e032",
   "t:prediction a bear market is coming here s what investors should do based on 100 years of history",
   "yh-caab360548a555b3",
-  "t:marvell s stock price staggered on earnings report but its competitive edge may be growing"
+  "t:marvell s stock price staggered on earnings report but its competitive edge may be growing",
+  "yh-638feffd3075b9b6",
+  "t:google s tpu pod costs 64 less than nvidia s rack per gigawatt bernstein finds almost no gap good news for nvidia",
+  "yh-62f892c90a113739",
+  "t:what triggered the move in robinhood stock",
+  "yh-b2f11a9aa3dcda7f",
+  "t:what just happened to coreweave stock",
+  "yh-a3f99d63e9f150ad",
+  "t:booking holdings bkng stock sees fair value cut after analysts trim targets following guidance",
+  "yh-db4ac3e744b6fc25",
+  "t:is costco wholesale cost priced for perfection after earnings growth",
+  "yh-f157baa5df29cd33",
+  "t:does iphone 18 support change the bull case for anterix atex",
+  "yh-56cad91c60c62e5e",
+  "t:nvidia vs anthropic why a 5 star analyst sees 60 upside in one ai stock and just 8 in the other",
+  "yh-18eb8ff121379e95",
+  "t:not nvidia not apple this is my top magnificent seven stock for 2027",
+  "yh-93071d8ada3afc43",
+  "t:nvidia s capital spending nearly tripled here s why that matters",
+  "yh-be322419319ab5e9",
+  "t:coreweave speeds up 4 3 billion loan sale as orders top 8 billion bloomberg",
+  "yh-7f3b952509ecfa2d",
+  "t:1 stock that turned 10 000 into 129 000 in 10 years",
+  "yh-4c8eb86b60ff6f16",
+  "t:noca s prompt to app builder brings vibe coding to internal tools portals and business apps"
  ],
- "last_news_check": "2026-12-02T18:23:49Z",
+ "last_news_check": "2026-12-02T18:34:34Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -2303,6 +2327,17 @@
    "entry_time": "2026-12-02T18:00:43Z",
    "entry_price": 1407.425,
    "headline": "Eli Lilly Stocks Rise 2.34% as UBS Lifts Target to $1,720"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "HOOD",
+   "label": "UP",
+   "confidence": 0.95,
+   "news_id": "yh-62f892c90a113739",
+   "entry_time": "2026-12-02T18:25:20Z",
+   "entry_price": 75.34,
+   "headline": "What Triggered The Move In Robinhood Stock?"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -2310,5 +2345,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T18:22:16Z"
+ "yahoo_last": "2026-12-02T18:34:34Z"
 }

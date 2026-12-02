@@ -3372,3 +3372,41 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T18:22:16Z,gemini,yh-caab360548a555b3,MRVL,2026-12-02T18:10:53Z,NONE,0.4,"Marvell's Stock Price Staggered on Earnings Report, but Its Competitive Edge May Be Growing"
 2026-12-02T18:22:16Z,groq,yh-9863c9b7b7d4e032,NVDA,2026-12-02T18:05:02Z,NONE,0.9,Prediction: A Bear Market Is Coming. Here's What Investors Should Do Based on 100 Years of History.
 2026-12-02T18:22:16Z,groq,yh-caab360548a555b3,MRVL,2026-12-02T18:10:53Z,DOWN,0.8,"Marvell's Stock Price Staggered on Earnings Report, but Its Competitive Edge May Be Growing"
+2026-12-02T18:25:20Z,gemini,yh-638feffd3075b9b6,AMZN,2026-12-02T18:06:09Z,NONE,0.5,"Google’s TPU Pod Costs 64% Less Than Nvidia’s Rack. Per Gigawatt, Bernstein Finds Almost No Gap. Good News for Nvidia"
+2026-12-02T18:25:20Z,gemini,yh-638feffd3075b9b6,GOOGL,2026-12-02T18:06:09Z,NONE,0.5,"Google’s TPU Pod Costs 64% Less Than Nvidia’s Rack. Per Gigawatt, Bernstein Finds Almost No Gap. Good News for Nvidia"
+2026-12-02T18:25:20Z,gemini,yh-638feffd3075b9b6,NVDA,2026-12-02T18:06:09Z,NONE,0.5,"Google’s TPU Pod Costs 64% Less Than Nvidia’s Rack. Per Gigawatt, Bernstein Finds Almost No Gap. Good News for Nvidia"
+2026-12-02T18:25:20Z,gemini,yh-62f892c90a113739,COIN,2026-12-02T18:06:20Z,NONE,0.6,What Triggered The Move In Robinhood Stock?
+2026-12-02T18:25:20Z,gemini,yh-62f892c90a113739,HOOD,2026-12-02T18:06:20Z,NONE,0.6,What Triggered The Move In Robinhood Stock?
+2026-12-02T18:25:20Z,gemini,yh-b2f11a9aa3dcda7f,META,2026-12-02T18:08:26Z,NONE,0.6,What Just Happened To CoreWeave Stock?
+2026-12-02T18:25:20Z,groq,yh-638feffd3075b9b6,AMZN,2026-12-02T18:06:09Z,NONE,0.8,"Google’s TPU Pod Costs 64% Less Than Nvidia’s Rack. Per Gigawatt, Bernstein Finds Almost No Gap. Good News for Nvidia"
+2026-12-02T18:25:20Z,groq,yh-638feffd3075b9b6,GOOGL,2026-12-02T18:06:09Z,NONE,0.7,"Google’s TPU Pod Costs 64% Less Than Nvidia’s Rack. Per Gigawatt, Bernstein Finds Almost No Gap. Good News for Nvidia"
+2026-12-02T18:25:20Z,groq,yh-638feffd3075b9b6,NVDA,2026-12-02T18:06:09Z,NONE,0.6,"Google’s TPU Pod Costs 64% Less Than Nvidia’s Rack. Per Gigawatt, Bernstein Finds Almost No Gap. Good News for Nvidia"
+2026-12-02T18:25:20Z,groq,yh-62f892c90a113739,COIN,2026-12-02T18:06:20Z,NONE,0.8,What Triggered The Move In Robinhood Stock?
+2026-12-02T18:25:20Z,groq,yh-62f892c90a113739,HOOD,2026-12-02T18:06:20Z,UP,0.95,What Triggered The Move In Robinhood Stock?
+2026-12-02T18:25:20Z,groq,yh-b2f11a9aa3dcda7f,META,2026-12-02T18:08:26Z,NONE,0.8,What Just Happened To CoreWeave Stock?
+2026-12-02T18:28:25Z,gemini,yh-a3f99d63e9f150ad,BAC,2026-12-02T18:09:34Z,NONE,0.9,Booking Holdings (BKNG) Stock Sees Fair Value Cut After Analysts Trim Targets Following Guidance
+2026-12-02T18:28:25Z,gemini,yh-db4ac3e744b6fc25,COST,2026-12-02T18:09:41Z,NONE,0.8,Is Costco Wholesale (COST) Priced For Perfection After Earnings Growth?
+2026-12-02T18:28:25Z,gemini,yh-f157baa5df29cd33,AAPL,2026-12-02T18:12:42Z,NONE,0.8,Does iPhone 18 Support Change The Bull Case For Anterix (ATEX)?
+2026-12-02T18:28:25Z,gemini,yh-56cad91c60c62e5e,AMZN,2026-12-02T18:14:49Z,NONE,0.8,"Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other"
+2026-12-02T18:28:25Z,gemini,yh-56cad91c60c62e5e,GOOGL,2026-12-02T18:14:49Z,NONE,0.8,"Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other"
+2026-12-02T18:28:25Z,gemini,yh-56cad91c60c62e5e,NVDA,2026-12-02T18:14:49Z,NONE,0.7,"Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other"
+2026-12-02T18:28:25Z,groq,yh-a3f99d63e9f150ad,BAC,2026-12-02T18:09:34Z,NONE,0.8,Booking Holdings (BKNG) Stock Sees Fair Value Cut After Analysts Trim Targets Following Guidance
+2026-12-02T18:28:25Z,groq,yh-db4ac3e744b6fc25,COST,2026-12-02T18:09:41Z,NONE,0.7,Is Costco Wholesale (COST) Priced For Perfection After Earnings Growth?
+2026-12-02T18:28:25Z,groq,yh-f157baa5df29cd33,AAPL,2026-12-02T18:12:42Z,NONE,0.9,Does iPhone 18 Support Change The Bull Case For Anterix (ATEX)?
+2026-12-02T18:28:25Z,groq,yh-56cad91c60c62e5e,AMZN,2026-12-02T18:14:49Z,NONE,0.9,"Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other"
+2026-12-02T18:28:25Z,groq,yh-56cad91c60c62e5e,GOOGL,2026-12-02T18:14:49Z,NONE,0.9,"Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other"
+2026-12-02T18:28:25Z,groq,yh-56cad91c60c62e5e,NVDA,2026-12-02T18:14:49Z,UP,0.85,"Nvidia vs. Anthropic: Why a 5-Star Analyst Sees 60% Upside in One AI Stock, and Just 8% in the Other"
+2026-12-02T18:31:30Z,gemini,yh-18eb8ff121379e95,AAPL,2026-12-02T18:20:01Z,NONE,0.0,"Not Nvidia. Not Apple. This Is My Top ""Magnificent Seven"" Stock for 2027."
+2026-12-02T18:31:30Z,gemini,yh-93071d8ada3afc43,GOOGL,2026-12-02T18:21:01Z,NONE,0.0,Nvidia's Capital Spending Nearly Tripled. Here's Why That Matters.
+2026-12-02T18:31:30Z,gemini,yh-93071d8ada3afc43,NVDA,2026-12-02T18:21:01Z,NONE,0.0,Nvidia's Capital Spending Nearly Tripled. Here's Why That Matters.
+2026-12-02T18:31:30Z,gemini,yh-be322419319ab5e9,META,2026-12-02T18:23:28Z,NONE,0.0,CoreWeave speeds up $4.3 billion loan sale as orders top $8 billion - Bloomberg
+2026-12-02T18:31:30Z,gemini,yh-be322419319ab5e9,NVDA,2026-12-02T18:23:28Z,NONE,0.0,CoreWeave speeds up $4.3 billion loan sale as orders top $8 billion - Bloomberg
+2026-12-02T18:31:30Z,gemini,yh-7f3b952509ecfa2d,AAPL,2026-12-02T18:26:32Z,NONE,0.0,"1 Stock That Turned $10,000 Into $129,000 in 10 Years"
+2026-12-02T18:31:30Z,groq,yh-18eb8ff121379e95,AAPL,2026-12-02T18:20:01Z,NONE,0.9,"Not Nvidia. Not Apple. This Is My Top ""Magnificent Seven"" Stock for 2027."
+2026-12-02T18:31:30Z,groq,yh-93071d8ada3afc43,GOOGL,2026-12-02T18:21:01Z,NONE,0.95,Nvidia's Capital Spending Nearly Tripled. Here's Why That Matters.
+2026-12-02T18:31:30Z,groq,yh-93071d8ada3afc43,NVDA,2026-12-02T18:21:01Z,NONE,0.7,Nvidia's Capital Spending Nearly Tripled. Here's Why That Matters.
+2026-12-02T18:31:30Z,groq,yh-be322419319ab5e9,META,2026-12-02T18:23:28Z,NONE,0.95,CoreWeave speeds up $4.3 billion loan sale as orders top $8 billion - Bloomberg
+2026-12-02T18:31:30Z,groq,yh-be322419319ab5e9,NVDA,2026-12-02T18:23:28Z,NONE,0.95,CoreWeave speeds up $4.3 billion loan sale as orders top $8 billion - Bloomberg
+2026-12-02T18:31:30Z,groq,yh-7f3b952509ecfa2d,AAPL,2026-12-02T18:26:32Z,UP,0.6,"1 Stock That Turned $10,000 Into $129,000 in 10 Years"
+2026-12-02T18:34:34Z,gemini,yh-4c8eb86b60ff6f16,CRM,2026-12-02T18:25:00Z,NONE,0.1,"Noca's prompt-to-app builder brings vibe coding to internal tools, portals and business apps"
+2026-12-02T18:34:34Z,groq,yh-4c8eb86b60ff6f16,CRM,2026-12-02T18:25:00Z,NONE,0.7,"Noca's prompt-to-app builder brings vibe coding to internal tools, portals and business apps"
