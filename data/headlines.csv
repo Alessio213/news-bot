@@ -2999,3 +2999,45 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T16:34:15Z,groq,yh-397d875079fc0433,XOM,2026-12-02T16:07:24Z,NONE,0.6,Is ExxonMobil's Next Big Thing Already Here?
 2026-12-02T16:34:15Z,groq,yh-4af5d1a7edfb543b,BAC,2026-12-02T16:29:00Z,NONE,0.8,FRN Variable Rate Fix
 2026-12-02T16:34:15Z,groq,yh-475bc99554e51c21,AMZN,2026-12-02T16:30:00Z,UP,0.55,Qlik Expands Data Modernization on AWS with AWS EMR and AWS Athena
+2026-12-02T16:37:24Z,gemini,yh-4398f0dba86957fe,GE,2026-12-02T16:17:04Z,NONE,0.1,Tariffs Could Reshape Embraer Stock And The Aircraft Names Investors Follow
+2026-12-02T16:37:24Z,gemini,yh-fc6ee2f406cb9367,NVDA,2026-12-02T16:25:14Z,NONE,0.2,"Nvidia Is Still a Market Risk, Academy's Tchir Says"
+2026-12-02T16:37:24Z,groq,yh-4398f0dba86957fe,GE,2026-12-02T16:17:04Z,NONE,0.6,Tariffs Could Reshape Embraer Stock And The Aircraft Names Investors Follow
+2026-12-02T16:37:24Z,groq,yh-fc6ee2f406cb9367,NVDA,2026-12-02T16:25:14Z,DOWN,0.7,"Nvidia Is Still a Market Risk, Academy's Tchir Says"
+2026-12-02T16:40:27Z,gemini,yh-3a16e3664193f0f9,AMZN,2026-12-02T16:25:01Z,NONE,0.0,1 Spectacular Growth Stock to Buy Hand Over Fist Heading Into 2027
+2026-12-02T16:40:27Z,gemini,yh-3a16e3664193f0f9,NFLX,2026-12-02T16:25:01Z,UP,0.55,1 Spectacular Growth Stock to Buy Hand Over Fist Heading Into 2027
+2026-12-02T16:40:27Z,gemini,yh-3a16e3664193f0f9,NVDA,2026-12-02T16:25:01Z,NONE,0.0,1 Spectacular Growth Stock to Buy Hand Over Fist Heading Into 2027
+2026-12-02T16:40:27Z,gemini,yh-2b0ed071027a1506,GOOGL,2026-12-02T16:26:49Z,DOWN,0.6,Warning: AI Spending Just Pushed Alphabet's Free Cash Flow Into the Red
+2026-12-02T16:40:27Z,gemini,yh-2b0ed071027a1506,NVDA,2026-12-02T16:26:49Z,NONE,0.0,Warning: AI Spending Just Pushed Alphabet's Free Cash Flow Into the Red
+2026-12-02T16:40:27Z,gemini,yh-ed2d49a26c138797,MRVL,2026-12-02T16:27:18Z,NONE,0.0,Credo Stock Sinks After Earnings: The Margin Guide That Spoiled a Blowout Quarter
+2026-12-02T16:40:27Z,gemini,yh-eb071df31445d549,AAPL,2026-12-02T16:28:03Z,NONE,0.0,"T. Rowe Price Runs a Dividend Growth ETF, and It’s Going Head to Head With VIG"
+2026-12-02T16:40:27Z,gemini,yh-eb071df31445d549,LLY,2026-12-02T16:28:03Z,NONE,0.0,"T. Rowe Price Runs a Dividend Growth ETF, and It’s Going Head to Head With VIG"
+2026-12-02T16:40:27Z,gemini,yh-b821f01b77faaacb,NVDA,2026-12-02T16:31:38Z,NONE,0.0,Why Signet Jewelers Stock Dropped Today
+2026-12-02T16:40:27Z,gemini,yh-d867f58dd36882fb,AMZN,2026-12-02T16:33:29Z,UP,0.55,Amazon makes a $100 million bet to solve a growing AI problem
+2026-12-02T16:40:27Z,gemini,yh-6422f5fe57f11293,CRM,2026-12-02T16:33:54Z,NONE,0.0,CRM Stock: 3 Big Reasons Salesforce Could Be Ready for Its Next Bull Run
+2026-12-02T16:40:27Z,gemini,yh-f1d0dd8badc8fe88,MU,2026-12-02T16:34:02Z,NONE,0.0,Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.
+2026-12-02T16:40:27Z,gemini,yh-f1d0dd8badc8fe88,NVDA,2026-12-02T16:34:02Z,NONE,0.0,Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.
+2026-12-02T16:40:27Z,gemini,yh-f1d0dd8badc8fe88,TSM,2026-12-02T16:34:02Z,NONE,0.0,Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.
+2026-12-02T16:40:27Z,gemini,yh-70959674465678a2,NVDA,2026-12-02T16:35:02Z,NONE,0.0,Is XRP the Best Cryptocurrency You Can Buy Right Now?
+2026-12-02T16:40:27Z,groq,yh-3a16e3664193f0f9,AMZN,2026-12-02T16:25:01Z,NONE,0.9,1 Spectacular Growth Stock to Buy Hand Over Fist Heading Into 2027
+2026-12-02T16:40:27Z,groq,yh-3a16e3664193f0f9,NFLX,2026-12-02T16:25:01Z,UP,0.8,1 Spectacular Growth Stock to Buy Hand Over Fist Heading Into 2027
+2026-12-02T16:40:27Z,groq,yh-3a16e3664193f0f9,NVDA,2026-12-02T16:25:01Z,NONE,0.9,1 Spectacular Growth Stock to Buy Hand Over Fist Heading Into 2027
+2026-12-02T16:40:27Z,groq,yh-2b0ed071027a1506,GOOGL,2026-12-02T16:26:49Z,DOWN,0.85,Warning: AI Spending Just Pushed Alphabet's Free Cash Flow Into the Red
+2026-12-02T16:40:27Z,groq,yh-2b0ed071027a1506,NVDA,2026-12-02T16:26:49Z,NONE,0.9,Warning: AI Spending Just Pushed Alphabet's Free Cash Flow Into the Red
+2026-12-02T16:40:27Z,groq,yh-ed2d49a26c138797,MRVL,2026-12-02T16:27:18Z,NONE,0.9,Credo Stock Sinks After Earnings: The Margin Guide That Spoiled a Blowout Quarter
+2026-12-02T16:40:27Z,groq,yh-eb071df31445d549,AAPL,2026-12-02T16:28:03Z,NONE,0.9,"T. Rowe Price Runs a Dividend Growth ETF, and It’s Going Head to Head With VIG"
+2026-12-02T16:40:27Z,groq,yh-eb071df31445d549,LLY,2026-12-02T16:28:03Z,NONE,0.9,"T. Rowe Price Runs a Dividend Growth ETF, and It’s Going Head to Head With VIG"
+2026-12-02T16:40:27Z,groq,yh-b821f01b77faaacb,NVDA,2026-12-02T16:31:38Z,NONE,0.9,Why Signet Jewelers Stock Dropped Today
+2026-12-02T16:40:27Z,groq,yh-d867f58dd36882fb,AMZN,2026-12-02T16:33:29Z,UP,0.7,Amazon makes a $100 million bet to solve a growing AI problem
+2026-12-02T16:40:27Z,groq,yh-6422f5fe57f11293,CRM,2026-12-02T16:33:54Z,UP,0.75,CRM Stock: 3 Big Reasons Salesforce Could Be Ready for Its Next Bull Run
+2026-12-02T16:40:27Z,groq,yh-f1d0dd8badc8fe88,MU,2026-12-02T16:34:02Z,UP,0.65,Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.
+2026-12-02T16:40:27Z,groq,yh-f1d0dd8badc8fe88,NVDA,2026-12-02T16:34:02Z,UP,0.65,Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.
+2026-12-02T16:40:27Z,groq,yh-f1d0dd8badc8fe88,TSM,2026-12-02T16:34:02Z,UP,0.65,Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.
+2026-12-02T16:40:27Z,groq,yh-70959674465678a2,NVDA,2026-12-02T16:35:02Z,NONE,0.9,Is XRP the Best Cryptocurrency You Can Buy Right Now?
+2026-12-02T16:43:32Z,gemini,yh-c0438844fdea1d2d,META,2026-12-02T16:05:43Z,NONE,0.0,"Arista Networks Just Gained 16% in a Week: Take Profits, or Buy More?"
+2026-12-02T16:43:32Z,gemini,yh-478d12cae62d6bb3,DAL,2026-12-02T16:26:34Z,NONE,0.0,"Bread, Cooking Oil, Flights: Prices Most Likely To Rise"
+2026-12-02T16:43:32Z,groq,yh-c0438844fdea1d2d,META,2026-12-02T16:05:43Z,NONE,0.9,"Arista Networks Just Gained 16% in a Week: Take Profits, or Buy More?"
+2026-12-02T16:43:32Z,groq,yh-478d12cae62d6bb3,DAL,2026-12-02T16:26:34Z,NONE,0.85,"Bread, Cooking Oil, Flights: Prices Most Likely To Rise"
+2026-12-02T16:46:37Z,gemini,yh-cfce0f976c3d96b8,WMT,2026-12-02T16:20:15Z,NONE,0.1,What Would Thinner Margins Do To Walmart Stock?
+2026-12-02T16:46:37Z,gemini,yh-a116e0655ab36f1a,NVDA,2026-12-02T16:41:24Z,DOWN,0.55,"Nvidia's Jensen Huang Seems Oblivious to National Security Concerns, US Lawmakers Say"
+2026-12-02T16:46:37Z,groq,yh-cfce0f976c3d96b8,WMT,2026-12-02T16:20:15Z,NONE,0.6,What Would Thinner Margins Do To Walmart Stock?
+2026-12-02T16:46:37Z,groq,yh-a116e0655ab36f1a,NVDA,2026-12-02T16:41:24Z,DOWN,0.7,"Nvidia's Jensen Huang Seems Oblivious to National Security Concerns, US Lawmakers Say"

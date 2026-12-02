@@ -1441,9 +1441,39 @@
   "yh-4af5d1a7edfb543b",
   "t:frn variable rate fix",
   "yh-475bc99554e51c21",
-  "t:qlik expands data modernization on aws with aws emr and aws athena"
+  "t:qlik expands data modernization on aws with aws emr and aws athena",
+  "yh-4398f0dba86957fe",
+  "t:tariffs could reshape embraer stock and the aircraft names investors follow",
+  "yh-fc6ee2f406cb9367",
+  "t:nvidia is still a market risk academy s tchir says",
+  "yh-3a16e3664193f0f9",
+  "t:1 spectacular growth stock to buy hand over fist heading into 2027",
+  "yh-2b0ed071027a1506",
+  "t:warning ai spending just pushed alphabet s free cash flow into the red",
+  "yh-ed2d49a26c138797",
+  "t:credo stock sinks after earnings the margin guide that spoiled a blowout quarter",
+  "yh-eb071df31445d549",
+  "t:t rowe price runs a dividend growth etf and it s going head to head with vig",
+  "yh-b821f01b77faaacb",
+  "t:why signet jewelers stock dropped today",
+  "yh-d867f58dd36882fb",
+  "t:amazon makes a 100 million bet to solve a growing ai problem",
+  "yh-6422f5fe57f11293",
+  "t:crm stock 3 big reasons salesforce could be ready for its next bull run",
+  "yh-f1d0dd8badc8fe88",
+  "t:not anthropic not spacex the real winners of the artificial intelligence ai ipo wave are these 3 stocks",
+  "yh-70959674465678a2",
+  "t:is xrp the best cryptocurrency you can buy right now",
+  "yh-c0438844fdea1d2d",
+  "t:arista networks just gained 16 in a week take profits or buy more",
+  "yh-478d12cae62d6bb3",
+  "t:bread cooking oil flights prices most likely to rise",
+  "yh-cfce0f976c3d96b8",
+  "t:what would thinner margins do to walmart stock",
+  "yh-a116e0655ab36f1a",
+  "t:nvidia s jensen huang seems oblivious to national security concerns us lawmakers say"
  ],
- "last_news_check": "2026-12-02T16:35:52Z",
+ "last_news_check": "2026-12-02T16:46:37Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -1895,6 +1925,28 @@
    "entry_time": "2026-12-02T16:34:15Z",
    "entry_price": 81.615,
    "headline": "Inside Block\u2019s $1.6B legal spending"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "NFLX",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-3a16e3664193f0f9",
+   "entry_time": "2026-12-02T16:40:27Z",
+   "entry_price": 59.905,
+   "headline": "1 Spectacular Growth Stock to Buy Hand Over Fist Heading Into 2027"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "CRM",
+   "label": "UP",
+   "confidence": 0.75,
+   "news_id": "yh-6422f5fe57f11293",
+   "entry_time": "2026-12-02T16:40:27Z",
+   "entry_price": 192.565,
+   "headline": "CRM Stock: 3 Big Reasons Salesforce Could Be Ready for Its Next Bull Run"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -1902,5 +1954,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T16:34:15Z"
+ "yahoo_last": "2026-12-02T16:46:37Z"
 }
