@@ -2817,3 +2817,99 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T16:02:42Z,groq,yh-71dd6e5400a4783b,ORCL,2026-12-02T15:06:47Z,NONE,0.95,Sam Altman Wants “Limits on How Smart Superintelligence Can Get.” That’s a Warning for Nvidia
 2026-12-02T16:02:42Z,groq,yh-374a37252658f290,HOOD,2026-12-02T15:45:29Z,DOWN,0.65,"AMC’s Adam Aron Tells SEC ‘Silence Is Not Consent’ on Stock Tokens, Renews Robinhood Attack"
 2026-12-02T16:02:42Z,groq,yh-fe07ab793595788b,TSLA,2026-12-02T16:00:00Z,NONE,0.9,"PLT energia, Project Indigo BESS (Texas) complete financing led by MUFG and Captona"
+2026-12-02T16:04:24Z,gemini,135024647,UNH,2026-12-02T16:01:49Z,NONE,0.8,"United Health Foundation Announces $500,000 Contribution to Georgia Healthcare Workforce Initiatives"
+2026-12-02T16:04:24Z,gemini,135024659,PLTR,2026-12-02T16:02:02Z,NONE,0.8,Palantir Commits £1.34 Million to Apprenticeship Levy Funding in England
+2026-12-02T16:04:24Z,gemini,135024660,DIS,2026-12-02T16:02:03Z,NONE,0.8,Disney Advertising Secures Ethos as Title Sponsor for Citrus Bowl
+2026-12-02T16:04:24Z,gemini,135024666,TSLA,2026-12-02T16:02:16Z,DOWN,0.55,SpaceX-Tesla Joint Venture Delays Chipmaking Equipment Delivery
+2026-12-02T16:04:24Z,gemini,135024671,BA,2026-12-02T16:02:24Z,NONE,0.6,Boeing Successfully Conducts MQ-28 Air-to-Ground Weapon Test
+2026-12-02T16:04:24Z,gemini,135024674,MS,2026-12-02T16:02:33Z,NONE,0.9,"Morgan Stanley Adjusts Box, Inc. Price Target"
+2026-12-02T16:04:24Z,gemini,135024675,AMZN,2026-12-02T16:02:34Z,UP,0.6,Amazon Unveils Trainium3SR AI Inference Chip
+2026-12-02T16:04:24Z,gemini,135024676,MA,2026-12-02T16:02:48Z,NONE,0.7,HSBC India Launches Apple Pay for Mastercard Credit Cards
+2026-12-02T16:04:24Z,gemini,135024677,MCD,2026-12-02T16:02:48Z,NONE,0.7,Tigress Financial Adjusts McDonald's Price Target
+2026-12-02T16:04:24Z,groq,135024647,UNH,2026-12-02T16:01:49Z,NONE,0.6,"United Health Foundation Announces $500,000 Contribution to Georgia Healthcare Workforce Initiatives"
+2026-12-02T16:04:24Z,groq,135024659,PLTR,2026-12-02T16:02:02Z,NONE,0.7,Palantir Commits £1.34 Million to Apprenticeship Levy Funding in England
+2026-12-02T16:04:24Z,groq,135024660,DIS,2026-12-02T16:02:03Z,NONE,0.65,Disney Advertising Secures Ethos as Title Sponsor for Citrus Bowl
+2026-12-02T16:04:24Z,groq,135024666,TSLA,2026-12-02T16:02:16Z,DOWN,0.8,SpaceX-Tesla Joint Venture Delays Chipmaking Equipment Delivery
+2026-12-02T16:04:24Z,groq,135024671,BA,2026-12-02T16:02:24Z,UP,0.75,Boeing Successfully Conducts MQ-28 Air-to-Ground Weapon Test
+2026-12-02T16:04:24Z,groq,135024674,MS,2026-12-02T16:02:33Z,NONE,0.8,"Morgan Stanley Adjusts Box, Inc. Price Target"
+2026-12-02T16:04:24Z,groq,135024675,AMZN,2026-12-02T16:02:34Z,UP,0.78,Amazon Unveils Trainium3SR AI Inference Chip
+2026-12-02T16:04:24Z,groq,135024676,MA,2026-12-02T16:02:48Z,UP,0.6,HSBC India Launches Apple Pay for Mastercard Credit Cards
+2026-12-02T16:04:24Z,groq,135024677,MCD,2026-12-02T16:02:48Z,DOWN,0.85,Tigress Financial Adjusts McDonald's Price Target
+2026-12-02T16:05:59Z,gemini,yh-69ae577d69784721,MU,2026-12-02T15:08:00Z,NONE,0.0,GitLab Stock Rises as the Company’s Earnings Have Something for Everyone
+2026-12-02T16:05:59Z,gemini,yh-3be4c0215683c947,AMZN,2026-12-02T15:09:00Z,NONE,0.0,Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge
+2026-12-02T16:05:59Z,gemini,yh-3be4c0215683c947,MRVL,2026-12-02T15:09:00Z,DOWN,0.8,Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge
+2026-12-02T16:05:59Z,gemini,yh-3be4c0215683c947,MSFT,2026-12-02T15:09:00Z,NONE,0.0,Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge
+2026-12-02T16:05:59Z,gemini,yh-f79f0a0966dfb24d,AVGO,2026-12-02T15:15:00Z,DOWN,0.6,"Astera Labs, Coherent, Applied Optoelectronics Drop. Why Marvell Hit Networking Stocks."
+2026-12-02T16:05:59Z,gemini,yh-f79f0a0966dfb24d,MRVL,2026-12-02T15:15:00Z,DOWN,0.7,"Astera Labs, Coherent, Applied Optoelectronics Drop. Why Marvell Hit Networking Stocks."
+2026-12-02T16:05:59Z,gemini,yh-f530531c94f83dda,MRVL,2026-12-02T15:53:38Z,DOWN,0.7,"Applied Optoelectronics Falls 6% as Marvell’s Report Hits Optics and Networking Stocks; Coherent Drops 3%, Lumentum Slides 2%"
+2026-12-02T16:05:59Z,gemini,yh-f530531c94f83dda,NVDA,2026-12-02T15:53:38Z,NONE,0.0,"Applied Optoelectronics Falls 6% as Marvell’s Report Hits Optics and Networking Stocks; Coherent Drops 3%, Lumentum Slides 2%"
+2026-12-02T16:05:59Z,gemini,yh-afdee681dc1761d7,NVDA,2026-12-02T15:56:26Z,DOWN,0.6,"No One Seems To Believe Jensen Huang, Why Should They?"
+2026-12-02T16:05:59Z,gemini,yh-32b0ee45ec1560e3,NIO,2026-12-02T15:57:12Z,DOWN,0.8,"Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady"
+2026-12-02T16:05:59Z,gemini,yh-32b0ee45ec1560e3,RIVN,2026-12-02T15:57:12Z,NONE,0.0,"Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady"
+2026-12-02T16:05:59Z,gemini,yh-32b0ee45ec1560e3,TSLA,2026-12-02T15:57:12Z,NONE,0.0,"Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady"
+2026-12-02T16:05:59Z,gemini,yh-18e48065d4f45e7a,NVDA,2026-12-02T16:00:01Z,NONE,0.0,"Warren Buffett Said Games Are Won on the Playing Field, Not the Scoreboard. The S&P 500 Came Back From All 28 of Its Earlier 10% Drops Since 1974."
+2026-12-02T16:05:59Z,groq,yh-69ae577d69784721,MU,2026-12-02T15:08:00Z,NONE,0.9,GitLab Stock Rises as the Company’s Earnings Have Something for Everyone
+2026-12-02T16:05:59Z,groq,yh-3be4c0215683c947,AMZN,2026-12-02T15:09:00Z,NONE,0.9,Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge
+2026-12-02T16:05:59Z,groq,yh-3be4c0215683c947,MRVL,2026-12-02T15:09:00Z,DOWN,0.85,Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge
+2026-12-02T16:05:59Z,groq,yh-3be4c0215683c947,MSFT,2026-12-02T15:09:00Z,NONE,0.9,Marvell Stock Falls After Earnings as Details of $115 Billion Lumentum Bet Emerge
+2026-12-02T16:05:59Z,groq,yh-f79f0a0966dfb24d,AVGO,2026-12-02T15:15:00Z,NONE,0.9,"Astera Labs, Coherent, Applied Optoelectronics Drop. Why Marvell Hit Networking Stocks."
+2026-12-02T16:05:59Z,groq,yh-f79f0a0966dfb24d,MRVL,2026-12-02T15:15:00Z,DOWN,0.85,"Astera Labs, Coherent, Applied Optoelectronics Drop. Why Marvell Hit Networking Stocks."
+2026-12-02T16:05:59Z,groq,yh-f530531c94f83dda,MRVL,2026-12-02T15:53:38Z,DOWN,0.85,"Applied Optoelectronics Falls 6% as Marvell’s Report Hits Optics and Networking Stocks; Coherent Drops 3%, Lumentum Slides 2%"
+2026-12-02T16:05:59Z,groq,yh-f530531c94f83dda,NVDA,2026-12-02T15:53:38Z,NONE,0.9,"Applied Optoelectronics Falls 6% as Marvell’s Report Hits Optics and Networking Stocks; Coherent Drops 3%, Lumentum Slides 2%"
+2026-12-02T16:05:59Z,groq,yh-afdee681dc1761d7,NVDA,2026-12-02T15:56:26Z,DOWN,0.8,"No One Seems To Believe Jensen Huang, Why Should They?"
+2026-12-02T16:05:59Z,groq,yh-32b0ee45ec1560e3,NIO,2026-12-02T15:57:12Z,DOWN,0.9,"Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady"
+2026-12-02T16:05:59Z,groq,yh-32b0ee45ec1560e3,RIVN,2026-12-02T15:57:12Z,NONE,0.9,"Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady"
+2026-12-02T16:05:59Z,groq,yh-32b0ee45ec1560e3,TSLA,2026-12-02T15:57:12Z,NONE,0.9,"Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady"
+2026-12-02T16:05:59Z,groq,yh-18e48065d4f45e7a,NVDA,2026-12-02T16:00:01Z,NONE,0.9,"Warren Buffett Said Games Are Won on the Playing Field, Not the Scoreboard. The S&P 500 Came Back From All 28 of Its Earlier 10% Drops Since 1974."
+2026-12-02T16:09:08Z,gemini,yh-0455736426f789cf,AMD,2026-12-02T15:48:19Z,NONE,0.0,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,gemini,yh-0455736426f789cf,CRM,2026-12-02T15:48:19Z,NONE,0.0,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,gemini,yh-0455736426f789cf,CRWD,2026-12-02T15:48:19Z,NONE,0.0,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,gemini,yh-0455736426f789cf,GOOGL,2026-12-02T15:48:19Z,NONE,0.0,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,gemini,yh-0455736426f789cf,MSFT,2026-12-02T15:48:19Z,NONE,0.0,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,gemini,yh-0455736426f789cf,NVDA,2026-12-02T15:48:19Z,NONE,0.0,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,gemini,yh-0455736426f789cf,PANW,2026-12-02T15:48:19Z,NONE,0.0,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,gemini,yh-f811b57345c3758a,LLY,2026-12-02T15:48:28Z,NONE,0.0,Management Raised the Bar For Eli Lilly Stock; Does The Chart Agree?
+2026-12-02T16:09:08Z,gemini,yh-ac2355263c1038cb,TMUS,2026-12-02T15:50:35Z,NONE,0.0,Are You Overpaying For Charter Stock Versus Its Rivals?
+2026-12-02T16:09:08Z,gemini,yh-012c496e2c0ec35b,HD,2026-12-02T15:52:40Z,NONE,0.0,Should You Be Worried About Home Depot Stock?
+2026-12-02T16:09:08Z,gemini,yh-d1cb68ca1bdba7e7,AAPL,2026-12-02T15:54:45Z,NONE,0.0,What Is The One Risk Every Apple Investor Should Know?
+2026-12-02T16:09:08Z,gemini,yh-8df27211c10449e9,META,2026-12-02T15:57:56Z,NONE,0.0,OpenAI widens Dots AI agent rollout to challenge Meta in digital assistants
+2026-12-02T16:09:08Z,gemini,yh-c326f9358a3e31c8,AAPL,2026-12-02T16:01:09Z,UP,0.6,Apple Wins Crucial Round in Long-Running Legal Battle
+2026-12-02T16:09:08Z,gemini,yh-c326f9358a3e31c8,GOOGL,2026-12-02T16:01:09Z,NONE,0.0,Apple Wins Crucial Round in Long-Running Legal Battle
+2026-12-02T16:09:08Z,gemini,yh-f15770aef35897c8,AMZN,2026-12-02T16:02:10Z,NONE,0.0,The Children's Place closing all stores after bankruptcy filing
+2026-12-02T16:09:08Z,gemini,yh-fe1b718a875ff936,AXP,2026-12-02T16:02:22Z,NONE,0.0,Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)
+2026-12-02T16:09:08Z,gemini,yh-fe1b718a875ff936,KO,2026-12-02T16:02:22Z,NONE,0.0,Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)
+2026-12-02T16:09:08Z,gemini,yh-fe1b718a875ff936,PG,2026-12-02T16:02:22Z,NONE,0.0,Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)
+2026-12-02T16:09:08Z,gemini,yh-fe1b718a875ff936,WFC,2026-12-02T16:02:22Z,NONE,0.0,Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)
+2026-12-02T16:09:08Z,gemini,yh-b2f46664d8b96eb2,NVDA,2026-12-02T16:03:01Z,DOWN,0.5,No One Cares If Nvidia Gets Downgraded
+2026-12-02T16:09:08Z,gemini,yh-3be4a0fa05da1c7a,LCID,2026-12-02T16:04:17Z,NONE,0.0,"Uber-Backed Motional Goes Fully Driverless In Las Vegas, Weeks After San Francisco Bay Area Trials"
+2026-12-02T16:09:08Z,gemini,yh-3be4a0fa05da1c7a,TSLA,2026-12-02T16:04:17Z,NONE,0.0,"Uber-Backed Motional Goes Fully Driverless In Las Vegas, Weeks After San Francisco Bay Area Trials"
+2026-12-02T16:09:08Z,gemini,yh-3be4a0fa05da1c7a,UBER,2026-12-02T16:04:17Z,UP,0.5,"Uber-Backed Motional Goes Fully Driverless In Las Vegas, Weeks After San Francisco Bay Area Trials"
+2026-12-02T16:09:08Z,gemini,yh-89d12066f897b305,AMZN,2026-12-02T16:06:27Z,NONE,0.0,"Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart"
+2026-12-02T16:09:08Z,gemini,yh-89d12066f897b305,META,2026-12-02T16:06:27Z,NONE,0.0,"Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart"
+2026-12-02T16:09:08Z,gemini,yh-89d12066f897b305,NVDA,2026-12-02T16:06:27Z,NONE,0.0,"Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart"
+2026-12-02T16:09:08Z,groq,yh-0455736426f789cf,AMD,2026-12-02T15:48:19Z,NONE,0.9,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,groq,yh-0455736426f789cf,CRM,2026-12-02T15:48:19Z,NONE,0.9,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,groq,yh-0455736426f789cf,CRWD,2026-12-02T15:48:19Z,NONE,0.9,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,groq,yh-0455736426f789cf,GOOGL,2026-12-02T15:48:19Z,NONE,0.9,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,groq,yh-0455736426f789cf,MSFT,2026-12-02T15:48:19Z,NONE,0.9,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,groq,yh-0455736426f789cf,NVDA,2026-12-02T15:48:19Z,DOWN,0.6,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,groq,yh-0455736426f789cf,PANW,2026-12-02T15:48:19Z,NONE,0.9,What Warren Buffett knew that Jensen Huang still doesn't
+2026-12-02T16:09:08Z,groq,yh-f811b57345c3758a,LLY,2026-12-02T15:48:28Z,NONE,0.7,Management Raised the Bar For Eli Lilly Stock; Does The Chart Agree?
+2026-12-02T16:09:08Z,groq,yh-ac2355263c1038cb,TMUS,2026-12-02T15:50:35Z,NONE,0.9,Are You Overpaying For Charter Stock Versus Its Rivals?
+2026-12-02T16:09:08Z,groq,yh-012c496e2c0ec35b,HD,2026-12-02T15:52:40Z,DOWN,0.8,Should You Be Worried About Home Depot Stock?
+2026-12-02T16:09:08Z,groq,yh-d1cb68ca1bdba7e7,AAPL,2026-12-02T15:54:45Z,DOWN,0.75,What Is The One Risk Every Apple Investor Should Know?
+2026-12-02T16:09:08Z,groq,yh-8df27211c10449e9,META,2026-12-02T15:57:56Z,DOWN,0.7,OpenAI widens Dots AI agent rollout to challenge Meta in digital assistants
+2026-12-02T16:09:08Z,groq,yh-c326f9358a3e31c8,AAPL,2026-12-02T16:01:09Z,UP,0.85,Apple Wins Crucial Round in Long-Running Legal Battle
+2026-12-02T16:09:08Z,groq,yh-c326f9358a3e31c8,GOOGL,2026-12-02T16:01:09Z,NONE,0.9,Apple Wins Crucial Round in Long-Running Legal Battle
+2026-12-02T16:09:08Z,groq,yh-f15770aef35897c8,AMZN,2026-12-02T16:02:10Z,NONE,0.9,The Children's Place closing all stores after bankruptcy filing
+2026-12-02T16:09:08Z,groq,yh-fe1b718a875ff936,AXP,2026-12-02T16:02:22Z,NONE,0.9,Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)
+2026-12-02T16:09:08Z,groq,yh-fe1b718a875ff936,KO,2026-12-02T16:02:22Z,NONE,0.9,Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)
+2026-12-02T16:09:08Z,groq,yh-fe1b718a875ff936,PG,2026-12-02T16:02:22Z,NONE,0.9,Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)
+2026-12-02T16:09:08Z,groq,yh-fe1b718a875ff936,WFC,2026-12-02T16:02:22Z,NONE,0.9,Before Ted and Todd: Top 5 Pure Warren Buffett Stocks From the Pre-2011 Era (And the 3 He Never Sold)
+2026-12-02T16:09:08Z,groq,yh-b2f46664d8b96eb2,NVDA,2026-12-02T16:03:01Z,DOWN,0.7,No One Cares If Nvidia Gets Downgraded
+2026-12-02T16:09:08Z,groq,yh-3be4a0fa05da1c7a,LCID,2026-12-02T16:04:17Z,NONE,0.9,"Uber-Backed Motional Goes Fully Driverless In Las Vegas, Weeks After San Francisco Bay Area Trials"
+2026-12-02T16:09:08Z,groq,yh-3be4a0fa05da1c7a,TSLA,2026-12-02T16:04:17Z,NONE,0.9,"Uber-Backed Motional Goes Fully Driverless In Las Vegas, Weeks After San Francisco Bay Area Trials"
+2026-12-02T16:09:08Z,groq,yh-3be4a0fa05da1c7a,UBER,2026-12-02T16:04:17Z,UP,0.6,"Uber-Backed Motional Goes Fully Driverless In Las Vegas, Weeks After San Francisco Bay Area Trials"
+2026-12-02T16:09:08Z,groq,yh-89d12066f897b305,AMZN,2026-12-02T16:06:27Z,NONE,0.85,"Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart"
+2026-12-02T16:09:08Z,groq,yh-89d12066f897b305,META,2026-12-02T16:06:27Z,NONE,0.85,"Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart"
+2026-12-02T16:09:08Z,groq,yh-89d12066f897b305,NVDA,2026-12-02T16:06:27Z,NONE,0.8,"Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart"
