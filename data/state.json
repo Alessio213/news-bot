@@ -1741,9 +1741,31 @@
   "yh-7f3b952509ecfa2d",
   "t:1 stock that turned 10 000 into 129 000 in 10 years",
   "yh-4c8eb86b60ff6f16",
-  "t:noca s prompt to app builder brings vibe coding to internal tools portals and business apps"
+  "t:noca s prompt to app builder brings vibe coding to internal tools portals and business apps",
+  "yh-eb2832cfd8c88e9b",
+  "t:what sent broadcom stock higher",
+  "yh-a0a0bf231f909cde",
+  "t:snowflake snow deepens ai ecosystem with new marketplace and mcp connectors",
+  "yh-20c2cae7f66495bb",
+  "t:rigetti computing rgti invests 15 million in quantum error correction",
+  "yh-753819fdbc3b9400",
+  "t:what is behind the move in micron stock",
+  "yh-a635000317798c9d",
+  "t:could you have seen amd stock s run coming",
+  "yh-5afe09cf271a7d8a",
+  "t:update equities mixed intraday as nvidia retreats following ceo s congressional testimony",
+  "yh-54a622a8629094cc",
+  "t:sector update tech stocks fall wednesday afternoon",
+  "yh-6b1593c61c7fc779",
+  "t:okta is up 146 this year can the rally keep going",
+  "yh-60c31e3221c71ce3",
+  "t:walmart not nvidia is the biggest holding in this s p 500 etf it weights companies by sales",
+  "yh-b54fb6bd6da5add6",
+  "t:johnson johnson jnj the business problems that troubled buffett",
+  "yh-1d803ceb6781489b",
+  "t:walmart wmt why buffett moved on from the retail giant"
  ],
- "last_news_check": "2026-12-02T18:34:34Z",
+ "last_news_check": "2026-12-02T18:45:20Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -2338,6 +2360,17 @@
    "entry_time": "2026-12-02T18:25:20Z",
    "entry_price": 75.34,
    "headline": "What Triggered The Move In Robinhood Stock?"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "JNJ",
+   "label": "DOWN",
+   "confidence": 0.7,
+   "news_id": "yh-b54fb6bd6da5add6",
+   "entry_time": "2026-12-02T18:43:46Z",
+   "entry_price": 267.58,
+   "headline": "Johnson & Johnson (JNJ): The Business Problems That Troubled Buffett"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -2345,5 +2378,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T18:34:34Z"
+ "yahoo_last": "2026-12-02T18:43:46Z"
 }

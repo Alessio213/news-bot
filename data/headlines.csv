@@ -3410,3 +3410,39 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T18:31:30Z,groq,yh-7f3b952509ecfa2d,AAPL,2026-12-02T18:26:32Z,UP,0.6,"1 Stock That Turned $10,000 Into $129,000 in 10 Years"
 2026-12-02T18:34:34Z,gemini,yh-4c8eb86b60ff6f16,CRM,2026-12-02T18:25:00Z,NONE,0.1,"Noca's prompt-to-app builder brings vibe coding to internal tools, portals and business apps"
 2026-12-02T18:34:34Z,groq,yh-4c8eb86b60ff6f16,CRM,2026-12-02T18:25:00Z,NONE,0.7,"Noca's prompt-to-app builder brings vibe coding to internal tools, portals and business apps"
+2026-12-02T18:37:39Z,gemini,yh-eb2832cfd8c88e9b,AVGO,2026-12-02T18:12:38Z,NONE,0.0,What Sent Broadcom Stock Higher?
+2026-12-02T18:37:39Z,gemini,yh-eb2832cfd8c88e9b,GOOGL,2026-12-02T18:12:38Z,NONE,0.0,What Sent Broadcom Stock Higher?
+2026-12-02T18:37:39Z,gemini,yh-a0a0bf231f909cde,SNOW,2026-12-02T18:13:55Z,UP,0.55,Snowflake (SNOW) Deepens AI Ecosystem With New Marketplace And MCP Connectors
+2026-12-02T18:37:39Z,gemini,yh-20c2cae7f66495bb,RGTI,2026-12-02T18:14:32Z,NONE,0.0,Rigetti Computing (RGTI) Invests $15 Million In Quantum Error Correction
+2026-12-02T18:37:39Z,gemini,yh-753819fdbc3b9400,MU,2026-12-02T18:14:44Z,NONE,0.0,What Is Behind The Move In Micron Stock?
+2026-12-02T18:37:39Z,gemini,yh-a635000317798c9d,AMD,2026-12-02T18:16:52Z,NONE,0.0,Could You Have Seen AMD Stock's Run Coming?
+2026-12-02T18:37:39Z,gemini,yh-5afe09cf271a7d8a,NVDA,2026-12-02T18:24:30Z,DOWN,0.6,Update: Equities Mixed Intraday as Nvidia Retreats Following CEO's Congressional Testimony
+2026-12-02T18:37:39Z,gemini,yh-54a622a8629094cc,GOOGL,2026-12-02T18:24:52Z,DOWN,0.55,Sector Update: Tech Stocks Fall Wednesday Afternoon
+2026-12-02T18:37:39Z,gemini,yh-54a622a8629094cc,MRVL,2026-12-02T18:24:52Z,DOWN,0.55,Sector Update: Tech Stocks Fall Wednesday Afternoon
+2026-12-02T18:37:39Z,gemini,yh-54a622a8629094cc,NVDA,2026-12-02T18:24:52Z,DOWN,0.55,Sector Update: Tech Stocks Fall Wednesday Afternoon
+2026-12-02T18:37:39Z,groq,yh-eb2832cfd8c88e9b,AVGO,2026-12-02T18:12:38Z,NONE,0.6,What Sent Broadcom Stock Higher?
+2026-12-02T18:37:39Z,groq,yh-eb2832cfd8c88e9b,GOOGL,2026-12-02T18:12:38Z,NONE,0.8,What Sent Broadcom Stock Higher?
+2026-12-02T18:37:39Z,groq,yh-a0a0bf231f909cde,SNOW,2026-12-02T18:13:55Z,UP,0.7,Snowflake (SNOW) Deepens AI Ecosystem With New Marketplace And MCP Connectors
+2026-12-02T18:37:39Z,groq,yh-20c2cae7f66495bb,RGTI,2026-12-02T18:14:32Z,UP,0.65,Rigetti Computing (RGTI) Invests $15 Million In Quantum Error Correction
+2026-12-02T18:37:39Z,groq,yh-753819fdbc3b9400,MU,2026-12-02T18:14:44Z,UP,0.6,What Is Behind The Move In Micron Stock?
+2026-12-02T18:37:39Z,groq,yh-a635000317798c9d,AMD,2026-12-02T18:16:52Z,NONE,0.8,Could You Have Seen AMD Stock's Run Coming?
+2026-12-02T18:37:39Z,groq,yh-5afe09cf271a7d8a,NVDA,2026-12-02T18:24:30Z,DOWN,0.75,Update: Equities Mixed Intraday as Nvidia Retreats Following CEO's Congressional Testimony
+2026-12-02T18:37:39Z,groq,yh-54a622a8629094cc,GOOGL,2026-12-02T18:24:52Z,NONE,0.7,Sector Update: Tech Stocks Fall Wednesday Afternoon
+2026-12-02T18:37:39Z,groq,yh-54a622a8629094cc,MRVL,2026-12-02T18:24:52Z,NONE,0.7,Sector Update: Tech Stocks Fall Wednesday Afternoon
+2026-12-02T18:37:39Z,groq,yh-54a622a8629094cc,NVDA,2026-12-02T18:24:52Z,NONE,0.7,Sector Update: Tech Stocks Fall Wednesday Afternoon
+2026-12-02T18:43:46Z,gemini,yh-6b1593c61c7fc779,CRWD,2026-12-02T18:33:36Z,NONE,0.0,Okta Is Up 146% This Year. Can the Rally Keep Going?
+2026-12-02T18:43:46Z,gemini,yh-6b1593c61c7fc779,ZS,2026-12-02T18:33:36Z,NONE,0.0,Okta Is Up 146% This Year. Can the Rally Keep Going?
+2026-12-02T18:43:46Z,gemini,yh-60c31e3221c71ce3,AAPL,2026-12-02T18:33:58Z,NONE,0.0,"Walmart, Not Nvidia, Is the Biggest Holding in This S&P 500 ETF. It Weights Companies by Sales"
+2026-12-02T18:43:46Z,gemini,yh-60c31e3221c71ce3,MSFT,2026-12-02T18:33:58Z,NONE,0.0,"Walmart, Not Nvidia, Is the Biggest Holding in This S&P 500 ETF. It Weights Companies by Sales"
+2026-12-02T18:43:46Z,gemini,yh-60c31e3221c71ce3,NVDA,2026-12-02T18:33:58Z,NONE,0.0,"Walmart, Not Nvidia, Is the Biggest Holding in This S&P 500 ETF. It Weights Companies by Sales"
+2026-12-02T18:43:46Z,gemini,yh-60c31e3221c71ce3,WMT,2026-12-02T18:33:58Z,NONE,0.0,"Walmart, Not Nvidia, Is the Biggest Holding in This S&P 500 ETF. It Weights Companies by Sales"
+2026-12-02T18:43:46Z,gemini,yh-b54fb6bd6da5add6,JNJ,2026-12-02T18:35:02Z,NONE,0.0,Johnson & Johnson (JNJ): The Business Problems That Troubled Buffett
+2026-12-02T18:43:46Z,gemini,yh-1d803ceb6781489b,WMT,2026-12-02T18:36:26Z,NONE,0.0,Walmart (WMT): Why Buffett Moved On From the Retail Giant
+2026-12-02T18:43:46Z,groq,yh-6b1593c61c7fc779,CRWD,2026-12-02T18:33:36Z,NONE,0.3,Okta Is Up 146% This Year. Can the Rally Keep Going?
+2026-12-02T18:43:46Z,groq,yh-6b1593c61c7fc779,ZS,2026-12-02T18:33:36Z,NONE,0.9,Okta Is Up 146% This Year. Can the Rally Keep Going?
+2026-12-02T18:43:46Z,groq,yh-60c31e3221c71ce3,AAPL,2026-12-02T18:33:58Z,NONE,0.9,"Walmart, Not Nvidia, Is the Biggest Holding in This S&P 500 ETF. It Weights Companies by Sales"
+2026-12-02T18:43:46Z,groq,yh-60c31e3221c71ce3,MSFT,2026-12-02T18:33:58Z,NONE,0.9,"Walmart, Not Nvidia, Is the Biggest Holding in This S&P 500 ETF. It Weights Companies by Sales"
+2026-12-02T18:43:46Z,groq,yh-60c31e3221c71ce3,NVDA,2026-12-02T18:33:58Z,NONE,0.8,"Walmart, Not Nvidia, Is the Biggest Holding in This S&P 500 ETF. It Weights Companies by Sales"
+2026-12-02T18:43:46Z,groq,yh-60c31e3221c71ce3,WMT,2026-12-02T18:33:58Z,UP,0.6,"Walmart, Not Nvidia, Is the Biggest Holding in This S&P 500 ETF. It Weights Companies by Sales"
+2026-12-02T18:43:46Z,groq,yh-b54fb6bd6da5add6,JNJ,2026-12-02T18:35:02Z,DOWN,0.7,Johnson & Johnson (JNJ): The Business Problems That Troubled Buffett
+2026-12-02T18:43:46Z,groq,yh-1d803ceb6781489b,WMT,2026-12-02T18:36:26Z,DOWN,0.65,Walmart (WMT): Why Buffett Moved On From the Retail Giant
