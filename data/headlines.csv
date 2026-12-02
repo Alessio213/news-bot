@@ -2913,3 +2913,51 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T16:09:08Z,groq,yh-89d12066f897b305,AMZN,2026-12-02T16:06:27Z,NONE,0.85,"Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart"
 2026-12-02T16:09:08Z,groq,yh-89d12066f897b305,META,2026-12-02T16:06:27Z,NONE,0.85,"Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart"
 2026-12-02T16:09:08Z,groq,yh-89d12066f897b305,NVDA,2026-12-02T16:06:27Z,NONE,0.8,"Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart"
+2026-12-02T16:15:25Z,gemini,yh-0f322ccec6b6c5f7,NVDA,2026-12-02T16:02:02Z,NONE,0.4,President Trump Held Up to $58 Million of Nvidia Stock. Now He Has Floated a Government Stake.
+2026-12-02T16:15:25Z,gemini,yh-7a5152290ec7947e,NVDA,2026-12-02T16:02:51Z,DOWN,0.5,Nvidia CEO Jensen Huang Has Been Defended By Trump. But He's Facing Backlash From Republicans Lawmakers.
+2026-12-02T16:15:25Z,groq,yh-0f322ccec6b6c5f7,NVDA,2026-12-02T16:02:02Z,NONE,0.6,President Trump Held Up to $58 Million of Nvidia Stock. Now He Has Floated a Government Stake.
+2026-12-02T16:15:25Z,groq,yh-7a5152290ec7947e,NVDA,2026-12-02T16:02:51Z,NONE,0.6,Nvidia CEO Jensen Huang Has Been Defended By Trump. But He's Facing Backlash From Republicans Lawmakers.
+2026-12-02T16:18:29Z,gemini,yh-23d3694c6a9df701,GOOGL,2026-12-02T15:58:48Z,NONE,0.0,TD hires new chief AI officer from Google
+2026-12-02T16:18:29Z,gemini,yh-6b257b0c41d3b29c,SOFI,2026-12-02T16:04:16Z,NONE,0.0,"If You Invest $1,000 in Synopsys, Here’s What It Could Be Worth by 2030"
+2026-12-02T16:18:29Z,gemini,yh-0173ba7fdc74da0f,META,2026-12-02T16:06:58Z,NONE,0.0,Meta Platforms’ (META) Unmatched Distribution Powers Muse to 5 Million U.S. Downloads in Record 22 Days
+2026-12-02T16:18:29Z,gemini,yh-34730c5450b24359,ABNB,2026-12-02T16:07:23Z,NONE,0.0,Airbnb’s CEO Is Cashing Out $44 Million. Should Airbnb Stock Investors Worry?
+2026-12-02T16:18:29Z,gemini,yh-90fe0fdfc343932e,AMD,2026-12-02T16:07:37Z,NONE,0.0,Fidelity Runs a Momentum ETF for the Same 0.15% Fee as MTUM. It Has Less Than $1 Billion to MTUM’s More Than $15 Billion
+2026-12-02T16:18:29Z,gemini,yh-90fe0fdfc343932e,MU,2026-12-02T16:07:37Z,NONE,0.0,Fidelity Runs a Momentum ETF for the Same 0.15% Fee as MTUM. It Has Less Than $1 Billion to MTUM’s More Than $15 Billion
+2026-12-02T16:18:29Z,gemini,yh-5e47477251a4d16c,ABBV,2026-12-02T16:08:01Z,NONE,0.0,AbbVie vs. Novo Nordisk: Which Pharmaceutical Stock Is a Better Buy for 2027?
+2026-12-02T16:18:29Z,gemini,yh-1039c4f1750afda3,META,2026-12-02T16:09:48Z,NONE,0.0,Here’s What Protects IQVIA Holdings (IQV) Against AI Replication
+2026-12-02T16:18:29Z,gemini,yh-07d54f9a7cf57685,NVDA,2026-12-02T16:11:06Z,NONE,0.0,Why Macy's Stock Crashed Today
+2026-12-02T16:18:29Z,gemini,yh-76c0850caec0bce6,META,2026-12-02T16:12:37Z,NONE,0.0,Thermo Fisher Scientific (TMO) Rebounds as Organic Revenue Growth Improves
+2026-12-02T16:18:29Z,groq,yh-23d3694c6a9df701,GOOGL,2026-12-02T15:58:48Z,NONE,0.6,TD hires new chief AI officer from Google
+2026-12-02T16:18:29Z,groq,yh-6b257b0c41d3b29c,SOFI,2026-12-02T16:04:16Z,NONE,0.9,"If You Invest $1,000 in Synopsys, Here’s What It Could Be Worth by 2030"
+2026-12-02T16:18:29Z,groq,yh-0173ba7fdc74da0f,META,2026-12-02T16:06:58Z,UP,0.55,Meta Platforms’ (META) Unmatched Distribution Powers Muse to 5 Million U.S. Downloads in Record 22 Days
+2026-12-02T16:18:29Z,groq,yh-34730c5450b24359,ABNB,2026-12-02T16:07:23Z,DOWN,0.7,Airbnb’s CEO Is Cashing Out $44 Million. Should Airbnb Stock Investors Worry?
+2026-12-02T16:18:29Z,groq,yh-90fe0fdfc343932e,AMD,2026-12-02T16:07:37Z,NONE,0.9,Fidelity Runs a Momentum ETF for the Same 0.15% Fee as MTUM. It Has Less Than $1 Billion to MTUM’s More Than $15 Billion
+2026-12-02T16:18:29Z,groq,yh-90fe0fdfc343932e,MU,2026-12-02T16:07:37Z,NONE,0.9,Fidelity Runs a Momentum ETF for the Same 0.15% Fee as MTUM. It Has Less Than $1 Billion to MTUM’s More Than $15 Billion
+2026-12-02T16:18:29Z,groq,yh-5e47477251a4d16c,ABBV,2026-12-02T16:08:01Z,NONE,0.8,AbbVie vs. Novo Nordisk: Which Pharmaceutical Stock Is a Better Buy for 2027?
+2026-12-02T16:18:29Z,groq,yh-1039c4f1750afda3,META,2026-12-02T16:09:48Z,NONE,0.9,Here’s What Protects IQVIA Holdings (IQV) Against AI Replication
+2026-12-02T16:18:29Z,groq,yh-07d54f9a7cf57685,NVDA,2026-12-02T16:11:06Z,NONE,0.9,Why Macy's Stock Crashed Today
+2026-12-02T16:18:29Z,groq,yh-76c0850caec0bce6,META,2026-12-02T16:12:37Z,NONE,0.9,Thermo Fisher Scientific (TMO) Rebounds as Organic Revenue Growth Improves
+2026-12-02T16:21:35Z,gemini,yh-d7828942c9a13e7d,AVGO,2026-12-02T15:50:31Z,UP,0.6,Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein’s Rasgon: “At Least Broadcom Is Cheap”
+2026-12-02T16:21:35Z,gemini,yh-d7828942c9a13e7d,GOOGL,2026-12-02T15:50:31Z,NONE,0.5,Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein’s Rasgon: “At Least Broadcom Is Cheap”
+2026-12-02T16:21:35Z,gemini,yh-d7828942c9a13e7d,MRVL,2026-12-02T15:50:31Z,NONE,0.5,Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein’s Rasgon: “At Least Broadcom Is Cheap”
+2026-12-02T16:21:35Z,gemini,yh-d7828942c9a13e7d,NVDA,2026-12-02T15:50:31Z,DOWN,0.5,Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein’s Rasgon: “At Least Broadcom Is Cheap”
+2026-12-02T16:21:35Z,gemini,yh-212b81bb57424306,AAPL,2026-12-02T15:56:50Z,NONE,0.5,What Would It Take For Qualcomm Stock To Move Higher?
+2026-12-02T16:21:35Z,gemini,yh-212b81bb57424306,QCOM,2026-12-02T15:56:50Z,NONE,0.5,What Would It Take For Qualcomm Stock To Move Higher?
+2026-12-02T16:21:35Z,gemini,yh-8d79ebf7dd667cce,AAL,2026-12-02T16:01:08Z,NONE,0.5,What Could Send American Airlines Stock Higher?
+2026-12-02T16:21:35Z,gemini,yh-8d79ebf7dd667cce,DAL,2026-12-02T16:01:08Z,NONE,0.5,What Could Send American Airlines Stock Higher?
+2026-12-02T16:21:35Z,gemini,yh-28b54da375336f0b,IONQ,2026-12-02T16:03:14Z,NONE,0.5,Can IonQ Stock Double From Here?
+2026-12-02T16:21:35Z,gemini,yh-40858804eda4c9b2,NFLX,2026-12-02T16:05:19Z,NONE,0.5,Is Netflix Stock Ready For Single-Digit Growth?
+2026-12-02T16:21:35Z,gemini,yh-5c88074cc3cfd798,PG,2026-12-02T16:15:00Z,NONE,0.5,Pepto Bismol Teams Up with Cincinnati Bengals’ Dexter Lawrence to Tackle Gameday ‘Uh-Oh’ Stomach Moments
+2026-12-02T16:21:35Z,groq,yh-d7828942c9a13e7d,AVGO,2026-12-02T15:50:31Z,UP,0.92,Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein’s Rasgon: “At Least Broadcom Is Cheap”
+2026-12-02T16:21:35Z,groq,yh-d7828942c9a13e7d,GOOGL,2026-12-02T15:50:31Z,NONE,0.6,Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein’s Rasgon: “At Least Broadcom Is Cheap”
+2026-12-02T16:21:35Z,groq,yh-d7828942c9a13e7d,MRVL,2026-12-02T15:50:31Z,NONE,0.6,Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein’s Rasgon: “At Least Broadcom Is Cheap”
+2026-12-02T16:21:35Z,groq,yh-d7828942c9a13e7d,NVDA,2026-12-02T15:50:31Z,DOWN,0.85,Broadcom Soars 14% in a Week as Morgan Stanley Picks It Over Nvidia. Bernstein’s Rasgon: “At Least Broadcom Is Cheap”
+2026-12-02T16:21:35Z,groq,yh-212b81bb57424306,AAPL,2026-12-02T15:56:50Z,NONE,0.6,What Would It Take For Qualcomm Stock To Move Higher?
+2026-12-02T16:21:35Z,groq,yh-212b81bb57424306,QCOM,2026-12-02T15:56:50Z,NONE,0.6,What Would It Take For Qualcomm Stock To Move Higher?
+2026-12-02T16:21:35Z,groq,yh-8d79ebf7dd667cce,AAL,2026-12-02T16:01:08Z,NONE,0.6,What Could Send American Airlines Stock Higher?
+2026-12-02T16:21:35Z,groq,yh-8d79ebf7dd667cce,DAL,2026-12-02T16:01:08Z,NONE,0.6,What Could Send American Airlines Stock Higher?
+2026-12-02T16:21:35Z,groq,yh-28b54da375336f0b,IONQ,2026-12-02T16:03:14Z,NONE,0.6,Can IonQ Stock Double From Here?
+2026-12-02T16:21:35Z,groq,yh-40858804eda4c9b2,NFLX,2026-12-02T16:05:19Z,NONE,0.6,Is Netflix Stock Ready For Single-Digit Growth?
+2026-12-02T16:21:35Z,groq,yh-5c88074cc3cfd798,PG,2026-12-02T16:15:00Z,UP,0.55,Pepto Bismol Teams Up with Cincinnati Bengals’ Dexter Lawrence to Tackle Gameday ‘Uh-Oh’ Stomach Moments
+2026-12-02T16:24:41Z,gemini,yh-9341afe4445e5192,GOOGL,2026-12-02T16:19:00Z,NONE,1.0,How much Alphabet stock does Google founder Sergey Brin actually own?
+2026-12-02T16:24:41Z,groq,yh-9341afe4445e5192,GOOGL,2026-12-02T16:19:00Z,NONE,0.8,How much Alphabet stock does Google founder Sergey Brin actually own?

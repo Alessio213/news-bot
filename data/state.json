@@ -1379,9 +1379,45 @@
   "yh-3be4a0fa05da1c7a",
   "t:uber backed motional goes fully driverless in las vegas weeks after san francisco bay area trials",
   "yh-89d12066f897b305",
-  "t:amazon nvidia and openai can t stay out of each other s business chart"
+  "t:amazon nvidia and openai can t stay out of each other s business chart",
+  "yh-0f322ccec6b6c5f7",
+  "t:president trump held up to 58 million of nvidia stock now he has floated a government stake",
+  "yh-7a5152290ec7947e",
+  "t:nvidia ceo jensen huang has been defended by trump but he s facing backlash from republicans lawmakers",
+  "yh-23d3694c6a9df701",
+  "t:td hires new chief ai officer from google",
+  "yh-6b257b0c41d3b29c",
+  "t:if you invest 1 000 in synopsys here s what it could be worth by 2030",
+  "yh-0173ba7fdc74da0f",
+  "t:meta platforms meta unmatched distribution powers muse to 5 million u s downloads in record 22 days",
+  "yh-34730c5450b24359",
+  "t:airbnb s ceo is cashing out 44 million should airbnb stock investors worry",
+  "yh-90fe0fdfc343932e",
+  "t:fidelity runs a momentum etf for the same 0 15 fee as mtum it has less than 1 billion to mtum s more than 15 billion",
+  "yh-5e47477251a4d16c",
+  "t:abbvie vs novo nordisk which pharmaceutical stock is a better buy for 2027",
+  "yh-1039c4f1750afda3",
+  "t:here s what protects iqvia holdings iqv against ai replication",
+  "yh-07d54f9a7cf57685",
+  "t:why macy s stock crashed today",
+  "yh-76c0850caec0bce6",
+  "t:thermo fisher scientific tmo rebounds as organic revenue growth improves",
+  "yh-d7828942c9a13e7d",
+  "t:broadcom soars 14 in a week as morgan stanley picks it over nvidia bernstein s rasgon at least broadcom is cheap",
+  "yh-212b81bb57424306",
+  "t:what would it take for qualcomm stock to move higher",
+  "yh-8d79ebf7dd667cce",
+  "t:what could send american airlines stock higher",
+  "yh-28b54da375336f0b",
+  "t:can ionq stock double from here",
+  "yh-40858804eda4c9b2",
+  "t:is netflix stock ready for single digit growth",
+  "yh-5c88074cc3cfd798",
+  "t:pepto bismol teams up with cincinnati bengals dexter lawrence to tackle gameday uh oh stomach moments",
+  "yh-9341afe4445e5192",
+  "t:how much alphabet stock does google founder sergey brin actually own"
  ],
- "last_news_check": "2026-12-02T16:13:53Z",
+ "last_news_check": "2026-12-02T16:24:41Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -1811,6 +1847,17 @@
    "entry_time": "2026-12-02T16:09:08Z",
    "entry_price": 640.84,
    "headline": "OpenAI widens Dots AI agent rollout to challenge Meta in digital assistants"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "ABNB",
+   "label": "DOWN",
+   "confidence": 0.7,
+   "news_id": "yh-34730c5450b24359",
+   "entry_time": "2026-12-02T16:18:29Z",
+   "entry_price": 184.35,
+   "headline": "Airbnb\u2019s CEO Is Cashing Out $44 Million. Should Airbnb Stock Investors Worry?"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -1818,5 +1865,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T16:12:22Z"
+ "yahoo_last": "2026-12-02T16:24:41Z"
 }
