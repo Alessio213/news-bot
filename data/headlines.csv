@@ -2723,3 +2723,29 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T15:41:01Z,gemini,yh-bc877fb4c1f79e04,NVDA,2026-12-02T15:30:26Z,NONE,1.0,BC-Most Active Stocks
 2026-12-02T15:41:01Z,groq,yh-bc877fb4c1f79e04,INTC,2026-12-02T15:30:26Z,NONE,0.9,BC-Most Active Stocks
 2026-12-02T15:41:01Z,groq,yh-bc877fb4c1f79e04,NVDA,2026-12-02T15:30:26Z,NONE,0.9,BC-Most Active Stocks
+2026-12-02T15:44:07Z,gemini,yh-d36d24d0cd242172,NKE,2026-12-02T15:32:16Z,NONE,0.0,4 Dirt-Cheap Passive Income Dividend Stocks Yielding up to 10% That Could Explode Higher
+2026-12-02T15:44:07Z,gemini,yh-a39dd2ed585e571a,MSFT,2026-12-02T15:33:27Z,NONE,0.2,Microsoft Stock Could Be Undervalued Heading Into 2027
+2026-12-02T15:44:07Z,gemini,yh-2143ed2ce2d678a8,NVDA,2026-12-02T15:35:01Z,NONE,0.0,"If the S&P 500 Falls Another 10%, History Says This Is the Smartest Investing Move"
+2026-12-02T15:44:07Z,gemini,yh-7ff80077cae69198,LLY,2026-12-02T15:37:01Z,NONE,0.0,Bristol Myers Squibb vs. Eli Lilly: Which Pharma Stock Is a Better Buy for 2027?
+2026-12-02T15:44:07Z,groq,yh-d36d24d0cd242172,NKE,2026-12-02T15:32:16Z,NONE,0.7,4 Dirt-Cheap Passive Income Dividend Stocks Yielding up to 10% That Could Explode Higher
+2026-12-02T15:44:07Z,groq,yh-a39dd2ed585e571a,MSFT,2026-12-02T15:33:27Z,NONE,0.6,Microsoft Stock Could Be Undervalued Heading Into 2027
+2026-12-02T15:44:07Z,groq,yh-2143ed2ce2d678a8,NVDA,2026-12-02T15:35:01Z,NONE,0.8,"If the S&P 500 Falls Another 10%, History Says This Is the Smartest Investing Move"
+2026-12-02T15:44:07Z,groq,yh-7ff80077cae69198,LLY,2026-12-02T15:37:01Z,UP,0.65,Bristol Myers Squibb vs. Eli Lilly: Which Pharma Stock Is a Better Buy for 2027?
+2026-12-02T15:47:12Z,gemini,yh-e6a3bedf38f6afb4,HIMS,2026-12-02T15:27:24Z,NONE,0.8,Three Reasons To Rethink Hims & Hers Stock Now
+2026-12-02T15:47:12Z,gemini,yh-e6a3bedf38f6afb4,LLY,2026-12-02T15:27:24Z,NONE,0.9,Three Reasons To Rethink Hims & Hers Stock Now
+2026-12-02T15:47:12Z,gemini,yh-28889f4a58f547df,INTU,2026-12-02T15:29:29Z,NONE,0.8,Can Intuit's 12% Cash Yield Lift It To $410?
+2026-12-02T15:47:12Z,gemini,yh-bfbd146eeba75d92,SNAP,2026-12-02T15:31:35Z,NONE,0.8,Should I Buy Snap Stock While Ad Sales Lag?
+2026-12-02T15:47:12Z,gemini,yh-dfc4e0306a517cd7,META,2026-12-02T15:37:20Z,NONE,0.7,Launch of Agentic AI Tool ‘Muse’ Validates Meta Platforms’ (META) Heavy AI Infrastructure Investments
+2026-12-02T15:47:12Z,groq,yh-e6a3bedf38f6afb4,HIMS,2026-12-02T15:27:24Z,NONE,0.6,Three Reasons To Rethink Hims & Hers Stock Now
+2026-12-02T15:47:12Z,groq,yh-e6a3bedf38f6afb4,LLY,2026-12-02T15:27:24Z,NONE,0.9,Three Reasons To Rethink Hims & Hers Stock Now
+2026-12-02T15:47:12Z,groq,yh-28889f4a58f547df,INTU,2026-12-02T15:29:29Z,NONE,0.7,Can Intuit's 12% Cash Yield Lift It To $410?
+2026-12-02T15:47:12Z,groq,yh-bfbd146eeba75d92,SNAP,2026-12-02T15:31:35Z,NONE,0.6,Should I Buy Snap Stock While Ad Sales Lag?
+2026-12-02T15:47:12Z,groq,yh-dfc4e0306a517cd7,META,2026-12-02T15:37:20Z,NONE,0.8,Launch of Agentic AI Tool ‘Muse’ Validates Meta Platforms’ (META) Heavy AI Infrastructure Investments
+2026-12-02T15:50:17Z,gemini,yh-300a77691af56097,MU,2026-12-02T15:29:27Z,DOWN,0.65,Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of “Willful Blindness”
+2026-12-02T15:50:17Z,gemini,yh-300a77691af56097,NVDA,2026-12-02T15:29:27Z,DOWN,0.75,Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of “Willful Blindness”
+2026-12-02T15:50:17Z,gemini,yh-857eddbdeb252c86,NIO,2026-12-02T15:42:30Z,NONE,0.5,Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading
+2026-12-02T15:50:17Z,gemini,yh-3cc004700b321a82,NVDA,2026-12-02T15:45:06Z,NONE,0.5,Leopold Aschenbrenner Predicts AI Could Destroy Nvidia and ASML. Joseph Carlson Says He's Overlooking One Crucial Thing
+2026-12-02T15:50:17Z,groq,yh-300a77691af56097,MU,2026-12-02T15:29:27Z,DOWN,0.7,Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of “Willful Blindness”
+2026-12-02T15:50:17Z,groq,yh-300a77691af56097,NVDA,2026-12-02T15:29:27Z,DOWN,0.85,Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of “Willful Blindness”
+2026-12-02T15:50:17Z,groq,yh-857eddbdeb252c86,NIO,2026-12-02T15:42:30Z,NONE,0.9,Asian Equities Traded in the US as American Depositary Receipts Fall in Wednesday Trading
+2026-12-02T15:50:17Z,groq,yh-3cc004700b321a82,NVDA,2026-12-02T15:45:06Z,NONE,0.6,Leopold Aschenbrenner Predicts AI Could Destroy Nvidia and ASML. Joseph Carlson Says He's Overlooking One Crucial Thing
