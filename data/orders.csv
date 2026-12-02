@@ -18,3 +18,4 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-02T15:56:30Z,open,gemini,F,sell,421,11.87,0.75,yh-5eccb8bb35921cd6,ok,"Ford recalls 700,000 vehicles due to potential deadly toxic fumes"
 2026-12-02T15:59:37Z,open,gemini,INTC,sell,83,59.895,0.7,yh-bbe4601cc442b4b6,ok,Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines
 2026-12-02T16:05:59Z,open,gemini,NIO,sell,1973,2.535,0.8,yh-32b0ee45ec1560e3,ok,"Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady"
+2026-12-02T17:29:49Z,open,gemini,SHOP,buy,35,142.175,0.75,yh-489160704a99cc5a,ok,Shopify Merchants “Smashed Records” With $18.1 Billion in Black Friday Weekend Sales

@@ -3119,3 +3119,64 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T17:14:26Z,groq,yh-9962ea22771cc9df,MSTR,2026-12-02T17:09:06Z,NONE,0.9,Competition Concerns Weighed on AppLovin’s (APP) Performance in Q3
 2026-12-02T17:17:31Z,gemini,yh-9f60a4d689630277,INTC,2026-12-02T17:04:01Z,NONE,0.8,Why Did Intel Stock Jump?
 2026-12-02T17:17:31Z,groq,yh-9f60a4d689630277,INTC,2026-12-02T17:04:01Z,NONE,0.7,Why Did Intel Stock Jump?
+2026-12-02T17:20:36Z,gemini,yh-b158a7c3d9bcf9df,PLTR,2026-12-02T16:52:49Z,NONE,0.0,Why Did Palantir Stock Jump?
+2026-12-02T17:20:36Z,gemini,yh-462de19b64f7ab96,TTD,2026-12-02T16:57:04Z,NONE,0.0,Can Trade Desk Stock Double From Here?
+2026-12-02T17:20:36Z,gemini,yh-7bdc88d5d2f65946,NVDA,2026-12-02T16:58:00Z,DOWN,0.3,Nvidia CEO Jensen Huang appears at GTC amid scrutiny over China chip diversions
+2026-12-02T17:20:36Z,gemini,yh-bbeaa537ed85577f,MARA,2026-12-02T16:59:11Z,NONE,0.0,Is There A Risk Hiding In MARA Stock's Latest Report?
+2026-12-02T17:20:36Z,gemini,yh-a8bf6e90dd30a7e0,GOOGL,2026-12-02T17:01:15Z,NONE,0.0,What Is Alphabet No Longer Telling You?
+2026-12-02T17:20:36Z,gemini,yh-8817b17373151633,AMZN,2026-12-02T17:04:01Z,NONE,0.0,Should You Think About UPS Stock Differently Now?
+2026-12-02T17:20:36Z,gemini,yh-42aba6b56591a9c5,MSFT,2026-12-02T17:13:00Z,NONE,0.0,Peraton Names Rick Wagner as Chief Growth Officer
+2026-12-02T17:20:36Z,groq,yh-b158a7c3d9bcf9df,PLTR,2026-12-02T16:52:49Z,NONE,0.6,Why Did Palantir Stock Jump?
+2026-12-02T17:20:36Z,groq,yh-462de19b64f7ab96,TTD,2026-12-02T16:57:04Z,DOWN,0.55,Can Trade Desk Stock Double From Here?
+2026-12-02T17:20:36Z,groq,yh-7bdc88d5d2f65946,NVDA,2026-12-02T16:58:00Z,DOWN,0.7,Nvidia CEO Jensen Huang appears at GTC amid scrutiny over China chip diversions
+2026-12-02T17:20:36Z,groq,yh-bbeaa537ed85577f,MARA,2026-12-02T16:59:11Z,DOWN,0.75,Is There A Risk Hiding In MARA Stock's Latest Report?
+2026-12-02T17:20:36Z,groq,yh-a8bf6e90dd30a7e0,GOOGL,2026-12-02T17:01:15Z,NONE,0.6,What Is Alphabet No Longer Telling You?
+2026-12-02T17:20:36Z,groq,yh-8817b17373151633,AMZN,2026-12-02T17:04:01Z,NONE,0.8,Should You Think About UPS Stock Differently Now?
+2026-12-02T17:20:36Z,groq,yh-42aba6b56591a9c5,MSFT,2026-12-02T17:13:00Z,NONE,0.9,Peraton Names Rick Wagner as Chief Growth Officer
+2026-12-02T17:23:41Z,gemini,yh-ab877581a92cb8e0,NVDA,2026-12-02T16:47:55Z,DOWN,0.75,Investor Concern Over Tapering of AI Trade
+2026-12-02T17:23:41Z,gemini,yh-bc04a90ffecced1c,NVDA,2026-12-02T17:09:12Z,DOWN,0.6,"Nvidia scandal shows investors can’t afford to ignore CEO succession planning, says BMO"
+2026-12-02T17:23:41Z,gemini,yh-c3d22bd5809a6021,HD,2026-12-02T17:17:43Z,NONE,0.9,Earning $500 a Month From These 3 Dividend Growers Takes More Money Than You Might Think
+2026-12-02T17:23:41Z,gemini,yh-c3d22bd5809a6021,JPM,2026-12-02T17:17:43Z,NONE,0.9,Earning $500 a Month From These 3 Dividend Growers Takes More Money Than You Might Think
+2026-12-02T17:23:41Z,groq,yh-ab877581a92cb8e0,NVDA,2026-12-02T16:47:55Z,DOWN,0.85,Investor Concern Over Tapering of AI Trade
+2026-12-02T17:23:41Z,groq,yh-bc04a90ffecced1c,NVDA,2026-12-02T17:09:12Z,DOWN,0.7,"Nvidia scandal shows investors can’t afford to ignore CEO succession planning, says BMO"
+2026-12-02T17:23:41Z,groq,yh-c3d22bd5809a6021,HD,2026-12-02T17:17:43Z,NONE,0.6,Earning $500 a Month From These 3 Dividend Growers Takes More Money Than You Might Think
+2026-12-02T17:23:41Z,groq,yh-c3d22bd5809a6021,JPM,2026-12-02T17:17:43Z,NONE,0.6,Earning $500 a Month From These 3 Dividend Growers Takes More Money Than You Might Think
+2026-12-02T17:26:44Z,gemini,yh-82f60b9facb9d908,MRVL,2026-12-02T17:03:26Z,UP,0.6,Astera Labs Slides as Marvell Says UALink Switches Are Over
+2026-12-02T17:26:44Z,gemini,yh-bc263cb0d5f983e5,AMD,2026-12-02T17:11:36Z,NONE,0.8,Astera Labs Chairman's Stock Sale Plan Rattles Investors
+2026-12-02T17:26:44Z,gemini,yh-bc263cb0d5f983e5,NVDA,2026-12-02T17:11:36Z,NONE,0.8,Astera Labs Chairman's Stock Sale Plan Rattles Investors
+2026-12-02T17:26:44Z,gemini,yh-ec1f3f831b756f74,MSFT,2026-12-02T17:11:54Z,DOWN,0.5,Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?
+2026-12-02T17:26:44Z,gemini,yh-deaa02b62fba9db1,PG,2026-12-02T17:13:30Z,NONE,0.6,"Procter & Gamble Sees Share Gains, but CFO Warns Against Reading Too Much Into U.S. Sales"
+2026-12-02T17:26:44Z,gemini,yh-7740ab1b8121a466,GOOGL,2026-12-02T17:14:39Z,NONE,0.7,Former Google chief scientist Jeff Dean raises $1.2 billion for AI startup - FT
+2026-12-02T17:26:44Z,gemini,yh-6e88d225072ff127,MSTR,2026-12-02T17:18:23Z,NONE,0.9,Does Autodesk (ADSK) Offer a Compelling Valuation Opportunity?
+2026-12-02T17:26:44Z,groq,yh-82f60b9facb9d908,MRVL,2026-12-02T17:03:26Z,DOWN,0.66,Astera Labs Slides as Marvell Says UALink Switches Are Over
+2026-12-02T17:26:44Z,groq,yh-bc263cb0d5f983e5,AMD,2026-12-02T17:11:36Z,NONE,0.9,Astera Labs Chairman's Stock Sale Plan Rattles Investors
+2026-12-02T17:26:44Z,groq,yh-bc263cb0d5f983e5,NVDA,2026-12-02T17:11:36Z,NONE,0.9,Astera Labs Chairman's Stock Sale Plan Rattles Investors
+2026-12-02T17:26:44Z,groq,yh-ec1f3f831b756f74,MSFT,2026-12-02T17:11:54Z,DOWN,0.7,Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?
+2026-12-02T17:26:44Z,groq,yh-deaa02b62fba9db1,PG,2026-12-02T17:13:30Z,NONE,0.8,"Procter & Gamble Sees Share Gains, but CFO Warns Against Reading Too Much Into U.S. Sales"
+2026-12-02T17:26:44Z,groq,yh-6e88d225072ff127,MSTR,2026-12-02T17:18:23Z,NONE,0.95,Does Autodesk (ADSK) Offer a Compelling Valuation Opportunity?
+2026-12-02T17:29:49Z,gemini,yh-37cb11bd1f656b03,AMZN,2026-12-02T16:35:29Z,UP,0.6,Nvidia’s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One “Probably in 2027”
+2026-12-02T17:29:49Z,gemini,yh-37cb11bd1f656b03,GOOGL,2026-12-02T16:35:29Z,UP,0.6,Nvidia’s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One “Probably in 2027”
+2026-12-02T17:29:49Z,gemini,yh-37cb11bd1f656b03,MSFT,2026-12-02T16:35:29Z,UP,0.6,Nvidia’s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One “Probably in 2027”
+2026-12-02T17:29:49Z,gemini,yh-37cb11bd1f656b03,NVDA,2026-12-02T16:35:29Z,UP,0.65,Nvidia’s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One “Probably in 2027”
+2026-12-02T17:29:49Z,gemini,yh-489160704a99cc5a,SHOP,2026-12-02T16:50:42Z,UP,0.75,Shopify Merchants “Smashed Records” With $18.1 Billion in Black Friday Weekend Sales
+2026-12-02T17:29:49Z,gemini,yh-ac37ddd138972fed,CRWD,2026-12-02T17:06:28Z,NONE,0.5,"CrowdStrike Soars 10% in a Week, Palo Alto Up 12%, as Kurtz Calls AI Agents “the New Apex Predator”"
+2026-12-02T17:29:49Z,gemini,yh-ac37ddd138972fed,PANW,2026-12-02T17:06:28Z,NONE,0.5,"CrowdStrike Soars 10% in a Week, Palo Alto Up 12%, as Kurtz Calls AI Agents “the New Apex Predator”"
+2026-12-02T17:29:49Z,gemini,yh-ee4fb8a58a24d1bc,RIVN,2026-12-02T17:10:17Z,NONE,0.5,Is It Too Early To Buy Rivian Stock?
+2026-12-02T17:29:49Z,gemini,yh-960fb7fea0ef6d0b,MRVL,2026-12-02T17:13:44Z,NONE,0.6,Why Is NRG Energy Stock Going Up?
+2026-12-02T17:29:49Z,gemini,yh-8719e27904e942a1,CRWD,2026-12-02T17:19:00Z,UP,0.65,CrowdStrike Named a Leader in the Inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems (ISOC) and a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM
+2026-12-02T17:29:49Z,gemini,yh-3f42229b5744df88,BABA,2026-12-02T17:19:49Z,NONE,0.5,Top Midday Stories: Huang Acknowledges Nvidia Chip Diversions to China; 'Oracle of Omaha' Warren Buffett Dies at 96
+2026-12-02T17:29:49Z,gemini,yh-3f42229b5744df88,NVDA,2026-12-02T17:19:49Z,DOWN,0.6,Top Midday Stories: Huang Acknowledges Nvidia Chip Diversions to China; 'Oracle of Omaha' Warren Buffett Dies at 96
+2026-12-02T17:29:49Z,gemini,yh-672910442f10eeb2,MA,2026-12-02T17:27:03Z,NONE,0.5,"Black Friday Sales Growth Mainly Driven by Inflation, Wedbush Says"
+2026-12-02T17:29:49Z,groq,yh-37cb11bd1f656b03,AMZN,2026-12-02T16:35:29Z,NONE,0.9,Nvidia’s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One “Probably in 2027”
+2026-12-02T17:29:49Z,groq,yh-37cb11bd1f656b03,GOOGL,2026-12-02T16:35:29Z,NONE,0.9,Nvidia’s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One “Probably in 2027”
+2026-12-02T17:29:49Z,groq,yh-37cb11bd1f656b03,MSFT,2026-12-02T16:35:29Z,NONE,0.9,Nvidia’s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One “Probably in 2027”
+2026-12-02T17:29:49Z,groq,yh-37cb11bd1f656b03,NVDA,2026-12-02T16:35:29Z,UP,0.7,Nvidia’s CFO Sees No Sign of an AI Capex Peak. The Buy Side Is Pricing One “Probably in 2027”
+2026-12-02T17:29:49Z,groq,yh-489160704a99cc5a,SHOP,2026-12-02T16:50:42Z,UP,0.8,Shopify Merchants “Smashed Records” With $18.1 Billion in Black Friday Weekend Sales
+2026-12-02T17:29:49Z,groq,yh-ac37ddd138972fed,CRWD,2026-12-02T17:06:28Z,UP,0.75,"CrowdStrike Soars 10% in a Week, Palo Alto Up 12%, as Kurtz Calls AI Agents “the New Apex Predator”"
+2026-12-02T17:29:49Z,groq,yh-ac37ddd138972fed,PANW,2026-12-02T17:06:28Z,UP,0.7,"CrowdStrike Soars 10% in a Week, Palo Alto Up 12%, as Kurtz Calls AI Agents “the New Apex Predator”"
+2026-12-02T17:29:49Z,groq,yh-ee4fb8a58a24d1bc,RIVN,2026-12-02T17:10:17Z,NONE,0.8,Is It Too Early To Buy Rivian Stock?
+2026-12-02T17:29:49Z,groq,yh-960fb7fea0ef6d0b,MRVL,2026-12-02T17:13:44Z,NONE,0.9,Why Is NRG Energy Stock Going Up?
+2026-12-02T17:29:49Z,groq,yh-8719e27904e942a1,CRWD,2026-12-02T17:19:00Z,UP,0.85,CrowdStrike Named a Leader in the Inaugural 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems (ISOC) and a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM
+2026-12-02T17:29:49Z,groq,yh-3f42229b5744df88,BABA,2026-12-02T17:19:49Z,NONE,0.9,Top Midday Stories: Huang Acknowledges Nvidia Chip Diversions to China; 'Oracle of Omaha' Warren Buffett Dies at 96
+2026-12-02T17:29:49Z,groq,yh-3f42229b5744df88,NVDA,2026-12-02T17:19:49Z,NONE,0.8,Top Midday Stories: Huang Acknowledges Nvidia Chip Diversions to China; 'Oracle of Omaha' Warren Buffett Dies at 96
+2026-12-02T17:29:49Z,groq,yh-672910442f10eeb2,MA,2026-12-02T17:27:03Z,NONE,0.85,"Black Friday Sales Growth Mainly Driven by Inflation, Wedbush Says"
