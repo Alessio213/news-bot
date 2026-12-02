@@ -2519,3 +2519,53 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-02T14:57:34Z,gemini,yh-5d0ea25db1630a63,AMZN,2026-12-02T14:50:00Z,UP,0.6,Amazon Debuts Open Weight A.I. Model
 2026-12-02T14:57:34Z,groq,yh-99054aef7c4da9cb,JPM,2026-12-02T14:45:10Z,NONE,0.6,Jamie Dimon Reveals What Most Investors Get Wrong About Warren Buffett
 2026-12-02T14:57:34Z,groq,yh-5d0ea25db1630a63,AMZN,2026-12-02T14:50:00Z,UP,0.65,Amazon Debuts Open Weight A.I. Model
+2026-12-02T15:00:39Z,gemini,yh-ed8e78b7158bc581,GS,2026-12-02T14:46:59Z,NONE,0.95,Warren Buffett Built a $158 Billion Fortune Following a Few Simple Rules. They Still Work Today.
+2026-12-02T15:00:39Z,gemini,yh-ed8e78b7158bc581,KO,2026-12-02T14:46:59Z,NONE,0.95,Warren Buffett Built a $158 Billion Fortune Following a Few Simple Rules. They Still Work Today.
+2026-12-02T15:00:39Z,gemini,yh-6cb117bb3df0dea8,PM,2026-12-02T14:47:05Z,NONE,0.95,"Altria Is One of the Highest-Yielding Dividend Aristocrats: Here’s How Much $5,000 Has Grown in 10 Years"
+2026-12-02T15:00:39Z,gemini,yh-6e0bd6e761a7f349,INTC,2026-12-02T14:54:30Z,UP,0.65,Intel gains potential Tesla chipmaking business as Musk’s Terafab hits delays
+2026-12-02T15:00:39Z,gemini,yh-6e0bd6e761a7f349,TSLA,2026-12-02T14:54:30Z,NONE,0.7,Intel gains potential Tesla chipmaking business as Musk’s Terafab hits delays
+2026-12-02T15:00:39Z,groq,yh-ed8e78b7158bc581,GS,2026-12-02T14:46:59Z,NONE,0.9,Warren Buffett Built a $158 Billion Fortune Following a Few Simple Rules. They Still Work Today.
+2026-12-02T15:00:39Z,groq,yh-ed8e78b7158bc581,KO,2026-12-02T14:46:59Z,NONE,0.9,Warren Buffett Built a $158 Billion Fortune Following a Few Simple Rules. They Still Work Today.
+2026-12-02T15:00:39Z,groq,yh-6cb117bb3df0dea8,PM,2026-12-02T14:47:05Z,NONE,0.85,"Altria Is One of the Highest-Yielding Dividend Aristocrats: Here’s How Much $5,000 Has Grown in 10 Years"
+2026-12-02T15:00:39Z,groq,yh-6e0bd6e761a7f349,INTC,2026-12-02T14:54:30Z,UP,0.8,Intel gains potential Tesla chipmaking business as Musk’s Terafab hits delays
+2026-12-02T15:00:39Z,groq,yh-6e0bd6e761a7f349,TSLA,2026-12-02T14:54:30Z,DOWN,0.75,Intel gains potential Tesla chipmaking business as Musk’s Terafab hits delays
+2026-12-02T15:03:44Z,gemini,yh-680ba168fa530869,AMZN,2026-12-02T14:09:31Z,UP,0.6,Anthropic Expands AWS Partnership With New AI Tools
+2026-12-02T15:03:44Z,gemini,yh-2950cb54829286e1,IONQ,2026-12-02T14:39:33Z,NONE,0.8,How Low Can D-Wave Quantum Stock Go?
+2026-12-02T15:03:44Z,gemini,yh-2950cb54829286e1,QBTS,2026-12-02T14:39:33Z,NONE,0.8,How Low Can D-Wave Quantum Stock Go?
+2026-12-02T15:03:44Z,gemini,yh-2950cb54829286e1,RGTI,2026-12-02T14:39:33Z,NONE,0.8,How Low Can D-Wave Quantum Stock Go?
+2026-12-02T15:03:44Z,gemini,yh-3a65cdbf6863c973,NVDA,2026-12-02T14:41:38Z,NONE,0.7,Your Nvidia Loss: Sell For The Write-Off Or Wait?
+2026-12-02T15:03:44Z,gemini,yh-76df05a29d5fcd6b,HOOD,2026-12-02T14:46:20Z,NONE,0.9,Is Robinhood Stock Increasing Your Market Risk?
+2026-12-02T15:03:44Z,gemini,yh-0d000293978421cf,AMZN,2026-12-02T14:48:27Z,NONE,0.9,Is Palantir Stock Priced Right Against Its Peers?
+2026-12-02T15:03:44Z,gemini,yh-0d000293978421cf,MSFT,2026-12-02T14:48:27Z,NONE,0.9,Is Palantir Stock Priced Right Against Its Peers?
+2026-12-02T15:03:44Z,gemini,yh-0d000293978421cf,PLTR,2026-12-02T14:48:27Z,NONE,0.8,Is Palantir Stock Priced Right Against Its Peers?
+2026-12-02T15:03:44Z,groq,yh-680ba168fa530869,AMZN,2026-12-02T14:09:31Z,UP,0.7,Anthropic Expands AWS Partnership With New AI Tools
+2026-12-02T15:03:44Z,groq,yh-2950cb54829286e1,IONQ,2026-12-02T14:39:33Z,DOWN,0.6,How Low Can D-Wave Quantum Stock Go?
+2026-12-02T15:03:44Z,groq,yh-2950cb54829286e1,QBTS,2026-12-02T14:39:33Z,NONE,0.8,How Low Can D-Wave Quantum Stock Go?
+2026-12-02T15:03:44Z,groq,yh-2950cb54829286e1,RGTI,2026-12-02T14:39:33Z,DOWN,0.6,How Low Can D-Wave Quantum Stock Go?
+2026-12-02T15:03:44Z,groq,yh-3a65cdbf6863c973,NVDA,2026-12-02T14:41:38Z,DOWN,0.75,Your Nvidia Loss: Sell For The Write-Off Or Wait?
+2026-12-02T15:03:44Z,groq,yh-76df05a29d5fcd6b,HOOD,2026-12-02T14:46:20Z,NONE,0.8,Is Robinhood Stock Increasing Your Market Risk?
+2026-12-02T15:03:44Z,groq,yh-0d000293978421cf,AMZN,2026-12-02T14:48:27Z,NONE,0.9,Is Palantir Stock Priced Right Against Its Peers?
+2026-12-02T15:03:44Z,groq,yh-0d000293978421cf,MSFT,2026-12-02T14:48:27Z,NONE,0.9,Is Palantir Stock Priced Right Against Its Peers?
+2026-12-02T15:03:44Z,groq,yh-0d000293978421cf,PLTR,2026-12-02T14:48:27Z,NONE,0.85,Is Palantir Stock Priced Right Against Its Peers?
+2026-12-02T15:06:50Z,gemini,yh-f4bf4fad205e80d2,META,2026-12-02T14:43:30Z,NONE,0.2,CoreWeave Is the Real Loser as OpenAI Is “Struggling to Close” Its $20 Billion Round
+2026-12-02T15:06:50Z,gemini,yh-f4bf4fad205e80d2,ORCL,2026-12-02T14:43:30Z,NONE,0.2,CoreWeave Is the Real Loser as OpenAI Is “Struggling to Close” Its $20 Billion Round
+2026-12-02T15:06:50Z,gemini,yh-eac956d8f16f7523,NKE,2026-12-02T14:44:54Z,NONE,0.1,Trump Says “Don’t Let the Dummies Fool You” on Tariffs. Walmart Gets Until February
+2026-12-02T15:06:50Z,gemini,yh-eac956d8f16f7523,WMT,2026-12-02T14:44:54Z,NONE,0.4,Trump Says “Don’t Let the Dummies Fool You” on Tariffs. Walmart Gets Until February
+2026-12-02T15:06:50Z,gemini,yh-698ccd9306309b9c,MSFT,2026-12-02T14:46:11Z,NONE,0.3,"If OpenAI Shrinks, “Microsoft’s Screwed,” Warns Ed Zitron. OpenAI Now Projects $45 Billion of Cash Burn"
+2026-12-02T15:06:50Z,gemini,yh-33addb87719b597f,MRVL,2026-12-02T14:49:29Z,DOWN,0.75,"Summit Insights Just Downgraded Marvell, and It’s Not About the Earnings"
+2026-12-02T15:06:50Z,gemini,yh-6faa7ae16c2d1cbb,MRVL,2026-12-02T14:58:00Z,NONE,0.2,Tech Rebound Stalls After Jensen Huang’s Testimony
+2026-12-02T15:06:50Z,gemini,yh-6faa7ae16c2d1cbb,NVDA,2026-12-02T14:58:00Z,DOWN,0.6,Tech Rebound Stalls After Jensen Huang’s Testimony
+2026-12-02T15:06:50Z,gemini,yh-1245e2cc93a22bca,MSFT,2026-12-02T15:00:00Z,NONE,0.1,Procentrix Accelerates Federal Growth Strategy with Purchase of HumanIT
+2026-12-02T15:06:50Z,gemini,yh-c9882107235c6ceb,AMZN,2026-12-02T15:00:00Z,NONE,0.2,"Caylent Launches Caylent AgentCare™ to Keep Enterprise AI Agents Reliable, Safe, and Cost-Efficient"
+2026-12-02T15:06:50Z,gemini,yh-15f90c125ffc5f95,MRVL,2026-12-02T15:06:11Z,DOWN,0.85,Marvell stock sinks on Q4 sales outlook: Earnings takeaways
+2026-12-02T15:06:50Z,groq,yh-f4bf4fad205e80d2,META,2026-12-02T14:43:30Z,NONE,0.9,CoreWeave Is the Real Loser as OpenAI Is “Struggling to Close” Its $20 Billion Round
+2026-12-02T15:06:50Z,groq,yh-f4bf4fad205e80d2,ORCL,2026-12-02T14:43:30Z,NONE,0.9,CoreWeave Is the Real Loser as OpenAI Is “Struggling to Close” Its $20 Billion Round
+2026-12-02T15:06:50Z,groq,yh-eac956d8f16f7523,NKE,2026-12-02T14:44:54Z,NONE,0.9,Trump Says “Don’t Let the Dummies Fool You” on Tariffs. Walmart Gets Until February
+2026-12-02T15:06:50Z,groq,yh-eac956d8f16f7523,WMT,2026-12-02T14:44:54Z,UP,0.6,Trump Says “Don’t Let the Dummies Fool You” on Tariffs. Walmart Gets Until February
+2026-12-02T15:06:50Z,groq,yh-698ccd9306309b9c,MSFT,2026-12-02T14:46:11Z,DOWN,0.65,"If OpenAI Shrinks, “Microsoft’s Screwed,” Warns Ed Zitron. OpenAI Now Projects $45 Billion of Cash Burn"
+2026-12-02T15:06:50Z,groq,yh-33addb87719b597f,MRVL,2026-12-02T14:49:29Z,DOWN,0.7,"Summit Insights Just Downgraded Marvell, and It’s Not About the Earnings"
+2026-12-02T15:06:50Z,groq,yh-6faa7ae16c2d1cbb,MRVL,2026-12-02T14:58:00Z,DOWN,0.55,Tech Rebound Stalls After Jensen Huang’s Testimony
+2026-12-02T15:06:50Z,groq,yh-6faa7ae16c2d1cbb,NVDA,2026-12-02T14:58:00Z,DOWN,0.6,Tech Rebound Stalls After Jensen Huang’s Testimony
+2026-12-02T15:06:50Z,groq,yh-1245e2cc93a22bca,MSFT,2026-12-02T15:00:00Z,NONE,0.9,Procentrix Accelerates Federal Growth Strategy with Purchase of HumanIT
+2026-12-02T15:06:50Z,groq,yh-c9882107235c6ceb,AMZN,2026-12-02T15:00:00Z,NONE,0.8,"Caylent Launches Caylent AgentCare™ to Keep Enterprise AI Agents Reliable, Safe, and Cost-Efficient"
+2026-12-02T15:06:50Z,groq,yh-15f90c125ffc5f95,MRVL,2026-12-02T15:06:11Z,DOWN,0.8,Marvell stock sinks on Q4 sales outlook: Earnings takeaways

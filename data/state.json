@@ -1125,9 +1125,41 @@
   "yh-99054aef7c4da9cb",
   "t:jamie dimon reveals what most investors get wrong about warren buffett",
   "yh-5d0ea25db1630a63",
-  "t:amazon debuts open weight a i model"
+  "t:amazon debuts open weight a i model",
+  "yh-ed8e78b7158bc581",
+  "t:warren buffett built a 158 billion fortune following a few simple rules they still work today",
+  "yh-6cb117bb3df0dea8",
+  "t:altria is one of the highest yielding dividend aristocrats here s how much 5 000 has grown in 10 years",
+  "yh-6e0bd6e761a7f349",
+  "t:intel gains potential tesla chipmaking business as musk s terafab hits delays",
+  "yh-680ba168fa530869",
+  "t:anthropic expands aws partnership with new ai tools",
+  "yh-2950cb54829286e1",
+  "t:how low can d wave quantum stock go",
+  "yh-3a65cdbf6863c973",
+  "t:your nvidia loss sell for the write off or wait",
+  "yh-76df05a29d5fcd6b",
+  "t:is robinhood stock increasing your market risk",
+  "yh-0d000293978421cf",
+  "t:is palantir stock priced right against its peers",
+  "yh-f4bf4fad205e80d2",
+  "t:coreweave is the real loser as openai is struggling to close its 20 billion round",
+  "yh-eac956d8f16f7523",
+  "t:trump says don t let the dummies fool you on tariffs walmart gets until february",
+  "yh-698ccd9306309b9c",
+  "t:if openai shrinks microsoft s screwed warns ed zitron openai now projects 45 billion of cash burn",
+  "yh-33addb87719b597f",
+  "t:summit insights just downgraded marvell and it s not about the earnings",
+  "yh-6faa7ae16c2d1cbb",
+  "t:tech rebound stalls after jensen huang s testimony",
+  "yh-1245e2cc93a22bca",
+  "t:procentrix accelerates federal growth strategy with purchase of humanit",
+  "yh-c9882107235c6ceb",
+  "t:caylent launches caylent agentcare to keep enterprise ai agents reliable safe and cost efficient",
+  "yh-15f90c125ffc5f95",
+  "t:marvell stock sinks on q4 sales outlook earnings takeaways"
  ],
- "last_news_check": "2026-12-02T14:57:34Z",
+ "last_news_check": "2026-12-02T15:08:26Z",
  "open_virtual": [
   {
    "day": "2026-12-02",
@@ -1370,6 +1402,17 @@
    "entry_time": "2026-12-02T14:54:30Z",
    "entry_price": 56.83,
    "headline": "Roblox Just Gained 35% in a Month While the Nasdaq Fell: Take Profits, or Buy More?"
+  },
+  {
+   "day": "2026-12-02",
+   "model": "groq",
+   "symbol": "INTC",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-6e0bd6e761a7f349",
+   "entry_time": "2026-12-02T15:00:39Z",
+   "entry_price": 60.165,
+   "headline": "Intel gains potential Tesla chipmaking business as Musk\u2019s Terafab hits delays"
   }
  ],
  "last_open_day": "2026-12-02",
@@ -1377,5 +1420,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-02T14:57:34Z"
+ "yahoo_last": "2026-12-02T15:06:50Z"
 }
