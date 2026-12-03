@@ -4592,3 +4592,43 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T19:30:18Z,groq,yh-5be0441d4d347429,NVDA,2026-12-03T19:24:32Z,DOWN,0.75,Why Jensen Huang's 2 main defenses don't really add up
 2026-12-03T19:30:18Z,groq,yh-a03ed35e3e9dfc6f,SNOW,2026-12-03T19:24:51Z,UP,0.6,Snowflake: 3 Key Takeaways for Long-Term Investors
 2026-12-03T19:30:18Z,groq,yh-fde74b8352d54475,NVDA,2026-12-03T19:25:02Z,NONE,0.9,1 Glaring Reason to Own SpaceX Stock in 2027
+2026-12-03T19:33:28Z,gemini,yh-236e2ad996540a3e,JPM,2026-12-03T19:08:19Z,DOWN,0.65,JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking
+2026-12-03T19:33:28Z,gemini,yh-fad83f3b1fce5dca,AMD,2026-12-03T19:08:25Z,NONE,0.5,AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues
+2026-12-03T19:33:28Z,gemini,yh-584413a58e775af9,NVDA,2026-12-03T19:15:00Z,DOWN,0.6,Nvidia’s Huang: ‘Computers Are Being Smuggled With Our Chips in It’
+2026-12-03T19:33:28Z,gemini,yh-35eb3effa654bc44,HD,2026-12-03T19:20:21Z,NONE,0.8,"A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It"
+2026-12-03T19:33:28Z,gemini,yh-35eb3effa654bc44,JNJ,2026-12-03T19:20:21Z,NONE,0.8,"A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It"
+2026-12-03T19:33:28Z,gemini,yh-35eb3effa654bc44,PEP,2026-12-03T19:20:21Z,NONE,0.8,"A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It"
+2026-12-03T19:33:28Z,gemini,yh-35eb3effa654bc44,PG,2026-12-03T19:20:21Z,NONE,0.8,"A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It"
+2026-12-03T19:33:28Z,gemini,yh-c460ead6ad347232,IONQ,2026-12-03T19:25:55Z,NONE,0.5,IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50?
+2026-12-03T19:33:28Z,gemini,yh-c460ead6ad347232,QBTS,2026-12-03T19:25:55Z,NONE,0.7,IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50?
+2026-12-03T19:33:28Z,gemini,yh-c460ead6ad347232,RGTI,2026-12-03T19:25:55Z,NONE,0.7,IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50?
+2026-12-03T19:33:28Z,groq,yh-236e2ad996540a3e,JPM,2026-12-03T19:08:19Z,DOWN,0.7,JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking
+2026-12-03T19:33:28Z,groq,yh-fad83f3b1fce5dca,AMD,2026-12-03T19:08:25Z,DOWN,0.6,AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues
+2026-12-03T19:33:28Z,groq,yh-584413a58e775af9,NVDA,2026-12-03T19:15:00Z,DOWN,0.65,Nvidia’s Huang: ‘Computers Are Being Smuggled With Our Chips in It’
+2026-12-03T19:33:28Z,groq,yh-35eb3effa654bc44,HD,2026-12-03T19:20:21Z,NONE,0.9,"A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It"
+2026-12-03T19:33:28Z,groq,yh-35eb3effa654bc44,JNJ,2026-12-03T19:20:21Z,NONE,0.9,"A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It"
+2026-12-03T19:33:28Z,groq,yh-35eb3effa654bc44,PEP,2026-12-03T19:20:21Z,NONE,0.9,"A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It"
+2026-12-03T19:33:28Z,groq,yh-35eb3effa654bc44,PG,2026-12-03T19:20:21Z,NONE,0.9,"A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It"
+2026-12-03T19:33:28Z,groq,yh-c460ead6ad347232,IONQ,2026-12-03T19:25:55Z,UP,0.75,IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50?
+2026-12-03T19:33:28Z,groq,yh-c460ead6ad347232,QBTS,2026-12-03T19:25:55Z,NONE,0.9,IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50?
+2026-12-03T19:33:28Z,groq,yh-c460ead6ad347232,RGTI,2026-12-03T19:25:55Z,NONE,0.9,IonQ Is Up 46% in a Week. Can IONQ Stock Get Back to $50?
+2026-12-03T19:39:42Z,gemini,yh-55ad3e36c0fdafd0,AMZN,2026-12-03T18:54:36Z,NONE,0.9,Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin
+2026-12-03T19:39:42Z,gemini,yh-55ad3e36c0fdafd0,ORCL,2026-12-03T18:54:36Z,NONE,0.9,Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin
+2026-12-03T19:39:42Z,gemini,yh-6b8b44147cbb1136,AMZN,2026-12-03T19:20:48Z,NONE,0.9,What Could Go Wrong At Home Depot From Here?
+2026-12-03T19:39:42Z,gemini,yh-6b8b44147cbb1136,HD,2026-12-03T19:20:48Z,NONE,0.8,What Could Go Wrong At Home Depot From Here?
+2026-12-03T19:39:42Z,gemini,yh-fd6c0c9c92743814,TSLA,2026-12-03T19:25:15Z,NONE,0.7,Tesla and SpaceX Reportedly Aim to Announce Historic Merger Before Christmas. The Stocks Are Behaving Differently.
+2026-12-03T19:39:42Z,gemini,yh-45d0485b7928b280,META,2026-12-03T19:33:36Z,NONE,0.99,Bro makes $600K MRR hunting down copycats on the internet 🤯
+2026-12-03T19:39:42Z,groq,yh-55ad3e36c0fdafd0,AMZN,2026-12-03T18:54:36Z,NONE,0.0,Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin
+2026-12-03T19:39:42Z,groq,yh-55ad3e36c0fdafd0,ORCL,2026-12-03T18:54:36Z,NONE,0.0,Cloudflare CEO’s Ominous Cryptography Tweet Nukes Bitcoin
+2026-12-03T19:39:42Z,groq,yh-6b8b44147cbb1136,AMZN,2026-12-03T19:20:48Z,NONE,0.0,What Could Go Wrong At Home Depot From Here?
+2026-12-03T19:39:42Z,groq,yh-6b8b44147cbb1136,HD,2026-12-03T19:20:48Z,DOWN,0.65,What Could Go Wrong At Home Depot From Here?
+2026-12-03T19:39:42Z,groq,yh-fd6c0c9c92743814,TSLA,2026-12-03T19:25:15Z,UP,0.7,Tesla and SpaceX Reportedly Aim to Announce Historic Merger Before Christmas. The Stocks Are Behaving Differently.
+2026-12-03T19:39:42Z,groq,yh-45d0485b7928b280,META,2026-12-03T19:33:36Z,NONE,0.0,Bro makes $600K MRR hunting down copycats on the internet 🤯
+2026-12-03T19:42:47Z,gemini,yh-f7f15891713acae0,NVDA,2026-12-03T19:29:00Z,NONE,0.5,Huang Says He Has No Idea Whether Trump Benefits Financially from His Return
+2026-12-03T19:42:47Z,gemini,yh-71127e58cee980f8,NVDA,2026-12-03T19:33:00Z,DOWN,0.55,Senate Hearing Reveals Huang and Nvidia Were Cavalier With Security
+2026-12-03T19:42:47Z,gemini,yh-47ca466b983d20a8,AMZN,2026-12-03T19:36:02Z,NONE,0.9,"Got $4,200? This Dividend Stock Could Pay for Your Amazon Prime Membership Each Year."
+2026-12-03T19:42:47Z,gemini,yh-8306fb42e5a4eea9,META,2026-12-03T19:37:27Z,NONE,0.9,BofA calls MongoDB stock 'good but not good enough' after beat
+2026-12-03T19:42:47Z,groq,yh-f7f15891713acae0,NVDA,2026-12-03T19:29:00Z,NONE,0.6,Huang Says He Has No Idea Whether Trump Benefits Financially from His Return
+2026-12-03T19:42:47Z,groq,yh-71127e58cee980f8,NVDA,2026-12-03T19:33:00Z,DOWN,0.75,Senate Hearing Reveals Huang and Nvidia Were Cavalier With Security
+2026-12-03T19:42:47Z,groq,yh-47ca466b983d20a8,AMZN,2026-12-03T19:36:02Z,NONE,0.8,"Got $4,200? This Dividend Stock Could Pay for Your Amazon Prime Membership Each Year."
+2026-12-03T19:42:47Z,groq,yh-8306fb42e5a4eea9,META,2026-12-03T19:37:27Z,NONE,0.9,BofA calls MongoDB stock 'good but not good enough' after beat

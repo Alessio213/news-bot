@@ -2499,9 +2499,35 @@
   "yh-a03ed35e3e9dfc6f",
   "t:snowflake 3 key takeaways for long term investors",
   "yh-fde74b8352d54475",
-  "t:1 glaring reason to own spacex stock in 2027"
+  "t:1 glaring reason to own spacex stock in 2027",
+  "yh-236e2ad996540a3e",
+  "t:jpmorgan chase jpm hit by cyber incident that delayed payments and disrupted banking",
+  "yh-fad83f3b1fce5dca",
+  "t:amd amd stock could trade below fair value as its 292 run continues",
+  "yh-584413a58e775af9",
+  "t:nvidia s huang computers are being smuggled with our chips in it",
+  "yh-35eb3effa654bc44",
+  "t:a 4 000 monthly dividend paycheck that grows 6 a year becomes 7 160 after 10 years here s how to build it",
+  "yh-c460ead6ad347232",
+  "t:ionq is up 46 in a week can ionq stock get back to 50",
+  "yh-55ad3e36c0fdafd0",
+  "t:cloudflare ceo s ominous cryptography tweet nukes bitcoin",
+  "yh-6b8b44147cbb1136",
+  "t:what could go wrong at home depot from here",
+  "yh-fd6c0c9c92743814",
+  "t:tesla and spacex reportedly aim to announce historic merger before christmas the stocks are behaving differently",
+  "yh-45d0485b7928b280",
+  "t:bro makes 600k mrr hunting down copycats on the internet",
+  "yh-f7f15891713acae0",
+  "t:huang says he has no idea whether trump benefits financially from his return",
+  "yh-71127e58cee980f8",
+  "t:senate hearing reveals huang and nvidia were cavalier with security",
+  "yh-47ca466b983d20a8",
+  "t:got 4 200 this dividend stock could pay for your amazon prime membership each year",
+  "yh-8306fb42e5a4eea9",
+  "t:bofa calls mongodb stock good but not good enough after beat"
  ],
- "last_news_check": "2026-12-03T19:31:56Z",
+ "last_news_check": "2026-12-03T19:42:47Z",
  "open_virtual": [
   {
    "day": "2026-12-03",
@@ -3151,6 +3177,17 @@
    "entry_time": "2026-12-03T19:20:46Z",
    "entry_price": 375.69,
    "headline": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street\u2019s $590 Target by 2028?"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "groq",
+   "symbol": "JPM",
+   "label": "DOWN",
+   "confidence": 0.7,
+   "news_id": "yh-236e2ad996540a3e",
+   "entry_time": "2026-12-03T19:33:28Z",
+   "entry_price": 321.99,
+   "headline": "JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking"
   }
  ],
  "last_open_day": "2026-12-03",
@@ -3158,5 +3195,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-03T19:30:18Z"
+ "yahoo_last": "2026-12-03T19:42:47Z"
 }
