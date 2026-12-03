@@ -2449,9 +2449,37 @@
   "yh-24c1cb03ef4efac2",
   "t:ibm ceo urges immediate action on post quantum security points to technology and expertise available today",
   "yh-47a947682442a481",
-  "t:senate committee votes to subpoena commerce sec howard lutnick if he skips hearing"
+  "t:senate committee votes to subpoena commerce sec howard lutnick if he skips hearing",
+  "yh-dbca78c969828036",
+  "t:lutnick should be fired or resign says sen coons",
+  "yh-2072bda868962c96",
+  "t:us needs more answers from nvidia says sen young",
+  "yh-9b5ee4abdca44232",
+  "t:btc sell pressure is gone says glassnode co founder after nsa cloudflare warnings",
+  "yh-bcdfd3d23cfefdb3",
+  "t:hunterbrook and bear cave allege softbank props up arm amid ai debt strain",
+  "yh-24f0b524a42c631b",
+  "t:update us equity indexes mixed as huang testifies in senate hearing ism services grows more than forecast",
+  "yh-456efe6289bfaf4e",
+  "t:quantum warning sends bitcoin to 52k",
+  "yh-adc4d73779822ea7",
+  "t:what just happened to infleqtion stock",
+  "yh-d1ed8d01185933fd",
+  "t:meta platforms meta nears multibillion dollar ai chip leasing deals",
+  "yh-3a28048f722f8592",
+  "t:crypto billionaire presses cloudflare ceo over mysterious government briefing",
+  "yh-d6c6c8f0ddb67ee2",
+  "t:palantir stock monitors multiple buy points wall street watches",
+  "yh-361eac06afc38b6c",
+  "t:jensen huang sheds usual bravado in senate hearing",
+  "yh-d178696acf9e7f1b",
+  "t:taiwan semiconductor is up 24 this year can tsm stock hit wall street s 590 target by 2028",
+  "yh-8e9f41d33fbe20c5",
+  "t:jim cramer sends strong signal to anthropic stock investors",
+  "yh-8ee0191d684c6850",
+  "t:nvidia ceo jensen huang faces bruising questions in chip smuggling testimony"
  ],
- "last_news_check": "2026-12-03T19:09:43Z",
+ "last_news_check": "2026-12-03T19:20:46Z",
  "open_virtual": [
   {
    "day": "2026-12-03",
@@ -3079,6 +3107,28 @@
    "entry_time": "2026-12-03T18:45:31Z",
    "entry_price": 86.95,
    "headline": "Why Is Alibaba Stock Falling Despite Its Booming AI Business?"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "gemini",
+   "symbol": "ARM",
+   "label": "DOWN",
+   "confidence": 0.8,
+   "news_id": "yh-bcdfd3d23cfefdb3",
+   "entry_time": "2026-12-03T19:14:24Z",
+   "entry_price": 178.835,
+   "headline": "Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "groq",
+   "symbol": "TSM",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-d178696acf9e7f1b",
+   "entry_time": "2026-12-03T19:20:46Z",
+   "entry_price": 375.69,
+   "headline": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street\u2019s $590 Target by 2028?"
   }
  ],
  "last_open_day": "2026-12-03",
@@ -3086,5 +3136,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-03T19:08:03Z"
+ "yahoo_last": "2026-12-03T19:20:46Z"
 }

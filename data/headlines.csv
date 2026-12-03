@@ -4522,3 +4522,51 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T19:08:03Z,groq,yh-aa5c6edc2f3bb2f4,DIS,2026-12-03T18:59:09Z,NONE,0.9,Disney Stock Just Hit a Four-Year High. Is It Time to Buy?
 2026-12-03T19:08:03Z,groq,yh-24c1cb03ef4efac2,IBM,2026-12-03T19:01:00Z,NONE,0.8,"IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today"
 2026-12-03T19:08:03Z,groq,yh-47a947682442a481,NVDA,2026-12-03T19:03:30Z,DOWN,0.6,Senate committee votes to subpoena Commerce Sec. Howard Lutnick if he skips hearing
+2026-12-03T19:11:16Z,gemini,yh-dbca78c969828036,NVDA,2026-12-03T18:44:36Z,DOWN,0.55,"Lutnick Should Be Fired or Resign, Says Sen. Coons"
+2026-12-03T19:11:16Z,gemini,yh-2072bda868962c96,NVDA,2026-12-03T18:50:52Z,DOWN,0.52,"US Needs More Answers From Nvidia, Says Sen. Young"
+2026-12-03T19:11:16Z,groq,yh-dbca78c969828036,NVDA,2026-12-03T18:44:36Z,DOWN,0.75,"Lutnick Should Be Fired or Resign, Says Sen. Coons"
+2026-12-03T19:11:16Z,groq,yh-2072bda868962c96,NVDA,2026-12-03T18:50:52Z,DOWN,0.75,"US Needs More Answers From Nvidia, Says Sen. Young"
+2026-12-03T19:14:24Z,gemini,yh-9b5ee4abdca44232,NET,2026-12-03T18:53:03Z,NONE,0.4,"BTC sell pressure is ‘gone,’ says Glassnode Co-Founder after NSA, Cloudflare warnings"
+2026-12-03T19:14:24Z,gemini,yh-bcdfd3d23cfefdb3,ARM,2026-12-03T19:02:46Z,DOWN,0.8,Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain
+2026-12-03T19:14:24Z,gemini,yh-24f0b524a42c631b,NVDA,2026-12-03T19:04:08Z,NONE,0.5,"Update: US Equity Indexes Mixed as Huang Testifies in Senate Hearing, ISM Services Grows More Than Forecast"
+2026-12-03T19:14:24Z,groq,yh-9b5ee4abdca44232,NET,2026-12-03T18:53:03Z,NONE,0.6,"BTC sell pressure is ‘gone,’ says Glassnode Co-Founder after NSA, Cloudflare warnings"
+2026-12-03T19:14:24Z,groq,yh-bcdfd3d23cfefdb3,ARM,2026-12-03T19:02:46Z,DOWN,0.75,Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain
+2026-12-03T19:14:24Z,groq,yh-24f0b524a42c631b,NVDA,2026-12-03T19:04:08Z,NONE,0.9,"Update: US Equity Indexes Mixed as Huang Testifies in Senate Hearing, ISM Services Grows More Than Forecast"
+2026-12-03T19:17:36Z,gemini,yh-456efe6289bfaf4e,AAPL,2026-12-03T18:34:46Z,NONE,0.0,Quantum warning sends Bitcoin to $52K
+2026-12-03T19:17:36Z,gemini,yh-456efe6289bfaf4e,AMZN,2026-12-03T18:34:46Z,NONE,0.0,Quantum warning sends Bitcoin to $52K
+2026-12-03T19:17:36Z,gemini,yh-456efe6289bfaf4e,GOOGL,2026-12-03T18:34:46Z,NONE,0.0,Quantum warning sends Bitcoin to $52K
+2026-12-03T19:17:36Z,gemini,yh-456efe6289bfaf4e,MSFT,2026-12-03T18:34:46Z,NONE,0.0,Quantum warning sends Bitcoin to $52K
+2026-12-03T19:17:36Z,gemini,yh-456efe6289bfaf4e,NET,2026-12-03T18:34:46Z,NONE,0.0,Quantum warning sends Bitcoin to $52K
+2026-12-03T19:17:36Z,gemini,yh-456efe6289bfaf4e,ORCL,2026-12-03T18:34:46Z,NONE,0.0,Quantum warning sends Bitcoin to $52K
+2026-12-03T19:17:36Z,gemini,yh-adc4d73779822ea7,NVDA,2026-12-03T18:53:02Z,UP,0.6,What Just Happened To Infleqtion Stock?
+2026-12-03T19:17:36Z,groq,yh-456efe6289bfaf4e,AAPL,2026-12-03T18:34:46Z,NONE,0.6,Quantum warning sends Bitcoin to $52K
+2026-12-03T19:17:36Z,groq,yh-456efe6289bfaf4e,AMZN,2026-12-03T18:34:46Z,NONE,0.6,Quantum warning sends Bitcoin to $52K
+2026-12-03T19:17:36Z,groq,yh-456efe6289bfaf4e,GOOGL,2026-12-03T18:34:46Z,NONE,0.6,Quantum warning sends Bitcoin to $52K
+2026-12-03T19:17:36Z,groq,yh-456efe6289bfaf4e,MSFT,2026-12-03T18:34:46Z,NONE,0.6,Quantum warning sends Bitcoin to $52K
+2026-12-03T19:17:36Z,groq,yh-456efe6289bfaf4e,NET,2026-12-03T18:34:46Z,NONE,0.6,Quantum warning sends Bitcoin to $52K
+2026-12-03T19:17:36Z,groq,yh-456efe6289bfaf4e,ORCL,2026-12-03T18:34:46Z,NONE,0.6,Quantum warning sends Bitcoin to $52K
+2026-12-03T19:17:36Z,groq,yh-adc4d73779822ea7,NVDA,2026-12-03T18:53:02Z,NONE,0.7,What Just Happened To Infleqtion Stock?
+2026-12-03T19:20:46Z,gemini,yh-d1ed8d01185933fd,GOOGL,2026-12-03T19:07:56Z,UP,0.6,Meta Platforms (META) Nears Multibillion Dollar AI Chip Leasing Deals
+2026-12-03T19:20:46Z,gemini,yh-d1ed8d01185933fd,META,2026-12-03T19:07:56Z,UP,0.6,Meta Platforms (META) Nears Multibillion Dollar AI Chip Leasing Deals
+2026-12-03T19:20:46Z,gemini,yh-3a28048f722f8592,AAPL,2026-12-03T19:10:00Z,NONE,0.9,Crypto billionaire presses Cloudflare CEO over mysterious government briefing
+2026-12-03T19:20:46Z,gemini,yh-3a28048f722f8592,AMZN,2026-12-03T19:10:00Z,NONE,0.9,Crypto billionaire presses Cloudflare CEO over mysterious government briefing
+2026-12-03T19:20:46Z,gemini,yh-3a28048f722f8592,GOOGL,2026-12-03T19:10:00Z,NONE,0.9,Crypto billionaire presses Cloudflare CEO over mysterious government briefing
+2026-12-03T19:20:46Z,gemini,yh-3a28048f722f8592,NET,2026-12-03T19:10:00Z,NONE,0.6,Crypto billionaire presses Cloudflare CEO over mysterious government briefing
+2026-12-03T19:20:46Z,gemini,yh-d6c6c8f0ddb67ee2,PLTR,2026-12-03T19:10:05Z,UP,0.55,Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.
+2026-12-03T19:20:46Z,gemini,yh-361eac06afc38b6c,NVDA,2026-12-03T19:12:00Z,DOWN,0.55,Jensen Huang Sheds Usual Bravado in Senate Hearing
+2026-12-03T19:20:46Z,gemini,yh-d178696acf9e7f1b,AVGO,2026-12-03T19:12:44Z,NONE,0.8,Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?
+2026-12-03T19:20:46Z,gemini,yh-d178696acf9e7f1b,TSM,2026-12-03T19:12:44Z,NONE,0.7,Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?
+2026-12-03T19:20:46Z,gemini,yh-8e9f41d33fbe20c5,NVDA,2026-12-03T19:17:00Z,NONE,0.8,Jim Cramer sends strong signal to Anthropic stock investors
+2026-12-03T19:20:46Z,gemini,yh-8ee0191d684c6850,NVDA,2026-12-03T19:19:00Z,DOWN,0.6,Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony
+2026-12-03T19:20:46Z,groq,yh-d1ed8d01185933fd,GOOGL,2026-12-03T19:07:56Z,UP,0.6,Meta Platforms (META) Nears Multibillion Dollar AI Chip Leasing Deals
+2026-12-03T19:20:46Z,groq,yh-d1ed8d01185933fd,META,2026-12-03T19:07:56Z,UP,0.65,Meta Platforms (META) Nears Multibillion Dollar AI Chip Leasing Deals
+2026-12-03T19:20:46Z,groq,yh-3a28048f722f8592,AAPL,2026-12-03T19:10:00Z,NONE,0.9,Crypto billionaire presses Cloudflare CEO over mysterious government briefing
+2026-12-03T19:20:46Z,groq,yh-3a28048f722f8592,AMZN,2026-12-03T19:10:00Z,NONE,0.9,Crypto billionaire presses Cloudflare CEO over mysterious government briefing
+2026-12-03T19:20:46Z,groq,yh-3a28048f722f8592,GOOGL,2026-12-03T19:10:00Z,NONE,0.9,Crypto billionaire presses Cloudflare CEO over mysterious government briefing
+2026-12-03T19:20:46Z,groq,yh-3a28048f722f8592,NET,2026-12-03T19:10:00Z,DOWN,0.55,Crypto billionaire presses Cloudflare CEO over mysterious government briefing
+2026-12-03T19:20:46Z,groq,yh-d6c6c8f0ddb67ee2,PLTR,2026-12-03T19:10:05Z,UP,0.6,Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.
+2026-12-03T19:20:46Z,groq,yh-361eac06afc38b6c,NVDA,2026-12-03T19:12:00Z,DOWN,0.6,Jensen Huang Sheds Usual Bravado in Senate Hearing
+2026-12-03T19:20:46Z,groq,yh-d178696acf9e7f1b,AVGO,2026-12-03T19:12:44Z,NONE,0.9,Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?
+2026-12-03T19:20:46Z,groq,yh-d178696acf9e7f1b,TSM,2026-12-03T19:12:44Z,UP,0.7,Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?
+2026-12-03T19:20:46Z,groq,yh-8e9f41d33fbe20c5,NVDA,2026-12-03T19:17:00Z,NONE,0.9,Jim Cramer sends strong signal to Anthropic stock investors
+2026-12-03T19:20:46Z,groq,yh-8ee0191d684c6850,NVDA,2026-12-03T19:19:00Z,DOWN,0.65,Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony
