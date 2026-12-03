@@ -4310,3 +4310,71 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T18:13:45Z,groq,yh-8cdf8d4ec326028d,NVDA,2026-12-03T17:59:01Z,NONE,0.9,Prediction: Micron Technology Stock Will Go Parabolic After Dec. 17
 2026-12-03T18:13:45Z,groq,yh-aaf8ef4e7043942c,NVDA,2026-12-03T18:00:02Z,NONE,0.9,Why C3.ai Stock Is Down Today
 2026-12-03T18:13:45Z,groq,yh-f4df699b03f77837,F,2026-12-03T18:06:30Z,NONE,0.9,Blue Bird: 3 Key Takeaways for Long-Term Investors
+2026-12-03T18:17:07Z,gemini,yh-763c08503c0635ca,TSLA,2026-12-03T17:52:00Z,NONE,0.0,A Tesla-SpaceX Merger Looks That Much Closer
+2026-12-03T18:17:07Z,gemini,yh-149cad3df41b5db6,NVDA,2026-12-03T17:52:23Z,NONE,0.0,Chip Controls Are Almost Sure To Pass
+2026-12-03T18:17:07Z,gemini,yh-d49f8d25c761e964,AMZN,2026-12-03T17:55:00Z,NONE,0.0,Tired of U.S. AI Volatility? Look Abroad for Cheaper Ways to Play the Boom
+2026-12-03T18:17:07Z,gemini,yh-d49f8d25c761e964,NVDA,2026-12-03T17:55:00Z,NONE,0.0,Tired of U.S. AI Volatility? Look Abroad for Cheaper Ways to Play the Boom
+2026-12-03T18:17:07Z,gemini,yh-d49f8d25c761e964,TSLA,2026-12-03T17:55:00Z,NONE,0.0,Tired of U.S. AI Volatility? Look Abroad for Cheaper Ways to Play the Boom
+2026-12-03T18:17:07Z,gemini,yh-8e346165c088f157,INTU,2026-12-03T18:02:28Z,DOWN,0.6,"AI Is Hurting Credit Karma, Intuit’s CFO Says. Is the Stock a Bargain?"
+2026-12-03T18:17:07Z,gemini,yh-8fa3c1fd895c8e98,CRWD,2026-12-03T18:03:20Z,UP,0.6,"CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle"
+2026-12-03T18:17:07Z,gemini,yh-8fa3c1fd895c8e98,PANW,2026-12-03T18:03:20Z,NONE,0.0,"CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle"
+2026-12-03T18:17:07Z,gemini,yh-8fa3c1fd895c8e98,ZS,2026-12-03T18:03:20Z,NONE,0.0,"CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle"
+2026-12-03T18:17:07Z,gemini,yh-e71ac2368e994ed6,NVDA,2026-12-03T18:13:32Z,NONE,0.0,Nvidia's Jensen Huang vows to be a 'better' CEO and partner to the US
+2026-12-03T18:17:07Z,gemini,yh-7745416a64bb9824,NVDA,2026-12-03T18:14:19Z,NONE,0.0,"Exchange-Traded Funds, US Equities Mixed After Midday"
+2026-12-03T18:17:07Z,groq,yh-763c08503c0635ca,TSLA,2026-12-03T17:52:00Z,UP,0.6,A Tesla-SpaceX Merger Looks That Much Closer
+2026-12-03T18:17:07Z,groq,yh-149cad3df41b5db6,NVDA,2026-12-03T17:52:23Z,DOWN,0.7,Chip Controls Are Almost Sure To Pass
+2026-12-03T18:17:07Z,groq,yh-d49f8d25c761e964,AMZN,2026-12-03T17:55:00Z,NONE,0.9,Tired of U.S. AI Volatility? Look Abroad for Cheaper Ways to Play the Boom
+2026-12-03T18:17:07Z,groq,yh-d49f8d25c761e964,NVDA,2026-12-03T17:55:00Z,NONE,0.9,Tired of U.S. AI Volatility? Look Abroad for Cheaper Ways to Play the Boom
+2026-12-03T18:17:07Z,groq,yh-d49f8d25c761e964,TSLA,2026-12-03T17:55:00Z,NONE,0.9,Tired of U.S. AI Volatility? Look Abroad for Cheaper Ways to Play the Boom
+2026-12-03T18:17:07Z,groq,yh-8e346165c088f157,INTU,2026-12-03T18:02:28Z,DOWN,0.75,"AI Is Hurting Credit Karma, Intuit’s CFO Says. Is the Stock a Bargain?"
+2026-12-03T18:17:07Z,groq,yh-8fa3c1fd895c8e98,CRWD,2026-12-03T18:03:20Z,UP,0.65,"CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle"
+2026-12-03T18:17:07Z,groq,yh-8fa3c1fd895c8e98,PANW,2026-12-03T18:03:20Z,NONE,0.9,"CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle"
+2026-12-03T18:17:07Z,groq,yh-8fa3c1fd895c8e98,ZS,2026-12-03T18:03:20Z,NONE,0.9,"CrowdStrike, IBD Stock Of The Day, Girds For AI Hacker Battle"
+2026-12-03T18:17:07Z,groq,yh-e71ac2368e994ed6,NVDA,2026-12-03T18:13:32Z,UP,0.55,Nvidia's Jensen Huang vows to be a 'better' CEO and partner to the US
+2026-12-03T18:17:07Z,groq,yh-7745416a64bb9824,NVDA,2026-12-03T18:14:19Z,NONE,0.9,"Exchange-Traded Funds, US Equities Mixed After Midday"
+2026-12-03T18:20:20Z,gemini,yh-be3747f6f1df3649,AAPL,2026-12-03T18:01:00Z,NONE,0.0,Wall Street Adds Crypto Risks to Fed and Tech Angst. The December Rally Is at Risk.
+2026-12-03T18:20:20Z,gemini,yh-be3747f6f1df3649,NVDA,2026-12-03T18:01:00Z,NONE,0.0,Wall Street Adds Crypto Risks to Fed and Tech Angst. The December Rally Is at Risk.
+2026-12-03T18:20:20Z,gemini,yh-90e23e8cafef7a40,AMAT,2026-12-03T18:04:34Z,UP,0.6,Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment “the Key Segment”
+2026-12-03T18:20:20Z,gemini,yh-df05d32b114bed47,META,2026-12-03T18:05:11Z,NONE,0.0,CoreWeave Soars 7% as $4.3 Billion Meta-Backed Chip Loan Draws Over $8 Billion in Orders
+2026-12-03T18:20:20Z,gemini,yh-df05d32b114bed47,NVDA,2026-12-03T18:05:11Z,NONE,0.0,CoreWeave Soars 7% as $4.3 Billion Meta-Backed Chip Loan Draws Over $8 Billion in Orders
+2026-12-03T18:20:20Z,gemini,yh-861f0da3feb24c26,MRVL,2026-12-03T18:05:51Z,NONE,0.0,Lumentum Soars 6% With Marvell as Chip Rally and STMicro’s Photonics Deal Lift AI Optics
+2026-12-03T18:20:20Z,gemini,yh-9e5e1097832e6951,GOOGL,2026-12-03T18:06:35Z,NONE,0.0,"Waymo Opens Its Robotaxi App to More Teens as Tesla, Zoox Race to Scale"
+2026-12-03T18:20:20Z,gemini,yh-c2e3c1f3ad1d1cbb,CSCO,2026-12-03T18:12:50Z,NONE,0.0,A Few Tech Stocks Are Winning in the Encryption Warning Aftermath
+2026-12-03T18:20:20Z,gemini,yh-c2e3c1f3ad1d1cbb,IBM,2026-12-03T18:12:50Z,NONE,0.0,A Few Tech Stocks Are Winning in the Encryption Warning Aftermath
+2026-12-03T18:20:20Z,gemini,yh-c2e3c1f3ad1d1cbb,IONQ,2026-12-03T18:12:50Z,NONE,0.0,A Few Tech Stocks Are Winning in the Encryption Warning Aftermath
+2026-12-03T18:20:20Z,gemini,yh-c2e3c1f3ad1d1cbb,PANW,2026-12-03T18:12:50Z,NONE,0.0,A Few Tech Stocks Are Winning in the Encryption Warning Aftermath
+2026-12-03T18:20:20Z,gemini,yh-c2e3c1f3ad1d1cbb,QBTS,2026-12-03T18:12:50Z,NONE,0.0,A Few Tech Stocks Are Winning in the Encryption Warning Aftermath
+2026-12-03T18:20:20Z,gemini,yh-c2e3c1f3ad1d1cbb,RGTI,2026-12-03T18:12:50Z,NONE,0.0,A Few Tech Stocks Are Winning in the Encryption Warning Aftermath
+2026-12-03T18:20:20Z,groq,yh-be3747f6f1df3649,AAPL,2026-12-03T18:01:00Z,NONE,0.7,Wall Street Adds Crypto Risks to Fed and Tech Angst. The December Rally Is at Risk.
+2026-12-03T18:20:20Z,groq,yh-be3747f6f1df3649,NVDA,2026-12-03T18:01:00Z,DOWN,0.8,Wall Street Adds Crypto Risks to Fed and Tech Angst. The December Rally Is at Risk.
+2026-12-03T18:20:20Z,groq,yh-90e23e8cafef7a40,AMAT,2026-12-03T18:04:34Z,UP,0.75,Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment “the Key Segment”
+2026-12-03T18:20:20Z,groq,yh-df05d32b114bed47,META,2026-12-03T18:05:11Z,UP,0.7,CoreWeave Soars 7% as $4.3 Billion Meta-Backed Chip Loan Draws Over $8 Billion in Orders
+2026-12-03T18:20:20Z,groq,yh-df05d32b114bed47,NVDA,2026-12-03T18:05:11Z,NONE,0.8,CoreWeave Soars 7% as $4.3 Billion Meta-Backed Chip Loan Draws Over $8 Billion in Orders
+2026-12-03T18:20:20Z,groq,yh-861f0da3feb24c26,MRVL,2026-12-03T18:05:51Z,NONE,0.75,Lumentum Soars 6% With Marvell as Chip Rally and STMicro’s Photonics Deal Lift AI Optics
+2026-12-03T18:20:20Z,groq,yh-9e5e1097832e6951,GOOGL,2026-12-03T18:06:35Z,UP,0.65,"Waymo Opens Its Robotaxi App to More Teens as Tesla, Zoox Race to Scale"
+2026-12-03T18:20:20Z,groq,yh-c2e3c1f3ad1d1cbb,CSCO,2026-12-03T18:12:50Z,NONE,0.8,A Few Tech Stocks Are Winning in the Encryption Warning Aftermath
+2026-12-03T18:20:20Z,groq,yh-c2e3c1f3ad1d1cbb,IBM,2026-12-03T18:12:50Z,NONE,0.8,A Few Tech Stocks Are Winning in the Encryption Warning Aftermath
+2026-12-03T18:20:20Z,groq,yh-c2e3c1f3ad1d1cbb,IONQ,2026-12-03T18:12:50Z,NONE,0.8,A Few Tech Stocks Are Winning in the Encryption Warning Aftermath
+2026-12-03T18:20:20Z,groq,yh-c2e3c1f3ad1d1cbb,PANW,2026-12-03T18:12:50Z,NONE,0.8,A Few Tech Stocks Are Winning in the Encryption Warning Aftermath
+2026-12-03T18:20:20Z,groq,yh-c2e3c1f3ad1d1cbb,QBTS,2026-12-03T18:12:50Z,NONE,0.8,A Few Tech Stocks Are Winning in the Encryption Warning Aftermath
+2026-12-03T18:20:20Z,groq,yh-c2e3c1f3ad1d1cbb,RGTI,2026-12-03T18:12:50Z,NONE,0.8,A Few Tech Stocks Are Winning in the Encryption Warning Aftermath
+2026-12-03T18:23:31Z,gemini,yh-e00c72e870647c09,AVGO,2026-12-03T18:12:17Z,NONE,0.0,Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027
+2026-12-03T18:23:31Z,gemini,yh-e00c72e870647c09,NVDA,2026-12-03T18:12:17Z,NONE,0.0,Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027
+2026-12-03T18:23:31Z,gemini,yh-4906ac893090f092,BA,2026-12-03T18:13:49Z,NONE,0.0,What Toronto Dominion Bank (TD) Said on Its Q4 Earnings Call
+2026-12-03T18:23:31Z,gemini,yh-0faeb2c6ba36e8f7,HD,2026-12-03T18:16:49Z,NONE,0.0,"Here's What $1,000 a Month From SCHD Costs Now"
+2026-12-03T18:23:31Z,gemini,yh-0faeb2c6ba36e8f7,KO,2026-12-03T18:16:49Z,NONE,0.0,"Here's What $1,000 a Month From SCHD Costs Now"
+2026-12-03T18:23:31Z,gemini,yh-0faeb2c6ba36e8f7,PG,2026-12-03T18:16:49Z,NONE,0.0,"Here's What $1,000 a Month From SCHD Costs Now"
+2026-12-03T18:23:31Z,gemini,yh-0122349e396d1d47,CRWD,2026-12-03T18:19:02Z,NONE,0.0,3 Reasons to Hold Zscaler Through the CrowdStrike Deal
+2026-12-03T18:23:31Z,gemini,yh-0122349e396d1d47,ZS,2026-12-03T18:19:02Z,NONE,0.0,3 Reasons to Hold Zscaler Through the CrowdStrike Deal
+2026-12-03T18:23:31Z,gemini,yh-b1ff4c9b17eff6f9,COIN,2026-12-03T18:22:32Z,NONE,0.0,The NSA never said bitcoin was at risk: Why it fell 13% anyway
+2026-12-03T18:23:31Z,gemini,yh-b1ff4c9b17eff6f9,NET,2026-12-03T18:22:32Z,NONE,0.0,The NSA never said bitcoin was at risk: Why it fell 13% anyway
+2026-12-03T18:23:31Z,groq,yh-e00c72e870647c09,AVGO,2026-12-03T18:12:17Z,UP,0.7,Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027
+2026-12-03T18:23:31Z,groq,yh-e00c72e870647c09,NVDA,2026-12-03T18:12:17Z,NONE,0.6,Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027
+2026-12-03T18:23:31Z,groq,yh-4906ac893090f092,BA,2026-12-03T18:13:49Z,NONE,0.9,What Toronto Dominion Bank (TD) Said on Its Q4 Earnings Call
+2026-12-03T18:23:31Z,groq,yh-0faeb2c6ba36e8f7,HD,2026-12-03T18:16:49Z,NONE,0.9,"Here's What $1,000 a Month From SCHD Costs Now"
+2026-12-03T18:23:31Z,groq,yh-0faeb2c6ba36e8f7,KO,2026-12-03T18:16:49Z,NONE,0.9,"Here's What $1,000 a Month From SCHD Costs Now"
+2026-12-03T18:23:31Z,groq,yh-0faeb2c6ba36e8f7,PG,2026-12-03T18:16:49Z,NONE,0.9,"Here's What $1,000 a Month From SCHD Costs Now"
+2026-12-03T18:23:31Z,groq,yh-0122349e396d1d47,CRWD,2026-12-03T18:19:02Z,NONE,0.6,3 Reasons to Hold Zscaler Through the CrowdStrike Deal
+2026-12-03T18:23:31Z,groq,yh-0122349e396d1d47,ZS,2026-12-03T18:19:02Z,UP,0.65,3 Reasons to Hold Zscaler Through the CrowdStrike Deal
+2026-12-03T18:23:31Z,groq,yh-b1ff4c9b17eff6f9,COIN,2026-12-03T18:22:32Z,DOWN,0.6,The NSA never said bitcoin was at risk: Why it fell 13% anyway
+2026-12-03T18:23:31Z,groq,yh-b1ff4c9b17eff6f9,NET,2026-12-03T18:22:32Z,UP,0.7,The NSA never said bitcoin was at risk: Why it fell 13% anyway

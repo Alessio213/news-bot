@@ -2293,9 +2293,45 @@
   "yh-aaf8ef4e7043942c",
   "t:why c3 ai stock is down today",
   "yh-f4df699b03f77837",
-  "t:blue bird 3 key takeaways for long term investors"
+  "t:blue bird 3 key takeaways for long term investors",
+  "yh-763c08503c0635ca",
+  "t:a tesla spacex merger looks that much closer",
+  "yh-149cad3df41b5db6",
+  "t:chip controls are almost sure to pass",
+  "yh-d49f8d25c761e964",
+  "t:tired of u s ai volatility look abroad for cheaper ways to play the boom",
+  "yh-8e346165c088f157",
+  "t:ai is hurting credit karma intuit s cfo says is the stock a bargain",
+  "yh-8fa3c1fd895c8e98",
+  "t:crowdstrike ibd stock of the day girds for ai hacker battle",
+  "yh-e71ac2368e994ed6",
+  "t:nvidia s jensen huang vows to be a better ceo and partner to the us",
+  "yh-7745416a64bb9824",
+  "t:exchange traded funds us equities mixed after midday",
+  "yh-be3747f6f1df3649",
+  "t:wall street adds crypto risks to fed and tech angst the december rally is at risk",
+  "yh-90e23e8cafef7a40",
+  "t:lam research soars 6 on bullish goldman outlook analyst calls chip equipment the key segment",
+  "yh-df05d32b114bed47",
+  "t:coreweave soars 7 as 4 3 billion meta backed chip loan draws over 8 billion in orders",
+  "yh-861f0da3feb24c26",
+  "t:lumentum soars 6 with marvell as chip rally and stmicro s photonics deal lift ai optics",
+  "yh-9e5e1097832e6951",
+  "t:waymo opens its robotaxi app to more teens as tesla zoox race to scale",
+  "yh-c2e3c1f3ad1d1cbb",
+  "t:a few tech stocks are winning in the encryption warning aftermath",
+  "yh-e00c72e870647c09",
+  "t:broadcom vs nvidia one ai giant may offer investors a better opportunity heading into 2027",
+  "yh-4906ac893090f092",
+  "t:what toronto dominion bank td said on its q4 earnings call",
+  "yh-0faeb2c6ba36e8f7",
+  "t:here s what 1 000 a month from schd costs now",
+  "yh-0122349e396d1d47",
+  "t:3 reasons to hold zscaler through the crowdstrike deal",
+  "yh-b1ff4c9b17eff6f9",
+  "t:the nsa never said bitcoin was at risk why it fell 13 anyway"
  ],
- "last_news_check": "2026-12-03T18:13:45Z",
+ "last_news_check": "2026-12-03T18:25:14Z",
  "open_virtual": [
   {
    "day": "2026-12-03",
@@ -2879,6 +2915,17 @@
    "entry_time": "2026-12-03T18:10:34Z",
    "entry_price": 264.32,
    "headline": "Johnson & Johnson Moves Closer to New Cancer Treatment"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "groq",
+   "symbol": "NET",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-b1ff4c9b17eff6f9",
+   "entry_time": "2026-12-03T18:23:31Z",
+   "entry_price": 381.07,
+   "headline": "The NSA never said bitcoin was at risk: Why it fell 13% anyway"
   }
  ],
  "last_open_day": "2026-12-03",
@@ -2886,5 +2933,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-03T18:13:45Z"
+ "yahoo_last": "2026-12-03T18:23:31Z"
 }
