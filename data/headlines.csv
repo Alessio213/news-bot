@@ -4432,3 +4432,37 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T18:45:31Z,groq,yh-74bc939e7ed76f14,NVDA,2026-12-03T18:27:02Z,NONE,0.2,Rigetti Computing Has Plunged 79% From Its Peak. Is It a Buy or a Value Trap?
 2026-12-03T18:45:31Z,groq,yh-74bc939e7ed76f14,RGTI,2026-12-03T18:27:02Z,DOWN,0.85,Rigetti Computing Has Plunged 79% From Its Peak. Is It a Buy or a Value Trap?
 2026-12-03T18:45:31Z,groq,yh-9984a2a1192ceddc,BABA,2026-12-03T18:35:03Z,DOWN,0.8,Why Is Alibaba Stock Falling Despite Its Booming AI Business?
+2026-12-03T18:48:43Z,gemini,yh-adc126a34bebb566,NVDA,2026-12-03T18:31:02Z,NONE,0.4,"Alice Huang Asked for a Job at Nvidia, Jensen Huang Says"
+2026-12-03T18:48:43Z,gemini,yh-8dbab93168a3c7d3,GOOGL,2026-12-03T18:33:11Z,NONE,0.5,The Biggest AI Opportunity of 2027 Might Not Be Where You Think
+2026-12-03T18:48:43Z,gemini,yh-8dbab93168a3c7d3,MRVL,2026-12-03T18:33:11Z,NONE,0.5,The Biggest AI Opportunity of 2027 Might Not Be Where You Think
+2026-12-03T18:48:43Z,gemini,yh-7540af3e8ed4e7ec,PLTR,2026-12-03T18:38:29Z,NONE,0.3,C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast
+2026-12-03T18:48:43Z,gemini,yh-7540af3e8ed4e7ec,SNOW,2026-12-03T18:38:29Z,NONE,0.3,C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast
+2026-12-03T18:48:43Z,groq,yh-adc126a34bebb566,NVDA,2026-12-03T18:31:02Z,NONE,0.6,"Alice Huang Asked for a Job at Nvidia, Jensen Huang Says"
+2026-12-03T18:48:43Z,groq,yh-8dbab93168a3c7d3,GOOGL,2026-12-03T18:33:11Z,NONE,0.8,The Biggest AI Opportunity of 2027 Might Not Be Where You Think
+2026-12-03T18:48:43Z,groq,yh-8dbab93168a3c7d3,MRVL,2026-12-03T18:33:11Z,NONE,0.75,The Biggest AI Opportunity of 2027 Might Not Be Where You Think
+2026-12-03T18:48:43Z,groq,yh-7540af3e8ed4e7ec,PLTR,2026-12-03T18:38:29Z,NONE,0.9,C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast
+2026-12-03T18:48:43Z,groq,yh-7540af3e8ed4e7ec,SNOW,2026-12-03T18:38:29Z,NONE,0.9,C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast
+2026-12-03T18:51:50Z,gemini,yh-abf648cb9f152dc6,GS,2026-12-03T18:37:42Z,NONE,0.2,Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment”
+2026-12-03T18:51:50Z,gemini,yh-abf648cb9f152dc6,MU,2026-12-03T18:37:42Z,UP,0.8,Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment”
+2026-12-03T18:51:50Z,gemini,yh-3b87278ce833a3ba,CRWD,2026-12-03T18:45:31Z,NONE,0.1,Sector Update: Tech Stocks Rise in Afternoon Trading
+2026-12-03T18:51:50Z,gemini,yh-3b87278ce833a3ba,NET,2026-12-03T18:45:31Z,NONE,0.1,Sector Update: Tech Stocks Rise in Afternoon Trading
+2026-12-03T18:51:50Z,gemini,yh-3b87278ce833a3ba,NVDA,2026-12-03T18:45:31Z,NONE,0.1,Sector Update: Tech Stocks Rise in Afternoon Trading
+2026-12-03T18:51:50Z,gemini,yh-3b87278ce833a3ba,PANW,2026-12-03T18:45:31Z,NONE,0.1,Sector Update: Tech Stocks Rise in Afternoon Trading
+2026-12-03T18:51:50Z,gemini,yh-13b30633b19e0f55,GOOGL,2026-12-03T18:46:02Z,UP,0.6,"Google Undercuts OpenAI and Elon Musk's SpaceXAI With Faster, Cheaper Voice AI"
+2026-12-03T18:51:50Z,groq,yh-abf648cb9f152dc6,GS,2026-12-03T18:37:42Z,NONE,0.3,Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment”
+2026-12-03T18:51:50Z,groq,yh-abf648cb9f152dc6,MU,2026-12-03T18:37:42Z,UP,0.85,Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment”
+2026-12-03T18:51:50Z,groq,yh-3b87278ce833a3ba,CRWD,2026-12-03T18:45:31Z,NONE,0.2,Sector Update: Tech Stocks Rise in Afternoon Trading
+2026-12-03T18:51:50Z,groq,yh-3b87278ce833a3ba,NET,2026-12-03T18:45:31Z,NONE,0.2,Sector Update: Tech Stocks Rise in Afternoon Trading
+2026-12-03T18:51:50Z,groq,yh-3b87278ce833a3ba,NVDA,2026-12-03T18:45:31Z,NONE,0.2,Sector Update: Tech Stocks Rise in Afternoon Trading
+2026-12-03T18:51:50Z,groq,yh-3b87278ce833a3ba,PANW,2026-12-03T18:45:31Z,NONE,0.2,Sector Update: Tech Stocks Rise in Afternoon Trading
+2026-12-03T18:51:50Z,groq,yh-13b30633b19e0f55,GOOGL,2026-12-03T18:46:02Z,UP,0.8,"Google Undercuts OpenAI and Elon Musk's SpaceXAI With Faster, Cheaper Voice AI"
+2026-12-03T18:55:02Z,gemini,yh-906c9e235c197791,JPM,2026-12-03T18:38:49Z,NONE,0.0,"Anthropic Stock (ANT) Pops 5% Before the Bell, Chasing New All-Time High"
+2026-12-03T18:55:02Z,gemini,yh-906c9e235c197791,NVDA,2026-12-03T18:38:49Z,NONE,0.0,"Anthropic Stock (ANT) Pops 5% Before the Bell, Chasing New All-Time High"
+2026-12-03T18:55:02Z,gemini,yh-82c05b3d3b4e4d4f,NVDA,2026-12-03T18:41:47Z,NONE,0.0,"Jensen Huang Says JD Vance Called Once, Trump Called Him Twice, But He Didn’t Know Officials Owned NVDA Stock"
+2026-12-03T18:55:02Z,gemini,yh-69b5ffab6277629e,NVDA,2026-12-03T18:44:20Z,NONE,0.0,Cognition AI raises $3B at $78B valuation
+2026-12-03T18:55:02Z,gemini,yh-06bea42dc520c0b5,NVDA,2026-12-03T18:51:11Z,NONE,0.0,Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill
+2026-12-03T18:55:02Z,groq,yh-906c9e235c197791,JPM,2026-12-03T18:38:49Z,NONE,0.8,"Anthropic Stock (ANT) Pops 5% Before the Bell, Chasing New All-Time High"
+2026-12-03T18:55:02Z,groq,yh-906c9e235c197791,NVDA,2026-12-03T18:38:49Z,NONE,0.8,"Anthropic Stock (ANT) Pops 5% Before the Bell, Chasing New All-Time High"
+2026-12-03T18:55:02Z,groq,yh-82c05b3d3b4e4d4f,NVDA,2026-12-03T18:41:47Z,NONE,0.6,"Jensen Huang Says JD Vance Called Once, Trump Called Him Twice, But He Didn’t Know Officials Owned NVDA Stock"
+2026-12-03T18:55:02Z,groq,yh-69b5ffab6277629e,NVDA,2026-12-03T18:44:20Z,NONE,0.8,Cognition AI raises $3B at $78B valuation
+2026-12-03T18:55:02Z,groq,yh-06bea42dc520c0b5,NVDA,2026-12-03T18:51:11Z,NONE,0.8,Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill
