@@ -2581,9 +2581,19 @@
   "yh-b357010108859fd7",
   "t:got 1 000 here s how many big macs you can buy with mcdonald s dividend each year",
   "yh-f3c5d6a9b21e2f82",
-  "t:jensen s rough senate hearing what it means for nvidia stock"
+  "t:jensen s rough senate hearing what it means for nvidia stock",
+  "yh-772c6c11eee07fea",
+  "t:jim cramer coca cola is the only safety stock that s still safe",
+  "yh-28f09fc36dedb358",
+  "t:nvidia ceo jensen huang blamed supply chain leakages for chip smuggling",
+  "yh-6bdda76a392fa1bf",
+  "t:the most important indicator in ai hasn t turned red yet",
+  "yh-01bb13b21e1b951c",
+  "t:waymo eyes 140 billion valuation in 500 million employee share sale bloomberg",
+  "yh-135983aa4a1bb238",
+  "t:prediction nvidia stock will be worth this much by the end of 2028"
  ],
- "last_news_check": "2026-12-03T20:15:49Z",
+ "last_news_check": "2026-12-03T20:26:38Z",
  "open_virtual": [
   {
    "day": "2026-12-03",
@@ -3273,5 +3283,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-03T20:14:11Z"
+ "yahoo_last": "2026-12-03T20:26:38Z"
 }

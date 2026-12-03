@@ -4720,3 +4720,17 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T20:14:11Z,groq,yh-f3c5d6a9b21e2f82,META,2026-12-03T20:11:23Z,NONE,0.9,Jensen's rough Senate hearing: What it means for Nvidia stock
 2026-12-03T20:14:11Z,groq,yh-f3c5d6a9b21e2f82,NVDA,2026-12-03T20:11:23Z,DOWN,0.8,Jensen's rough Senate hearing: What it means for Nvidia stock
 2026-12-03T20:14:11Z,groq,yh-f3c5d6a9b21e2f82,WFC,2026-12-03T20:11:23Z,NONE,0.9,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:17:21Z,gemini,yh-772c6c11eee07fea,AXP,2026-12-03T20:02:31Z,NONE,0.0,Jim Cramer: Coca-Cola Is “the Only Safety Stock That’s Still Safe”
+2026-12-03T20:17:21Z,gemini,yh-772c6c11eee07fea,KO,2026-12-03T20:02:31Z,NONE,0.0,Jim Cramer: Coca-Cola Is “the Only Safety Stock That’s Still Safe”
+2026-12-03T20:17:21Z,groq,yh-772c6c11eee07fea,AXP,2026-12-03T20:02:31Z,NONE,0.9,Jim Cramer: Coca-Cola Is “the Only Safety Stock That’s Still Safe”
+2026-12-03T20:17:21Z,groq,yh-772c6c11eee07fea,KO,2026-12-03T20:02:31Z,DOWN,0.6,Jim Cramer: Coca-Cola Is “the Only Safety Stock That’s Still Safe”
+2026-12-03T20:20:26Z,gemini,yh-28f09fc36dedb358,NVDA,2026-12-03T19:52:11Z,DOWN,0.5,Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling
+2026-12-03T20:20:26Z,gemini,yh-6bdda76a392fa1bf,NVDA,2026-12-03T19:59:55Z,NONE,0.2,The most important indicator in AI hasn’t turned red yet
+2026-12-03T20:20:26Z,groq,yh-28f09fc36dedb358,NVDA,2026-12-03T19:52:11Z,DOWN,0.73,Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling
+2026-12-03T20:20:26Z,groq,yh-6bdda76a392fa1bf,NVDA,2026-12-03T19:59:55Z,NONE,0.62,The most important indicator in AI hasn’t turned red yet
+2026-12-03T20:23:32Z,gemini,yh-01bb13b21e1b951c,GOOGL,2026-12-03T20:09:29Z,UP,0.6,Waymo eyes $140 billion valuation in $500 million employee share sale - Bloomberg
+2026-12-03T20:23:32Z,gemini,yh-01bb13b21e1b951c,TSLA,2026-12-03T20:09:29Z,NONE,0.5,Waymo eyes $140 billion valuation in $500 million employee share sale - Bloomberg
+2026-12-03T20:23:32Z,groq,yh-01bb13b21e1b951c,GOOGL,2026-12-03T20:09:29Z,NONE,0.7,Waymo eyes $140 billion valuation in $500 million employee share sale - Bloomberg
+2026-12-03T20:23:32Z,groq,yh-01bb13b21e1b951c,TSLA,2026-12-03T20:09:29Z,NONE,0.9,Waymo eyes $140 billion valuation in $500 million employee share sale - Bloomberg
+2026-12-03T20:26:38Z,gemini,yh-135983aa4a1bb238,NVDA,2026-12-03T20:12:02Z,NONE,0.1,Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028
+2026-12-03T20:26:38Z,groq,yh-135983aa4a1bb238,NVDA,2026-12-03T20:12:02Z,NONE,0.3,Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028
