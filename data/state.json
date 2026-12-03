@@ -2159,9 +2159,25 @@
   "yh-4018bcb6a0de43bb",
   "t:michael burry nailed the nvidia short here are 5 stocks he s buying now",
   "yh-f0c33a4b76a4f266",
-  "t:jim cramer has a blunt take on bitcoin stock selloff"
+  "t:jim cramer has a blunt take on bitcoin stock selloff",
+  "yh-bb6086a58bd88c7d",
+  "t:stock market today dow nasdaq diverge bitcoin slides huang faces senate live coverage",
+  "yh-cd2084634b6d0589",
+  "t:a new crypto winter bitcoin plunges on ai encryption fears",
+  "yh-177b0b6d9066c5a6",
+  "t:jensen huang saw no red flags with alice huang or megaspeed senate hearing",
+  "yh-27de75b701e4dea2",
+  "t:alphabet googl initiating 6 25 convertible preferred for yield and equity upside",
+  "yh-3863bc1cc24ba03f",
+  "t:3 reasons to buy carnival stock in december",
+  "yh-6855bfd14767044a",
+  "t:snowflake sees ai fueling faster migrations after 45 product revenue growth",
+  "yh-b93e6b4abb5a273c",
+  "t:sen britt spars with jensen huang over chip sales to china",
+  "yh-621585ae1aa92a53",
+  "t:why bitcoin just dropped again"
  ],
- "last_news_check": "2026-12-03T17:18:29Z",
+ "last_news_check": "2026-12-03T17:29:16Z",
  "open_virtual": [
   {
    "day": "2026-12-03",
@@ -2668,6 +2684,28 @@
    "entry_time": "2026-12-03T17:10:41Z",
    "entry_price": 20.89,
    "headline": "CleanSpark Soars 12% in a Week as Bitcoin Rebounds, Trailing IREN and Cipher Digital. Is Texas the Drag?"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "groq",
+   "symbol": "HOOD",
+   "label": "DOWN",
+   "confidence": 0.7,
+   "news_id": "yh-cd2084634b6d0589",
+   "entry_time": "2026-12-03T17:20:01Z",
+   "entry_price": 73.39,
+   "headline": "A new crypto winter: bitcoin plunges on AI encryption fears"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "groq",
+   "symbol": "CCL",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-3863bc1cc24ba03f",
+   "entry_time": "2026-12-03T17:29:16Z",
+   "entry_price": 29.4,
+   "headline": "3 Reasons to Buy Carnival Stock in December"
   }
  ],
  "last_open_day": "2026-12-03",
@@ -2675,5 +2713,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-03T17:16:55Z"
+ "yahoo_last": "2026-12-03T17:29:16Z"
 }

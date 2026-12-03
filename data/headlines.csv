@@ -4082,3 +4082,39 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T17:16:55Z,groq,yh-4018bcb6a0de43bb,NVDA,2026-12-03T17:05:02Z,DOWN,0.7,Michael Burry Nailed the Nvidia Short. Here Are 5 Stocks He's Buying Now.
 2026-12-03T17:16:55Z,groq,yh-4018bcb6a0de43bb,PLTR,2026-12-03T17:05:02Z,UP,0.55,Michael Burry Nailed the Nvidia Short. Here Are 5 Stocks He's Buying Now.
 2026-12-03T17:16:55Z,groq,yh-f0c33a4b76a4f266,NET,2026-12-03T17:06:31Z,NONE,0.8,"Jim Cramer has a blunt take on Bitcoin, stock selloff"
+2026-12-03T17:20:01Z,gemini,yh-bb6086a58bd88c7d,CRM,2026-12-03T17:14:32Z,NONE,0.0,"Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)"
+2026-12-03T17:20:01Z,gemini,yh-bb6086a58bd88c7d,CRWD,2026-12-03T17:14:32Z,UP,0.6,"Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)"
+2026-12-03T17:20:01Z,gemini,yh-bb6086a58bd88c7d,NET,2026-12-03T17:14:32Z,UP,0.6,"Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)"
+2026-12-03T17:20:01Z,gemini,yh-bb6086a58bd88c7d,NVDA,2026-12-03T17:14:32Z,NONE,0.0,"Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)"
+2026-12-03T17:20:01Z,gemini,yh-bb6086a58bd88c7d,PANW,2026-12-03T17:14:32Z,UP,0.6,"Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)"
+2026-12-03T17:20:01Z,gemini,yh-bb6086a58bd88c7d,SNOW,2026-12-03T17:14:32Z,NONE,0.0,"Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)"
+2026-12-03T17:20:01Z,gemini,yh-cd2084634b6d0589,COIN,2026-12-03T17:17:31Z,DOWN,0.6,A new crypto winter: bitcoin plunges on AI encryption fears
+2026-12-03T17:20:01Z,gemini,yh-cd2084634b6d0589,CRWD,2026-12-03T17:17:31Z,UP,0.65,A new crypto winter: bitcoin plunges on AI encryption fears
+2026-12-03T17:20:01Z,gemini,yh-cd2084634b6d0589,HOOD,2026-12-03T17:17:31Z,DOWN,0.65,A new crypto winter: bitcoin plunges on AI encryption fears
+2026-12-03T17:20:01Z,gemini,yh-cd2084634b6d0589,NET,2026-12-03T17:17:31Z,UP,0.65,A new crypto winter: bitcoin plunges on AI encryption fears
+2026-12-03T17:20:01Z,gemini,yh-cd2084634b6d0589,NVDA,2026-12-03T17:17:31Z,NONE,0.0,A new crypto winter: bitcoin plunges on AI encryption fears
+2026-12-03T17:20:01Z,gemini,yh-177b0b6d9066c5a6,NVDA,2026-12-03T17:17:52Z,NONE,0.0,Jensen Huang saw 'no red flags' with Alice Huang or Megaspeed: Senate hearing
+2026-12-03T17:20:01Z,groq,yh-bb6086a58bd88c7d,CRM,2026-12-03T17:14:32Z,NONE,0.9,"Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)"
+2026-12-03T17:20:01Z,groq,yh-bb6086a58bd88c7d,CRWD,2026-12-03T17:14:32Z,UP,0.6,"Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)"
+2026-12-03T17:20:01Z,groq,yh-bb6086a58bd88c7d,NET,2026-12-03T17:14:32Z,UP,0.6,"Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)"
+2026-12-03T17:20:01Z,groq,yh-bb6086a58bd88c7d,NVDA,2026-12-03T17:14:32Z,DOWN,0.55,"Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)"
+2026-12-03T17:20:01Z,groq,yh-bb6086a58bd88c7d,PANW,2026-12-03T17:14:32Z,UP,0.6,"Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)"
+2026-12-03T17:20:01Z,groq,yh-bb6086a58bd88c7d,SNOW,2026-12-03T17:14:32Z,NONE,0.9,"Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)"
+2026-12-03T17:20:01Z,groq,yh-cd2084634b6d0589,COIN,2026-12-03T17:17:31Z,DOWN,0.7,A new crypto winter: bitcoin plunges on AI encryption fears
+2026-12-03T17:20:01Z,groq,yh-cd2084634b6d0589,CRWD,2026-12-03T17:17:31Z,UP,0.65,A new crypto winter: bitcoin plunges on AI encryption fears
+2026-12-03T17:20:01Z,groq,yh-cd2084634b6d0589,HOOD,2026-12-03T17:17:31Z,DOWN,0.7,A new crypto winter: bitcoin plunges on AI encryption fears
+2026-12-03T17:20:01Z,groq,yh-cd2084634b6d0589,NET,2026-12-03T17:17:31Z,UP,0.65,A new crypto winter: bitcoin plunges on AI encryption fears
+2026-12-03T17:20:01Z,groq,yh-cd2084634b6d0589,NVDA,2026-12-03T17:17:31Z,NONE,0.9,A new crypto winter: bitcoin plunges on AI encryption fears
+2026-12-03T17:20:01Z,groq,yh-177b0b6d9066c5a6,NVDA,2026-12-03T17:17:52Z,DOWN,0.7,Jensen Huang saw 'no red flags' with Alice Huang or Megaspeed: Senate hearing
+2026-12-03T17:23:09Z,gemini,yh-27de75b701e4dea2,GOOGL,2026-12-03T17:19:14Z,NONE,0.1,Alphabet (GOOGL): Initiating 6.25% Convertible Preferred for Yield and Equity Upside
+2026-12-03T17:23:09Z,groq,yh-27de75b701e4dea2,GOOGL,2026-12-03T17:19:14Z,NONE,0.6,Alphabet (GOOGL): Initiating 6.25% Convertible Preferred for Yield and Equity Upside
+2026-12-03T17:29:16Z,gemini,yh-3863bc1cc24ba03f,CCL,2026-12-03T17:13:02Z,NONE,0.4,3 Reasons to Buy Carnival Stock in December
+2026-12-03T17:29:16Z,gemini,yh-6855bfd14767044a,CSCO,2026-12-03T17:15:56Z,NONE,0.9,Snowflake Sees AI Fueling Faster Migrations After 45% Product Revenue Growth
+2026-12-03T17:29:16Z,gemini,yh-6855bfd14767044a,SNOW,2026-12-03T17:15:56Z,UP,0.6,Snowflake Sees AI Fueling Faster Migrations After 45% Product Revenue Growth
+2026-12-03T17:29:16Z,gemini,yh-b93e6b4abb5a273c,NVDA,2026-12-03T17:17:00Z,NONE,0.5,Sen. Britt Spars With Jensen Huang Over Chip Sales to China
+2026-12-03T17:29:16Z,gemini,yh-621585ae1aa92a53,NVDA,2026-12-03T17:20:02Z,NONE,0.9,Why Bitcoin Just Dropped Again
+2026-12-03T17:29:16Z,groq,yh-3863bc1cc24ba03f,CCL,2026-12-03T17:13:02Z,UP,0.8,3 Reasons to Buy Carnival Stock in December
+2026-12-03T17:29:16Z,groq,yh-6855bfd14767044a,CSCO,2026-12-03T17:15:56Z,NONE,0.9,Snowflake Sees AI Fueling Faster Migrations After 45% Product Revenue Growth
+2026-12-03T17:29:16Z,groq,yh-6855bfd14767044a,SNOW,2026-12-03T17:15:56Z,UP,0.85,Snowflake Sees AI Fueling Faster Migrations After 45% Product Revenue Growth
+2026-12-03T17:29:16Z,groq,yh-b93e6b4abb5a273c,NVDA,2026-12-03T17:17:00Z,DOWN,0.7,Sen. Britt Spars With Jensen Huang Over Chip Sales to China
+2026-12-03T17:29:16Z,groq,yh-621585ae1aa92a53,NVDA,2026-12-03T17:20:02Z,NONE,0.9,Why Bitcoin Just Dropped Again
