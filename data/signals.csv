@@ -123,3 +123,65 @@ day,model,symbol,label,confidence,news_id,entry_time,entry_price,exit_time,exit_
 2026-12-02,groq,IBM,UP,0.7,yh-85dfabdeeb0f652b,2026-12-02T18:46:52Z,251.92,2026-12-03T16:46:46Z,273.5,8.5662,Austin Campbell Says IBM May Have Had It Right With Hyperledger as DTCC Spreads Across Chains
 2026-12-02,gemini,AMD,UP,0.7,yh-b56cacc791d20277,2026-12-02T19:02:10Z,463.86,2026-12-03T16:46:46Z,492.1,6.088,Waymo signs multiyear AMD deal for autonomous driving compute
 2026-12-02,groq,PLTR,UP,0.8,yh-15326b5bbf061a78,2026-12-02T19:35:52Z,182.13,2026-12-03T16:46:46Z,184.565,1.337,AI Partnership Altering The Investment Case For Palantir Stock (PLTR)?
+2026-12-03,gemini,ABT,DOWN,0.9,yh-60411b03c0a5e2b7,2026-12-03T16:46:46Z,102.125,2026-12-03T20:35:53Z,102.03,0.093,DexCom Sinks 15% as Medicare Proposes Narrower-Than-Expected Glucose Monitor Coverage
+2026-12-03,gemini,COIN,DOWN,0.85,yh-874de37da6cc5ed5,2026-12-03T16:46:46Z,99.83,2026-12-03T20:35:53Z,97.21,2.6245,"Bitcoin Just Crashed Below $54,000 as the NSA Raises Alarms Over the Technology That Keeps It Secure"
+2026-12-03,gemini,MSTR,DOWN,0.85,yh-874de37da6cc5ed5,2026-12-03T16:46:46Z,73.74,2026-12-03T20:35:53Z,71.06,3.6344,"Bitcoin Just Crashed Below $54,000 as the NSA Raises Alarms Over the Technology That Keeps It Secure"
+2026-12-03,gemini,IBM,UP,0.85,yh-3f9bd2e0459051ab,2026-12-03T16:46:46Z,273.14,2026-12-03T20:35:53Z,276.53,1.2411,IBM Jumps 7% on Encryption Jitters: Can IBM Stock Break Above $300 in December?
+2026-12-03,gemini,CRM,DOWN,0.8,yh-6ae499e81776bf35,2026-12-03T16:46:46Z,176.82,2026-12-03T20:35:53Z,181.43,-2.6072,Quantum Stocks Soar on Encryption Concerns; Salesforce Falls on Outlook | Stock Movers
+2026-12-03,gemini,IONQ,UP,0.8,yh-3f9bd2e0459051ab,2026-12-03T16:46:46Z,34.275,2026-12-03T20:35:53Z,34.67,1.1524,IBM Jumps 7% on Encryption Jitters: Can IBM Stock Break Above $300 in December?
+2026-12-03,gemini,RGTI,UP,0.8,yh-3f9bd2e0459051ab,2026-12-03T16:46:46Z,12.09,2026-12-03T20:35:53Z,11.89,-1.6543,IBM Jumps 7% on Encryption Jitters: Can IBM Stock Break Above $300 in December?
+2026-12-03,gemini,MU,UP,0.8,yh-b30740266f33b32c,2026-12-03T16:46:46Z,770.87,2026-12-03T20:35:53Z,760.76,-1.3115,Micron Stocks Rise 3.74% After Goldman Sachs Upgrade to Buy
+2026-12-03,gemini,CRWD,UP,0.75,yh-6ae499e81776bf35,2026-12-03T16:46:46Z,273.62,2026-12-03T20:35:53Z,273.93,0.1133,Quantum Stocks Soar on Encryption Concerns; Salesforce Falls on Outlook | Stock Movers
+2026-12-03,gemini,NVDA,DOWN,0.75,yh-dfc8e2ce2d04d534,2026-12-03T16:46:46Z,150.74,2026-12-03T20:35:53Z,149.8,0.6236,Nvidia faces fresh scrutiny as CBS reports Lutnick interference in chip probes
+2026-12-03,gemini,NET,UP,0.7,yh-6ae499e81776bf35,2026-12-03T16:46:46Z,383.34,2026-12-03T20:35:53Z,379.4,-1.0278,Quantum Stocks Soar on Encryption Concerns; Salesforce Falls on Outlook | Stock Movers
+2026-12-03,gemini,QBTS,UP,0.7,yh-ffbf7e99adcf6b7c,2026-12-03T16:46:46Z,10.81,2026-12-03T20:35:53Z,10.515,-2.729,Why D-Wave Quantum Stock Popped Today
+2026-12-03,groq,MU,UP,0.9,yh-b30740266f33b32c,2026-12-03T16:46:46Z,770.87,2026-12-03T20:35:53Z,760.76,-1.3115,Micron Stocks Rise 3.74% After Goldman Sachs Upgrade to Buy
+2026-12-03,groq,COIN,DOWN,0.85,yh-b3afecce81f67637,2026-12-03T16:46:46Z,99.83,2026-12-03T20:35:53Z,97.21,2.6245,Bitcoin Nears ‘Death Cross.’ Crypto’s Existential Threat Could Come Faster Than Anyone Imagined.
+2026-12-03,groq,ABT,DOWN,0.85,yh-16b0e2bd9ee3544b,2026-12-03T16:46:46Z,102.125,2026-12-03T20:35:53Z,102.03,0.093,"Abbott, Dexcom Collapse. Medicare Recommends Glucose Coverage — For Some."
+2026-12-03,groq,CRWD,UP,0.85,yh-8354da32ae9fec4a,2026-12-03T16:46:46Z,273.62,2026-12-03T20:35:53Z,273.93,0.1133,CrowdStrike Stocks Jump 11.18% on Encryption Warning With $43.9 Billion Zscaler Deal Pending
+2026-12-03,groq,IBM,UP,0.85,yh-3f9bd2e0459051ab,2026-12-03T16:46:46Z,273.14,2026-12-03T20:35:53Z,276.53,1.2411,IBM Jumps 7% on Encryption Jitters: Can IBM Stock Break Above $300 in December?
+2026-12-03,groq,CRM,DOWN,0.8,yh-6ae499e81776bf35,2026-12-03T16:46:46Z,176.82,2026-12-03T20:35:53Z,181.43,-2.6072,Quantum Stocks Soar on Encryption Concerns; Salesforce Falls on Outlook | Stock Movers
+2026-12-03,groq,NOW,DOWN,0.8,yh-ae7d3041db9012d2,2026-12-03T16:46:46Z,87.28,2026-12-03T20:35:53Z,87.39,-0.126,ServiceNow Sinks 5% as Salesforce’s Weak Forecast Hits Software: Baird Says It “Will Reignite Growth Fears”
+2026-12-03,groq,MSTR,DOWN,0.8,yh-874de37da6cc5ed5,2026-12-03T16:46:46Z,73.74,2026-12-03T20:35:53Z,71.06,3.6344,"Bitcoin Just Crashed Below $54,000 as the NSA Raises Alarms Over the Technology That Keeps It Secure"
+2026-12-03,groq,AAPL,DOWN,0.8,yh-38ffaa009c79dbf3,2026-12-03T16:46:46Z,345.14,2026-12-03T20:35:53Z,345.93,-0.2289,Apple Faces Costly Problem With Its Most Expensive iPhone
+2026-12-03,groq,AMD,UP,0.8,yh-f91c4d21c8f824d6,2026-12-03T16:46:46Z,491.64,2026-12-03T20:35:53Z,490.805,-0.1698,"AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing"
+2026-12-03,groq,WMT,UP,0.75,yh-678bd3e091185758,2026-12-03T16:46:46Z,125.905,2026-12-03T20:35:53Z,126.07,0.1311,Walmart's Biggest India Investment Enters New Chapter
+2026-12-03,groq,COST,UP,0.75,yh-ae2f65c773223ac9,2026-12-03T16:46:46Z,1096.435,2026-12-03T20:35:53Z,1096.73,0.0269,"Costco Wholesale's Strong Sales to Support Share Gains, BofA Says"
+2026-12-03,groq,SOFI,DOWN,0.75,yh-874de37da6cc5ed5,2026-12-03T16:46:46Z,13.635,2026-12-03T20:35:53Z,13.48,1.1368,"Bitcoin Just Crashed Below $54,000 as the NSA Raises Alarms Over the Technology That Keeps It Secure"
+2026-12-03,groq,IONQ,UP,0.75,yh-3f9bd2e0459051ab,2026-12-03T16:46:46Z,34.275,2026-12-03T20:35:53Z,34.67,1.1524,IBM Jumps 7% on Encryption Jitters: Can IBM Stock Break Above $300 in December?
+2026-12-03,groq,SNOW,UP,0.75,yh-1912fd99f8006e52,2026-12-03T16:46:46Z,286.23,2026-12-03T20:35:53Z,288.23,0.6987,"Snowflake's AI Portfolio Driving Growth Across Entire Business, Morgan Stanley Says"
+2026-12-03,groq,RGTI,UP,0.75,yh-0a78986d6ded93a2,2026-12-03T16:46:46Z,12.09,2026-12-03T20:35:53Z,11.89,-1.6543,Why Rigetti Quantum Stock Popped Today
+2026-12-03,groq,SMCI,DOWN,0.75,yh-75df822d9d15c8e7,2026-12-03T16:46:46Z,26.395,2026-12-03T20:35:53Z,25.985,1.5533,Supermicro Shares Dip After Scott Letter
+2026-12-03,groq,INTC,UP,0.75,yh-f91c4d21c8f824d6,2026-12-03T16:46:46Z,63.68,2026-12-03T20:35:53Z,62.52,-1.8216,"AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing"
+2026-12-03,groq,LLY,UP,0.75,yh-f1778dac4b13d360,2026-12-03T16:46:46Z,1380.5,2026-12-03T20:35:53Z,1392.68,0.8823,Arrowhead details updated data for RNAi obesity drug
+2026-12-03,groq,V,UP,0.7,135937428,2026-12-03T16:46:46Z,430.19,2026-12-03T20:35:53Z,428.93,-0.2929,Visa and Everli Announce Partnership for Marketplace Payments
+2026-12-03,groq,INTU,UP,0.7,135937446,2026-12-03T16:46:46Z,266.87,2026-12-03T20:35:53Z,272.29,2.031,Intuit Announces TurboTax Intelligence and Expanded Full Service Filing for Tax Year 2026
+2026-12-03,groq,META,UP,0.7,yh-51b766ad3a026253,2026-12-03T16:46:46Z,632.325,2026-12-03T20:35:53Z,629.68,-0.4183,1 Stat That Makes Meta Platforms Hard to Ignore This December
+2026-12-03,groq,PLTR,UP,0.7,yh-5df2888bf25b216c,2026-12-03T16:46:46Z,184.47,2026-12-03T20:35:53Z,182.76,-0.927,Palantir’s Revenue Jumped 96%. Its Bookings Grew 6%. February’s Report Has to Close That Gap
+2026-12-03,groq,PANW,DOWN,0.85,yh-000c1ab4a7bcd331,2026-12-03T16:53:25Z,473.38,2026-12-03T20:35:53Z,464.41,1.8949,Can Palo Alto Networks Stock Fall 30%?
+2026-12-03,groq,AVGO,UP,0.8,yh-28e385c3ca3b22c2,2026-12-03T16:53:25Z,344.155,2026-12-03T20:35:53Z,342.4,-0.5099,Broadcom Promised $21.7 Billion in AI Sales. December 9 Will Show If Google Worries Were Overdone
+2026-12-03,groq,NKE,DOWN,0.8,yh-cd43851d2e128227,2026-12-03T16:53:25Z,35.59,2026-12-03T20:35:53Z,35.915,-0.9132,Nike’s CFO Expects a “$7 Billion Reduction” in Four Big Franchises. Is the Drag Nearly Over?
+2026-12-03,groq,MSFT,UP,0.75,yh-7213d4fc054a5de9,2026-12-03T16:53:25Z,467.645,2026-12-03T20:35:53Z,467.1,-0.1165,What Is Danaher (DHR) Building With Its New AI Lab Partnership?
+2026-12-03,groq,NVDA,DOWN,0.7,yh-9a6693f4cbd3b346,2026-12-03T16:53:25Z,150.98,2026-12-03T20:35:53Z,149.8,0.7816,"Warren, Huang Spar Over Past Comments"
+2026-12-03,groq,CVX,UP,0.7,yh-9d2c1340830161a3,2026-12-03T16:53:25Z,213.75,2026-12-03T20:35:53Z,212.8,-0.4444,Chevron (CVX) Starts Drilling Namibia Well As PEL 90 Partners Reshuffle
+2026-12-03,groq,AMAT,UP,0.85,yh-880e474c23072141,2026-12-03T16:56:42Z,349.08,2026-12-03T20:35:53Z,343.82,-1.5068,Marvell Rallies 6% as Chip Stocks Rebound During Huang’s Senate Testimony; Arm and Applied Materials Gain 5%
+2026-12-03,groq,ARM,UP,0.85,yh-880e474c23072141,2026-12-03T16:56:42Z,184.165,2026-12-03T20:35:53Z,178.96,-2.8263,Marvell Rallies 6% as Chip Stocks Rebound During Huang’s Senate Testimony; Arm and Applied Materials Gain 5%
+2026-12-03,groq,MRVL,UP,0.85,yh-880e474c23072141,2026-12-03T16:56:42Z,164.27,2026-12-03T20:35:53Z,161.99,-1.388,Marvell Rallies 6% as Chip Stocks Rebound During Huang’s Senate Testimony; Arm and Applied Materials Gain 5%
+2026-12-03,groq,GOOGL,DOWN,0.7,yh-54daad8034f0f014,2026-12-03T17:04:04Z,291.11,2026-12-03T20:35:53Z,291.09,0.0069,Google’s $17B Georgia Data Center Meets a Moratorium Push
+2026-12-03,groq,RIOT,UP,0.7,yh-0fe9c00ffd816970,2026-12-03T17:10:41Z,20.89,2026-12-03T20:35:53Z,20.46,-2.0584,"CleanSpark Soars 12% in a Week as Bitcoin Rebounds, Trailing IREN and Cipher Digital. Is Texas the Drag?"
+2026-12-03,groq,HOOD,DOWN,0.7,yh-cd2084634b6d0589,2026-12-03T17:20:01Z,73.39,2026-12-03T20:35:53Z,73.445,-0.0749,A new crypto winter: bitcoin plunges on AI encryption fears
+2026-12-03,groq,CCL,UP,0.8,yh-3863bc1cc24ba03f,2026-12-03T17:29:16Z,29.4,2026-12-03T20:35:53Z,29.425,0.085,3 Reasons to Buy Carnival Stock in December
+2026-12-03,groq,TSLA,UP,0.7,yh-205dfdcae1e3ec61,2026-12-03T17:51:32Z,427.67,2026-12-03T20:35:53Z,425.65,-0.4723,Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next.
+2026-12-03,groq,AAL,DOWN,0.8,136096604,2026-12-03T18:02:40Z,12.465,2026-12-03T20:35:53Z,12.53,-0.5215,Chilean Regulator Orders Anglo American to Curb Los Bronces Discharges
+2026-12-03,groq,F,DOWN,0.85,yh-e71667b8548f0bc5,2026-12-03T18:04:14Z,11.2,2026-12-03T20:35:53Z,11.265,-0.5804,"Ford recalls over 700,000 vehicles over risk of exhaust gases entering cabin"
+2026-12-03,gemini,PANW,UP,0.8,yh-f0c290b3a79a55b8,2026-12-03T18:07:27Z,471.22,2026-12-03T20:35:53Z,464.41,-1.4452,Cybersecurity stocks surge after warning over AI threats to encryption
+2026-12-03,groq,JNJ,UP,0.75,yh-4ea8ab5ebf563848,2026-12-03T18:10:34Z,264.32,2026-12-03T20:35:53Z,264.4,0.0303,Johnson & Johnson Moves Closer to New Cancer Treatment
+2026-12-03,groq,NET,UP,0.7,yh-b1ff4c9b17eff6f9,2026-12-03T18:23:31Z,381.07,2026-12-03T20:35:53Z,379.4,-0.4382,The NSA never said bitcoin was at risk: Why it fell 13% anyway
+2026-12-03,gemini,GE,UP,0.7,yh-96fd1ed042c69b06,2026-12-03T18:42:26Z,339.24,2026-12-03T20:35:53Z,340.395,0.3405,"GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027"
+2026-12-03,groq,GE,UP,0.85,yh-96fd1ed042c69b06,2026-12-03T18:42:26Z,339.24,2026-12-03T20:35:53Z,340.395,0.3405,"GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027"
+2026-12-03,groq,BABA,DOWN,0.8,yh-9984a2a1192ceddc,2026-12-03T18:45:31Z,86.95,2026-12-03T20:35:53Z,87.36,-0.4715,Why Is Alibaba Stock Falling Despite Its Booming AI Business?
+2026-12-03,gemini,ARM,DOWN,0.8,yh-bcdfd3d23cfefdb3,2026-12-03T19:14:24Z,178.835,2026-12-03T20:35:53Z,178.96,-0.0699,Hunterbrook and Bear Cave allege SoftBank props up Arm amid AI debt strain
+2026-12-03,groq,TSM,UP,0.7,yh-d178696acf9e7f1b,2026-12-03T19:20:46Z,375.69,2026-12-03T20:35:53Z,375.31,-0.1011,Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?
+2026-12-03,groq,JPM,DOWN,0.7,yh-236e2ad996540a3e,2026-12-03T19:33:28Z,321.99,2026-12-03T20:35:53Z,321.17,0.2547,JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking
+2026-12-03,groq,AMZN,UP,0.8,yh-fdfc712fcb6fd5fa,2026-12-03T19:49:05Z,258.275,2026-12-03T20:35:53Z,258.835,0.2168,Amazon orders 120 more Blue Origin launches for satellite network
+2026-12-03,groq,BA,UP,0.7,136276099,2026-12-03T20:03:13Z,172.785,2026-12-03T20:35:53Z,172.94,0.0897,First B-52 Bomber Arrives at Boeing for CERP Modification

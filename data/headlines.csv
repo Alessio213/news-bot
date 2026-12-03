@@ -4734,3 +4734,29 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T20:23:32Z,groq,yh-01bb13b21e1b951c,TSLA,2026-12-03T20:09:29Z,NONE,0.9,Waymo eyes $140 billion valuation in $500 million employee share sale - Bloomberg
 2026-12-03T20:26:38Z,gemini,yh-135983aa4a1bb238,NVDA,2026-12-03T20:12:02Z,NONE,0.1,Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028
 2026-12-03T20:26:38Z,groq,yh-135983aa4a1bb238,NVDA,2026-12-03T20:12:02Z,NONE,0.3,Prediction: Nvidia Stock Will Be Worth This Much by the End of 2028
+2026-12-03T20:29:44Z,gemini,yh-3237022005ef00f6,NVDA,2026-12-03T20:03:13Z,DOWN,0.6,Congress Won't Relent on Nvidia Scrutiny Warns Sen. Todd Young
+2026-12-03T20:29:44Z,gemini,yh-6cbdc979092b0050,GOOGL,2026-12-03T20:11:29Z,NONE,0.8,Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%
+2026-12-03T20:29:44Z,gemini,yh-6cbdc979092b0050,MU,2026-12-03T20:11:29Z,UP,0.55,Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%
+2026-12-03T20:29:44Z,gemini,yh-6cbdc979092b0050,NVDA,2026-12-03T20:11:29Z,NONE,0.8,Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%
+2026-12-03T20:29:44Z,gemini,yh-a48492e1a3015f81,MSTR,2026-12-03T20:13:25Z,DOWN,0.75,"Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%"
+2026-12-03T20:29:44Z,gemini,yh-a48492e1a3015f81,NET,2026-12-03T20:13:25Z,NONE,0.8,"Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%"
+2026-12-03T20:29:44Z,gemini,yh-a48492e1a3015f81,QBTS,2026-12-03T20:13:25Z,UP,0.6,"Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%"
+2026-12-03T20:29:44Z,gemini,yh-a48492e1a3015f81,RGTI,2026-12-03T20:13:25Z,UP,0.6,"Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%"
+2026-12-03T20:29:44Z,gemini,yh-a48492e1a3015f81,TSLA,2026-12-03T20:13:25Z,NONE,0.8,"Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%"
+2026-12-03T20:29:44Z,gemini,yh-bc0805868af9135a,BAC,2026-12-03T20:17:31Z,NONE,0.8,Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now
+2026-12-03T20:29:44Z,gemini,yh-bc0805868af9135a,CVX,2026-12-03T20:17:31Z,NONE,0.8,Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now
+2026-12-03T20:29:44Z,gemini,yh-bc0805868af9135a,XOM,2026-12-03T20:17:31Z,NONE,0.8,Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now
+2026-12-03T20:29:44Z,gemini,yh-831025fc03f2870f,SNOW,2026-12-03T20:21:44Z,UP,0.65,"Snowflake's AI Momentum Drives Accelerating Revenue Growth, RBC Says"
+2026-12-03T20:29:44Z,groq,yh-3237022005ef00f6,NVDA,2026-12-03T20:03:13Z,DOWN,0.75,Congress Won't Relent on Nvidia Scrutiny Warns Sen. Todd Young
+2026-12-03T20:29:44Z,groq,yh-6cbdc979092b0050,GOOGL,2026-12-03T20:11:29Z,NONE,0.9,Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%
+2026-12-03T20:29:44Z,groq,yh-6cbdc979092b0050,MU,2026-12-03T20:11:29Z,UP,0.8,Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%
+2026-12-03T20:29:44Z,groq,yh-6cbdc979092b0050,NVDA,2026-12-03T20:11:29Z,NONE,0.9,Jim Cramer Picks Micron Over SK Hynix as Both Rise 5%; SanDisk Surges 11%
+2026-12-03T20:29:44Z,groq,yh-a48492e1a3015f81,MSTR,2026-12-03T20:13:25Z,DOWN,0.7,"Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%"
+2026-12-03T20:29:44Z,groq,yh-a48492e1a3015f81,NET,2026-12-03T20:13:25Z,NONE,0.9,"Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%"
+2026-12-03T20:29:44Z,groq,yh-a48492e1a3015f81,QBTS,2026-12-03T20:13:25Z,NONE,0.9,"Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%"
+2026-12-03T20:29:44Z,groq,yh-a48492e1a3015f81,RGTI,2026-12-03T20:13:25Z,UP,0.8,"Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%"
+2026-12-03T20:29:44Z,groq,yh-a48492e1a3015f81,TSLA,2026-12-03T20:13:25Z,NONE,0.9,"Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%"
+2026-12-03T20:29:44Z,groq,yh-bc0805868af9135a,BAC,2026-12-03T20:17:31Z,NONE,0.9,Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now
+2026-12-03T20:29:44Z,groq,yh-bc0805868af9135a,CVX,2026-12-03T20:17:31Z,NONE,0.9,Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now
+2026-12-03T20:29:44Z,groq,yh-bc0805868af9135a,XOM,2026-12-03T20:17:31Z,NONE,0.9,Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now
+2026-12-03T20:29:44Z,groq,yh-831025fc03f2870f,SNOW,2026-12-03T20:21:44Z,UP,0.85,"Snowflake's AI Momentum Drives Accelerating Revenue Growth, RBC Says"
