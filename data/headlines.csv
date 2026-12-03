@@ -4378,3 +4378,39 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T18:23:31Z,groq,yh-0122349e396d1d47,ZS,2026-12-03T18:19:02Z,UP,0.65,3 Reasons to Hold Zscaler Through the CrowdStrike Deal
 2026-12-03T18:23:31Z,groq,yh-b1ff4c9b17eff6f9,COIN,2026-12-03T18:22:32Z,DOWN,0.6,The NSA never said bitcoin was at risk: Why it fell 13% anyway
 2026-12-03T18:23:31Z,groq,yh-b1ff4c9b17eff6f9,NET,2026-12-03T18:22:32Z,UP,0.7,The NSA never said bitcoin was at risk: Why it fell 13% anyway
+2026-12-03T18:26:46Z,gemini,yh-df70e7272833975a,NVDA,2026-12-03T18:06:00Z,NONE,0.0,Jensen Huang Denies He and Alice Huang Were in Love
+2026-12-03T18:26:46Z,gemini,yh-ef837f231fc2b302,MRVL,2026-12-03T18:11:01Z,DOWN,0.6,Marvell (MRVL) Stock Fair Value Falls As Analysts Weigh AI Outlook And Lumentum Deal
+2026-12-03T18:26:46Z,gemini,yh-afe6a1f4fca3e6a3,NKE,2026-12-03T18:11:22Z,DOWN,0.65,What Could Nike (NKE) Face In Belgium's €1.5 Billion Customs Trial?
+2026-12-03T18:26:46Z,gemini,yh-5613cf14ace4c101,F,2026-12-03T18:11:58Z,DOWN,0.55,What Is Ford Motor (F) Signaling By Closing Its Historic Cologne Plant?
+2026-12-03T18:26:46Z,gemini,yh-3256415c19552d3a,AMZN,2026-12-03T18:12:16Z,NONE,0.1,Amazon.com (AMZN) Backs Faster US Adoption Of Post Quantum Cybersecurity
+2026-12-03T18:26:46Z,gemini,yh-fc0908224557f206,PYPL,2026-12-03T18:18:45Z,NONE,0.0,PayPal Stock Is Down 81% From Its Record. Time to Buy the Dip?
+2026-12-03T18:26:46Z,gemini,yh-fc0908224557f206,XYZ,2026-12-03T18:18:45Z,NONE,0.0,PayPal Stock Is Down 81% From Its Record. Time to Buy the Dip?
+2026-12-03T18:26:46Z,groq,yh-df70e7272833975a,NVDA,2026-12-03T18:06:00Z,NONE,0.6,Jensen Huang Denies He and Alice Huang Were in Love
+2026-12-03T18:26:46Z,groq,yh-ef837f231fc2b302,MRVL,2026-12-03T18:11:01Z,DOWN,0.8,Marvell (MRVL) Stock Fair Value Falls As Analysts Weigh AI Outlook And Lumentum Deal
+2026-12-03T18:26:46Z,groq,yh-afe6a1f4fca3e6a3,NKE,2026-12-03T18:11:22Z,DOWN,0.75,What Could Nike (NKE) Face In Belgium's €1.5 Billion Customs Trial?
+2026-12-03T18:26:46Z,groq,yh-5613cf14ace4c101,F,2026-12-03T18:11:58Z,DOWN,0.85,What Is Ford Motor (F) Signaling By Closing Its Historic Cologne Plant?
+2026-12-03T18:26:46Z,groq,yh-3256415c19552d3a,AMZN,2026-12-03T18:12:16Z,NONE,0.6,Amazon.com (AMZN) Backs Faster US Adoption Of Post Quantum Cybersecurity
+2026-12-03T18:26:46Z,groq,yh-fc0908224557f206,PYPL,2026-12-03T18:18:45Z,NONE,0.6,PayPal Stock Is Down 81% From Its Record. Time to Buy the Dip?
+2026-12-03T18:26:46Z,groq,yh-fc0908224557f206,XYZ,2026-12-03T18:18:45Z,NONE,0.9,PayPal Stock Is Down 81% From Its Record. Time to Buy the Dip?
+2026-12-03T18:29:56Z,gemini,yh-2b5fd62c1ee5d5b9,APP,2026-12-03T18:10:33Z,NONE,0.2,3 Founder Led Stocks With Earnings Growth Over 19%
+2026-12-03T18:29:56Z,gemini,yh-1eda2bb684493786,IBM,2026-12-03T18:10:47Z,UP,0.65,What Is IBM (IBM) Proving With A Major Bank’s Quantum Utility Milestone?
+2026-12-03T18:29:56Z,gemini,yh-9c2e175c11df286d,DKNG,2026-12-03T18:21:42Z,NONE,0.3,Prediction Markets Could Face Sportsbook-Style Consumer Protection Rules: CNN
+2026-12-03T18:29:56Z,gemini,yh-8a0ca648ac151873,META,2026-12-03T18:23:00Z,NONE,0.1,Destination XL joins Meta’s Muse as shoppers shift to AI
+2026-12-03T18:29:56Z,groq,yh-2b5fd62c1ee5d5b9,APP,2026-12-03T18:10:33Z,NONE,0.4,3 Founder Led Stocks With Earnings Growth Over 19%
+2026-12-03T18:29:56Z,groq,yh-1eda2bb684493786,IBM,2026-12-03T18:10:47Z,UP,0.8,What Is IBM (IBM) Proving With A Major Bank’s Quantum Utility Milestone?
+2026-12-03T18:29:56Z,groq,yh-9c2e175c11df286d,DKNG,2026-12-03T18:21:42Z,NONE,0.6,Prediction Markets Could Face Sportsbook-Style Consumer Protection Rules: CNN
+2026-12-03T18:29:56Z,groq,yh-8a0ca648ac151873,META,2026-12-03T18:23:00Z,UP,0.7,Destination XL joins Meta’s Muse as shoppers shift to AI
+2026-12-03T18:33:05Z,gemini,yh-a965aeaf60747a0a,MU,2026-12-03T18:15:04Z,UP,0.6,"ASE Technology Soars 5%, Amkor Up 5% as Chip Stocks Rebound"
+2026-12-03T18:33:05Z,gemini,yh-a1145b4292a6b225,NKE,2026-12-03T18:20:02Z,NONE,0.9,Nike Is Down 80% From Its Peak Heading Into 2027. Here’s My Plan for the Stock.
+2026-12-03T18:33:05Z,gemini,yh-45a90c101be27f40,NVDA,2026-12-03T18:24:02Z,NONE,0.9,"Nvidia at $145 or Alphabet at $285: Which AI Stock Could Turn $1,000 Into More Money by 2036?"
+2026-12-03T18:33:05Z,gemini,yh-dcfc3891e5ee3403,NVDA,2026-12-03T18:25:01Z,NONE,0.8,Nvidia CEO Jensen Huang on why the US must win the AI race
+2026-12-03T18:33:05Z,gemini,yh-23d378c8c3cf3426,NVDA,2026-12-03T18:32:18Z,NONE,0.8,Jensen Huang offers new details on his contacts with the Trump administration during a blistering day of hearings
+2026-12-03T18:33:05Z,groq,yh-a965aeaf60747a0a,MU,2026-12-03T18:15:04Z,NONE,0.7,"ASE Technology Soars 5%, Amkor Up 5% as Chip Stocks Rebound"
+2026-12-03T18:33:05Z,groq,yh-a1145b4292a6b225,NKE,2026-12-03T18:20:02Z,NONE,0.6,Nike Is Down 80% From Its Peak Heading Into 2027. Here’s My Plan for the Stock.
+2026-12-03T18:33:05Z,groq,yh-45a90c101be27f40,NVDA,2026-12-03T18:24:02Z,NONE,0.8,"Nvidia at $145 or Alphabet at $285: Which AI Stock Could Turn $1,000 Into More Money by 2036?"
+2026-12-03T18:33:05Z,groq,yh-dcfc3891e5ee3403,NVDA,2026-12-03T18:25:01Z,NONE,0.6,Nvidia CEO Jensen Huang on why the US must win the AI race
+2026-12-03T18:33:05Z,groq,yh-23d378c8c3cf3426,NVDA,2026-12-03T18:32:18Z,NONE,0.6,Jensen Huang offers new details on his contacts with the Trump administration during a blistering day of hearings
+2026-12-03T18:36:10Z,gemini,yh-0c25b660d840685f,NVDA,2026-12-03T18:20:00Z,NONE,0.8,"Jensen Huang: Alice Huang Asked for Nvidia Job, Had ‘Good Ideas’"
+2026-12-03T18:36:10Z,gemini,yh-bd5788a8698eda91,AMZN,2026-12-03T18:28:00Z,NONE,0.7,'THEY WANT US TO BE SILENT:' TEAMSTERS PROTEST AMAZON IN CHICAGO
+2026-12-03T18:36:10Z,groq,yh-0c25b660d840685f,NVDA,2026-12-03T18:20:00Z,NONE,0.2,"Jensen Huang: Alice Huang Asked for Nvidia Job, Had ‘Good Ideas’"
+2026-12-03T18:36:10Z,groq,yh-bd5788a8698eda91,AMZN,2026-12-03T18:28:00Z,DOWN,0.6,'THEY WANT US TO BE SILENT:' TEAMSTERS PROTEST AMAZON IN CHICAGO
