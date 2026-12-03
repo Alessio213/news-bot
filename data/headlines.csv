@@ -4466,3 +4466,59 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T18:55:02Z,groq,yh-82c05b3d3b4e4d4f,NVDA,2026-12-03T18:41:47Z,NONE,0.6,"Jensen Huang Says JD Vance Called Once, Trump Called Him Twice, But He Didn’t Know Officials Owned NVDA Stock"
 2026-12-03T18:55:02Z,groq,yh-69b5ffab6277629e,NVDA,2026-12-03T18:44:20Z,NONE,0.8,Cognition AI raises $3B at $78B valuation
 2026-12-03T18:55:02Z,groq,yh-06bea42dc520c0b5,NVDA,2026-12-03T18:51:11Z,NONE,0.8,Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill
+2026-12-03T19:01:18Z,gemini,yh-3f501a6b301b81a0,HD,2026-12-03T18:54:00Z,NONE,0.5,Datavations releases Black Friday 2026 analysis of power tool sales at Home Depot
+2026-12-03T19:01:18Z,gemini,yh-585632099dfa9634,AAPL,2026-12-03T18:57:35Z,NONE,0.4,"Meta considers smartphone and ""constellation"" of other AI devices"
+2026-12-03T19:01:18Z,gemini,yh-585632099dfa9634,META,2026-12-03T18:57:35Z,NONE,0.4,"Meta considers smartphone and ""constellation"" of other AI devices"
+2026-12-03T19:01:18Z,groq,yh-3f501a6b301b81a0,HD,2026-12-03T18:54:00Z,NONE,0.7,Datavations releases Black Friday 2026 analysis of power tool sales at Home Depot
+2026-12-03T19:01:18Z,groq,yh-585632099dfa9634,AAPL,2026-12-03T18:57:35Z,NONE,0.9,"Meta considers smartphone and ""constellation"" of other AI devices"
+2026-12-03T19:01:18Z,groq,yh-585632099dfa9634,META,2026-12-03T18:57:35Z,NONE,0.75,"Meta considers smartphone and ""constellation"" of other AI devices"
+2026-12-03T19:02:52Z,gemini,136181751,WMT,2026-12-03T19:01:08Z,NONE,0.0,Walmart Canada and Walmart Foundation Complete $20 Million Opportunity Commitment
+2026-12-03T19:02:52Z,gemini,136181753,PLTR,2026-12-03T19:01:25Z,NONE,0.0,Palantir Technologies UK Subsidiary Donates to Reform UK
+2026-12-03T19:02:52Z,gemini,136181754,PANW,2026-12-03T19:01:26Z,NONE,0.0,Palo Alto Networks Commits to Supporting Customers Following NSA Post-Quantum Cryptography Advisory
+2026-12-03T19:02:52Z,gemini,136181755,BAC,2026-12-03T19:01:27Z,NONE,0.0,Bank of America Recognized in 22nd Annual Bank Monitor Awards
+2026-12-03T19:02:52Z,gemini,136181759,AXP,2026-12-03T19:01:31Z,NONE,0.0,American Express Elects Kathryn A. Mikells to Board of Directors
+2026-12-03T19:02:52Z,gemini,136181765,MS,2026-12-03T19:01:35Z,NONE,0.0,Morgan Stanley Reduces Stake in British Land
+2026-12-03T19:02:52Z,gemini,136181796,WFC,2026-12-03T19:01:46Z,NONE,0.0,Wells Fargo Recognized for Digital Banking Experience
+2026-12-03T19:02:52Z,gemini,136181800,CRM,2026-12-03T19:01:48Z,UP,0.6,Salesforce and OpenAI Announce ChatGPTforce Partnership
+2026-12-03T19:02:52Z,gemini,136181804,XOM,2026-12-03T19:01:50Z,NONE,0.0,Wells Fargo Adjusts Price Target on Exxon Mobil to $188
+2026-12-03T19:02:52Z,gemini,136181817,DAL,2026-12-03T19:01:53Z,DOWN,0.5,Delta Air Lines Experiences Early Morning Technology Outage
+2026-12-03T19:02:52Z,gemini,136181826,SOFI,2026-12-03T19:01:57Z,DOWN,0.6,"Goldman Sachs Maintains SoFi Technologies With Hold Rating, Cuts Target Price to $16"
+2026-12-03T19:02:52Z,groq,136181751,WMT,2026-12-03T19:01:08Z,NONE,0.2,Walmart Canada and Walmart Foundation Complete $20 Million Opportunity Commitment
+2026-12-03T19:02:52Z,groq,136181753,PLTR,2026-12-03T19:01:25Z,NONE,0.2,Palantir Technologies UK Subsidiary Donates to Reform UK
+2026-12-03T19:02:52Z,groq,136181754,PANW,2026-12-03T19:01:26Z,NONE,0.3,Palo Alto Networks Commits to Supporting Customers Following NSA Post-Quantum Cryptography Advisory
+2026-12-03T19:02:52Z,groq,136181755,BAC,2026-12-03T19:01:27Z,UP,0.4,Bank of America Recognized in 22nd Annual Bank Monitor Awards
+2026-12-03T19:02:52Z,groq,136181759,AXP,2026-12-03T19:01:31Z,NONE,0.3,American Express Elects Kathryn A. Mikells to Board of Directors
+2026-12-03T19:02:52Z,groq,136181765,MS,2026-12-03T19:01:35Z,NONE,0.3,Morgan Stanley Reduces Stake in British Land
+2026-12-03T19:02:52Z,groq,136181796,WFC,2026-12-03T19:01:46Z,UP,0.35,Wells Fargo Recognized for Digital Banking Experience
+2026-12-03T19:02:52Z,groq,136181800,CRM,2026-12-03T19:01:48Z,UP,0.7,Salesforce and OpenAI Announce ChatGPTforce Partnership
+2026-12-03T19:02:52Z,groq,136181804,XOM,2026-12-03T19:01:50Z,DOWN,0.6,Wells Fargo Adjusts Price Target on Exxon Mobil to $188
+2026-12-03T19:02:52Z,groq,136181817,DAL,2026-12-03T19:01:53Z,DOWN,0.65,Delta Air Lines Experiences Early Morning Technology Outage
+2026-12-03T19:02:52Z,groq,136181826,SOFI,2026-12-03T19:01:57Z,DOWN,0.75,"Goldman Sachs Maintains SoFi Technologies With Hold Rating, Cuts Target Price to $16"
+2026-12-03T19:04:52Z,gemini,136183377,JPM,2026-12-03T19:02:21Z,NONE,0.5,JPMorgan Chase Halts Bond Sale for Qualtrics
+2026-12-03T19:04:52Z,gemini,136183378,AAL,2026-12-03T19:02:21Z,NONE,0.5,Naples Airport Launches New Service with American Airlines
+2026-12-03T19:04:52Z,gemini,136183383,ARM,2026-12-03T19:02:25Z,UP,0.6,Arm CEO Rene Haas Negotiates Compensation Deal to Remain at Company
+2026-12-03T19:04:52Z,gemini,136183398,CCL,2026-12-03T19:02:37Z,DOWN,0.55,Truist Securities Adjusts Carnival Corporation Price Target
+2026-12-03T19:04:52Z,gemini,yh-3f38fae5f2a03c48,INTC,2026-12-03T18:45:33Z,NONE,0.9,"George Soros and 4 Other Big Funds Sold Digital Realty Trust Last Quarter, While 6 Bought. Who’s Right?"
+2026-12-03T19:04:52Z,gemini,yh-3f38fae5f2a03c48,QCOM,2026-12-03T18:45:33Z,NONE,0.9,"George Soros and 4 Other Big Funds Sold Digital Realty Trust Last Quarter, While 6 Bought. Who’s Right?"
+2026-12-03T19:04:52Z,gemini,yh-080c698ea9e19f46,INTU,2026-12-03T18:46:04Z,NONE,0.9,"12 Big Funds Bought Intuit Last Quarter, While 7 Sold. Who’s Right?"
+2026-12-03T19:04:52Z,gemini,yh-b436fb491ba63d5c,NVDA,2026-12-03T19:00:10Z,DOWN,0.6,"'We Have to Save the Billionaire': Sen. Warnock Mocks Jensen Huang's Nvidia Comeback, Says He Should Resign for Good"
+2026-12-03T19:04:52Z,groq,136183377,JPM,2026-12-03T19:02:21Z,DOWN,0.4,JPMorgan Chase Halts Bond Sale for Qualtrics
+2026-12-03T19:04:52Z,groq,136183378,AAL,2026-12-03T19:02:21Z,UP,0.6,Naples Airport Launches New Service with American Airlines
+2026-12-03T19:04:52Z,groq,136183383,ARM,2026-12-03T19:02:25Z,NONE,0.7,Arm CEO Rene Haas Negotiates Compensation Deal to Remain at Company
+2026-12-03T19:04:52Z,groq,136183398,CCL,2026-12-03T19:02:37Z,DOWN,0.5,Truist Securities Adjusts Carnival Corporation Price Target
+2026-12-03T19:04:52Z,groq,yh-3f38fae5f2a03c48,INTC,2026-12-03T18:45:33Z,NONE,0.9,"George Soros and 4 Other Big Funds Sold Digital Realty Trust Last Quarter, While 6 Bought. Who’s Right?"
+2026-12-03T19:04:52Z,groq,yh-3f38fae5f2a03c48,QCOM,2026-12-03T18:45:33Z,NONE,0.9,"George Soros and 4 Other Big Funds Sold Digital Realty Trust Last Quarter, While 6 Bought. Who’s Right?"
+2026-12-03T19:04:52Z,groq,yh-080c698ea9e19f46,INTU,2026-12-03T18:46:04Z,UP,0.55,"12 Big Funds Bought Intuit Last Quarter, While 7 Sold. Who’s Right?"
+2026-12-03T19:04:52Z,groq,yh-b436fb491ba63d5c,NVDA,2026-12-03T19:00:10Z,DOWN,0.7,"'We Have to Save the Billionaire': Sen. Warnock Mocks Jensen Huang's Nvidia Comeback, Says He Should Resign for Good"
+2026-12-03T19:08:03Z,gemini,yh-c36a9e4a37347811,NVDA,2026-12-03T18:50:57Z,NONE,0.9,1 Unstoppable Growth Stock Down 50% I'm Buying Hand Over Fist Before 2027
+2026-12-03T19:08:03Z,gemini,yh-64ce06d9d214ed08,NVDA,2026-12-03T18:55:02Z,NONE,0.9,Is the Quantum Scare a Reason to Sell Bitcoin?
+2026-12-03T19:08:03Z,gemini,yh-5e752b6405334ec3,BA,2026-12-03T18:57:28Z,NONE,0.8,Embraer quietly pursues multimillion-dollar airplane deal
+2026-12-03T19:08:03Z,gemini,yh-aa5c6edc2f3bb2f4,DIS,2026-12-03T18:59:09Z,NONE,0.8,Disney Stock Just Hit a Four-Year High. Is It Time to Buy?
+2026-12-03T19:08:03Z,gemini,yh-24c1cb03ef4efac2,IBM,2026-12-03T19:01:00Z,NONE,0.7,"IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today"
+2026-12-03T19:08:03Z,gemini,yh-47a947682442a481,NVDA,2026-12-03T19:03:30Z,NONE,0.8,Senate committee votes to subpoena Commerce Sec. Howard Lutnick if he skips hearing
+2026-12-03T19:08:03Z,groq,yh-c36a9e4a37347811,NVDA,2026-12-03T18:50:57Z,NONE,0.85,1 Unstoppable Growth Stock Down 50% I'm Buying Hand Over Fist Before 2027
+2026-12-03T19:08:03Z,groq,yh-64ce06d9d214ed08,NVDA,2026-12-03T18:55:02Z,NONE,0.85,Is the Quantum Scare a Reason to Sell Bitcoin?
+2026-12-03T19:08:03Z,groq,yh-5e752b6405334ec3,BA,2026-12-03T18:57:28Z,NONE,0.9,Embraer quietly pursues multimillion-dollar airplane deal
+2026-12-03T19:08:03Z,groq,yh-aa5c6edc2f3bb2f4,DIS,2026-12-03T18:59:09Z,NONE,0.9,Disney Stock Just Hit a Four-Year High. Is It Time to Buy?
+2026-12-03T19:08:03Z,groq,yh-24c1cb03ef4efac2,IBM,2026-12-03T19:01:00Z,NONE,0.8,"IBM CEO Urges Immediate Action on Post-Quantum Security, Points to Technology and Expertise Available Today"
+2026-12-03T19:08:03Z,groq,yh-47a947682442a481,NVDA,2026-12-03T19:03:30Z,DOWN,0.6,Senate committee votes to subpoena Commerce Sec. Howard Lutnick if he skips hearing
