@@ -4632,3 +4632,23 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T19:42:47Z,groq,yh-71127e58cee980f8,NVDA,2026-12-03T19:33:00Z,DOWN,0.75,Senate Hearing Reveals Huang and Nvidia Were Cavalier With Security
 2026-12-03T19:42:47Z,groq,yh-47ca466b983d20a8,AMZN,2026-12-03T19:36:02Z,NONE,0.8,"Got $4,200? This Dividend Stock Could Pay for Your Amazon Prime Membership Each Year."
 2026-12-03T19:42:47Z,groq,yh-8306fb42e5a4eea9,META,2026-12-03T19:37:27Z,NONE,0.9,BofA calls MongoDB stock 'good but not good enough' after beat
+2026-12-03T19:45:53Z,gemini,yh-d54104be6f26ccac,CRM,2026-12-03T19:28:00Z,DOWN,0.9,Salesforce shares fall 6% as weaker guidance overshadows AI momentum
+2026-12-03T19:45:53Z,groq,yh-d54104be6f26ccac,CRM,2026-12-03T19:28:00Z,DOWN,0.95,Salesforce shares fall 6% as weaker guidance overshadows AI momentum
+2026-12-03T19:49:05Z,gemini,yh-9d1e3ea286cb3412,NKE,2026-12-03T19:20:31Z,NONE,0.0,"A $1,500,000 Portfolio in Agree Realty, Nike and Clorox Pays $67,974 a Year in Dividends. Here’s What Happens if One Cuts"
+2026-12-03T19:49:05Z,gemini,yh-c14e05f76cf28505,CVX,2026-12-03T19:35:47Z,NONE,0.0,"Sintana Energy eyes 2027 exploration catalysts across Namibia, Uruguay and Angola"
+2026-12-03T19:49:05Z,gemini,yh-8519e8c2ca12c6c9,IONQ,2026-12-03T19:36:05Z,UP,0.6,Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”
+2026-12-03T19:49:05Z,gemini,yh-8519e8c2ca12c6c9,MSTR,2026-12-03T19:36:05Z,DOWN,0.6,Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”
+2026-12-03T19:49:05Z,gemini,yh-8519e8c2ca12c6c9,NET,2026-12-03T19:36:05Z,NONE,0.0,Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”
+2026-12-03T19:49:05Z,gemini,yh-fdfc712fcb6fd5fa,AMZN,2026-12-03T19:39:29Z,NONE,0.0,Amazon orders 120 more Blue Origin launches for satellite network
+2026-12-03T19:49:05Z,groq,yh-9d1e3ea286cb3412,NKE,2026-12-03T19:20:31Z,NONE,0.8,"A $1,500,000 Portfolio in Agree Realty, Nike and Clorox Pays $67,974 a Year in Dividends. Here’s What Happens if One Cuts"
+2026-12-03T19:49:05Z,groq,yh-c14e05f76cf28505,CVX,2026-12-03T19:35:47Z,NONE,0.9,"Sintana Energy eyes 2027 exploration catalysts across Namibia, Uruguay and Angola"
+2026-12-03T19:49:05Z,groq,yh-8519e8c2ca12c6c9,IONQ,2026-12-03T19:36:05Z,UP,0.75,Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”
+2026-12-03T19:49:05Z,groq,yh-8519e8c2ca12c6c9,MSTR,2026-12-03T19:36:05Z,NONE,0.85,Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”
+2026-12-03T19:49:05Z,groq,yh-8519e8c2ca12c6c9,NET,2026-12-03T19:36:05Z,NONE,0.7,Lattice Semiconductor Soars 16% on NSA Encryption Warning: Cloudflare CEO Warns “Do Not Ignore This”
+2026-12-03T19:49:05Z,groq,yh-fdfc712fcb6fd5fa,AMZN,2026-12-03T19:39:29Z,UP,0.8,Amazon orders 120 more Blue Origin launches for satellite network
+2026-12-03T19:52:13Z,gemini,yh-ac30d181cb88d44d,TSLA,2026-12-03T19:42:02Z,NONE,0.2,Is SpaceX a Millionaire-Maker Stock After Its 38% Pullback?
+2026-12-03T19:52:13Z,gemini,yh-ed0714cd4c759ba0,COIN,2026-12-03T19:46:42Z,NONE,0.3,Coinbase CEO Sounds 'Code Red' Alarm To Fast-Track Post-Quantum Security
+2026-12-03T19:52:13Z,gemini,yh-5edb3a6a38454702,NVDA,2026-12-03T19:49:00Z,NONE,0.4,"Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA"
+2026-12-03T19:52:13Z,groq,yh-ac30d181cb88d44d,TSLA,2026-12-03T19:42:02Z,NONE,0.6,Is SpaceX a Millionaire-Maker Stock After Its 38% Pullback?
+2026-12-03T19:52:13Z,groq,yh-ed0714cd4c759ba0,COIN,2026-12-03T19:46:42Z,DOWN,0.7,Coinbase CEO Sounds 'Code Red' Alarm To Fast-Track Post-Quantum Security
+2026-12-03T19:52:13Z,groq,yh-5edb3a6a38454702,NVDA,2026-12-03T19:49:00Z,UP,0.8,"Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA"

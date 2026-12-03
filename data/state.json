@@ -2525,9 +2525,25 @@
   "yh-47ca466b983d20a8",
   "t:got 4 200 this dividend stock could pay for your amazon prime membership each year",
   "yh-8306fb42e5a4eea9",
-  "t:bofa calls mongodb stock good but not good enough after beat"
+  "t:bofa calls mongodb stock good but not good enough after beat",
+  "yh-d54104be6f26ccac",
+  "t:salesforce shares fall 6 as weaker guidance overshadows ai momentum",
+  "yh-9d1e3ea286cb3412",
+  "t:a 1 500 000 portfolio in agree realty nike and clorox pays 67 974 a year in dividends here s what happens if one cuts",
+  "yh-c14e05f76cf28505",
+  "t:sintana energy eyes 2027 exploration catalysts across namibia uruguay and angola",
+  "yh-8519e8c2ca12c6c9",
+  "t:lattice semiconductor soars 16 on nsa encryption warning cloudflare ceo warns do not ignore this",
+  "yh-fdfc712fcb6fd5fa",
+  "t:amazon orders 120 more blue origin launches for satellite network",
+  "yh-ac30d181cb88d44d",
+  "t:is spacex a millionaire maker stock after its 38 pullback",
+  "yh-ed0714cd4c759ba0",
+  "t:coinbase ceo sounds code red alarm to fast track post quantum security",
+  "yh-5edb3a6a38454702",
+  "t:rockwell automation demonstrates secure fully offline agentic ai for industrial automation with nvidia"
  ],
- "last_news_check": "2026-12-03T19:42:47Z",
+ "last_news_check": "2026-12-03T19:53:47Z",
  "open_virtual": [
   {
    "day": "2026-12-03",
@@ -3188,6 +3204,17 @@
    "entry_time": "2026-12-03T19:33:28Z",
    "entry_price": 321.99,
    "headline": "JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "groq",
+   "symbol": "AMZN",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-fdfc712fcb6fd5fa",
+   "entry_time": "2026-12-03T19:49:05Z",
+   "entry_price": 258.275,
+   "headline": "Amazon orders 120 more Blue Origin launches for satellite network"
   }
  ],
  "last_open_day": "2026-12-03",
@@ -3195,5 +3222,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-03T19:42:47Z"
+ "yahoo_last": "2026-12-03T19:52:13Z"
 }
