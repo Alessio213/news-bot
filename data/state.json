@@ -2117,9 +2117,35 @@
   "yh-0c1b697d7dd8522d",
   "t:jensen huang i needed to be more careful before affair",
   "yh-880e474c23072141",
-  "t:marvell rallies 6 as chip stocks rebound during huang s senate testimony arm and applied materials gain 5"
+  "t:marvell rallies 6 as chip stocks rebound during huang s senate testimony arm and applied materials gain 5",
+  "yh-07d1ce830c9c4e3e",
+  "t:the strategy trimmed cisco systems csco on strength",
+  "yh-26aaede358a79f52",
+  "t:disney and blue star families make the holidays magic for military families in san diego",
+  "yh-d1df517290858a4e",
+  "t:bitcoin dips to lowest level in two years after encryption warnings stoke fear",
+  "yh-a6602751a5d151a2",
+  "t:top midday stories major tech firms back us push for post quantum cybersecurity meta faces eu scrutiny over failure to address scam ads",
+  "yh-ced8e3d29f1deca9",
+  "t:jensen huang explains his and nvidia s relationship with alice huang",
+  "yh-c820b632e9136856",
+  "t:jensen faces the senate as an ai encryption scare rocks bitcoin",
+  "yh-7ed93091e8983b85",
+  "t:sk hynix soars 8 as idc sees memory shortage through 2027 goldman upgrades micron",
+  "yh-1cda88a15dd390ce",
+  "t:samsung electronics stocks rise 2 81 as kospi reclaims 5 500",
+  "yh-eb3b2397f62042e8",
+  "t:why anthropic stock is climbing today",
+  "yh-01845dd7e93062bc",
+  "t:encryption migration points to multi year security upgrade cycle says td cowen says net ftnt have strong product fit",
+  "yh-54daad8034f0f014",
+  "t:google s 17b georgia data center meets a moratorium push",
+  "yh-50f827bc72823546",
+  "t:huang says he spoke to trump vance after resigning",
+  "yh-ddb8ce10b1c9d7cb",
+  "t:nebius surges 10 coreweave gains 6 after dylan patel says they ve struck gold iren rises 3"
  ],
- "last_news_check": "2026-12-03T16:56:42Z",
+ "last_news_check": "2026-12-03T17:07:27Z",
  "open_virtual": [
   {
    "day": "2026-12-03",
@@ -2604,6 +2630,17 @@
    "entry_time": "2026-12-03T16:56:42Z",
    "entry_price": 164.27,
    "headline": "Marvell Rallies 6% as Chip Stocks Rebound During Huang\u2019s Senate Testimony; Arm and Applied Materials Gain 5%"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "groq",
+   "symbol": "GOOGL",
+   "label": "DOWN",
+   "confidence": 0.7,
+   "news_id": "yh-54daad8034f0f014",
+   "entry_time": "2026-12-03T17:04:04Z",
+   "entry_price": 291.11,
+   "headline": "Google\u2019s $17B Georgia Data Center Meets a Moratorium Push"
   }
  ],
  "last_open_day": "2026-12-03",
@@ -2611,5 +2648,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-03T16:56:42Z"
+ "yahoo_last": "2026-12-03T17:07:27Z"
 }
