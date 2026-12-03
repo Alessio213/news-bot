@@ -4064,3 +4064,21 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T17:07:27Z,groq,yh-ddb8ce10b1c9d7cb,MSFT,2026-12-03T16:57:06Z,NONE,0.9,"Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They’ve ‘Struck Gold’; IREN Rises 3%"
 2026-12-03T17:07:27Z,groq,yh-ddb8ce10b1c9d7cb,NVDA,2026-12-03T16:57:06Z,NONE,0.85,"Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They’ve ‘Struck Gold’; IREN Rises 3%"
 2026-12-03T17:07:27Z,groq,yh-ddb8ce10b1c9d7cb,ORCL,2026-12-03T16:57:06Z,NONE,0.9,"Nebius Surges 10%, CoreWeave Gains 6% After Dylan Patel Says They’ve ‘Struck Gold’; IREN Rises 3%"
+2026-12-03T17:10:41Z,gemini,yh-0fe9c00ffd816970,RIOT,2026-12-03T16:56:43Z,NONE,0.4,"CleanSpark Soars 12% in a Week as Bitcoin Rebounds, Trailing IREN and Cipher Digital. Is Texas the Drag?"
+2026-12-03T17:10:41Z,gemini,yh-573ab54314065225,MSFT,2026-12-03T17:00:00Z,NONE,0.3,ADL and JLens Welcome ISS and Glass Lewis Recommendations That Microsoft Shareholders Vote AGAINST Two Israel-Related Human Rights Reporting Proposals at Annual Meeting
+2026-12-03T17:10:41Z,gemini,yh-42e30ffcd910fdee,V,2026-12-03T17:00:00Z,NONE,0.2,Bruno Mars Takes Pinky Ring on Tour: Visa Infinite Cardholders Have a Way in
+2026-12-03T17:10:41Z,gemini,yh-685caf45db560a2a,NVDA,2026-12-03T17:02:01Z,DOWN,0.6,"Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Continued Despite US Megaspeed Probe, No-Sell Designation"
+2026-12-03T17:10:41Z,groq,yh-0fe9c00ffd816970,RIOT,2026-12-03T16:56:43Z,UP,0.7,"CleanSpark Soars 12% in a Week as Bitcoin Rebounds, Trailing IREN and Cipher Digital. Is Texas the Drag?"
+2026-12-03T17:10:41Z,groq,yh-573ab54314065225,MSFT,2026-12-03T17:00:00Z,NONE,0.6,ADL and JLens Welcome ISS and Glass Lewis Recommendations That Microsoft Shareholders Vote AGAINST Two Israel-Related Human Rights Reporting Proposals at Annual Meeting
+2026-12-03T17:10:41Z,groq,yh-42e30ffcd910fdee,V,2026-12-03T17:00:00Z,NONE,0.6,Bruno Mars Takes Pinky Ring on Tour: Visa Infinite Cardholders Have a Way in
+2026-12-03T17:10:41Z,groq,yh-685caf45db560a2a,NVDA,2026-12-03T17:02:01Z,DOWN,0.8,"Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Continued Despite US Megaspeed Probe, No-Sell Designation"
+2026-12-03T17:16:55Z,gemini,yh-0d78007eecc3f910,NVDA,2026-12-03T17:04:08Z,DOWN,0.55,"Jensen Huang Admits Computers With Nvidia Chips Are Being Smuggled, Tells Warren His Past Denials Were 'Not a Lie'"
+2026-12-03T17:16:55Z,gemini,yh-08ede4ec35b05cba,DAL,2026-12-03T17:04:19Z,NONE,0.4,"Delta Air Lines is coming back to Singapore (yes, really)"
+2026-12-03T17:16:55Z,gemini,yh-4018bcb6a0de43bb,NVDA,2026-12-03T17:05:02Z,NONE,0.3,Michael Burry Nailed the Nvidia Short. Here Are 5 Stocks He's Buying Now.
+2026-12-03T17:16:55Z,gemini,yh-4018bcb6a0de43bb,PLTR,2026-12-03T17:05:02Z,NONE,0.3,Michael Burry Nailed the Nvidia Short. Here Are 5 Stocks He's Buying Now.
+2026-12-03T17:16:55Z,gemini,yh-f0c33a4b76a4f266,NET,2026-12-03T17:06:31Z,NONE,0.2,"Jim Cramer has a blunt take on Bitcoin, stock selloff"
+2026-12-03T17:16:55Z,groq,yh-0d78007eecc3f910,NVDA,2026-12-03T17:04:08Z,DOWN,0.65,"Jensen Huang Admits Computers With Nvidia Chips Are Being Smuggled, Tells Warren His Past Denials Were 'Not a Lie'"
+2026-12-03T17:16:55Z,groq,yh-08ede4ec35b05cba,DAL,2026-12-03T17:04:19Z,UP,0.6,"Delta Air Lines is coming back to Singapore (yes, really)"
+2026-12-03T17:16:55Z,groq,yh-4018bcb6a0de43bb,NVDA,2026-12-03T17:05:02Z,DOWN,0.7,Michael Burry Nailed the Nvidia Short. Here Are 5 Stocks He's Buying Now.
+2026-12-03T17:16:55Z,groq,yh-4018bcb6a0de43bb,PLTR,2026-12-03T17:05:02Z,UP,0.55,Michael Burry Nailed the Nvidia Short. Here Are 5 Stocks He's Buying Now.
+2026-12-03T17:16:55Z,groq,yh-f0c33a4b76a4f266,NET,2026-12-03T17:06:31Z,NONE,0.8,"Jim Cramer has a blunt take on Bitcoin, stock selloff"

@@ -2143,9 +2143,25 @@
   "yh-50f827bc72823546",
   "t:huang says he spoke to trump vance after resigning",
   "yh-ddb8ce10b1c9d7cb",
-  "t:nebius surges 10 coreweave gains 6 after dylan patel says they ve struck gold iren rises 3"
+  "t:nebius surges 10 coreweave gains 6 after dylan patel says they ve struck gold iren rises 3",
+  "yh-0fe9c00ffd816970",
+  "t:cleanspark soars 12 in a week as bitcoin rebounds trailing iren and cipher digital is texas the drag",
+  "yh-573ab54314065225",
+  "t:adl and jlens welcome iss and glass lewis recommendations that microsoft shareholders vote against two israel related human rights reporting proposals at annual meeting",
+  "yh-42e30ffcd910fdee",
+  "t:bruno mars takes pinky ring on tour visa infinite cardholders have a way in",
+  "yh-685caf45db560a2a",
+  "t:nvidia ceo jensen huang tells senate committee alice huang affair continued despite us megaspeed probe no sell designation",
+  "yh-0d78007eecc3f910",
+  "t:jensen huang admits computers with nvidia chips are being smuggled tells warren his past denials were not a lie",
+  "yh-08ede4ec35b05cba",
+  "t:delta air lines is coming back to singapore yes really",
+  "yh-4018bcb6a0de43bb",
+  "t:michael burry nailed the nvidia short here are 5 stocks he s buying now",
+  "yh-f0c33a4b76a4f266",
+  "t:jim cramer has a blunt take on bitcoin stock selloff"
  ],
- "last_news_check": "2026-12-03T17:07:27Z",
+ "last_news_check": "2026-12-03T17:18:29Z",
  "open_virtual": [
   {
    "day": "2026-12-03",
@@ -2641,6 +2657,17 @@
    "entry_time": "2026-12-03T17:04:04Z",
    "entry_price": 291.11,
    "headline": "Google\u2019s $17B Georgia Data Center Meets a Moratorium Push"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "groq",
+   "symbol": "RIOT",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-0fe9c00ffd816970",
+   "entry_time": "2026-12-03T17:10:41Z",
+   "entry_price": 20.89,
+   "headline": "CleanSpark Soars 12% in a Week as Bitcoin Rebounds, Trailing IREN and Cipher Digital. Is Texas the Drag?"
   }
  ],
  "last_open_day": "2026-12-03",
@@ -2648,5 +2675,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-03T17:07:27Z"
+ "yahoo_last": "2026-12-03T17:16:55Z"
 }
