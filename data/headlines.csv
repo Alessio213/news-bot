@@ -4142,3 +4142,47 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T17:38:52Z,gemini,yh-8de4e6e4b067b4fc,NVDA,2026-12-03T17:28:03Z,NONE,0.8,Why IonQ Quantum Stock Popped Today
 2026-12-03T17:38:52Z,groq,yh-8de4e6e4b067b4fc,IONQ,2026-12-03T17:28:03Z,UP,0.7,Why IonQ Quantum Stock Popped Today
 2026-12-03T17:38:52Z,groq,yh-8de4e6e4b067b4fc,NVDA,2026-12-03T17:28:03Z,NONE,0.9,Why IonQ Quantum Stock Popped Today
+2026-12-03T17:42:04Z,gemini,yh-c0d619b02b61a4f2,WMT,2026-12-03T17:25:54Z,NONE,0.8,Taco Bell parent Yum Brands hires a chief AI officer
+2026-12-03T17:42:04Z,gemini,yh-3bb8aea4c67156d4,NKE,2026-12-03T17:32:00Z,DOWN,0.55,Worst CEOs Of 2026: Nike’s Elliott Hill
+2026-12-03T17:42:04Z,gemini,yh-a78c3070bb4b7918,PM,2026-12-03T17:32:39Z,NONE,0.9,"Want $3,000 in Reliable Passive Income? Invest $15,000 in Each of These 4 Dividend Stocks"
+2026-12-03T17:42:04Z,groq,yh-c0d619b02b61a4f2,WMT,2026-12-03T17:25:54Z,NONE,0.4,Taco Bell parent Yum Brands hires a chief AI officer
+2026-12-03T17:42:04Z,groq,yh-3bb8aea4c67156d4,NKE,2026-12-03T17:32:00Z,DOWN,0.7,Worst CEOs Of 2026: Nike’s Elliott Hill
+2026-12-03T17:42:04Z,groq,yh-a78c3070bb4b7918,PM,2026-12-03T17:32:39Z,DOWN,0.6,"Want $3,000 in Reliable Passive Income? Invest $15,000 in Each of These 4 Dividend Stocks"
+2026-12-03T17:45:14Z,gemini,yh-c883b16e103cf79e,CRWD,2026-12-03T17:18:32Z,UP,0.85,CrowdStrike Stock What Changed After NSA Encryption Warnings And Earnings Beat
+2026-12-03T17:45:14Z,gemini,yh-c883b16e103cf79e,NVDA,2026-12-03T17:18:32Z,NONE,0.4,CrowdStrike Stock What Changed After NSA Encryption Warnings And Earnings Beat
+2026-12-03T17:45:14Z,gemini,yh-e7c4721365b82e68,HD,2026-12-03T17:28:58Z,NONE,0.9,Home Depot or Rollins: The One Dividend Stock I’d Hold for the Next 10 Years
+2026-12-03T17:45:14Z,groq,yh-c883b16e103cf79e,CRWD,2026-12-03T17:18:32Z,UP,0.86,CrowdStrike Stock What Changed After NSA Encryption Warnings And Earnings Beat
+2026-12-03T17:45:14Z,groq,yh-c883b16e103cf79e,NVDA,2026-12-03T17:18:32Z,NONE,0.71,CrowdStrike Stock What Changed After NSA Encryption Warnings And Earnings Beat
+2026-12-03T17:45:14Z,groq,yh-e7c4721365b82e68,HD,2026-12-03T17:28:58Z,NONE,0.78,Home Depot or Rollins: The One Dividend Stock I’d Hold for the Next 10 Years
+2026-12-03T17:48:19Z,gemini,yh-1a2564d972c39d3a,TSLA,2026-12-03T17:34:00Z,NONE,0.4,Tesla and SpaceX Race to Strike Merger Deal Before Christmas
+2026-12-03T17:48:19Z,gemini,yh-4b517eb0e945e7f1,AXP,2026-12-03T17:35:02Z,NONE,0.2,"Will Greg Abel Keep Berkshire Hathaway’s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett?"
+2026-12-03T17:48:19Z,gemini,yh-f5b8439457863999,NVDA,2026-12-03T17:41:15Z,NONE,0.1,MiniMax unveils M4 AI model engineered for domestic chips
+2026-12-03T17:48:19Z,groq,yh-1a2564d972c39d3a,TSLA,2026-12-03T17:34:00Z,UP,0.65,Tesla and SpaceX Race to Strike Merger Deal Before Christmas
+2026-12-03T17:48:19Z,groq,yh-4b517eb0e945e7f1,AXP,2026-12-03T17:35:02Z,NONE,0.8,"Will Greg Abel Keep Berkshire Hathaway’s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett?"
+2026-12-03T17:48:19Z,groq,yh-f5b8439457863999,NVDA,2026-12-03T17:41:15Z,NONE,0.9,MiniMax unveils M4 AI model engineered for domestic chips
+2026-12-03T17:51:32Z,gemini,yh-5bfef4e012063edb,AAPL,2026-12-03T17:35:03Z,NONE,0.5,Apple Is Now the Only $5 Trillion Company. But Is It a Buy?
+2026-12-03T17:51:32Z,gemini,yh-5bfef4e012063edb,NVDA,2026-12-03T17:35:03Z,NONE,0.5,Apple Is Now the Only $5 Trillion Company. But Is It a Buy?
+2026-12-03T17:51:32Z,gemini,yh-c2263e8d702afc8b,NVDA,2026-12-03T17:38:00Z,DOWN,0.6,Jensen Huang Says He Found Out About Alice Huang Allegation From the NYT
+2026-12-03T17:51:32Z,gemini,yh-94e7699b87df6a0f,NVDA,2026-12-03T17:39:02Z,NONE,0.5,Bitcoin Hasn't Traded This Low Since July. Is It Time to Buy the Dip on Bitcoin?
+2026-12-03T17:51:32Z,gemini,yh-8e552e09bde8eb70,GS,2026-12-03T17:40:02Z,NONE,0.5,Why Micron Stock Is Up Today
+2026-12-03T17:51:32Z,gemini,yh-8e552e09bde8eb70,MU,2026-12-03T17:40:02Z,UP,0.7,Why Micron Stock Is Up Today
+2026-12-03T17:51:32Z,gemini,yh-8e552e09bde8eb70,NVDA,2026-12-03T17:40:02Z,UP,0.6,Why Micron Stock Is Up Today
+2026-12-03T17:51:32Z,gemini,yh-6a4443d39edba34c,CRM,2026-12-03T17:42:31Z,NONE,0.5,"Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress"
+2026-12-03T17:51:32Z,gemini,yh-6a4443d39edba34c,NVDA,2026-12-03T17:42:31Z,DOWN,0.6,"Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress"
+2026-12-03T17:51:32Z,gemini,yh-205dfdcae1e3ec61,NVDA,2026-12-03T17:44:02Z,NONE,0.5,Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next.
+2026-12-03T17:51:32Z,gemini,yh-205dfdcae1e3ec61,TSLA,2026-12-03T17:44:02Z,UP,0.6,Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next.
+2026-12-03T17:51:32Z,gemini,yh-c96ad12d37bfb75b,APP,2026-12-03T17:45:46Z,UP,0.6,AppLovin Generates $1.4B in Quarterly Free Cash Flow While The Trade Desk Stalls—Stop Buying the Old Ad-Tech Leader
+2026-12-03T17:51:32Z,gemini,yh-47101466c7c4dad2,META,2026-12-03T17:46:00Z,NONE,0.5,Meta rethinks 2030 net-zero goal as data center carbon footprint climbs
+2026-12-03T17:51:32Z,groq,yh-5bfef4e012063edb,AAPL,2026-12-03T17:35:03Z,UP,0.7,Apple Is Now the Only $5 Trillion Company. But Is It a Buy?
+2026-12-03T17:51:32Z,groq,yh-5bfef4e012063edb,NVDA,2026-12-03T17:35:03Z,NONE,0.9,Apple Is Now the Only $5 Trillion Company. But Is It a Buy?
+2026-12-03T17:51:32Z,groq,yh-c2263e8d702afc8b,NVDA,2026-12-03T17:38:00Z,DOWN,0.65,Jensen Huang Says He Found Out About Alice Huang Allegation From the NYT
+2026-12-03T17:51:32Z,groq,yh-94e7699b87df6a0f,NVDA,2026-12-03T17:39:02Z,NONE,0.9,Bitcoin Hasn't Traded This Low Since July. Is It Time to Buy the Dip on Bitcoin?
+2026-12-03T17:51:32Z,groq,yh-8e552e09bde8eb70,GS,2026-12-03T17:40:02Z,NONE,0.9,Why Micron Stock Is Up Today
+2026-12-03T17:51:32Z,groq,yh-8e552e09bde8eb70,MU,2026-12-03T17:40:02Z,UP,0.75,Why Micron Stock Is Up Today
+2026-12-03T17:51:32Z,groq,yh-8e552e09bde8eb70,NVDA,2026-12-03T17:40:02Z,NONE,0.9,Why Micron Stock Is Up Today
+2026-12-03T17:51:32Z,groq,yh-6a4443d39edba34c,CRM,2026-12-03T17:42:31Z,NONE,0.85,"Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress"
+2026-12-03T17:51:32Z,groq,yh-6a4443d39edba34c,NVDA,2026-12-03T17:42:31Z,DOWN,0.6,"Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress"
+2026-12-03T17:51:32Z,groq,yh-205dfdcae1e3ec61,NVDA,2026-12-03T17:44:02Z,NONE,0.9,Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next.
+2026-12-03T17:51:32Z,groq,yh-205dfdcae1e3ec61,TSLA,2026-12-03T17:44:02Z,UP,0.7,Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next.
+2026-12-03T17:51:32Z,groq,yh-c96ad12d37bfb75b,APP,2026-12-03T17:45:46Z,UP,0.65,AppLovin Generates $1.4B in Quarterly Free Cash Flow While The Trade Desk Stalls—Stop Buying the Old Ad-Tech Leader
+2026-12-03T17:51:32Z,groq,yh-47101466c7c4dad2,META,2026-12-03T17:46:00Z,NONE,0.8,Meta rethinks 2030 net-zero goal as data center carbon footprint climbs

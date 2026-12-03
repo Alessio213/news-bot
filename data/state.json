@@ -2195,9 +2195,41 @@
   "yh-e42f8c9ec79cc2f9",
   "t:huang denies knowing trump officials were invested in nvidia",
   "yh-8de4e6e4b067b4fc",
-  "t:why ionq quantum stock popped today"
+  "t:why ionq quantum stock popped today",
+  "yh-c0d619b02b61a4f2",
+  "t:taco bell parent yum brands hires a chief ai officer",
+  "yh-3bb8aea4c67156d4",
+  "t:worst ceos of 2026 nike s elliott hill",
+  "yh-a78c3070bb4b7918",
+  "t:want 3 000 in reliable passive income invest 15 000 in each of these 4 dividend stocks",
+  "yh-c883b16e103cf79e",
+  "t:crowdstrike stock what changed after nsa encryption warnings and earnings beat",
+  "yh-e7c4721365b82e68",
+  "t:home depot or rollins the one dividend stock i d hold for the next 10 years",
+  "yh-1a2564d972c39d3a",
+  "t:tesla and spacex race to strike merger deal before christmas",
+  "yh-4b517eb0e945e7f1",
+  "t:will greg abel keep berkshire hathaway s stakes in apple american express coca cola and alphabet after warren buffett",
+  "yh-f5b8439457863999",
+  "t:minimax unveils m4 ai model engineered for domestic chips",
+  "yh-5bfef4e012063edb",
+  "t:apple is now the only 5 trillion company but is it a buy",
+  "yh-c2263e8d702afc8b",
+  "t:jensen huang says he found out about alice huang allegation from the nyt",
+  "yh-94e7699b87df6a0f",
+  "t:bitcoin hasn t traded this low since july is it time to buy the dip on bitcoin",
+  "yh-8e552e09bde8eb70",
+  "t:why micron stock is up today",
+  "yh-6a4443d39edba34c",
+  "t:stock market today dec 3 wall street s ai trade takes a turn as cybersecurity stocks surge and nvidia ceo faces congress",
+  "yh-205dfdcae1e3ec61",
+  "t:tesla s robot bet just got bigger what investors should watch next",
+  "yh-c96ad12d37bfb75b",
+  "t:applovin generates 1 4b in quarterly free cash flow while the trade desk stalls stop buying the old ad tech leader",
+  "yh-47101466c7c4dad2",
+  "t:meta rethinks 2030 net zero goal as data center carbon footprint climbs"
  ],
- "last_news_check": "2026-12-03T17:40:31Z",
+ "last_news_check": "2026-12-03T17:51:32Z",
  "open_virtual": [
   {
    "day": "2026-12-03",
@@ -2726,6 +2758,17 @@
    "entry_time": "2026-12-03T17:29:16Z",
    "entry_price": 29.4,
    "headline": "3 Reasons to Buy Carnival Stock in December"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "groq",
+   "symbol": "TSLA",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-205dfdcae1e3ec61",
+   "entry_time": "2026-12-03T17:51:32Z",
+   "entry_price": 427.67,
+   "headline": "Tesla\u2019s Robot Bet Just Got Bigger. What Investors Should Watch Next."
   }
  ],
  "last_open_day": "2026-12-03",
@@ -2733,5 +2776,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-03T17:38:52Z"
+ "yahoo_last": "2026-12-03T17:51:32Z"
 }
