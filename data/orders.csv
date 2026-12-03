@@ -22,3 +22,14 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-02T17:36:04Z,close,gemini,MRVL,,,,0.7,yh-324a9730d6440499,ok,Marvell (MRVL) Q3 2027 Earnings Call Transcript
 2026-12-02T18:00:43Z,open,gemini,LLY,buy,3,1407.425,0.85,yh-aa4015ae2990d5a3,ok,"Eli Lilly Stocks Rise 2.34% as UBS Lifts Target to $1,720"
 2026-12-02T19:02:10Z,open,gemini,AMD,buy,10,463.86,0.7,yh-b56cacc791d20277,ok,Waymo signs multiyear AMD deal for autonomous driving compute
+2026-12-03T16:46:46Z,close_leftover,,"AMD,AMZN,F,INTC,LLY,NIO,NVDA,PANW,SHOP,ZS",,,,,,ok,posizioni rimaste dal giorno prima
+2026-12-03T16:46:46Z,open,gemini,ABT,sell,48,102.125,0.9,yh-60411b03c0a5e2b7,ok,DexCom Sinks 15% as Medicare Proposes Narrower-Than-Expected Glucose Monitor Coverage
+2026-12-03T16:46:46Z,open,gemini,COIN,sell,50,99.83,0.85,yh-874de37da6cc5ed5,ok,"Bitcoin Just Crashed Below $54,000 as the NSA Raises Alarms Over the Technology That Keeps It Secure"
+2026-12-03T16:46:46Z,open,gemini,MSTR,sell,67,73.74,0.85,yh-874de37da6cc5ed5,ok,"Bitcoin Just Crashed Below $54,000 as the NSA Raises Alarms Over the Technology That Keeps It Secure"
+2026-12-03T16:46:46Z,open,gemini,IBM,buy,18,273.14,0.85,yh-3f9bd2e0459051ab,ok,IBM Jumps 7% on Encryption Jitters: Can IBM Stock Break Above $300 in December?
+2026-12-03T16:46:46Z,open,gemini,CRM,sell,28,176.82,0.8,yh-6ae499e81776bf35,ok,Quantum Stocks Soar on Encryption Concerns; Salesforce Falls on Outlook | Stock Movers
+2026-12-03T16:46:46Z,open,gemini,IONQ,buy,145,34.275,0.8,yh-3f9bd2e0459051ab,ok,IBM Jumps 7% on Encryption Jitters: Can IBM Stock Break Above $300 in December?
+2026-12-03T16:46:46Z,open,gemini,RGTI,buy,413,12.09,0.8,yh-3f9bd2e0459051ab,ok,IBM Jumps 7% on Encryption Jitters: Can IBM Stock Break Above $300 in December?
+2026-12-03T16:46:46Z,open,gemini,MU,buy,6,770.87,0.8,yh-b30740266f33b32c,ok,Micron Stocks Rise 3.74% After Goldman Sachs Upgrade to Buy
+2026-12-03T16:46:46Z,open,gemini,CRWD,buy,18,273.62,0.75,yh-6ae499e81776bf35,ok,Quantum Stocks Soar on Encryption Concerns; Salesforce Falls on Outlook | Stock Movers
+2026-12-03T16:46:46Z,open,gemini,NVDA,sell,33,150.74,0.75,yh-dfc8e2ce2d04d534,ok,Nvidia faces fresh scrutiny as CBS reports Lutnick interference in chip probes

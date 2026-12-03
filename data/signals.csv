@@ -65,3 +65,61 @@ day,model,symbol,label,confidence,news_id,entry_time,entry_price,exit_time,exit_
 2026-12-01,gemini,META,UP,0.75,yh-5792428b03ebf26b,2026-12-01T20:07:25Z,651.255,2026-12-01T20:35:03Z,649.42,-0.2818,Meta Stocks Gain 2.05% as Scotiabank Upgrade Lifts Target to $750
 2026-12-01,groq,ZS,UP,0.85,yh-822f82450b6ff4ea,2026-12-01T20:13:34Z,257.87,2026-12-01T20:35:03Z,257.93,0.0233,CrowdStrike Buys Zscaler. Is the Combination Worth Owning?
 2026-12-01,groq,CSCO,UP,0.7,yh-a8c380a7e5630e35,2026-12-01T20:16:39Z,101.59,2026-12-01T20:35:03Z,101.6,0.0098,Hammerspace Powers First Super Intelligence Factory for U.S. Department of War High Performance Computing Modernization Program
+2026-12-02,gemini,MRVL,DOWN,0.8,yh-5874b520423ae530,2026-12-02T14:30:30Z,150.435,2026-12-03T16:46:46Z,163.55,-8.7181,Marvell shares slide as Lumentum deal overshadows stronger AI outlook
+2026-12-02,gemini,NVDA,DOWN,0.75,yh-442a08c86a941adc,2026-12-02T14:30:30Z,152.22,2026-12-03T16:46:46Z,151.205,0.6668,Huang acknowledges AI chips have been diverted to China in congressional hearing
+2026-12-02,groq,MRVL,DOWN,0.9,yh-5874b520423ae530,2026-12-02T14:30:30Z,150.435,2026-12-03T16:46:46Z,163.55,-8.7181,Marvell shares slide as Lumentum deal overshadows stronger AI outlook
+2026-12-02,groq,TSLA,DOWN,0.75,yh-febcd01dafb17615,2026-12-02T14:30:30Z,418.33,2026-12-03T16:46:46Z,426.67,-1.9936,Tesla To Release Cybercab In Miami; Stock Dips
+2026-12-02,groq,MU,DOWN,0.75,yh-80466bc2e16c417e,2026-12-02T14:30:30Z,730.75,2026-12-03T16:46:46Z,771.44,-5.5683,Micron’s Bumper Memory Demand Can’t Lift the Stock Today
+2026-12-02,groq,KO,UP,0.7,yh-666532d0bd6379a6,2026-12-02T14:30:30Z,95.06,2026-12-03T16:46:46Z,94.56,-0.526,Regal Global Entertainment and The Coca-Cola Company Announce Global Beverage Partnership
+2026-12-02,groq,ORCL,UP,0.7,yh-250b721eab0197f0,2026-12-02T14:30:30Z,107.12,2026-12-03T16:46:46Z,109.17,1.9137,Baylor College of Medicine Signs Up for Oracle Health Data Intelligence Aiming to Accelerate Research
+2026-12-02,groq,AMZN,DOWN,0.7,yh-c9d340828af68a33,2026-12-02T14:30:30Z,264.51,2026-12-03T16:46:46Z,259.65,1.8374,The Market Is Missing Something Big About Amazon Stock. Here’s What Could Happen Next
+2026-12-02,groq,LLY,UP,0.7,yh-99d86e506e1b6a9a,2026-12-02T14:30:30Z,1414.0,2026-12-03T16:46:46Z,1380.48,-2.3706,Illumina secures expanded FDA approval for TruSight™ Oncology Comprehensive as a Companion Diagnostic for Eli Lilly's Retevmo®
+2026-12-02,gemini,PANW,UP,0.85,134935055,2026-12-02T14:35:39Z,394.555,2026-12-03T16:46:46Z,469.43,18.9771,Palo Alto Networks Reports Strong Fiscal Q1 2026 Results
+2026-12-02,gemini,ZS,DOWN,0.75,yh-849226873627c48c,2026-12-02T14:35:39Z,253.43,2026-12-03T16:46:46Z,303.38,-19.7096,"Citizens JMP Just Downgraded Zscaler, and It’s Not About Its 20% Revenue Growth"
+2026-12-02,groq,PANW,UP,0.9,134935055,2026-12-02T14:35:39Z,394.555,2026-12-03T16:46:46Z,469.43,18.9771,Palo Alto Networks Reports Strong Fiscal Q1 2026 Results
+2026-12-02,groq,COST,UP,0.75,134935033,2026-12-02T14:35:39Z,1083.05,2026-12-03T16:46:46Z,1096.51,1.2428,unlabel LAB Launches R Essence in Costco Stores
+2026-12-02,groq,UBER,UP,0.75,134935042,2026-12-02T14:35:39Z,66.43,2026-12-03T16:46:46Z,64.23,-3.3118,Uber Launches Fully Driverless Robotaxi Service in Las Vegas with Motional
+2026-12-02,groq,CRWD,DOWN,0.75,yh-849226873627c48c,2026-12-02T14:35:39Z,227.18,2026-12-03T16:46:46Z,272.66,-20.0194,"Citizens JMP Just Downgraded Zscaler, and It’s Not About Its 20% Revenue Growth"
+2026-12-02,groq,ZS,DOWN,0.75,yh-849226873627c48c,2026-12-02T14:35:39Z,253.43,2026-12-03T16:46:46Z,303.38,-19.7096,"Citizens JMP Just Downgraded Zscaler, and It’s Not About Its 20% Revenue Growth"
+2026-12-02,groq,NVDA,DOWN,0.75,yh-2735ec3747db54bb,2026-12-02T14:35:39Z,151.39,2026-12-03T16:46:46Z,151.205,0.1222,"Wall Street Futures Point to Mixed Open as Nvidia and Marvell Shares Retreat: Dow Jones, S&P, Nasdaq"
+2026-12-02,groq,AVGO,DOWN,0.7,134935031,2026-12-02T14:35:39Z,339.97,2026-12-03T16:46:46Z,344.21,-1.2472,IFI CLAIMS Patent Services Reports Decline in Broadcom Patent Holdings
+2026-12-02,groq,JPM,DOWN,0.7,yh-b1621d2711e9a9f7,2026-12-02T14:35:39Z,324.91,2026-12-03T16:46:46Z,322.04,0.8833,Will Bond Rigging Settlement Change JPMorgan Stock Narrative
+2026-12-02,gemini,AMZN,UP,0.85,yh-869e60d40b3fa7e6,2026-12-02T14:39:02Z,264.41,2026-12-03T16:46:46Z,259.65,-1.8002,"AMZN Stock Rises Pre-Market: Rosenblatt Sees AWS Margins Nearing 40% By 2028, Encouraged By Trainium Progress"
+2026-12-02,groq,DDOG,DOWN,0.7,yh-5f15bdfe49c86b80,2026-12-02T14:42:09Z,180.93,2026-12-03T16:46:46Z,196.18,-8.4287,How Risky Is Datadog Stock Now?
+2026-12-02,groq,RBLX,UP,0.8,yh-1ec90787d0030bc0,2026-12-02T14:54:30Z,56.83,2026-12-03T16:46:46Z,56.54,-0.5103,"Roblox Just Gained 35% in a Month While the Nasdaq Fell: Take Profits, or Buy More?"
+2026-12-02,groq,INTC,UP,0.8,yh-6e0bd6e761a7f349,2026-12-02T15:00:39Z,60.165,2026-12-03T16:46:46Z,63.64,5.7758,Intel gains potential Tesla chipmaking business as Musk’s Terafab hits delays
+2026-12-02,groq,AMD,DOWN,0.7,yh-69578b896c882c5a,2026-12-02T15:13:05Z,460.96,2026-12-03T16:46:46Z,492.1,-6.7555,"NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips"
+2026-12-02,groq,AAPL,DOWN,0.8,yh-49b29f3b43a77f23,2026-12-02T15:16:11Z,351.25,2026-12-03T16:46:46Z,345.01,1.7765,OpenAI accuses Apple of sabotaging its hardware plans by flexing its supply chain muscle
+2026-12-02,groq,GOOGL,DOWN,0.75,yh-4d730dfc30925c37,2026-12-02T15:16:11Z,292.38,2026-12-03T16:46:46Z,291.06,0.4515,Google's AI race: 3 risks to its bullish AI case
+2026-12-02,groq,SNOW,UP,0.7,yh-b486752501c5f87f,2026-12-02T15:16:11Z,296.68,2026-12-03T16:46:46Z,287.46,-3.1077,"Snowflake Just Gained 11% in a Week. Can Its Dec. 2 Report Clear Product Revenue Whispers of “42%, 43%”?"
+2026-12-02,groq,AXP,UP,0.85,yh-979eab955ac17fae,2026-12-02T15:22:20Z,320.84,2026-12-03T16:46:46Z,314.22,-2.0633,Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout
+2026-12-02,groq,DAL,UP,0.75,yh-979eab955ac17fae,2026-12-02T15:22:20Z,82.67,2026-12-03T16:46:46Z,84.235,1.8931,Delta Air Lines Eyes New Financial Products as AmEx Partnership Nears $9 Billion Payout
+2026-12-02,groq,SMCI,DOWN,0.7,yh-fd76468852527050,2026-12-02T15:37:55Z,25.37,2026-12-03T16:46:46Z,26.41,-4.0993,How Much Risk Is Left In Super Micro Stock?
+2026-12-02,gemini,F,DOWN,0.75,yh-5eccb8bb35921cd6,2026-12-02T15:56:30Z,11.87,2026-12-03T16:46:46Z,11.21,5.5602,"Ford recalls 700,000 vehicles due to potential deadly toxic fumes"
+2026-12-02,groq,F,DOWN,0.9,yh-5eccb8bb35921cd6,2026-12-02T15:56:30Z,11.87,2026-12-03T16:46:46Z,11.21,5.5602,"Ford recalls 700,000 vehicles due to potential deadly toxic fumes"
+2026-12-02,gemini,INTC,DOWN,0.7,yh-bbe4601cc442b4b6,2026-12-02T15:59:37Z,59.895,2026-12-03T16:46:46Z,63.64,-6.2526,Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines
+2026-12-02,groq,MCD,DOWN,0.85,135024677,2026-12-02T16:04:24Z,275.51,2026-12-03T16:46:46Z,277.715,-0.8003,Tigress Financial Adjusts McDonald's Price Target
+2026-12-02,groq,BA,UP,0.75,135024671,2026-12-02T16:04:24Z,175.52,2026-12-03T16:46:46Z,172.06,-1.9713,Boeing Successfully Conducts MQ-28 Air-to-Ground Weapon Test
+2026-12-02,gemini,NIO,DOWN,0.8,yh-32b0ee45ec1560e3,2026-12-02T16:05:59Z,2.535,2026-12-03T16:46:46Z,2.505,1.1834,"Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady"
+2026-12-02,groq,NIO,DOWN,0.9,yh-32b0ee45ec1560e3,2026-12-02T16:05:59Z,2.535,2026-12-03T16:46:46Z,2.505,1.1834,"Nio Slides 5% as Citi Cuts Price Target to $4.40 From $7.10 After Q3 Margin Miss; XPeng Drops 6%, Tesla Holds Steady"
+2026-12-02,groq,HD,DOWN,0.8,yh-012c496e2c0ec35b,2026-12-02T16:09:08Z,357.17,2026-12-03T16:46:46Z,353.785,0.9477,Should You Be Worried About Home Depot Stock?
+2026-12-02,groq,META,DOWN,0.7,yh-8df27211c10449e9,2026-12-02T16:09:08Z,640.84,2026-12-03T16:46:46Z,633.21,1.1906,OpenAI widens Dots AI agent rollout to challenge Meta in digital assistants
+2026-12-02,groq,ABNB,DOWN,0.7,yh-34730c5450b24359,2026-12-02T16:18:29Z,184.35,2026-12-03T16:46:46Z,181.34,1.6328,Airbnb’s CEO Is Cashing Out $44 Million. Should Airbnb Stock Investors Worry?
+2026-12-02,groq,XYZ,DOWN,0.7,yh-20b197eb45615116,2026-12-02T16:34:15Z,81.615,2026-12-03T16:46:46Z,77.62,4.8949,Inside Block’s $1.6B legal spending
+2026-12-02,groq,NFLX,UP,0.8,yh-3a16e3664193f0f9,2026-12-02T16:40:27Z,59.905,2026-12-03T16:46:46Z,59.15,-1.2603,1 Spectacular Growth Stock to Buy Hand Over Fist Heading Into 2027
+2026-12-02,groq,CRM,UP,0.75,yh-6422f5fe57f11293,2026-12-02T16:40:27Z,192.565,2026-12-03T16:46:46Z,176.73,-8.2232,CRM Stock: 3 Big Reasons Salesforce Could Be Ready for Its Next Bull Run
+2026-12-02,groq,BAC,DOWN,0.7,yh-09a7c82381514b01,2026-12-02T16:55:46Z,48.92,2026-12-03T16:46:46Z,47.72,2.453,Moynihan: Commercial Lending “Grew in Every Client Segment.” So Why Did Bank of America’s FICC Revenue Fall 17%?
+2026-12-02,groq,COIN,UP,0.7,yh-781af9a960788bb9,2026-12-02T17:08:19Z,109.06,2026-12-03T16:46:46Z,100.17,-8.1515,Is Coinbase Stock Stronger Than It Looks?
+2026-12-02,groq,APP,DOWN,0.75,yh-9962ea22771cc9df,2026-12-02T17:14:26Z,423.03,2026-12-03T16:46:46Z,395.315,6.5515,Competition Concerns Weighed on AppLovin’s (APP) Performance in Q3
+2026-12-02,groq,MARA,DOWN,0.75,yh-bbeaa537ed85577f,2026-12-02T17:20:36Z,6.35,2026-12-03T16:46:46Z,6.065,4.4882,Is There A Risk Hiding In MARA Stock's Latest Report?
+2026-12-02,groq,MSFT,DOWN,0.7,yh-ec1f3f831b756f74,2026-12-02T17:26:44Z,474.12,2026-12-03T16:46:46Z,468.02,1.2866,Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'. Is Microsoft A Sell Now?
+2026-12-02,gemini,SHOP,UP,0.75,yh-489160704a99cc5a,2026-12-02T17:29:49Z,142.175,2026-12-03T16:46:46Z,141.76,-0.2919,Shopify Merchants “Smashed Records” With $18.1 Billion in Black Friday Weekend Sales
+2026-12-02,groq,SHOP,UP,0.8,yh-489160704a99cc5a,2026-12-02T17:29:49Z,142.175,2026-12-03T16:46:46Z,141.76,-0.2919,Shopify Merchants “Smashed Records” With $18.1 Billion in Black Friday Weekend Sales
+2026-12-02,groq,QBTS,UP,0.7,yh-d1020ffb016f8cfc,2026-12-02T17:32:58Z,8.97,2026-12-03T16:46:46Z,10.77,20.0669,D Wave Quantum (QBTS) Enters Biological Discovery Through A New Partnership
+2026-12-02,groq,PEP,DOWN,0.8,yh-97d733af089a0c4e,2026-12-02T17:36:04Z,142.8,2026-12-03T16:46:46Z,138.98,2.6751,PepsiCo beverage headwinds deepen as Regal switches pouring rights to Coke
+2026-12-02,gemini,LLY,UP,0.85,yh-aa4015ae2990d5a3,2026-12-02T18:00:43Z,1407.425,2026-12-03T16:46:46Z,1380.48,-1.9145,"Eli Lilly Stocks Rise 2.34% as UBS Lifts Target to $1,720"
+2026-12-02,groq,HOOD,UP,0.95,yh-62f892c90a113739,2026-12-02T18:25:20Z,75.34,2026-12-03T16:46:46Z,74.03,-1.7388,What Triggered The Move In Robinhood Stock?
+2026-12-02,groq,JNJ,DOWN,0.7,yh-b54fb6bd6da5add6,2026-12-02T18:43:46Z,267.58,2026-12-03T16:46:46Z,263.6,1.4874,Johnson & Johnson (JNJ): The Business Problems That Troubled Buffett
+2026-12-02,groq,IBM,UP,0.7,yh-85dfabdeeb0f652b,2026-12-02T18:46:52Z,251.92,2026-12-03T16:46:46Z,273.5,8.5662,Austin Campbell Says IBM May Have Had It Right With Hyperledger as DTCC Spreads Across Chains
+2026-12-02,gemini,AMD,UP,0.7,yh-b56cacc791d20277,2026-12-02T19:02:10Z,463.86,2026-12-03T16:46:46Z,492.1,6.088,Waymo signs multiyear AMD deal for autonomous driving compute
+2026-12-02,groq,PLTR,UP,0.8,yh-15326b5bbf061a78,2026-12-02T19:35:52Z,182.13,2026-12-03T16:46:46Z,184.565,1.337,AI Partnership Altering The Investment Case For Palantir Stock (PLTR)?
