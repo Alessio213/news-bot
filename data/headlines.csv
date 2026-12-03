@@ -4692,3 +4692,31 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T20:04:51Z,groq,yh-b7013ff0da10eca0,QBTS,2026-12-03T19:51:00Z,NONE,0.6,Encryption Panic Proves Quantum Isn’t Just Theory—and Lights a Fire Under the Stocks
 2026-12-03T20:04:51Z,groq,yh-b7013ff0da10eca0,RGTI,2026-12-03T19:51:00Z,NONE,0.6,Encryption Panic Proves Quantum Isn’t Just Theory—and Lights a Fire Under the Stocks
 2026-12-03T20:04:51Z,groq,yh-fd0c76c3ac3acd35,CRM,2026-12-03T19:55:55Z,UP,0.75,Salesforce: 3 Key Takeaways for Long-Term Investors
+2026-12-03T20:07:57Z,gemini,yh-a479787f029456b4,BAC,2026-12-03T19:59:00Z,NONE,0.1,Costco sales growth accelerates as Bank of America raises earnings forecasts
+2026-12-03T20:07:57Z,gemini,yh-a479787f029456b4,COST,2026-12-03T19:59:00Z,UP,0.65,Costco sales growth accelerates as Bank of America raises earnings forecasts
+2026-12-03T20:07:57Z,groq,yh-a479787f029456b4,BAC,2026-12-03T19:59:00Z,NONE,0.2,Costco sales growth accelerates as Bank of America raises earnings forecasts
+2026-12-03T20:07:57Z,groq,yh-a479787f029456b4,COST,2026-12-03T19:59:00Z,UP,0.85,Costco sales growth accelerates as Bank of America raises earnings forecasts
+2026-12-03T20:11:03Z,gemini,yh-0cbd529892882e2a,NVDA,2026-12-03T19:25:57Z,NONE,0.4,"12-3-2026: Buffett's Passing, Huang in D.C. + Quantum's Encryption Rally"
+2026-12-03T20:11:03Z,gemini,yh-d06a95a8b425f05f,F,2026-12-03T19:53:41Z,NONE,0.8,Why Is Ford Stock Falling?
+2026-12-03T20:11:03Z,groq,yh-0cbd529892882e2a,NVDA,2026-12-03T19:25:57Z,NONE,0.6,"12-3-2026: Buffett's Passing, Huang in D.C. + Quantum's Encryption Rally"
+2026-12-03T20:11:03Z,groq,yh-d06a95a8b425f05f,F,2026-12-03T19:53:41Z,DOWN,0.9,Why Is Ford Stock Falling?
+2026-12-03T20:14:11Z,gemini,yh-b357010108859fd7,MCD,2026-12-03T20:05:02Z,NONE,0.0,"Got $1,000? Here's How Many Big Macs You Can Buy With McDonald's Dividend Each Year."
+2026-12-03T20:14:11Z,gemini,yh-b357010108859fd7,NVDA,2026-12-03T20:05:02Z,NONE,0.0,"Got $1,000? Here's How Many Big Macs You Can Buy With McDonald's Dividend Each Year."
+2026-12-03T20:14:11Z,gemini,yh-f3c5d6a9b21e2f82,AMD,2026-12-03T20:11:23Z,NONE,0.0,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,gemini,yh-f3c5d6a9b21e2f82,AMZN,2026-12-03T20:11:23Z,NONE,0.0,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,gemini,yh-f3c5d6a9b21e2f82,AVGO,2026-12-03T20:11:23Z,NONE,0.0,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,gemini,yh-f3c5d6a9b21e2f82,BA,2026-12-03T20:11:23Z,NONE,0.0,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,gemini,yh-f3c5d6a9b21e2f82,GOOGL,2026-12-03T20:11:23Z,NONE,0.0,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,gemini,yh-f3c5d6a9b21e2f82,META,2026-12-03T20:11:23Z,NONE,0.0,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,gemini,yh-f3c5d6a9b21e2f82,NVDA,2026-12-03T20:11:23Z,DOWN,0.6,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,gemini,yh-f3c5d6a9b21e2f82,WFC,2026-12-03T20:11:23Z,NONE,0.0,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,groq,yh-b357010108859fd7,MCD,2026-12-03T20:05:02Z,NONE,0.6,"Got $1,000? Here's How Many Big Macs You Can Buy With McDonald's Dividend Each Year."
+2026-12-03T20:14:11Z,groq,yh-b357010108859fd7,NVDA,2026-12-03T20:05:02Z,NONE,0.9,"Got $1,000? Here's How Many Big Macs You Can Buy With McDonald's Dividend Each Year."
+2026-12-03T20:14:11Z,groq,yh-f3c5d6a9b21e2f82,AMD,2026-12-03T20:11:23Z,NONE,0.9,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,groq,yh-f3c5d6a9b21e2f82,AMZN,2026-12-03T20:11:23Z,NONE,0.9,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,groq,yh-f3c5d6a9b21e2f82,AVGO,2026-12-03T20:11:23Z,NONE,0.9,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,groq,yh-f3c5d6a9b21e2f82,BA,2026-12-03T20:11:23Z,NONE,0.9,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,groq,yh-f3c5d6a9b21e2f82,GOOGL,2026-12-03T20:11:23Z,NONE,0.9,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,groq,yh-f3c5d6a9b21e2f82,META,2026-12-03T20:11:23Z,NONE,0.9,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,groq,yh-f3c5d6a9b21e2f82,NVDA,2026-12-03T20:11:23Z,DOWN,0.8,Jensen's rough Senate hearing: What it means for Nvidia stock
+2026-12-03T20:14:11Z,groq,yh-f3c5d6a9b21e2f82,WFC,2026-12-03T20:11:23Z,NONE,0.9,Jensen's rough Senate hearing: What it means for Nvidia stock
