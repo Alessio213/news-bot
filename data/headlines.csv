@@ -4118,3 +4118,27 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T17:29:16Z,groq,yh-6855bfd14767044a,SNOW,2026-12-03T17:15:56Z,UP,0.85,Snowflake Sees AI Fueling Faster Migrations After 45% Product Revenue Growth
 2026-12-03T17:29:16Z,groq,yh-b93e6b4abb5a273c,NVDA,2026-12-03T17:17:00Z,DOWN,0.7,Sen. Britt Spars With Jensen Huang Over Chip Sales to China
 2026-12-03T17:29:16Z,groq,yh-621585ae1aa92a53,NVDA,2026-12-03T17:20:02Z,NONE,0.9,Why Bitcoin Just Dropped Again
+2026-12-03T17:32:29Z,gemini,yh-47f0ce97ebd1b4d4,AAPL,2026-12-03T17:10:57Z,NONE,0.1,3 Funds With Software Exposure As Post Quantum Encryption Looms
+2026-12-03T17:32:29Z,gemini,yh-47f0ce97ebd1b4d4,NET,2026-12-03T17:10:57Z,NONE,0.1,3 Funds With Software Exposure As Post Quantum Encryption Looms
+2026-12-03T17:32:29Z,gemini,yh-098561f22cd66a1b,WMT,2026-12-03T17:12:49Z,NONE,0.2,Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands
+2026-12-03T17:32:29Z,gemini,yh-efaddf5d1dc94fa4,CVX,2026-12-03T17:17:06Z,NONE,0.1,Warren Buffett’s Investing Legacy Lives On in These 4 Energy and Materials Dividend Stocks
+2026-12-03T17:32:29Z,gemini,yh-92339ab818aecccc,MS,2026-12-03T17:19:43Z,NONE,0.1,Ex-Morgan Stanley Advisors' Risk Officer Sues Over 'Hostile Workplace'
+2026-12-03T17:32:29Z,gemini,yh-44d99c7889ec54bc,LLY,2026-12-03T17:22:40Z,NONE,0.1,Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill Make It a Buy?
+2026-12-03T17:32:29Z,gemini,yh-200ec3e53d4f013b,PLTR,2026-12-03T17:26:07Z,NONE,0.1,Palantir Stock Advance Sets Up Profit Opportunity With A Bull Put Spread
+2026-12-03T17:32:29Z,groq,yh-47f0ce97ebd1b4d4,AAPL,2026-12-03T17:10:57Z,NONE,0.8,3 Funds With Software Exposure As Post Quantum Encryption Looms
+2026-12-03T17:32:29Z,groq,yh-47f0ce97ebd1b4d4,NET,2026-12-03T17:10:57Z,NONE,0.8,3 Funds With Software Exposure As Post Quantum Encryption Looms
+2026-12-03T17:32:29Z,groq,yh-098561f22cd66a1b,WMT,2026-12-03T17:12:49Z,UP,0.65,Walmart (WMT) Adds Four Texas Clubs As Mexico AI Store Rollout Expands
+2026-12-03T17:32:29Z,groq,yh-efaddf5d1dc94fa4,CVX,2026-12-03T17:17:06Z,NONE,0.7,Warren Buffett’s Investing Legacy Lives On in These 4 Energy and Materials Dividend Stocks
+2026-12-03T17:32:29Z,groq,yh-92339ab818aecccc,MS,2026-12-03T17:19:43Z,DOWN,0.6,Ex-Morgan Stanley Advisors' Risk Officer Sues Over 'Hostile Workplace'
+2026-12-03T17:32:29Z,groq,yh-44d99c7889ec54bc,LLY,2026-12-03T17:22:40Z,NONE,0.9,Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill Make It a Buy?
+2026-12-03T17:32:29Z,groq,yh-200ec3e53d4f013b,PLTR,2026-12-03T17:26:07Z,NONE,0.8,Palantir Stock Advance Sets Up Profit Opportunity With A Bull Put Spread
+2026-12-03T17:35:40Z,gemini,yh-a3c68f9b1da54811,JPM,2026-12-03T16:41:46Z,NONE,0.5,JPMorgan Signals Qualtrics Loan to Stay ‘Hung’ After Low Bids
+2026-12-03T17:35:40Z,gemini,yh-d4b99740c7abb881,NVDA,2026-12-03T16:59:41Z,UP,0.6,Trump Says Nvidia Investigation Should End If ‘Nothing Is Found’
+2026-12-03T17:35:40Z,gemini,yh-e42f8c9ec79cc2f9,NVDA,2026-12-03T17:01:01Z,NONE,0.4,"Huang Denies Knowing Trump, Officials Were Invested in Nvidia"
+2026-12-03T17:35:40Z,groq,yh-a3c68f9b1da54811,JPM,2026-12-03T16:41:46Z,DOWN,0.55,JPMorgan Signals Qualtrics Loan to Stay ‘Hung’ After Low Bids
+2026-12-03T17:35:40Z,groq,yh-d4b99740c7abb881,NVDA,2026-12-03T16:59:41Z,UP,0.7,Trump Says Nvidia Investigation Should End If ‘Nothing Is Found’
+2026-12-03T17:35:40Z,groq,yh-e42f8c9ec79cc2f9,NVDA,2026-12-03T17:01:01Z,NONE,0.6,"Huang Denies Knowing Trump, Officials Were Invested in Nvidia"
+2026-12-03T17:38:52Z,gemini,yh-8de4e6e4b067b4fc,IONQ,2026-12-03T17:28:03Z,UP,0.6,Why IonQ Quantum Stock Popped Today
+2026-12-03T17:38:52Z,gemini,yh-8de4e6e4b067b4fc,NVDA,2026-12-03T17:28:03Z,NONE,0.8,Why IonQ Quantum Stock Popped Today
+2026-12-03T17:38:52Z,groq,yh-8de4e6e4b067b4fc,IONQ,2026-12-03T17:28:03Z,UP,0.7,Why IonQ Quantum Stock Popped Today
+2026-12-03T17:38:52Z,groq,yh-8de4e6e4b067b4fc,NVDA,2026-12-03T17:28:03Z,NONE,0.9,Why IonQ Quantum Stock Popped Today
