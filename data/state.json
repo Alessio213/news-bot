@@ -2541,9 +2541,39 @@
   "yh-ed0714cd4c759ba0",
   "t:coinbase ceo sounds code red alarm to fast track post quantum security",
   "yh-5edb3a6a38454702",
-  "t:rockwell automation demonstrates secure fully offline agentic ai for industrial automation with nvidia"
+  "t:rockwell automation demonstrates secure fully offline agentic ai for industrial automation with nvidia",
+  "yh-678e01679fe12477",
+  "t:watch sen warren questions huang s candor in fiery exchange",
+  "yh-85367313636107c0",
+  "t:chip equipment stocks just got a big 2027 forecast from applied materials",
+  "yh-eeba0d7ce49d9e07",
+  "t:another alarm still no fire",
+  "yh-a7f1a62a079a1327",
+  "t:cathie wood sold 4 5 million of cloudflare two days later it soared 16 after big tech warned ai could crack the world s encryption",
+  "yh-7d346caf8b1b2475",
+  "t:former nsa and cia director former u s cyber command executive director and palo alto networks principal architect join symmatrics boards",
+  "yh-aeaa119ee43b2409",
+  "t:waiting on igv to catch chips history is mixed",
+  "136276094",
+  "t:zocdoc integrates healthcare appointment booking with meta s muse ai",
+  "136276098",
+  "t:ibm ceo calls for immediate action on post quantum security",
+  "136276099",
+  "t:first b 52 bomber arrives at boeing for cerp modification",
+  "136276101",
+  "t:jpmorgan chase reports ai fraud detection model performance",
+  "136276102",
+  "t:alphasense secures 700 million funding led by jpmorgan chase",
+  "136277684",
+  "t:oppenheimer adjusts salesforce price target to 225",
+  "yh-5b2ac6ab0d49372d",
+  "t:this jeff bezos quote shows why agentic ai shopping is taking off which stocks will win",
+  "yh-b7013ff0da10eca0",
+  "t:encryption panic proves quantum isn t just theory and lights a fire under the stocks",
+  "yh-fd0c76c3ac3acd35",
+  "t:salesforce 3 key takeaways for long term investors"
  ],
- "last_news_check": "2026-12-03T19:53:47Z",
+ "last_news_check": "2026-12-03T20:04:51Z",
  "open_virtual": [
   {
    "day": "2026-12-03",
@@ -3215,6 +3245,17 @@
    "entry_time": "2026-12-03T19:49:05Z",
    "entry_price": 258.275,
    "headline": "Amazon orders 120 more Blue Origin launches for satellite network"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "groq",
+   "symbol": "BA",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": 136276099,
+   "entry_time": "2026-12-03T20:03:13Z",
+   "entry_price": 172.785,
+   "headline": "First B-52 Bomber Arrives at Boeing for CERP Modification"
   }
  ],
  "last_open_day": "2026-12-03",
@@ -3222,5 +3263,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-03T19:52:13Z"
+ "yahoo_last": "2026-12-03T20:04:51Z"
 }

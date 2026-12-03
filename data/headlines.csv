@@ -4652,3 +4652,43 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T19:52:13Z,groq,yh-ac30d181cb88d44d,TSLA,2026-12-03T19:42:02Z,NONE,0.6,Is SpaceX a Millionaire-Maker Stock After Its 38% Pullback?
 2026-12-03T19:52:13Z,groq,yh-ed0714cd4c759ba0,COIN,2026-12-03T19:46:42Z,DOWN,0.7,Coinbase CEO Sounds 'Code Red' Alarm To Fast-Track Post-Quantum Security
 2026-12-03T19:52:13Z,groq,yh-5edb3a6a38454702,NVDA,2026-12-03T19:49:00Z,UP,0.8,"Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA"
+2026-12-03T19:55:19Z,gemini,yh-678e01679fe12477,NVDA,2026-12-03T19:28:00Z,DOWN,0.6,Watch: Sen. Warren Questions Huang’s Candor in Fiery Exchange
+2026-12-03T19:55:19Z,gemini,yh-85367313636107c0,AMAT,2026-12-03T19:42:41Z,DOWN,0.55,Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials
+2026-12-03T19:55:19Z,gemini,yh-eeba0d7ce49d9e07,NET,2026-12-03T19:48:28Z,NONE,0.4,"Another Alarm, Still No Fire"
+2026-12-03T19:55:19Z,gemini,yh-a7f1a62a079a1327,CRWD,2026-12-03T19:50:45Z,NONE,0.4,Cathie Wood Sold $4.5 Million of Cloudflare. Two Days Later It Soared 16% After Big Tech Warned AI Could Crack the World’s Encryption
+2026-12-03T19:55:19Z,gemini,yh-a7f1a62a079a1327,NET,2026-12-03T19:50:45Z,NONE,0.4,Cathie Wood Sold $4.5 Million of Cloudflare. Two Days Later It Soared 16% After Big Tech Warned AI Could Crack the World’s Encryption
+2026-12-03T19:55:19Z,gemini,yh-a7f1a62a079a1327,TSLA,2026-12-03T19:50:45Z,NONE,0.5,Cathie Wood Sold $4.5 Million of Cloudflare. Two Days Later It Soared 16% After Big Tech Warned AI Could Crack the World’s Encryption
+2026-12-03T19:55:19Z,groq,yh-678e01679fe12477,NVDA,2026-12-03T19:28:00Z,DOWN,0.75,Watch: Sen. Warren Questions Huang’s Candor in Fiery Exchange
+2026-12-03T19:55:19Z,groq,yh-85367313636107c0,AMAT,2026-12-03T19:42:41Z,NONE,0.55,Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials
+2026-12-03T19:55:19Z,groq,yh-eeba0d7ce49d9e07,NET,2026-12-03T19:48:28Z,NONE,0.6,"Another Alarm, Still No Fire"
+2026-12-03T19:55:19Z,groq,yh-a7f1a62a079a1327,CRWD,2026-12-03T19:50:45Z,NONE,0.6,Cathie Wood Sold $4.5 Million of Cloudflare. Two Days Later It Soared 16% After Big Tech Warned AI Could Crack the World’s Encryption
+2026-12-03T19:55:19Z,groq,yh-a7f1a62a079a1327,NET,2026-12-03T19:50:45Z,UP,0.85,Cathie Wood Sold $4.5 Million of Cloudflare. Two Days Later It Soared 16% After Big Tech Warned AI Could Crack the World’s Encryption
+2026-12-03T19:55:19Z,groq,yh-a7f1a62a079a1327,TSLA,2026-12-03T19:50:45Z,NONE,0.6,Cathie Wood Sold $4.5 Million of Cloudflare. Two Days Later It Soared 16% After Big Tech Warned AI Could Crack the World’s Encryption
+2026-12-03T19:58:27Z,gemini,yh-7d346caf8b1b2475,PANW,2026-12-03T19:52:00Z,NONE,0.4,"Former NSA and CIA Director, Former U.S. Cyber Command Executive Director, and Palo Alto Networks Principal Architect Join Symmatrics Boards"
+2026-12-03T19:58:27Z,groq,yh-7d346caf8b1b2475,PANW,2026-12-03T19:52:00Z,NONE,0.3,"Former NSA and CIA Director, Former U.S. Cyber Command Executive Director, and Palo Alto Networks Principal Architect Join Symmatrics Boards"
+2026-12-03T20:01:35Z,gemini,yh-aeaa119ee43b2409,CRM,2026-12-03T19:36:39Z,NONE,0.8,Waiting On IGV To Catch Chips? History Is Mixed
+2026-12-03T20:01:35Z,groq,yh-aeaa119ee43b2409,CRM,2026-12-03T19:36:39Z,NONE,0.8,Waiting On IGV To Catch Chips? History Is Mixed
+2026-12-03T20:03:13Z,gemini,136276094,META,2026-12-03T20:01:20Z,NONE,0.4,Zocdoc Integrates Healthcare Appointment Booking with Meta's Muse AI
+2026-12-03T20:03:13Z,gemini,136276098,IBM,2026-12-03T20:01:42Z,NONE,0.3,IBM CEO Calls for Immediate Action on Post-Quantum Security
+2026-12-03T20:03:13Z,gemini,136276099,BA,2026-12-03T20:01:48Z,NONE,0.3,First B-52 Bomber Arrives at Boeing for CERP Modification
+2026-12-03T20:03:13Z,gemini,136276101,JPM,2026-12-03T20:01:53Z,NONE,0.2,JPMorgan Chase Reports AI Fraud Detection Model Performance
+2026-12-03T20:03:13Z,gemini,136276102,JPM,2026-12-03T20:01:53Z,NONE,0.3,AlphaSense Secures $700 Million Funding Led by JPMorgan Chase
+2026-12-03T20:03:13Z,gemini,136277684,CRM,2026-12-03T20:02:02Z,DOWN,0.6,Oppenheimer Adjusts Salesforce Price Target to $225
+2026-12-03T20:03:13Z,groq,136276094,META,2026-12-03T20:01:20Z,UP,0.6,Zocdoc Integrates Healthcare Appointment Booking with Meta's Muse AI
+2026-12-03T20:03:13Z,groq,136276098,IBM,2026-12-03T20:01:42Z,NONE,0.7,IBM CEO Calls for Immediate Action on Post-Quantum Security
+2026-12-03T20:03:13Z,groq,136276099,BA,2026-12-03T20:01:48Z,UP,0.7,First B-52 Bomber Arrives at Boeing for CERP Modification
+2026-12-03T20:03:13Z,groq,136276101,JPM,2026-12-03T20:01:53Z,NONE,0.8,JPMorgan Chase Reports AI Fraud Detection Model Performance
+2026-12-03T20:03:13Z,groq,136276102,JPM,2026-12-03T20:01:53Z,NONE,0.8,AlphaSense Secures $700 Million Funding Led by JPMorgan Chase
+2026-12-03T20:03:13Z,groq,136277684,CRM,2026-12-03T20:02:02Z,DOWN,0.75,Oppenheimer Adjusts Salesforce Price Target to $225
+2026-12-03T20:04:51Z,gemini,yh-5b2ac6ab0d49372d,META,2026-12-03T19:50:02Z,NONE,0.5,This Jeff Bezos Quote Shows Why Agentic AI Shopping Is Taking Off. Which Stocks Will Win?
+2026-12-03T20:04:51Z,gemini,yh-b7013ff0da10eca0,GOOGL,2026-12-03T19:51:00Z,NONE,0.5,Encryption Panic Proves Quantum Isn’t Just Theory—and Lights a Fire Under the Stocks
+2026-12-03T20:04:51Z,gemini,yh-b7013ff0da10eca0,IONQ,2026-12-03T19:51:00Z,UP,0.6,Encryption Panic Proves Quantum Isn’t Just Theory—and Lights a Fire Under the Stocks
+2026-12-03T20:04:51Z,gemini,yh-b7013ff0da10eca0,QBTS,2026-12-03T19:51:00Z,UP,0.6,Encryption Panic Proves Quantum Isn’t Just Theory—and Lights a Fire Under the Stocks
+2026-12-03T20:04:51Z,gemini,yh-b7013ff0da10eca0,RGTI,2026-12-03T19:51:00Z,UP,0.6,Encryption Panic Proves Quantum Isn’t Just Theory—and Lights a Fire Under the Stocks
+2026-12-03T20:04:51Z,gemini,yh-fd0c76c3ac3acd35,CRM,2026-12-03T19:55:55Z,NONE,0.5,Salesforce: 3 Key Takeaways for Long-Term Investors
+2026-12-03T20:04:51Z,groq,yh-5b2ac6ab0d49372d,META,2026-12-03T19:50:02Z,NONE,0.6,This Jeff Bezos Quote Shows Why Agentic AI Shopping Is Taking Off. Which Stocks Will Win?
+2026-12-03T20:04:51Z,groq,yh-b7013ff0da10eca0,GOOGL,2026-12-03T19:51:00Z,NONE,0.6,Encryption Panic Proves Quantum Isn’t Just Theory—and Lights a Fire Under the Stocks
+2026-12-03T20:04:51Z,groq,yh-b7013ff0da10eca0,IONQ,2026-12-03T19:51:00Z,UP,0.8,Encryption Panic Proves Quantum Isn’t Just Theory—and Lights a Fire Under the Stocks
+2026-12-03T20:04:51Z,groq,yh-b7013ff0da10eca0,QBTS,2026-12-03T19:51:00Z,NONE,0.6,Encryption Panic Proves Quantum Isn’t Just Theory—and Lights a Fire Under the Stocks
+2026-12-03T20:04:51Z,groq,yh-b7013ff0da10eca0,RGTI,2026-12-03T19:51:00Z,NONE,0.6,Encryption Panic Proves Quantum Isn’t Just Theory—and Lights a Fire Under the Stocks
+2026-12-03T20:04:51Z,groq,yh-fd0c76c3ac3acd35,CRM,2026-12-03T19:55:55Z,UP,0.75,Salesforce: 3 Key Takeaways for Long-Term Investors
