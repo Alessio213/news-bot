@@ -4414,3 +4414,21 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T18:36:10Z,gemini,yh-bd5788a8698eda91,AMZN,2026-12-03T18:28:00Z,NONE,0.7,'THEY WANT US TO BE SILENT:' TEAMSTERS PROTEST AMAZON IN CHICAGO
 2026-12-03T18:36:10Z,groq,yh-0c25b660d840685f,NVDA,2026-12-03T18:20:00Z,NONE,0.2,"Jensen Huang: Alice Huang Asked for Nvidia Job, Had ‘Good Ideas’"
 2026-12-03T18:36:10Z,groq,yh-bd5788a8698eda91,AMZN,2026-12-03T18:28:00Z,DOWN,0.6,'THEY WANT US TO BE SILENT:' TEAMSTERS PROTEST AMAZON IN CHICAGO
+2026-12-03T18:39:16Z,gemini,yh-838f05afce5fbe71,NKE,2026-12-03T18:23:11Z,NONE,0.4,"Sneakers, Jeans and Workwear in Your Closet: $90,000 Across These 3 Apparel Brands Pays More Than $2,800 a Year"
+2026-12-03T18:39:16Z,gemini,yh-3afa6637d8d883df,NVDA,2026-12-03T18:28:05Z,NONE,0.5,Update: Equities Mixed Intraday as Nvidia CEO's Senate Testimony in Focus
+2026-12-03T18:39:16Z,gemini,yh-c3cd4bb83469c178,CVX,2026-12-03T18:28:06Z,NONE,0.3,Chevron Cuts U.S. Shale Spending as Overseas Oil Investment Surges
+2026-12-03T18:39:16Z,gemini,yh-f92f810e6217e4bc,JNJ,2026-12-03T18:35:33Z,NONE,0.2,"Gilead's Cancer-Treatment Data Unlikely to Outshine Rival Carvykti, RBC Says"
+2026-12-03T18:39:16Z,groq,yh-838f05afce5fbe71,NKE,2026-12-03T18:23:11Z,DOWN,0.7,"Sneakers, Jeans and Workwear in Your Closet: $90,000 Across These 3 Apparel Brands Pays More Than $2,800 a Year"
+2026-12-03T18:39:16Z,groq,yh-3afa6637d8d883df,NVDA,2026-12-03T18:28:05Z,NONE,0.8,Update: Equities Mixed Intraday as Nvidia CEO's Senate Testimony in Focus
+2026-12-03T18:39:16Z,groq,yh-c3cd4bb83469c178,CVX,2026-12-03T18:28:06Z,NONE,0.6,Chevron Cuts U.S. Shale Spending as Overseas Oil Investment Surges
+2026-12-03T18:39:16Z,groq,yh-f92f810e6217e4bc,JNJ,2026-12-03T18:35:33Z,NONE,0.9,"Gilead's Cancer-Treatment Data Unlikely to Outshine Rival Carvykti, RBC Says"
+2026-12-03T18:42:26Z,gemini,yh-96fd1ed042c69b06,CAT,2026-12-03T18:25:43Z,NONE,0.0,"GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027"
+2026-12-03T18:42:26Z,gemini,yh-96fd1ed042c69b06,GE,2026-12-03T18:25:43Z,UP,0.7,"GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027"
+2026-12-03T18:42:26Z,groq,yh-96fd1ed042c69b06,CAT,2026-12-03T18:25:43Z,NONE,0.9,"GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027"
+2026-12-03T18:42:26Z,groq,yh-96fd1ed042c69b06,GE,2026-12-03T18:25:43Z,UP,0.85,"GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027"
+2026-12-03T18:45:31Z,gemini,yh-74bc939e7ed76f14,NVDA,2026-12-03T18:27:02Z,NONE,0.0,Rigetti Computing Has Plunged 79% From Its Peak. Is It a Buy or a Value Trap?
+2026-12-03T18:45:31Z,gemini,yh-74bc939e7ed76f14,RGTI,2026-12-03T18:27:02Z,DOWN,0.6,Rigetti Computing Has Plunged 79% From Its Peak. Is It a Buy or a Value Trap?
+2026-12-03T18:45:31Z,gemini,yh-9984a2a1192ceddc,BABA,2026-12-03T18:35:03Z,DOWN,0.6,Why Is Alibaba Stock Falling Despite Its Booming AI Business?
+2026-12-03T18:45:31Z,groq,yh-74bc939e7ed76f14,NVDA,2026-12-03T18:27:02Z,NONE,0.2,Rigetti Computing Has Plunged 79% From Its Peak. Is It a Buy or a Value Trap?
+2026-12-03T18:45:31Z,groq,yh-74bc939e7ed76f14,RGTI,2026-12-03T18:27:02Z,DOWN,0.85,Rigetti Computing Has Plunged 79% From Its Peak. Is It a Buy or a Value Trap?
+2026-12-03T18:45:31Z,groq,yh-9984a2a1192ceddc,BABA,2026-12-03T18:35:03Z,DOWN,0.8,Why Is Alibaba Stock Falling Despite Its Booming AI Business?

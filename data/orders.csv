@@ -34,3 +34,4 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-03T16:46:46Z,open,gemini,CRWD,buy,18,273.62,0.75,yh-6ae499e81776bf35,ok,Quantum Stocks Soar on Encryption Concerns; Salesforce Falls on Outlook | Stock Movers
 2026-12-03T16:46:46Z,open,gemini,NVDA,sell,33,150.74,0.75,yh-dfc8e2ce2d04d534,ok,Nvidia faces fresh scrutiny as CBS reports Lutnick interference in chip probes
 2026-12-03T18:10:34Z,close,gemini,MSTR,,,,0.75,yh-bd5e41b940eac1f9,ok,Bitcoin Rebounds at the Wall Street Open as Crypto CEOs Calm Encryption Fears
+2026-12-03T18:42:26Z,open,gemini,GE,buy,14,339.24,0.7,yh-96fd1ed042c69b06,ok,"GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027"

@@ -2363,9 +2363,23 @@
   "yh-0c25b660d840685f",
   "t:jensen huang alice huang asked for nvidia job had good ideas",
   "yh-bd5788a8698eda91",
-  "t:they want us to be silent teamsters protest amazon in chicago"
+  "t:they want us to be silent teamsters protest amazon in chicago",
+  "yh-838f05afce5fbe71",
+  "t:sneakers jeans and workwear in your closet 90 000 across these 3 apparel brands pays more than 2 800 a year",
+  "yh-3afa6637d8d883df",
+  "t:update equities mixed intraday as nvidia ceo s senate testimony in focus",
+  "yh-c3cd4bb83469c178",
+  "t:chevron cuts u s shale spending as overseas oil investment surges",
+  "yh-f92f810e6217e4bc",
+  "t:gilead s cancer treatment data unlikely to outshine rival carvykti rbc says",
+  "yh-96fd1ed042c69b06",
+  "t:ge vernova rises 4 as ceo lifts q4 orders outlook sees 250 billion backlog in 2027",
+  "yh-74bc939e7ed76f14",
+  "t:rigetti computing has plunged 79 from its peak is it a buy or a value trap",
+  "yh-9984a2a1192ceddc",
+  "t:why is alibaba stock falling despite its booming ai business"
  ],
- "last_news_check": "2026-12-03T18:36:10Z",
+ "last_news_check": "2026-12-03T18:47:11Z",
  "open_virtual": [
   {
    "day": "2026-12-03",
@@ -2960,6 +2974,39 @@
    "entry_time": "2026-12-03T18:23:31Z",
    "entry_price": 381.07,
    "headline": "The NSA never said bitcoin was at risk: Why it fell 13% anyway"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "gemini",
+   "symbol": "GE",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-96fd1ed042c69b06",
+   "entry_time": "2026-12-03T18:42:26Z",
+   "entry_price": 339.24,
+   "headline": "GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "groq",
+   "symbol": "GE",
+   "label": "UP",
+   "confidence": 0.85,
+   "news_id": "yh-96fd1ed042c69b06",
+   "entry_time": "2026-12-03T18:42:26Z",
+   "entry_price": 339.24,
+   "headline": "GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027"
+  },
+  {
+   "day": "2026-12-03",
+   "model": "groq",
+   "symbol": "BABA",
+   "label": "DOWN",
+   "confidence": 0.8,
+   "news_id": "yh-9984a2a1192ceddc",
+   "entry_time": "2026-12-03T18:45:31Z",
+   "entry_price": 86.95,
+   "headline": "Why Is Alibaba Stock Falling Despite Its Booming AI Business?"
   }
  ],
  "last_open_day": "2026-12-03",
@@ -2967,5 +3014,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-03T18:36:10Z"
+ "yahoo_last": "2026-12-03T18:45:31Z"
 }
