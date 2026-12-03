@@ -4230,3 +4230,83 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T18:00:58Z,groq,yh-0b1aa4cef2b33a65,COIN,2026-12-03T17:57:49Z,DOWN,0.85,"Bitcoin crash drags Strategy, Coinbase, Circle stocks down"
 2026-12-03T18:02:40Z,gemini,136096604,AAL,2026-12-03T18:01:48Z,NONE,0.9,Chilean Regulator Orders Anglo American to Curb Los Bronces Discharges
 2026-12-03T18:02:40Z,groq,136096604,AAL,2026-12-03T18:01:48Z,DOWN,0.8,Chilean Regulator Orders Anglo American to Curb Los Bronces Discharges
+2026-12-03T18:04:14Z,gemini,yh-e71667b8548f0bc5,F,2026-12-03T17:44:40Z,DOWN,0.65,"Ford recalls over 700,000 vehicles over risk of exhaust gases entering cabin"
+2026-12-03T18:04:14Z,gemini,yh-e22a04cad9333d64,MRVL,2026-12-03T17:49:58Z,NONE,0.5,Lumentum and Applied Optoelectronics Rise 6% as STMicroelectronics Buys a Photonics Startup; Coherent Climbs 5%
+2026-12-03T18:04:14Z,gemini,yh-56410463279fc642,PLTR,2026-12-03T17:51:02Z,NONE,0.5,"Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%"
+2026-12-03T18:04:14Z,gemini,yh-dcdefb101a14e846,NVDA,2026-12-03T17:54:26Z,NONE,0.5,"Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips"
+2026-12-03T18:04:14Z,gemini,yh-ffeffbd353382482,CAT,2026-12-03T17:55:14Z,NONE,0.5,Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?
+2026-12-03T18:04:14Z,gemini,yh-ffeffbd353382482,MU,2026-12-03T17:55:14Z,NONE,0.5,Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?
+2026-12-03T18:04:14Z,gemini,yh-ffeffbd353382482,NVDA,2026-12-03T17:55:14Z,NONE,0.5,Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?
+2026-12-03T18:04:14Z,gemini,yh-b887b327c2dfb852,CRWD,2026-12-03T17:57:42Z,NONE,0.5,"Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades"
+2026-12-03T18:04:14Z,gemini,yh-b887b327c2dfb852,CSCO,2026-12-03T17:57:42Z,NONE,0.5,"Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades"
+2026-12-03T18:04:14Z,gemini,yh-b887b327c2dfb852,IONQ,2026-12-03T17:57:42Z,NONE,0.5,"Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades"
+2026-12-03T18:04:14Z,gemini,yh-b887b327c2dfb852,NET,2026-12-03T17:57:42Z,NONE,0.5,"Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades"
+2026-12-03T18:04:14Z,gemini,yh-8392d147ed0b3da9,F,2026-12-03T18:00:13Z,DOWN,0.6,Ford Can’t Stop Beating Itself Up
+2026-12-03T18:04:14Z,groq,yh-e71667b8548f0bc5,F,2026-12-03T17:44:40Z,DOWN,0.85,"Ford recalls over 700,000 vehicles over risk of exhaust gases entering cabin"
+2026-12-03T18:04:14Z,groq,yh-e22a04cad9333d64,MRVL,2026-12-03T17:49:58Z,NONE,0.7,Lumentum and Applied Optoelectronics Rise 6% as STMicroelectronics Buys a Photonics Startup; Coherent Climbs 5%
+2026-12-03T18:04:14Z,groq,yh-56410463279fc642,PLTR,2026-12-03T17:51:02Z,NONE,0.6,"Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%"
+2026-12-03T18:04:14Z,groq,yh-dcdefb101a14e846,NVDA,2026-12-03T17:54:26Z,NONE,0.8,"Rocket Lab Rises 5%, AST SpaceMobile Advances 4% as Space Stocks Extend a Weeklong Rally; SpaceX Dips"
+2026-12-03T18:04:14Z,groq,yh-ffeffbd353382482,CAT,2026-12-03T17:55:14Z,NONE,0.7,Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?
+2026-12-03T18:04:14Z,groq,yh-ffeffbd353382482,MU,2026-12-03T17:55:14Z,NONE,0.7,Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?
+2026-12-03T18:04:14Z,groq,yh-ffeffbd353382482,NVDA,2026-12-03T17:55:14Z,NONE,0.7,Tariff Refunds 'Flatter' U.S. Earnings Growth. But Just How Much?
+2026-12-03T18:04:14Z,groq,yh-b887b327c2dfb852,CRWD,2026-12-03T17:57:42Z,UP,0.65,"Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades"
+2026-12-03T18:04:14Z,groq,yh-b887b327c2dfb852,CSCO,2026-12-03T17:57:42Z,UP,0.65,"Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades"
+2026-12-03T18:04:14Z,groq,yh-b887b327c2dfb852,IONQ,2026-12-03T17:57:42Z,UP,0.6,"Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades"
+2026-12-03T18:04:14Z,groq,yh-b887b327c2dfb852,NET,2026-12-03T17:57:42Z,UP,0.6,"Bitcoin Dives, Cybersecurity Stocks Jump As AI Sparks Rush To Encryption Upgrades"
+2026-12-03T18:04:14Z,groq,yh-8392d147ed0b3da9,F,2026-12-03T18:00:13Z,DOWN,0.85,Ford Can’t Stop Beating Itself Up
+2026-12-03T18:07:27Z,gemini,yh-f0c290b3a79a55b8,CRWD,2026-12-03T17:49:00Z,UP,0.8,Cybersecurity stocks surge after warning over AI threats to encryption
+2026-12-03T18:07:27Z,gemini,yh-f0c290b3a79a55b8,IONQ,2026-12-03T17:49:00Z,NONE,0.4,Cybersecurity stocks surge after warning over AI threats to encryption
+2026-12-03T18:07:27Z,gemini,yh-f0c290b3a79a55b8,PANW,2026-12-03T17:49:00Z,UP,0.8,Cybersecurity stocks surge after warning over AI threats to encryption
+2026-12-03T18:07:27Z,gemini,yh-a8bcb9ffa74a31dd,MRVL,2026-12-03T17:55:07Z,NONE,0.5,Marvell’s $80 Billion Target Already “Assumes a Significant Moderation” in Hyperscaler Capex. Time to Buy?
+2026-12-03T18:07:27Z,gemini,yh-27972e818a44b437,NVDA,2026-12-03T17:55:59Z,NONE,0.5,Update: US Equity Indexes Trade Mixed as Technology Helps Offset Sectoral Retreat While Huang Testifies to Senate
+2026-12-03T18:07:27Z,gemini,yh-0615ba78882c634f,MS,2026-12-03T17:56:44Z,NONE,0.5,"Fed Tightening Cycle Could Continue Through March if Inflation Remains Hot, Morgan Stanley Says"
+2026-12-03T18:07:27Z,gemini,yh-e499fa276159a87e,AAPL,2026-12-03T17:59:00Z,NONE,0.3,Thrive Security Advisory: Emerging Threats to Cryptographic Security
+2026-12-03T18:07:27Z,gemini,yh-e499fa276159a87e,AMZN,2026-12-03T17:59:00Z,NONE,0.3,Thrive Security Advisory: Emerging Threats to Cryptographic Security
+2026-12-03T18:07:27Z,gemini,yh-e499fa276159a87e,GOOGL,2026-12-03T17:59:00Z,NONE,0.3,Thrive Security Advisory: Emerging Threats to Cryptographic Security
+2026-12-03T18:07:27Z,gemini,yh-e499fa276159a87e,MSFT,2026-12-03T17:59:00Z,NONE,0.3,Thrive Security Advisory: Emerging Threats to Cryptographic Security
+2026-12-03T18:07:27Z,gemini,yh-e499fa276159a87e,NET,2026-12-03T17:59:00Z,UP,0.6,Thrive Security Advisory: Emerging Threats to Cryptographic Security
+2026-12-03T18:07:27Z,gemini,yh-e499fa276159a87e,ORCL,2026-12-03T17:59:00Z,NONE,0.3,Thrive Security Advisory: Emerging Threats to Cryptographic Security
+2026-12-03T18:07:27Z,groq,yh-f0c290b3a79a55b8,CRWD,2026-12-03T17:49:00Z,UP,0.92,Cybersecurity stocks surge after warning over AI threats to encryption
+2026-12-03T18:07:27Z,groq,yh-f0c290b3a79a55b8,IONQ,2026-12-03T17:49:00Z,NONE,0.55,Cybersecurity stocks surge after warning over AI threats to encryption
+2026-12-03T18:07:27Z,groq,yh-f0c290b3a79a55b8,PANW,2026-12-03T17:49:00Z,UP,0.93,Cybersecurity stocks surge after warning over AI threats to encryption
+2026-12-03T18:07:27Z,groq,yh-a8bcb9ffa74a31dd,MRVL,2026-12-03T17:55:07Z,NONE,0.68,Marvell’s $80 Billion Target Already “Assumes a Significant Moderation” in Hyperscaler Capex. Time to Buy?
+2026-12-03T18:07:27Z,groq,yh-27972e818a44b437,NVDA,2026-12-03T17:55:59Z,NONE,0.81,Update: US Equity Indexes Trade Mixed as Technology Helps Offset Sectoral Retreat While Huang Testifies to Senate
+2026-12-03T18:07:27Z,groq,yh-0615ba78882c634f,MS,2026-12-03T17:56:44Z,NONE,0.82,"Fed Tightening Cycle Could Continue Through March if Inflation Remains Hot, Morgan Stanley Says"
+2026-12-03T18:07:27Z,groq,yh-e499fa276159a87e,AAPL,2026-12-03T17:59:00Z,NONE,0.71,Thrive Security Advisory: Emerging Threats to Cryptographic Security
+2026-12-03T18:07:27Z,groq,yh-e499fa276159a87e,AMZN,2026-12-03T17:59:00Z,NONE,0.71,Thrive Security Advisory: Emerging Threats to Cryptographic Security
+2026-12-03T18:07:27Z,groq,yh-e499fa276159a87e,GOOGL,2026-12-03T17:59:00Z,NONE,0.71,Thrive Security Advisory: Emerging Threats to Cryptographic Security
+2026-12-03T18:07:27Z,groq,yh-e499fa276159a87e,MSFT,2026-12-03T17:59:00Z,NONE,0.71,Thrive Security Advisory: Emerging Threats to Cryptographic Security
+2026-12-03T18:07:27Z,groq,yh-e499fa276159a87e,NET,2026-12-03T17:59:00Z,NONE,0.71,Thrive Security Advisory: Emerging Threats to Cryptographic Security
+2026-12-03T18:07:27Z,groq,yh-e499fa276159a87e,ORCL,2026-12-03T17:59:00Z,NONE,0.71,Thrive Security Advisory: Emerging Threats to Cryptographic Security
+2026-12-03T18:10:34Z,gemini,yh-bd5e41b940eac1f9,MSTR,2026-12-03T17:29:54Z,UP,0.75,Bitcoin Rebounds at the Wall Street Open as Crypto CEOs Calm Encryption Fears
+2026-12-03T18:10:34Z,gemini,yh-d11db00d7272e458,AAPL,2026-12-03T17:59:34Z,UP,0.6,"Apple's HomeView Could Lift Shrinking Wearables, Evercore Says"
+2026-12-03T18:10:34Z,gemini,yh-8d29c1f155c9e91f,MSFT,2026-12-03T18:02:19Z,NONE,0.5,Microsoft faces a critical December 9 deadline
+2026-12-03T18:10:34Z,gemini,yh-4ea8ab5ebf563848,JNJ,2026-12-03T18:02:52Z,UP,0.65,Johnson & Johnson Moves Closer to New Cancer Treatment
+2026-12-03T18:10:34Z,groq,yh-bd5e41b940eac1f9,MSTR,2026-12-03T17:29:54Z,UP,0.7,Bitcoin Rebounds at the Wall Street Open as Crypto CEOs Calm Encryption Fears
+2026-12-03T18:10:34Z,groq,yh-d11db00d7272e458,AAPL,2026-12-03T17:59:34Z,NONE,0.6,"Apple's HomeView Could Lift Shrinking Wearables, Evercore Says"
+2026-12-03T18:10:34Z,groq,yh-8d29c1f155c9e91f,MSFT,2026-12-03T18:02:19Z,DOWN,0.65,Microsoft faces a critical December 9 deadline
+2026-12-03T18:10:34Z,groq,yh-4ea8ab5ebf563848,JNJ,2026-12-03T18:02:52Z,UP,0.75,Johnson & Johnson Moves Closer to New Cancer Treatment
+2026-12-03T18:13:45Z,gemini,yh-32cfb550eada7a91,COIN,2026-12-03T17:40:00Z,NONE,0.0,"Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market"
+2026-12-03T18:13:45Z,gemini,yh-32cfb550eada7a91,CRM,2026-12-03T17:40:00Z,NONE,0.0,"Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market"
+2026-12-03T18:13:45Z,gemini,yh-32cfb550eada7a91,IONQ,2026-12-03T17:40:00Z,NONE,0.0,"Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market"
+2026-12-03T18:13:45Z,gemini,yh-32cfb550eada7a91,MSTR,2026-12-03T17:40:00Z,NONE,0.0,"Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market"
+2026-12-03T18:13:45Z,gemini,yh-32cfb550eada7a91,PANW,2026-12-03T17:40:00Z,UP,0.6,"Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market"
+2026-12-03T18:13:45Z,gemini,yh-c78d67e0692a69c7,NVDA,2026-12-03T17:55:25Z,NONE,0.0,California’s AG Bonta Bets “NO” on Kalshi in Latest Lawsuit
+2026-12-03T18:13:45Z,gemini,yh-3a9fe464b3dca44a,NVDA,2026-12-03T17:59:00Z,NONE,0.0,Why SpaceX Stockholders Won’t Like a Tesla Merger
+2026-12-03T18:13:45Z,gemini,yh-a0c7e20fd68a05ad,NVDA,2026-12-03T17:59:00Z,NONE,0.0,Jensen Huang Says His Chinese Government Contacts Have Been Limited
+2026-12-03T18:13:45Z,gemini,yh-8cdf8d4ec326028d,MU,2026-12-03T17:59:01Z,NONE,0.0,Prediction: Micron Technology Stock Will Go Parabolic After Dec. 17
+2026-12-03T18:13:45Z,gemini,yh-8cdf8d4ec326028d,NVDA,2026-12-03T17:59:01Z,NONE,0.0,Prediction: Micron Technology Stock Will Go Parabolic After Dec. 17
+2026-12-03T18:13:45Z,gemini,yh-aaf8ef4e7043942c,NVDA,2026-12-03T18:00:02Z,NONE,0.0,Why C3.ai Stock Is Down Today
+2026-12-03T18:13:45Z,gemini,yh-f4df699b03f77837,F,2026-12-03T18:06:30Z,NONE,0.0,Blue Bird: 3 Key Takeaways for Long-Term Investors
+2026-12-03T18:13:45Z,groq,yh-32cfb550eada7a91,COIN,2026-12-03T17:40:00Z,NONE,0.9,"Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market"
+2026-12-03T18:13:45Z,groq,yh-32cfb550eada7a91,CRM,2026-12-03T17:40:00Z,NONE,0.9,"Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market"
+2026-12-03T18:13:45Z,groq,yh-32cfb550eada7a91,IONQ,2026-12-03T17:40:00Z,NONE,0.9,"Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market"
+2026-12-03T18:13:45Z,groq,yh-32cfb550eada7a91,MSTR,2026-12-03T17:40:00Z,NONE,0.9,"Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market"
+2026-12-03T18:13:45Z,groq,yh-32cfb550eada7a91,PANW,2026-12-03T17:40:00Z,NONE,0.85,"Nvidia, Palo Alto, Strategy, Quantinuum, Salesforce, Anthropic, and More Stocks That Explain Today’s Market"
+2026-12-03T18:13:45Z,groq,yh-c78d67e0692a69c7,NVDA,2026-12-03T17:55:25Z,NONE,0.9,California’s AG Bonta Bets “NO” on Kalshi in Latest Lawsuit
+2026-12-03T18:13:45Z,groq,yh-3a9fe464b3dca44a,NVDA,2026-12-03T17:59:00Z,NONE,0.9,Why SpaceX Stockholders Won’t Like a Tesla Merger
+2026-12-03T18:13:45Z,groq,yh-a0c7e20fd68a05ad,NVDA,2026-12-03T17:59:00Z,DOWN,0.6,Jensen Huang Says His Chinese Government Contacts Have Been Limited
+2026-12-03T18:13:45Z,groq,yh-8cdf8d4ec326028d,MU,2026-12-03T17:59:01Z,UP,0.55,Prediction: Micron Technology Stock Will Go Parabolic After Dec. 17
+2026-12-03T18:13:45Z,groq,yh-8cdf8d4ec326028d,NVDA,2026-12-03T17:59:01Z,NONE,0.9,Prediction: Micron Technology Stock Will Go Parabolic After Dec. 17
+2026-12-03T18:13:45Z,groq,yh-aaf8ef4e7043942c,NVDA,2026-12-03T18:00:02Z,NONE,0.9,Why C3.ai Stock Is Down Today
+2026-12-03T18:13:45Z,groq,yh-f4df699b03f77837,F,2026-12-03T18:06:30Z,NONE,0.9,Blue Bird: 3 Key Takeaways for Long-Term Investors
