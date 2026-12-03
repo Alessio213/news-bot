@@ -4570,3 +4570,25 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T19:20:46Z,groq,yh-d178696acf9e7f1b,TSM,2026-12-03T19:12:44Z,UP,0.7,Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028?
 2026-12-03T19:20:46Z,groq,yh-8e9f41d33fbe20c5,NVDA,2026-12-03T19:17:00Z,NONE,0.9,Jim Cramer sends strong signal to Anthropic stock investors
 2026-12-03T19:20:46Z,groq,yh-8ee0191d684c6850,NVDA,2026-12-03T19:19:00Z,DOWN,0.65,Nvidia CEO Jensen Huang faces bruising questions in chip smuggling testimony
+2026-12-03T19:24:00Z,gemini,yh-26b5c84c65e3f8f0,TSLA,2026-12-03T19:02:41Z,NONE,0.4,"Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain"
+2026-12-03T19:24:00Z,gemini,yh-9d1ed0ceaba786dc,NVDA,2026-12-03T19:07:53Z,NONE,0.3,3 Non U.S. AI Chip Stocks Investors May Watch As Nvidia Pressure Spreads
+2026-12-03T19:24:00Z,gemini,yh-e1e135f1cf523112,NVDA,2026-12-03T19:20:05Z,DOWN,0.6,"Update: Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Continued Despite US Megaspeed Probe, No-Sell Designation"
+2026-12-03T19:24:00Z,groq,yh-26b5c84c65e3f8f0,TSLA,2026-12-03T19:02:41Z,DOWN,0.6,"Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain"
+2026-12-03T19:24:00Z,groq,yh-9d1ed0ceaba786dc,NVDA,2026-12-03T19:07:53Z,NONE,0.7,3 Non U.S. AI Chip Stocks Investors May Watch As Nvidia Pressure Spreads
+2026-12-03T19:24:00Z,groq,yh-e1e135f1cf523112,NVDA,2026-12-03T19:20:05Z,NONE,0.6,"Update: Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Continued Despite US Megaspeed Probe, No-Sell Designation"
+2026-12-03T19:27:10Z,gemini,yh-ee429fb178fabf4c,QCOM,2026-12-03T19:12:12Z,NONE,0.3,Is Qualcomm's Next Big Thing Already Shipping?
+2026-12-03T19:27:10Z,gemini,yh-d4fd5921968ddbf9,NVDA,2026-12-03T19:15:26Z,DOWN,0.85,Nvidia CEO Huang Faced a Grilling Over His Affair With a Suspected Chinese Spy. The Stock Dropped.
+2026-12-03T19:27:10Z,groq,yh-ee429fb178fabf4c,QCOM,2026-12-03T19:12:12Z,NONE,0.4,Is Qualcomm's Next Big Thing Already Shipping?
+2026-12-03T19:27:10Z,groq,yh-d4fd5921968ddbf9,NVDA,2026-12-03T19:15:26Z,DOWN,0.85,Nvidia CEO Huang Faced a Grilling Over His Affair With a Suspected Chinese Spy. The Stock Dropped.
+2026-12-03T19:30:18Z,gemini,yh-5313d652828f81b9,MCD,2026-12-03T19:10:36Z,NONE,0.8,Why Should Starbucks Stock Holders Watch One Number Closely?
+2026-12-03T19:30:18Z,gemini,yh-3cf63fe751db5cd6,TSLA,2026-12-03T19:17:58Z,NONE,0.7,How Many SpaceX Shares Could Tesla Investors Get in a Merger?
+2026-12-03T19:30:18Z,gemini,yh-9bf274ba4ad24985,NVDA,2026-12-03T19:18:48Z,NONE,0.6,"Jensen Huang Says He ""Did Not See Clearly Enough."" Is Nvidia Stock Still a Buy?"
+2026-12-03T19:30:18Z,gemini,yh-5be0441d4d347429,NVDA,2026-12-03T19:24:32Z,NONE,0.6,Why Jensen Huang's 2 main defenses don't really add up
+2026-12-03T19:30:18Z,gemini,yh-a03ed35e3e9dfc6f,SNOW,2026-12-03T19:24:51Z,NONE,0.5,Snowflake: 3 Key Takeaways for Long-Term Investors
+2026-12-03T19:30:18Z,gemini,yh-fde74b8352d54475,NVDA,2026-12-03T19:25:02Z,NONE,0.9,1 Glaring Reason to Own SpaceX Stock in 2027
+2026-12-03T19:30:18Z,groq,yh-5313d652828f81b9,MCD,2026-12-03T19:10:36Z,NONE,0.9,Why Should Starbucks Stock Holders Watch One Number Closely?
+2026-12-03T19:30:18Z,groq,yh-3cf63fe751db5cd6,TSLA,2026-12-03T19:17:58Z,NONE,0.85,How Many SpaceX Shares Could Tesla Investors Get in a Merger?
+2026-12-03T19:30:18Z,groq,yh-9bf274ba4ad24985,NVDA,2026-12-03T19:18:48Z,DOWN,0.7,"Jensen Huang Says He ""Did Not See Clearly Enough."" Is Nvidia Stock Still a Buy?"
+2026-12-03T19:30:18Z,groq,yh-5be0441d4d347429,NVDA,2026-12-03T19:24:32Z,DOWN,0.75,Why Jensen Huang's 2 main defenses don't really add up
+2026-12-03T19:30:18Z,groq,yh-a03ed35e3e9dfc6f,SNOW,2026-12-03T19:24:51Z,UP,0.6,Snowflake: 3 Key Takeaways for Long-Term Investors
+2026-12-03T19:30:18Z,groq,yh-fde74b8352d54475,NVDA,2026-12-03T19:25:02Z,NONE,0.9,1 Glaring Reason to Own SpaceX Stock in 2027
