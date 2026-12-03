@@ -4186,3 +4186,47 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T17:51:32Z,groq,yh-205dfdcae1e3ec61,TSLA,2026-12-03T17:44:02Z,UP,0.7,Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next.
 2026-12-03T17:51:32Z,groq,yh-c96ad12d37bfb75b,APP,2026-12-03T17:45:46Z,UP,0.65,AppLovin Generates $1.4B in Quarterly Free Cash Flow While The Trade Desk Stalls—Stop Buying the Old Ad-Tech Leader
 2026-12-03T17:51:32Z,groq,yh-47101466c7c4dad2,META,2026-12-03T17:46:00Z,NONE,0.8,Meta rethinks 2030 net-zero goal as data center carbon footprint climbs
+2026-12-03T17:54:41Z,gemini,yh-1d5217ef8411e60c,AMZN,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,gemini,yh-1d5217ef8411e60c,CRWD,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,gemini,yh-1d5217ef8411e60c,GOOGL,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,gemini,yh-1d5217ef8411e60c,MS,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,gemini,yh-1d5217ef8411e60c,MSFT,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,gemini,yh-1d5217ef8411e60c,NVDA,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,gemini,yh-1d5217ef8411e60c,PANW,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,gemini,yh-1d5217ef8411e60c,PLTR,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,gemini,yh-1d5217ef8411e60c,SNOW,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,gemini,yh-b953c3c8e144067a,NVDA,2026-12-03T17:42:27Z,NONE,0.4,“I Have Nothing to Hide”: Lutnick Fires Back at Senators Probing Nvidia Chip Exports
+2026-12-03T17:54:41Z,gemini,yh-59f3185c564b4b51,MRVL,2026-12-03T17:45:52Z,NONE,0.4,Marvell ‘s  22% Month Long Down Turn: This Wall Street Investment Bank Remains Resolute That 125% Gains Will Come Even After Earnings and All-Stock Lumentum Deal
+2026-12-03T17:54:41Z,groq,yh-1d5217ef8411e60c,AMZN,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,groq,yh-1d5217ef8411e60c,CRWD,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,groq,yh-1d5217ef8411e60c,GOOGL,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,groq,yh-1d5217ef8411e60c,MS,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,groq,yh-1d5217ef8411e60c,MSFT,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,groq,yh-1d5217ef8411e60c,NVDA,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,groq,yh-1d5217ef8411e60c,PANW,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,groq,yh-1d5217ef8411e60c,PLTR,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,groq,yh-1d5217ef8411e60c,SNOW,2026-12-03T17:41:09Z,NONE,0.4,"Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners"
+2026-12-03T17:54:41Z,groq,yh-b953c3c8e144067a,NVDA,2026-12-03T17:42:27Z,DOWN,0.6,“I Have Nothing to Hide”: Lutnick Fires Back at Senators Probing Nvidia Chip Exports
+2026-12-03T17:54:41Z,groq,yh-59f3185c564b4b51,MRVL,2026-12-03T17:45:52Z,NONE,0.5,Marvell ‘s  22% Month Long Down Turn: This Wall Street Investment Bank Remains Resolute That 125% Gains Will Come Even After Earnings and All-Stock Lumentum Deal
+2026-12-03T17:57:54Z,gemini,yh-a91b47272fa57939,META,2026-12-03T17:48:54Z,NONE,0.8,Strong Ad Revenue Acceleration Reaffirms AI Monetization Strategy for Meta Platforms (META)
+2026-12-03T17:57:54Z,groq,yh-a91b47272fa57939,META,2026-12-03T17:48:54Z,UP,0.85,Strong Ad Revenue Acceleration Reaffirms AI Monetization Strategy for Meta Platforms (META)
+2026-12-03T18:00:58Z,gemini,yh-e3ec368dd3f65374,NVDA,2026-12-03T17:46:02Z,NONE,0.0,Merck's $30 Billion-Plus Franchise Is Under Threat. Here's What Investors Need to Know
+2026-12-03T18:00:58Z,gemini,yh-c2135d7c79b434cc,NVDA,2026-12-03T17:47:17Z,UP,0.5,"Nvidia’s Jensen Huang Expected To Survive Senate Grilling, Stay As CEO, Says Gary Black"
+2026-12-03T18:00:58Z,gemini,yh-c2135d7c79b434cc,TSLA,2026-12-03T17:47:17Z,NONE,0.0,"Nvidia’s Jensen Huang Expected To Survive Senate Grilling, Stay As CEO, Says Gary Black"
+2026-12-03T18:00:58Z,gemini,yh-1d1fe7046e9e9dd3,NVDA,2026-12-03T17:49:37Z,NONE,0.0,"RGC Resources, Inc. Q4 2026 Earnings Call Summary"
+2026-12-03T18:00:58Z,gemini,yh-6bf7108e84cec772,AAPL,2026-12-03T17:51:30Z,NONE,0.0,"ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price"
+2026-12-03T18:00:58Z,gemini,yh-6bf7108e84cec772,AMZN,2026-12-03T17:51:30Z,NONE,0.0,"ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price"
+2026-12-03T18:00:58Z,gemini,yh-6bf7108e84cec772,GOOGL,2026-12-03T17:51:30Z,NONE,0.0,"ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price"
+2026-12-03T18:00:58Z,gemini,yh-6bf7108e84cec772,MSFT,2026-12-03T17:51:30Z,NONE,0.0,"ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price"
+2026-12-03T18:00:58Z,gemini,yh-0b1aa4cef2b33a65,COIN,2026-12-03T17:57:49Z,DOWN,0.6,"Bitcoin crash drags Strategy, Coinbase, Circle stocks down"
+2026-12-03T18:00:58Z,groq,yh-e3ec368dd3f65374,NVDA,2026-12-03T17:46:02Z,NONE,0.9,Merck's $30 Billion-Plus Franchise Is Under Threat. Here's What Investors Need to Know
+2026-12-03T18:00:58Z,groq,yh-c2135d7c79b434cc,NVDA,2026-12-03T17:47:17Z,UP,0.8,"Nvidia’s Jensen Huang Expected To Survive Senate Grilling, Stay As CEO, Says Gary Black"
+2026-12-03T18:00:58Z,groq,yh-c2135d7c79b434cc,TSLA,2026-12-03T17:47:17Z,NONE,0.9,"Nvidia’s Jensen Huang Expected To Survive Senate Grilling, Stay As CEO, Says Gary Black"
+2026-12-03T18:00:58Z,groq,yh-1d1fe7046e9e9dd3,NVDA,2026-12-03T17:49:37Z,NONE,0.9,"RGC Resources, Inc. Q4 2026 Earnings Call Summary"
+2026-12-03T18:00:58Z,groq,yh-6bf7108e84cec772,AAPL,2026-12-03T17:51:30Z,NONE,0.9,"ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price"
+2026-12-03T18:00:58Z,groq,yh-6bf7108e84cec772,AMZN,2026-12-03T17:51:30Z,NONE,0.9,"ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price"
+2026-12-03T18:00:58Z,groq,yh-6bf7108e84cec772,GOOGL,2026-12-03T17:51:30Z,NONE,0.9,"ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price"
+2026-12-03T18:00:58Z,groq,yh-6bf7108e84cec772,MSFT,2026-12-03T17:51:30Z,NONE,0.9,"ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price"
+2026-12-03T18:00:58Z,groq,yh-0b1aa4cef2b33a65,COIN,2026-12-03T17:57:49Z,DOWN,0.85,"Bitcoin crash drags Strategy, Coinbase, Circle stocks down"
+2026-12-03T18:02:40Z,gemini,136096604,AAL,2026-12-03T18:01:48Z,NONE,0.9,Chilean Regulator Orders Anglo American to Curb Los Bronces Discharges
+2026-12-03T18:02:40Z,groq,136096604,AAL,2026-12-03T18:01:48Z,DOWN,0.8,Chilean Regulator Orders Anglo American to Curb Los Bronces Discharges

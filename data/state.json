@@ -2227,9 +2227,29 @@
   "yh-c96ad12d37bfb75b",
   "t:applovin generates 1 4b in quarterly free cash flow while the trade desk stalls stop buying the old ad tech leader",
   "yh-47101466c7c4dad2",
-  "t:meta rethinks 2030 net zero goal as data center carbon footprint climbs"
+  "t:meta rethinks 2030 net zero goal as data center carbon footprint climbs",
+  "yh-1d5217ef8411e60c",
+  "t:morgan stanley bullish on 2027 ai enterprise spending names these stocks winners",
+  "yh-b953c3c8e144067a",
+  "t:i have nothing to hide lutnick fires back at senators probing nvidia chip exports",
+  "yh-59f3185c564b4b51",
+  "t:marvell s 22 month long down turn this wall street investment bank remains resolute that 125 gains will come even after earnings and all stock lumentum deal",
+  "yh-a91b47272fa57939",
+  "t:strong ad revenue acceleration reaffirms ai monetization strategy for meta platforms meta",
+  "yh-e3ec368dd3f65374",
+  "t:merck s 30 billion plus franchise is under threat here s what investors need to know",
+  "yh-c2135d7c79b434cc",
+  "t:nvidia s jensen huang expected to survive senate grilling stay as ceo says gary black",
+  "yh-1d1fe7046e9e9dd3",
+  "t:rgc resources inc q4 2026 earnings call summary",
+  "yh-6bf7108e84cec772",
+  "t:ant stock surges over 9 to fresh record high up 47 from ipo price",
+  "yh-0b1aa4cef2b33a65",
+  "t:bitcoin crash drags strategy coinbase circle stocks down",
+  "136096604",
+  "t:chilean regulator orders anglo american to curb los bronces discharges"
  ],
- "last_news_check": "2026-12-03T17:51:32Z",
+ "last_news_check": "2026-12-03T18:02:40Z",
  "open_virtual": [
   {
    "day": "2026-12-03",
@@ -2769,6 +2789,17 @@
    "entry_time": "2026-12-03T17:51:32Z",
    "entry_price": 427.67,
    "headline": "Tesla\u2019s Robot Bet Just Got Bigger. What Investors Should Watch Next."
+  },
+  {
+   "day": "2026-12-03",
+   "model": "groq",
+   "symbol": "AAL",
+   "label": "DOWN",
+   "confidence": 0.8,
+   "news_id": 136096604,
+   "entry_time": "2026-12-03T18:02:40Z",
+   "entry_price": 12.465,
+   "headline": "Chilean Regulator Orders Anglo American to Curb Los Bronces Discharges"
   }
  ],
  "last_open_day": "2026-12-03",
@@ -2776,5 +2807,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-03T17:51:32Z"
+ "yahoo_last": "2026-12-03T18:00:58Z"
 }
