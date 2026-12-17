@@ -3013,9 +3013,17 @@
   "yh-efab4aa915e3a706",
   "t:amazon leo could be its next big bet but is it worth the risk",
   "yh-f4ddd9b46554f162",
-  "t:a new era for markets in motion here s to the community that made 2026 a great one"
+  "t:a new era for markets in motion here s to the community that made 2026 a great one",
+  "yh-f23b835503ea5e74",
+  "t:oracle soars 7 as chip export relief revives ai trade and stargate pipeline wins approval",
+  "yh-da636eaa523c4cff",
+  "t:nvidia stock rises as commerce secretary decries fake news",
+  "yh-5b71c8e1161e5f4b",
+  "t:alphabet soars 5 in ai rally as its tpu delivers up to 3 24x the tokens per dollar of nvidia s gb300",
+  "yh-43d75098f0e26832",
+  "t:nvda vs amd valuation comparison after nvda s 37 pullback"
  ],
- "last_news_check": "2026-12-17T20:13:46Z",
+ "last_news_check": "2026-12-17T20:24:49Z",
  "open_virtual": [
   {
    "day": "2026-12-17",
@@ -3485,5 +3493,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-17T20:13:46Z"
+ "yahoo_last": "2026-12-17T20:23:17Z"
 }

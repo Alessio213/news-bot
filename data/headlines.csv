@@ -5358,3 +5358,19 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-17T20:13:46Z,groq,yh-efab4aa915e3a706,AMZN,2026-12-17T20:05:01Z,NONE,0.8,Amazon Leo Could Be Its Next Big Bet. But Is It Worth the Risk?
 2026-12-17T20:13:46Z,groq,yh-efab4aa915e3a706,NVDA,2026-12-17T20:05:01Z,NONE,0.9,Amazon Leo Could Be Its Next Big Bet. But Is It Worth the Risk?
 2026-12-17T20:13:46Z,groq,yh-f4ddd9b46554f162,KO,2026-12-17T20:07:00Z,NONE,0.9,"A new era for markets, in motion. Here's to the community that made 2026 a great one."
+2026-12-17T20:16:58Z,gemini,yh-f23b835503ea5e74,ARM,2026-12-17T20:08:30Z,UP,0.6,Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval
+2026-12-17T20:16:58Z,gemini,yh-f23b835503ea5e74,NVDA,2026-12-17T20:08:30Z,UP,0.6,Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval
+2026-12-17T20:16:58Z,gemini,yh-f23b835503ea5e74,ORCL,2026-12-17T20:08:30Z,UP,0.7,Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval
+2026-12-17T20:16:58Z,gemini,yh-da636eaa523c4cff,NVDA,2026-12-17T20:08:31Z,UP,0.6,Nvidia Stock Rises As Commerce Secretary Decries 'Fake News'
+2026-12-17T20:16:58Z,gemini,yh-5b71c8e1161e5f4b,GOOGL,2026-12-17T20:09:23Z,UP,0.6,Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300
+2026-12-17T20:16:58Z,gemini,yh-5b71c8e1161e5f4b,NVDA,2026-12-17T20:09:23Z,UP,0.5,Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300
+2026-12-17T20:16:58Z,groq,yh-f23b835503ea5e74,ARM,2026-12-17T20:08:30Z,UP,0.7,Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval
+2026-12-17T20:16:58Z,groq,yh-f23b835503ea5e74,NVDA,2026-12-17T20:08:30Z,UP,0.75,Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval
+2026-12-17T20:16:58Z,groq,yh-f23b835503ea5e74,ORCL,2026-12-17T20:08:30Z,UP,0.8,Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval
+2026-12-17T20:16:58Z,groq,yh-da636eaa523c4cff,NVDA,2026-12-17T20:08:31Z,UP,0.85,Nvidia Stock Rises As Commerce Secretary Decries 'Fake News'
+2026-12-17T20:16:58Z,groq,yh-5b71c8e1161e5f4b,GOOGL,2026-12-17T20:09:23Z,UP,0.8,Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300
+2026-12-17T20:16:58Z,groq,yh-5b71c8e1161e5f4b,NVDA,2026-12-17T20:09:23Z,NONE,0.6,Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300
+2026-12-17T20:20:09Z,gemini,yh-43d75098f0e26832,AMD,2026-12-17T20:15:28Z,NONE,0.5,NVDA vs AMD: valuation comparison after NVDA’s 37% pullback
+2026-12-17T20:20:09Z,gemini,yh-43d75098f0e26832,NVDA,2026-12-17T20:15:28Z,NONE,0.5,NVDA vs AMD: valuation comparison after NVDA’s 37% pullback
+2026-12-17T20:20:09Z,groq,yh-43d75098f0e26832,AMD,2026-12-17T20:15:28Z,NONE,0.82,NVDA vs AMD: valuation comparison after NVDA’s 37% pullback
+2026-12-17T20:20:09Z,groq,yh-43d75098f0e26832,NVDA,2026-12-17T20:15:28Z,NONE,0.81,NVDA vs AMD: valuation comparison after NVDA’s 37% pullback
