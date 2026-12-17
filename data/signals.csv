@@ -185,3 +185,45 @@ day,model,symbol,label,confidence,news_id,entry_time,entry_price,exit_time,exit_
 2026-12-03,groq,JPM,DOWN,0.7,yh-236e2ad996540a3e,2026-12-03T19:33:28Z,321.99,2026-12-03T20:35:53Z,321.17,0.2547,JPMorgan Chase (JPM) Hit By Cyber Incident That Delayed Payments And Disrupted Banking
 2026-12-03,groq,AMZN,UP,0.8,yh-fdfc712fcb6fd5fa,2026-12-03T19:49:05Z,258.275,2026-12-03T20:35:53Z,258.835,0.2168,Amazon orders 120 more Blue Origin launches for satellite network
 2026-12-03,groq,BA,UP,0.7,136276099,2026-12-03T20:03:13Z,172.785,2026-12-03T20:35:53Z,172.94,0.0897,First B-52 Bomber Arrives at Boeing for CERP Modification
+2026-12-17,gemini,ORCL,UP,0.8,yh-7edaa340137dc644,2026-12-17T18:13:12Z,120.38,2026-12-17T20:35:45Z,119.94,-0.3655,Oracle stock rises on OpenAI data center gas pipeline approval
+2026-12-17,gemini,INTC,UP,0.8,yh-539d55f4210ba632,2026-12-17T18:13:12Z,57.85,2026-12-17T20:35:45Z,58.16,0.5359,Intel Soars 8% as Chip Rally Rolls on Days After Nikkei Reported Toray Packaging Push
+2026-12-17,gemini,AVGO,UP,0.8,yh-026428b35b7c8f3e,2026-12-17T18:13:12Z,384.675,2026-12-17T20:35:45Z,384.71,0.0091,Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
+2026-12-17,gemini,MRVL,UP,0.8,yh-6a14b4f8af983461,2026-12-17T18:13:12Z,174.58,2026-12-17T20:35:45Z,174.76,0.1031,Marvell Technology Stocks Surge 8.5% as Custom AI Chip Makers Lead Rally
+2026-12-17,gemini,ARM,UP,0.8,yh-4859a2c8f00f0de3,2026-12-17T18:13:12Z,190.4,2026-12-17T20:35:45Z,189.32,-0.5672,Arm Holdings Stocks Jump 10.19% as UK Puts AI and Chips at Core of 10-Year Plan
+2026-12-17,gemini,AMD,UP,0.7,yh-55a398cb131e24b0,2026-12-17T18:13:12Z,500.25,2026-12-17T20:35:45Z,501.245,0.1989,Why Advanced Micro Devices Just Jumped Again
+2026-12-17,gemini,QCOM,UP,0.7,yh-5d21f8e85798840b,2026-12-17T18:13:12Z,166.79,2026-12-17T20:35:45Z,165.67,-0.6715,Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China
+2026-12-17,gemini,NVDA,UP,0.7,yh-4b6f3d82c5779b60,2026-12-17T18:13:12Z,137.42,2026-12-17T20:35:45Z,137.655,0.171,"Nvidia shares jump 10% as Howard Lutnick defends China chip controls, Jensen Huang"
+2026-12-17,gemini,META,UP,0.7,yh-d1a556af0585384e,2026-12-17T18:13:12Z,708.65,2026-12-17T20:35:45Z,703.495,-0.7274,Meta Platforms Stocks Gain 3.4% as AI Spending Fears Ease
+2026-12-17,gemini,XOM,UP,0.7,yh-a44f4bcbe0a1b69c,2026-12-17T18:13:12Z,149.89,2026-12-17T20:35:45Z,150.075,0.1234,ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval
+2026-12-17,gemini,CVX,UP,0.7,yh-040635f6d7f47aa7,2026-12-17T18:13:12Z,196.605,2026-12-17T20:35:45Z,196.95,0.1755,Chevron Stocks Rise 2.06% as Gulf Tanker Attacks Lift Oil Prices
+2026-12-17,groq,ARM,UP,0.95,yh-4859a2c8f00f0de3,2026-12-17T18:13:12Z,190.4,2026-12-17T20:35:45Z,189.32,-0.5672,Arm Holdings Stocks Jump 10.19% as UK Puts AI and Chips at Core of 10-Year Plan
+2026-12-17,groq,ORCL,UP,0.9,yh-7edaa340137dc644,2026-12-17T18:13:12Z,120.38,2026-12-17T20:35:45Z,119.94,-0.3655,Oracle stock rises on OpenAI data center gas pipeline approval
+2026-12-17,groq,CVX,UP,0.9,yh-040635f6d7f47aa7,2026-12-17T18:13:12Z,196.605,2026-12-17T20:35:45Z,196.95,0.1755,Chevron Stocks Rise 2.06% as Gulf Tanker Attacks Lift Oil Prices
+2026-12-17,groq,MU,UP,0.9,yh-140677a173e5e0d8,2026-12-17T18:13:12Z,837.41,2026-12-17T20:35:45Z,841.93,0.5398,Micron Stocks Rise 2.01% Ahead of $61.5 Billion Quarter Test Tonight
+2026-12-17,groq,SMCI,UP,0.85,yh-688d3858cfb7c224,2026-12-17T18:13:12Z,24.795,2026-12-17T20:35:45Z,25.175,1.5326,Super Micro Computer (SMCI) After AI Demand Reassurance And Product Launches Looks Undervalued
+2026-12-17,groq,AVGO,UP,0.85,yh-894d6850f54a42db,2026-12-17T18:13:12Z,384.675,2026-12-17T20:35:45Z,384.71,0.0091,Broadcom Stocks Rise 5.57% as Custom AI Chip Leader Joins Chip Rally
+2026-12-17,groq,GOOGL,UP,0.8,yh-4a04f3d12c8994a8,2026-12-17T18:13:12Z,278.42,2026-12-17T20:35:45Z,279.89,0.528,Here's Why Alphabet Shares Moved Higher Today
+2026-12-17,groq,QCOM,UP,0.8,yh-5d21f8e85798840b,2026-12-17T18:13:12Z,166.79,2026-12-17T20:35:45Z,165.67,-0.6715,Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China
+2026-12-17,groq,MRVL,UP,0.8,yh-6a14b4f8af983461,2026-12-17T18:13:12Z,174.58,2026-12-17T20:35:45Z,174.76,0.1031,Marvell Technology Stocks Surge 8.5% as Custom AI Chip Makers Lead Rally
+2026-12-17,groq,META,UP,0.75,yh-d1a556af0585384e,2026-12-17T18:13:12Z,708.65,2026-12-17T20:35:45Z,703.495,-0.7274,Meta Platforms Stocks Gain 3.4% as AI Spending Fears Ease
+2026-12-17,groq,APP,UP,0.7,yh-390df5d6b4a836b8,2026-12-17T18:13:12Z,446.21,2026-12-17T20:35:45Z,448.035,0.409,"AppLovin's Criteo Deal Could Accelerate Consumer Ads Expansion, Oppenheimer Says"
+2026-12-17,groq,JPM,DOWN,0.7,yh-80b7f122ae323c90,2026-12-17T18:13:12Z,301.13,2026-12-17T20:35:45Z,300.68,0.1494,"DOJ blasts JPMorgan, other banks in debanking report"
+2026-12-17,groq,MARA,UP,0.7,yh-539d55f4210ba632,2026-12-17T18:13:12Z,4.68,2026-12-17T20:35:45Z,4.68,0.0,Intel Soars 8% as Chip Rally Rolls on Days After Nikkei Reported Toray Packaging Push
+2026-12-17,groq,TXN,UP,0.7,yh-a4af0a146c993c9f,2026-12-17T18:13:12Z,288.39,2026-12-17T20:35:45Z,288.4,0.0035,One Analog Recovery Clue Points to $385 for Texas Instruments in 2027
+2026-12-17,groq,NVDA,DOWN,0.85,yh-5acb43852c2e1bf4,2026-12-17T18:17:56Z,137.35,2026-12-17T20:35:45Z,137.655,-0.2221,Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang
+2026-12-17,groq,AMD,UP,0.7,yh-4f57894f2ed84ec3,2026-12-17T18:17:56Z,499.63,2026-12-17T20:35:45Z,501.245,0.3232,Could Nvidia be 'dead money' for a while?
+2026-12-17,gemini,CVNA,UP,0.8,yh-93c028042596351b,2026-12-17T18:24:13Z,77.82,2026-12-17T20:35:45Z,77.61,-0.2699,CarMax Soars 15% on Blowout Earnings: CEO Says Sales “Significantly Outpaced the Industry”
+2026-12-17,groq,DIS,DOWN,0.85,yh-196e479105c8e466,2026-12-17T18:36:58Z,126.26,2026-12-17T20:35:45Z,126.125,0.1069,"Rotten 'Avengers: Doomsday' Reviews Lash Walt Disney, AMC Shares"
+2026-12-17,groq,TSLA,UP,0.8,yh-8a0b5818afb4bb29,2026-12-17T18:46:12Z,376.66,2026-12-17T20:35:45Z,375.95,-0.1885,Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings
+2026-12-17,groq,CVNA,DOWN,0.7,yh-d68f76daf8400710,2026-12-17T19:01:52Z,77.87,2026-12-17T20:35:45Z,77.61,0.3339,CarMax Soars As It Uses Archrival Carvana's Own Playbook To Gain Share
+2026-12-17,groq,RBLX,UP,0.75,146823138,2026-12-17T19:03:33Z,72.66,2026-12-17T20:35:45Z,71.53,-1.5552,Superplanet Media and Chartis Announce Jumanji: Open World Activation on Roblox
+2026-12-17,groq,SNOW,UP,0.72,146823134,2026-12-17T19:03:33Z,289.58,2026-12-17T20:35:45Z,287.84,-0.6009,Extole Launches Bidirectional Data Integration on Snowflake AI Data Cloud
+2026-12-17,groq,AFRM,UP,0.7,146823165,2026-12-17T19:03:33Z,68.98,2026-12-17T20:35:45Z,68.275,-1.022,Affirm Partners With FARFETCH to Bring BNPL to Luxury Shoppers
+2026-12-17,gemini,MU,DOWN,0.7,yh-5ee7bc4b21f242b4,2026-12-17T19:05:16Z,834.75,2026-12-17T20:35:45Z,841.93,-0.8601,Wells Fargo Cuts Micron Target 39% Hours Before Earnings
+2026-12-17,groq,TMUS,DOWN,0.85,146824798,2026-12-17T19:05:16Z,156.52,2026-12-17T20:35:45Z,155.875,0.4121,Morgan Stanley Adjusts T-Mobile US Price Target to $180 From $196
+2026-12-17,groq,AMAT,UP,0.75,yh-9cd935c63e94abed,2026-12-17T19:05:16Z,324.61,2026-12-17T20:35:45Z,323.11,-0.4621,Applied Materials Stocks Rise 4.73% as U.S. Fab Wave Builds in Texas
+2026-12-17,groq,TSM,UP,0.7,yh-9cd935c63e94abed,2026-12-17T19:05:16Z,354.8,2026-12-17T20:35:45Z,355.91,0.3129,Applied Materials Stocks Rise 4.73% as U.S. Fab Wave Builds in Texas
+2026-12-17,groq,UBER,UP,0.8,yh-da1bd031da73c5a4,2026-12-17T19:20:52Z,58.88,2026-12-17T20:35:45Z,58.875,-0.0085,Bill Ackman Backs the Bull Case on Uber: Commoditized Robotaxis Help Its Network
+2026-12-17,gemini,AMAT,UP,0.8,yh-d917b6657e5e0534,2026-12-17T19:33:23Z,323.38,2026-12-17T20:35:45Z,323.11,-0.0835,"Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears"
+2026-12-17,groq,PG,UP,0.85,yh-8c0588feff2b86d8,2026-12-17T20:01:15Z,171.65,2026-12-17T20:35:45Z,171.66,0.0058,Here's Where I Think Procter & Gamble Stock Will Be in 5 Years
+2026-12-17,groq,AAPL,UP,0.8,yh-269164ef543f78b8,2026-12-17T20:07:28Z,328.5,2026-12-17T20:35:45Z,328.935,0.1324,"The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High"

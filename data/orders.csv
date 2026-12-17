@@ -46,3 +46,4 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-17T18:13:12Z,open,gemini,NVDA,buy,36,137.42,0.7,yh-4b6f3d82c5779b60,ok,"Nvidia shares jump 10% as Howard Lutnick defends China chip controls, Jensen Huang"
 2026-12-17T18:13:12Z,open,gemini,META,buy,7,708.65,0.7,yh-d1a556af0585384e,ok,Meta Platforms Stocks Gain 3.4% as AI Spending Fears Ease
 2026-12-17T18:13:12Z,open,gemini,XOM,buy,33,149.89,0.7,yh-a44f4bcbe0a1b69c,ok,ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval
+2026-12-17T20:35:45Z,close_all,,"AMD,ARM,AVGO,INTC,META,MRVL,NVDA,ORCL,QCOM,XOM",,,,,,ok,10 posizioni

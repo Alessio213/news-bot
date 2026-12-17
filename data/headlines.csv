@@ -5374,3 +5374,19 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-17T20:20:09Z,gemini,yh-43d75098f0e26832,NVDA,2026-12-17T20:15:28Z,NONE,0.5,NVDA vs AMD: valuation comparison after NVDA’s 37% pullback
 2026-12-17T20:20:09Z,groq,yh-43d75098f0e26832,AMD,2026-12-17T20:15:28Z,NONE,0.82,NVDA vs AMD: valuation comparison after NVDA’s 37% pullback
 2026-12-17T20:20:09Z,groq,yh-43d75098f0e26832,NVDA,2026-12-17T20:15:28Z,NONE,0.81,NVDA vs AMD: valuation comparison after NVDA’s 37% pullback
+2026-12-17T20:26:21Z,gemini,yh-b1332a4f99290538,LLY,2026-12-17T20:14:07Z,DOWN,0.5,Iambic Therapeutics Soars 30% on AI-Designed Cancer Drug Filing: CEO Sees a “Holy Grail” Profile
+2026-12-17T20:26:21Z,gemini,yh-8620734377c68f84,TSLA,2026-12-17T20:16:06Z,DOWN,0.6,Musk: “Tesla Has Superhuman Vision.” A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening
+2026-12-17T20:26:21Z,gemini,yh-4426f67875847d24,CRM,2026-12-17T20:18:00Z,NONE,0.7,Ellipsis Health Raises $70 Million Series B to Build the AI Clinical Operating System for Continuous Care
+2026-12-17T20:26:21Z,gemini,yh-02aa434a6b40a203,META,2026-12-17T20:18:42Z,NONE,0.6,Market Chatter: Meta Platforms to Launch Enterprise Version of Muse Assistant in H1 2027
+2026-12-17T20:26:21Z,groq,yh-b1332a4f99290538,LLY,2026-12-17T20:14:07Z,NONE,0.4,Iambic Therapeutics Soars 30% on AI-Designed Cancer Drug Filing: CEO Sees a “Holy Grail” Profile
+2026-12-17T20:26:21Z,groq,yh-8620734377c68f84,TSLA,2026-12-17T20:16:06Z,DOWN,0.8,Musk: “Tesla Has Superhuman Vision.” A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening
+2026-12-17T20:26:21Z,groq,yh-4426f67875847d24,CRM,2026-12-17T20:18:00Z,NONE,0.6,Ellipsis Health Raises $70 Million Series B to Build the AI Clinical Operating System for Continuous Care
+2026-12-17T20:26:21Z,groq,yh-02aa434a6b40a203,META,2026-12-17T20:18:42Z,UP,0.7,Market Chatter: Meta Platforms to Launch Enterprise Version of Muse Assistant in H1 2027
+2026-12-17T20:32:33Z,gemini,yh-bc71d393bfc42131,IONQ,2026-12-17T20:09:42Z,UP,0.6,IonQ (IONQ) Expands Into India With A Quantum Computing Centre
+2026-12-17T20:32:33Z,gemini,yh-db1878bb7eaa8468,NVDA,2026-12-17T20:10:25Z,DOWN,0.6,What Is Nvidia (NVDA) Telling Investors As Senate Scrutiny Of China Shipments Grows?
+2026-12-17T20:32:33Z,gemini,yh-2fa47037c3578f55,AMD,2026-12-17T20:10:25Z,NONE,0.5,Advanced Micro Devices (AMD) Stock Still Looks Undervalued Despite Its 235% Run
+2026-12-17T20:32:33Z,gemini,yh-7d8393ce243baa1e,GOOGL,2026-12-17T20:23:00Z,NONE,0.8,"What a 55-Inch Smart TV Costs a Delhi Tenant Over an 11-Month Lease in 2026, Rented, Bought, on EMI or Second-Hand, as Rentomojo Lists a 55-Inch Google TV at ₹2,080 a Month and a 32-Inch at ₹803 on an 11-Month Plan"
+2026-12-17T20:32:33Z,groq,yh-bc71d393bfc42131,IONQ,2026-12-17T20:09:42Z,UP,0.6,IonQ (IONQ) Expands Into India With A Quantum Computing Centre
+2026-12-17T20:32:33Z,groq,yh-db1878bb7eaa8468,NVDA,2026-12-17T20:10:25Z,DOWN,0.7,What Is Nvidia (NVDA) Telling Investors As Senate Scrutiny Of China Shipments Grows?
+2026-12-17T20:32:33Z,groq,yh-2fa47037c3578f55,AMD,2026-12-17T20:10:25Z,NONE,0.8,Advanced Micro Devices (AMD) Stock Still Looks Undervalued Despite Its 235% Run
+2026-12-17T20:32:33Z,groq,yh-7d8393ce243baa1e,GOOGL,2026-12-17T20:23:00Z,NONE,0.9,"What a 55-Inch Smart TV Costs a Delhi Tenant Over an 11-Month Lease in 2026, Rented, Bought, on EMI or Second-Hand, as Rentomojo Lists a 55-Inch Google TV at ₹2,080 a Month and a 32-Inch at ₹803 on an 11-Month Plan"
