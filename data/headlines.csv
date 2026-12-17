@@ -4760,3 +4760,261 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-03T20:29:44Z,groq,yh-bc0805868af9135a,CVX,2026-12-03T20:17:31Z,NONE,0.9,Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now
 2026-12-03T20:29:44Z,groq,yh-bc0805868af9135a,XOM,2026-12-03T20:17:31Z,NONE,0.9,Bank of America Warns of 3 Rate Hikes: 4 High-Yield Energy Stocks Built to Profit Right Now
 2026-12-03T20:29:44Z,groq,yh-831025fc03f2870f,SNOW,2026-12-03T20:21:44Z,UP,0.85,"Snowflake's AI Momentum Drives Accelerating Revenue Growth, RBC Says"
+2026-12-17T18:13:12Z,gemini,146736001,AAL,2026-12-17T18:02:25Z,NONE,0.0,Grangex Executes Definitive Restructuring Agreements with Anglo American
+2026-12-17T18:13:12Z,gemini,yh-ebf686ffbd3b6d49,APP,2026-12-17T17:13:42Z,NONE,0.5,AppLovin Is Buying Into Ad Tech With a $1.5 Billion Offer for Criteo
+2026-12-17T18:13:12Z,gemini,yh-15effea8a78482fb,MSTR,2026-12-17T17:13:45Z,NONE,0.0,What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now?
+2026-12-17T18:13:12Z,gemini,yh-688d3858cfb7c224,SMCI,2026-12-17T17:14:40Z,UP,0.6,Super Micro Computer (SMCI) After AI Demand Reassurance And Product Launches Looks Undervalued
+2026-12-17T18:13:12Z,gemini,yh-7dcbc38223ba55ef,ORCL,2026-12-17T17:15:01Z,UP,0.6,Why Oracle Stock Keeps Gaining
+2026-12-17T18:13:12Z,gemini,yh-4edb79f068d3b492,F,2026-12-17T17:17:04Z,NONE,0.0,Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders
+2026-12-17T18:13:12Z,gemini,yh-4edb79f068d3b492,GM,2026-12-17T17:17:04Z,NONE,0.0,Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders
+2026-12-17T18:13:12Z,gemini,yh-4edb79f068d3b492,TSLA,2026-12-17T17:17:04Z,NONE,0.0,Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders
+2026-12-17T18:13:12Z,gemini,yh-00e1e402b973511f,CVX,2026-12-17T17:17:37Z,NONE,0.0,Exxon Mobil’s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall
+2026-12-17T18:13:12Z,gemini,yh-00e1e402b973511f,XOM,2026-12-17T17:17:37Z,DOWN,0.6,Exxon Mobil’s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall
+2026-12-17T18:13:12Z,gemini,yh-4a04f3d12c8994a8,GOOGL,2026-12-17T17:17:57Z,UP,0.5,Here's Why Alphabet Shares Moved Higher Today
+2026-12-17T18:13:12Z,gemini,yh-55a398cb131e24b0,AMD,2026-12-17T17:19:01Z,UP,0.7,Why Advanced Micro Devices Just Jumped Again
+2026-12-17T18:13:12Z,gemini,yh-390df5d6b4a836b8,APP,2026-12-17T17:19:53Z,UP,0.6,"AppLovin's Criteo Deal Could Accelerate Consumer Ads Expansion, Oppenheimer Says"
+2026-12-17T18:13:12Z,gemini,yh-d01570f77d0a2ca2,AVGO,2026-12-17T17:20:02Z,NONE,0.0,Broadcom vs. Dell Technologies: WhichTech Giant Is Seeing More Revenue Growth from AI?
+2026-12-17T18:13:12Z,gemini,yh-80b7f122ae323c90,JPM,2026-12-17T17:21:36Z,NONE,0.0,"DOJ blasts JPMorgan, other banks in debanking report"
+2026-12-17T18:13:12Z,gemini,yh-72efa8b377e57531,AMD,2026-12-17T17:22:40Z,UP,0.6,5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs
+2026-12-17T18:13:12Z,gemini,yh-72efa8b377e57531,AVGO,2026-12-17T17:22:40Z,UP,0.6,5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs
+2026-12-17T18:13:12Z,gemini,yh-72efa8b377e57531,GS,2026-12-17T17:22:40Z,NONE,0.0,5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs
+2026-12-17T18:13:12Z,gemini,yh-72efa8b377e57531,MU,2026-12-17T17:22:40Z,UP,0.6,5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs
+2026-12-17T18:13:12Z,gemini,yh-c08dc46662bb4f9d,GS,2026-12-17T17:23:01Z,NONE,0.0,Why Goldman Sachs Remains Bullish on Oracle Corporation (ORCL) Despite Lowering Its Price Target
+2026-12-17T18:13:12Z,gemini,yh-c08dc46662bb4f9d,ORCL,2026-12-17T17:23:01Z,UP,0.6,Why Goldman Sachs Remains Bullish on Oracle Corporation (ORCL) Despite Lowering Its Price Target
+2026-12-17T18:13:12Z,gemini,yh-008ae5fa75b3f537,GS,2026-12-17T17:23:11Z,NONE,0.0,Why Goldman Sachs Remains Bullish on SanDisk Corporation (SNDK)
+2026-12-17T18:13:12Z,gemini,yh-4e90618e535b0832,GS,2026-12-17T17:23:24Z,NONE,0.0,"Marvell Technology, Inc. (MRVL): An Unstoppable AI Stock With Massive Upside"
+2026-12-17T18:13:12Z,gemini,yh-4e90618e535b0832,MRVL,2026-12-17T17:23:24Z,UP,0.6,"Marvell Technology, Inc. (MRVL): An Unstoppable AI Stock With Massive Upside"
+2026-12-17T18:13:12Z,gemini,yh-1a37e1c3347d4b2c,GS,2026-12-17T17:23:41Z,NONE,0.0,"Why Synopsys, Inc. (SNPS) Could Be One of the Biggest AI Winners Through 2030"
+2026-12-17T18:13:12Z,gemini,yh-a6357cf7ef62c879,DAL,2026-12-17T17:25:02Z,UP,0.5,Bain Capital inks SAF deal with Delta to curb business travel emissions
+2026-12-17T18:13:12Z,gemini,yh-f33822bfb63161d6,AMD,2026-12-17T17:27:29Z,DOWN,0.6,Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports
+2026-12-17T18:13:12Z,gemini,yh-0bf333657838202f,ABBV,2026-12-17T17:27:58Z,NONE,0.0,Meet Wall Street’s Safest Dividend Growers: 4 Companies With Decades of Consecutive Raises
+2026-12-17T18:13:12Z,gemini,yh-0bf333657838202f,ABT,2026-12-17T17:27:58Z,NONE,0.0,Meet Wall Street’s Safest Dividend Growers: 4 Companies With Decades of Consecutive Raises
+2026-12-17T18:13:12Z,gemini,yh-2ea4139fc5b0cba6,NFLX,2026-12-17T17:32:50Z,NONE,0.0,What Would A Netflix-NBCU Combination Look Like?
+2026-12-17T18:13:12Z,gemini,yh-a0b093776630516d,CAT,2026-12-17T17:33:00Z,NONE,0.0,"Direct Diesel Injection System Market Forecast to Grow from $18.85 Billion (2026) to $24.82 Billion by 2030, Profiling Bosch, Caterpillar, Volvo Group & 15 Other Key Players"
+2026-12-17T18:13:12Z,gemini,yh-7edaa340137dc644,ORCL,2026-12-17T17:34:37Z,UP,0.8,Oracle stock rises on OpenAI data center gas pipeline approval
+2026-12-17T18:13:12Z,gemini,yh-a50670bfb33cc828,GOOGL,2026-12-17T17:34:44Z,NONE,0.0,"Four states sue Anthropic, and they don't even want its money"
+2026-12-17T18:13:12Z,gemini,yh-a50670bfb33cc828,META,2026-12-17T17:34:44Z,NONE,0.0,"Four states sue Anthropic, and they don't even want its money"
+2026-12-17T18:13:12Z,gemini,yh-cd70aedd32e8d32c,ARM,2026-12-17T17:35:46Z,NONE,0.0,Oklo Soars 6% on Expanded Lightbridge Fuel Pact as AI Rally Lifts Nuclear Stocks
+2026-12-17T18:13:12Z,gemini,yh-539d55f4210ba632,INTC,2026-12-17T17:36:30Z,UP,0.8,Intel Soars 8% as Chip Rally Rolls on Days After Nikkei Reported Toray Packaging Push
+2026-12-17T18:13:12Z,gemini,yh-539d55f4210ba632,MARA,2026-12-17T17:36:30Z,UP,0.6,Intel Soars 8% as Chip Rally Rolls on Days After Nikkei Reported Toray Packaging Push
+2026-12-17T18:13:12Z,gemini,yh-e156cb7c3684362b,GS,2026-12-17T17:36:54Z,NONE,0.0,Elon Musk Cleared to Gift $10.3 Billion in SpaceX Stock
+2026-12-17T18:13:12Z,gemini,yh-35afdeb42b38ec8e,AVGO,2026-12-17T17:37:48Z,UP,0.7,"A Surprise U.S.–China Chip Headline Just Lit a Fire Under Broadcom, Sending Me to The Buy Button Again"
+2026-12-17T18:13:12Z,gemini,yh-a74bec91ce81cba9,ARM,2026-12-17T17:38:10Z,NONE,0.0,Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”
+2026-12-17T18:13:12Z,gemini,yh-a74bec91ce81cba9,MU,2026-12-17T17:38:10Z,UP,0.65,Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”
+2026-12-17T18:13:12Z,gemini,yh-91909141dcea5a97,GOOGL,2026-12-17T17:39:00Z,NONE,0.8,"Natural Language Understanding Market Forecast to Grow from $23.8 Billion (2024) to $72.7 Billion by 2030, Profiling OpenAI, Google, Microsoft & 45 Other Key Players"
+2026-12-17T18:13:12Z,gemini,yh-91909141dcea5a97,MSFT,2026-12-17T17:39:00Z,NONE,0.8,"Natural Language Understanding Market Forecast to Grow from $23.8 Billion (2024) to $72.7 Billion by 2030, Profiling OpenAI, Google, Microsoft & 45 Other Key Players"
+2026-12-17T18:13:12Z,gemini,yh-f549d2b58bc86ee1,NVDA,2026-12-17T17:39:49Z,NONE,0.9,5 Hot Stocks to Watch This Dunesday Weekend
+2026-12-17T18:13:12Z,gemini,yh-179c3d4df379099f,NVDA,2026-12-17T17:41:00Z,NONE,0.8,Sen. Warren Grills Lutnick: ‘Do You Just Sit at the Kiddie Table?’
+2026-12-17T18:13:12Z,gemini,yh-7d6cca2e3fc177b3,MU,2026-12-17T17:42:03Z,NONE,0.7,"Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism"
+2026-12-17T18:13:12Z,gemini,yh-7d6cca2e3fc177b3,NVDA,2026-12-17T17:42:03Z,NONE,0.7,"Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism"
+2026-12-17T18:13:12Z,gemini,yh-ae6fe98fae2cc3ee,NVDA,2026-12-17T17:42:38Z,NONE,0.6,Cipher Digital Soars 13% on Texas Grid Approval for Gigawatt Campus: “Extraordinarily Rare”
+2026-12-17T18:13:12Z,gemini,yh-5457b7fccb8892a9,NVDA,2026-12-17T17:42:57Z,DOWN,0.55,Nvidia’s board told to testify publicly about chip smuggling next year
+2026-12-17T18:13:12Z,gemini,yh-f4483ceff436b79e,GOOGL,2026-12-17T17:43:37Z,NONE,0.9,Fervo Energy Stock Soars 23% on a Government Loan of Up to $4.8 Billion
+2026-12-17T18:13:12Z,gemini,yh-5d21f8e85798840b,QCOM,2026-12-17T17:44:36Z,UP,0.7,Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China
+2026-12-17T18:13:12Z,gemini,yh-4b6f3d82c5779b60,NVDA,2026-12-17T17:45:15Z,UP,0.7,"Nvidia shares jump 10% as Howard Lutnick defends China chip controls, Jensen Huang"
+2026-12-17T18:13:12Z,gemini,yh-2cf012ad2f787410,NVDA,2026-12-17T17:45:19Z,UP,0.7,"Nvidia Received US Licenses To Sell 127K H200 Chips To China, Highlights Lutnick – Says Jensen Huang Should Not Be Indicted"
+2026-12-17T18:13:12Z,gemini,yh-da4ea9b2f58180f3,NVDA,2026-12-17T17:46:59Z,NONE,0.9,Accenture plc Q1 2027 Earnings Call Summary
+2026-12-17T18:13:12Z,gemini,yh-a4af0a146c993c9f,TXN,2026-12-17T17:47:30Z,NONE,0.6,One Analog Recovery Clue Points to $385 for Texas Instruments in 2027
+2026-12-17T18:13:12Z,gemini,yh-542657cd9be07033,COIN,2026-12-17T17:47:34Z,NONE,0.8,Nearly 1 million bitcoin moved out of quantum-exposed counts: Where did they go?
+2026-12-17T18:13:12Z,gemini,yh-c1497a1be78221f4,PM,2026-12-17T17:47:46Z,NONE,0.8,"Want $40,000 In Passive Income? Here’s How Much You’d Need in Altria and Philip Morris"
+2026-12-17T18:13:12Z,gemini,yh-5e870d930647dad2,AMD,2026-12-17T17:47:48Z,NONE,0.8,Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced
+2026-12-17T18:13:12Z,gemini,yh-5e870d930647dad2,INTC,2026-12-17T17:47:48Z,NONE,0.8,Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced
+2026-12-17T18:13:12Z,gemini,yh-5e870d930647dad2,NVDA,2026-12-17T17:47:48Z,NONE,0.8,Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced
+2026-12-17T18:13:12Z,gemini,yh-f83500cbf11a6974,F,2026-12-17T17:48:46Z,NONE,0.7,"Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?"
+2026-12-17T18:13:12Z,gemini,yh-f83500cbf11a6974,GM,2026-12-17T17:48:46Z,NONE,0.7,"Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?"
+2026-12-17T18:13:12Z,gemini,yh-f83500cbf11a6974,RIVN,2026-12-17T17:48:46Z,NONE,0.7,"Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?"
+2026-12-17T18:13:12Z,gemini,yh-f83500cbf11a6974,TSLA,2026-12-17T17:48:46Z,NONE,0.7,"Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?"
+2026-12-17T18:13:12Z,gemini,yh-7ef2adc7cc967b7b,MSFT,2026-12-17T17:50:00Z,UP,0.55,Identity Intelligence Powered by Senzing Now Available in Microsoft 365 Copilot
+2026-12-17T18:13:12Z,gemini,yh-ee0cda9e0338758c,ABBV,2026-12-17T17:50:02Z,NONE,0.8,"Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today."
+2026-12-17T18:13:12Z,gemini,yh-ee0cda9e0338758c,NVDA,2026-12-17T17:50:02Z,NONE,0.8,"Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today."
+2026-12-17T18:13:12Z,gemini,yh-ee0cda9e0338758c,UNH,2026-12-17T17:50:02Z,NONE,0.8,"Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today."
+2026-12-17T18:13:12Z,gemini,yh-861c842f6beca25c,CVX,2026-12-17T17:50:02Z,NONE,0.8,Chevron vs. Enbridge: Which Energy Giant Is Seeing Better Revenue Trends?
+2026-12-17T18:13:12Z,gemini,yh-b8953a1f3d92d305,XOM,2026-12-17T17:51:11Z,NONE,0.9,TotalEnergies stock investors face a 5-year Wall Street test
+2026-12-17T18:13:12Z,gemini,yh-4a88beb6790cc1b3,AAPL,2026-12-17T17:51:45Z,NONE,0.9,Bought a “Growth” ETF for Retirement? 37 Cents of Every Dollar Rides on Just 3 Stocks
+2026-12-17T18:13:12Z,gemini,yh-4a88beb6790cc1b3,MSFT,2026-12-17T17:51:45Z,NONE,0.9,Bought a “Growth” ETF for Retirement? 37 Cents of Every Dollar Rides on Just 3 Stocks
+2026-12-17T18:13:12Z,gemini,yh-4a88beb6790cc1b3,NVDA,2026-12-17T17:51:45Z,NONE,0.9,Bought a “Growth” ETF for Retirement? 37 Cents of Every Dollar Rides on Just 3 Stocks
+2026-12-17T18:13:12Z,gemini,yh-894d6850f54a42db,AVGO,2026-12-17T17:52:25Z,UP,0.65,Broadcom Stocks Rise 5.57% as Custom AI Chip Leader Joins Chip Rally
+2026-12-17T18:13:12Z,gemini,yh-67c77fc305f0cf62,AMZN,2026-12-17T17:52:44Z,DOWN,0.55,"NYC's Amazon bill could do more harm than good, fmr. Instacart president explains"
+2026-12-17T18:13:12Z,gemini,yh-a19c533918b3e92c,GOOGL,2026-12-17T17:53:00Z,NONE,0.7,Infotech Names Four Machine Learning Platforms as Champions in 2026 Emotional Footprint Report
+2026-12-17T18:13:12Z,gemini,yh-a19c533918b3e92c,MSFT,2026-12-17T17:53:00Z,NONE,0.7,Infotech Names Four Machine Learning Platforms as Champions in 2026 Emotional Footprint Report
+2026-12-17T18:13:12Z,gemini,yh-21c4869cd3519af4,COIN,2026-12-17T17:53:07Z,NONE,0.8,Why Is a Senator Asking Ripple About Its Donation to Trump’s Ballroom?
+2026-12-17T18:13:12Z,gemini,yh-f5eed85c75ae11ef,MSFT,2026-12-17T17:53:40Z,NONE,0.6,Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs
+2026-12-17T18:13:12Z,gemini,yh-f5eed85c75ae11ef,ORCL,2026-12-17T17:53:40Z,NONE,0.6,Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs
+2026-12-17T18:13:12Z,gemini,yh-026428b35b7c8f3e,AVGO,2026-12-17T17:54:20Z,UP,0.8,Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
+2026-12-17T18:13:12Z,gemini,yh-026428b35b7c8f3e,MRVL,2026-12-17T17:54:20Z,NONE,0.5,Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
+2026-12-17T18:13:12Z,gemini,yh-026428b35b7c8f3e,NVDA,2026-12-17T17:54:20Z,NONE,0.5,Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
+2026-12-17T18:13:12Z,gemini,yh-026428b35b7c8f3e,WFC,2026-12-17T17:54:20Z,NONE,0.5,Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
+2026-12-17T18:13:12Z,gemini,yh-7a636391074b5026,NVDA,2026-12-17T17:54:41Z,NONE,0.5,Attorney General Blanche unaware of immediate Alice Huang charges
+2026-12-17T18:13:12Z,gemini,yh-6a14b4f8af983461,MRVL,2026-12-17T17:55:27Z,UP,0.8,Marvell Technology Stocks Surge 8.5% as Custom AI Chip Makers Lead Rally
+2026-12-17T18:13:12Z,gemini,yh-d1a556af0585384e,META,2026-12-17T17:55:36Z,UP,0.7,Meta Platforms Stocks Gain 3.4% as AI Spending Fears Ease
+2026-12-17T18:13:12Z,gemini,yh-efd092356d03d034,GOOGL,2026-12-17T17:55:41Z,NONE,0.5,Oracle Stocks Rise 5.6% as Chip Export Relief Revives the AI Cloud Trade
+2026-12-17T18:13:12Z,gemini,yh-efd092356d03d034,META,2026-12-17T17:55:41Z,NONE,0.5,Oracle Stocks Rise 5.6% as Chip Export Relief Revives the AI Cloud Trade
+2026-12-17T18:13:12Z,gemini,yh-efd092356d03d034,ORCL,2026-12-17T17:55:41Z,UP,0.7,Oracle Stocks Rise 5.6% as Chip Export Relief Revives the AI Cloud Trade
+2026-12-17T18:13:12Z,gemini,yh-3fe51aae07777788,AAPL,2026-12-17T17:56:02Z,NONE,0.5,Sandisk Stocks Rise 3.39% as Memory Names Rally Ahead of Micron's Report
+2026-12-17T18:13:12Z,gemini,yh-3fe51aae07777788,MU,2026-12-17T17:56:02Z,UP,0.6,Sandisk Stocks Rise 3.39% as Memory Names Rally Ahead of Micron's Report
+2026-12-17T18:13:12Z,gemini,yh-a44f4bcbe0a1b69c,XOM,2026-12-17T17:56:06Z,UP,0.7,ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval
+2026-12-17T18:13:12Z,gemini,yh-040635f6d7f47aa7,CVX,2026-12-17T17:56:11Z,UP,0.7,Chevron Stocks Rise 2.06% as Gulf Tanker Attacks Lift Oil Prices
+2026-12-17T18:13:12Z,gemini,yh-4859a2c8f00f0de3,ARM,2026-12-17T17:56:17Z,UP,0.8,Arm Holdings Stocks Jump 10.19% as UK Puts AI and Chips at Core of 10-Year Plan
+2026-12-17T18:13:12Z,gemini,yh-e83fbdc4bb73eee9,TSM,2026-12-17T17:56:23Z,NONE,0.5,KLA Stocks Rise 4.65% as 2-Nanometer Fab Buildout Expands in Texas
+2026-12-17T18:13:12Z,gemini,yh-a0b405c5af9b57ca,TSM,2026-12-17T17:56:30Z,NONE,0.5,Tokyo Electron Stocks Rise 5.88% as U.S. Fab Plans Brighten Equipment Demand
+2026-12-17T18:13:12Z,gemini,yh-24b1a250025eb8e8,MU,2026-12-17T17:56:34Z,NONE,0.5,Western Digital Stocks Climb 6.42% as Hard Drive Makers Rebound With Memory
+2026-12-17T18:13:12Z,gemini,yh-49908c321adddaf5,MU,2026-12-17T17:56:42Z,NONE,0.5,Seagate Stocks Jump 8.77% as Storage Names Rally Before Micron's Report
+2026-12-17T18:13:12Z,gemini,yh-dbe873b4631af28e,MU,2026-12-17T17:56:55Z,NONE,0.5,Kioxia Stocks Surge 10.72% as Memory Rally Revives Ahead of Micron Results
+2026-12-17T18:13:12Z,gemini,yh-a3a60f1e1ce5e34d,TSM,2026-12-17T17:57:20Z,NONE,0.5,ASML Stocks Rise 4.61% as TSMC and Samsung Unveil New Texas Fabs
+2026-12-17T18:13:12Z,gemini,yh-140677a173e5e0d8,AAPL,2026-12-17T17:58:25Z,NONE,0.5,Micron Stocks Rise 2.01% Ahead of $61.5 Billion Quarter Test Tonight
+2026-12-17T18:13:12Z,gemini,yh-140677a173e5e0d8,MU,2026-12-17T17:58:25Z,UP,0.6,Micron Stocks Rise 2.01% Ahead of $61.5 Billion Quarter Test Tonight
+2026-12-17T18:13:12Z,gemini,yh-99a3899b8158196f,GOOGL,2026-12-17T17:59:29Z,NONE,0.5,TeraWulf Rises 3% on $5.25 Billion Anthropic-Backed Bond Pricing: “Significant Positive”
+2026-12-17T18:13:12Z,gemini,yh-92902a36fa4c38a0,GOOGL,2026-12-17T18:00:00Z,NONE,0.5,"SoloRack Rents Whole Mac mini M6 Machines to Developers From 24 Hours, With Mac Studio M5 Ultra Coming Soon"
+2026-12-17T18:13:12Z,gemini,yh-e1ad8737f896610c,NVDA,2026-12-17T18:00:13Z,UP,0.7,"GE Vernova Rises 5%, Eaton Up 5% as Anthropic Seeks $17 Billion Loan for Nvidia Chips"
+2026-12-17T18:13:12Z,gemini,yh-731e5496af888a3c,NVDA,2026-12-17T18:01:58Z,NONE,0.5,Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?
+2026-12-17T18:13:12Z,gemini,yh-5c5ef07919556e2f,NVDA,2026-12-17T18:03:10Z,NONE,0.5,Investors Have Bought $2 Trillion of U.S. Stocks With This Type of Fund in 2026
+2026-12-17T18:13:12Z,gemini,yh-8e895b12890276f1,NVDA,2026-12-17T18:05:02Z,NONE,0.5,Is a Recession Coming in 2027? 3 Recession-Resistant Consumer Stocks to Own Either Way.
+2026-12-17T18:13:12Z,gemini,yh-db2c82ea1a78ccb7,NVDA,2026-12-17T18:05:02Z,NONE,0.5,"Casey's Sells a Lot of Gas, but Most of Its Profit Comes From Inside the Store"
+2026-12-17T18:13:12Z,gemini,yh-e48e2830dd155ee5,DIS,2026-12-17T18:06:34Z,NONE,0.5,Character.AI Wins Court Approval to Sell Business for $25M Despite Higher Bid
+2026-12-17T18:13:12Z,groq,146736001,AAL,2026-12-17T18:02:25Z,NONE,0.9,Grangex Executes Definitive Restructuring Agreements with Anglo American
+2026-12-17T18:13:12Z,groq,yh-ebf686ffbd3b6d49,APP,2026-12-17T17:13:42Z,UP,0.55,AppLovin Is Buying Into Ad Tech With a $1.5 Billion Offer for Criteo
+2026-12-17T18:13:12Z,groq,yh-15effea8a78482fb,MSTR,2026-12-17T17:13:45Z,NONE,0.7,What Does Strategy (MSTR) Moving $1.18 Billion In Bitcoin Mean Now?
+2026-12-17T18:13:12Z,groq,yh-688d3858cfb7c224,SMCI,2026-12-17T17:14:40Z,UP,0.85,Super Micro Computer (SMCI) After AI Demand Reassurance And Product Launches Looks Undervalued
+2026-12-17T18:13:12Z,groq,yh-7dcbc38223ba55ef,ORCL,2026-12-17T17:15:01Z,UP,0.8,Why Oracle Stock Keeps Gaining
+2026-12-17T18:13:12Z,groq,yh-4edb79f068d3b492,F,2026-12-17T17:17:04Z,NONE,0.9,Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders
+2026-12-17T18:13:12Z,groq,yh-4edb79f068d3b492,GM,2026-12-17T17:17:04Z,NONE,0.9,Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders
+2026-12-17T18:13:12Z,groq,yh-4edb79f068d3b492,TSLA,2026-12-17T17:17:04Z,NONE,0.6,Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders
+2026-12-17T18:13:12Z,groq,yh-00e1e402b973511f,CVX,2026-12-17T17:17:37Z,NONE,0.9,Exxon Mobil’s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall
+2026-12-17T18:13:12Z,groq,yh-00e1e402b973511f,XOM,2026-12-17T17:17:37Z,DOWN,0.75,Exxon Mobil’s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall
+2026-12-17T18:13:12Z,groq,yh-4a04f3d12c8994a8,GOOGL,2026-12-17T17:17:57Z,UP,0.8,Here's Why Alphabet Shares Moved Higher Today
+2026-12-17T18:13:12Z,groq,yh-55a398cb131e24b0,AMD,2026-12-17T17:19:01Z,UP,0.85,Why Advanced Micro Devices Just Jumped Again
+2026-12-17T18:13:12Z,groq,yh-390df5d6b4a836b8,APP,2026-12-17T17:19:53Z,UP,0.7,"AppLovin's Criteo Deal Could Accelerate Consumer Ads Expansion, Oppenheimer Says"
+2026-12-17T18:13:12Z,groq,yh-d01570f77d0a2ca2,AVGO,2026-12-17T17:20:02Z,DOWN,0.6,Broadcom vs. Dell Technologies: WhichTech Giant Is Seeing More Revenue Growth from AI?
+2026-12-17T18:13:12Z,groq,yh-80b7f122ae323c90,JPM,2026-12-17T17:21:36Z,DOWN,0.7,"DOJ blasts JPMorgan, other banks in debanking report"
+2026-12-17T18:13:12Z,groq,yh-72efa8b377e57531,AMD,2026-12-17T17:22:40Z,UP,0.66,5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs
+2026-12-17T18:13:12Z,groq,yh-72efa8b377e57531,AVGO,2026-12-17T17:22:40Z,UP,0.66,5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs
+2026-12-17T18:13:12Z,groq,yh-72efa8b377e57531,GS,2026-12-17T17:22:40Z,NONE,0.4,5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs
+2026-12-17T18:13:12Z,groq,yh-72efa8b377e57531,MU,2026-12-17T17:22:40Z,UP,0.66,5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs
+2026-12-17T18:13:12Z,groq,yh-c08dc46662bb4f9d,GS,2026-12-17T17:23:01Z,NONE,0.4,Why Goldman Sachs Remains Bullish on Oracle Corporation (ORCL) Despite Lowering Its Price Target
+2026-12-17T18:13:12Z,groq,yh-c08dc46662bb4f9d,ORCL,2026-12-17T17:23:01Z,NONE,0.4,Why Goldman Sachs Remains Bullish on Oracle Corporation (ORCL) Despite Lowering Its Price Target
+2026-12-17T18:13:12Z,groq,yh-008ae5fa75b3f537,GS,2026-12-17T17:23:11Z,NONE,0.4,Why Goldman Sachs Remains Bullish on SanDisk Corporation (SNDK)
+2026-12-17T18:13:12Z,groq,yh-4e90618e535b0832,GS,2026-12-17T17:23:24Z,NONE,0.4,"Marvell Technology, Inc. (MRVL): An Unstoppable AI Stock With Massive Upside"
+2026-12-17T18:13:12Z,groq,yh-4e90618e535b0832,MRVL,2026-12-17T17:23:24Z,UP,0.66,"Marvell Technology, Inc. (MRVL): An Unstoppable AI Stock With Massive Upside"
+2026-12-17T18:13:12Z,groq,yh-1a37e1c3347d4b2c,GS,2026-12-17T17:23:41Z,NONE,0.4,"Why Synopsys, Inc. (SNPS) Could Be One of the Biggest AI Winners Through 2030"
+2026-12-17T18:13:12Z,groq,yh-a6357cf7ef62c879,DAL,2026-12-17T17:25:02Z,NONE,0.4,Bain Capital inks SAF deal with Delta to curb business travel emissions
+2026-12-17T18:13:12Z,groq,yh-f33822bfb63161d6,AMD,2026-12-17T17:27:29Z,DOWN,0.75,Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports
+2026-12-17T18:13:12Z,groq,yh-0bf333657838202f,ABBV,2026-12-17T17:27:58Z,NONE,0.4,Meet Wall Street’s Safest Dividend Growers: 4 Companies With Decades of Consecutive Raises
+2026-12-17T18:13:12Z,groq,yh-0bf333657838202f,ABT,2026-12-17T17:27:58Z,NONE,0.4,Meet Wall Street’s Safest Dividend Growers: 4 Companies With Decades of Consecutive Raises
+2026-12-17T18:13:12Z,groq,yh-2ea4139fc5b0cba6,NFLX,2026-12-17T17:32:50Z,NONE,0.4,What Would A Netflix-NBCU Combination Look Like?
+2026-12-17T18:13:12Z,groq,yh-a0b093776630516d,CAT,2026-12-17T17:33:00Z,NONE,0.7,"Direct Diesel Injection System Market Forecast to Grow from $18.85 Billion (2026) to $24.82 Billion by 2030, Profiling Bosch, Caterpillar, Volvo Group & 15 Other Key Players"
+2026-12-17T18:13:12Z,groq,yh-7edaa340137dc644,ORCL,2026-12-17T17:34:37Z,UP,0.9,Oracle stock rises on OpenAI data center gas pipeline approval
+2026-12-17T18:13:12Z,groq,yh-a50670bfb33cc828,GOOGL,2026-12-17T17:34:44Z,NONE,0.8,"Four states sue Anthropic, and they don't even want its money"
+2026-12-17T18:13:12Z,groq,yh-a50670bfb33cc828,META,2026-12-17T17:34:44Z,NONE,0.8,"Four states sue Anthropic, and they don't even want its money"
+2026-12-17T18:13:12Z,groq,yh-cd70aedd32e8d32c,ARM,2026-12-17T17:35:46Z,UP,0.65,Oklo Soars 6% on Expanded Lightbridge Fuel Pact as AI Rally Lifts Nuclear Stocks
+2026-12-17T18:13:12Z,groq,yh-539d55f4210ba632,INTC,2026-12-17T17:36:30Z,UP,0.9,Intel Soars 8% as Chip Rally Rolls on Days After Nikkei Reported Toray Packaging Push
+2026-12-17T18:13:12Z,groq,yh-539d55f4210ba632,MARA,2026-12-17T17:36:30Z,UP,0.7,Intel Soars 8% as Chip Rally Rolls on Days After Nikkei Reported Toray Packaging Push
+2026-12-17T18:13:12Z,groq,yh-e156cb7c3684362b,GS,2026-12-17T17:36:54Z,NONE,0.75,Elon Musk Cleared to Gift $10.3 Billion in SpaceX Stock
+2026-12-17T18:13:12Z,groq,yh-35afdeb42b38ec8e,AVGO,2026-12-17T17:37:48Z,UP,0.6,"A Surprise U.S.–China Chip Headline Just Lit a Fire Under Broadcom, Sending Me to The Buy Button Again"
+2026-12-17T18:13:12Z,groq,yh-a74bec91ce81cba9,ARM,2026-12-17T17:38:10Z,NONE,0.8,Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”
+2026-12-17T18:13:12Z,groq,yh-a74bec91ce81cba9,MU,2026-12-17T17:38:10Z,UP,0.55,Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”
+2026-12-17T18:13:12Z,groq,yh-91909141dcea5a97,GOOGL,2026-12-17T17:39:00Z,NONE,0.75,"Natural Language Understanding Market Forecast to Grow from $23.8 Billion (2024) to $72.7 Billion by 2030, Profiling OpenAI, Google, Microsoft & 45 Other Key Players"
+2026-12-17T18:13:12Z,groq,yh-91909141dcea5a97,MSFT,2026-12-17T17:39:00Z,NONE,0.75,"Natural Language Understanding Market Forecast to Grow from $23.8 Billion (2024) to $72.7 Billion by 2030, Profiling OpenAI, Google, Microsoft & 45 Other Key Players"
+2026-12-17T18:13:12Z,groq,yh-f549d2b58bc86ee1,NVDA,2026-12-17T17:39:49Z,NONE,0.9,5 Hot Stocks to Watch This Dunesday Weekend
+2026-12-17T18:13:12Z,groq,yh-179c3d4df379099f,NVDA,2026-12-17T17:41:00Z,NONE,0.9,Sen. Warren Grills Lutnick: ‘Do You Just Sit at the Kiddie Table?’
+2026-12-17T18:13:12Z,groq,yh-7d6cca2e3fc177b3,MU,2026-12-17T17:42:03Z,NONE,0.3,"Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism"
+2026-12-17T18:13:12Z,groq,yh-7d6cca2e3fc177b3,NVDA,2026-12-17T17:42:03Z,NONE,0.3,"Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism"
+2026-12-17T18:13:12Z,groq,yh-ae6fe98fae2cc3ee,NVDA,2026-12-17T17:42:38Z,NONE,0.9,Cipher Digital Soars 13% on Texas Grid Approval for Gigawatt Campus: “Extraordinarily Rare”
+2026-12-17T18:13:12Z,groq,yh-5457b7fccb8892a9,NVDA,2026-12-17T17:42:57Z,DOWN,0.7,Nvidia’s board told to testify publicly about chip smuggling next year
+2026-12-17T18:13:12Z,groq,yh-f4483ceff436b79e,GOOGL,2026-12-17T17:43:37Z,NONE,0.9,Fervo Energy Stock Soars 23% on a Government Loan of Up to $4.8 Billion
+2026-12-17T18:13:12Z,groq,yh-5d21f8e85798840b,QCOM,2026-12-17T17:44:36Z,UP,0.8,Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China
+2026-12-17T18:13:12Z,groq,yh-4b6f3d82c5779b60,NVDA,2026-12-17T17:45:15Z,UP,0.75,"Nvidia shares jump 10% as Howard Lutnick defends China chip controls, Jensen Huang"
+2026-12-17T18:13:12Z,groq,yh-2cf012ad2f787410,NVDA,2026-12-17T17:45:19Z,UP,0.8,"Nvidia Received US Licenses To Sell 127K H200 Chips To China, Highlights Lutnick – Says Jensen Huang Should Not Be Indicted"
+2026-12-17T18:13:12Z,groq,yh-da4ea9b2f58180f3,NVDA,2026-12-17T17:46:59Z,NONE,0.9,Accenture plc Q1 2027 Earnings Call Summary
+2026-12-17T18:13:12Z,groq,yh-a4af0a146c993c9f,TXN,2026-12-17T17:47:30Z,UP,0.7,One Analog Recovery Clue Points to $385 for Texas Instruments in 2027
+2026-12-17T18:13:12Z,groq,yh-542657cd9be07033,COIN,2026-12-17T17:47:34Z,NONE,0.8,Nearly 1 million bitcoin moved out of quantum-exposed counts: Where did they go?
+2026-12-17T18:13:12Z,groq,yh-c1497a1be78221f4,PM,2026-12-17T17:47:46Z,NONE,0.6,"Want $40,000 In Passive Income? Here’s How Much You’d Need in Altria and Philip Morris"
+2026-12-17T18:13:12Z,groq,yh-5e870d930647dad2,AMD,2026-12-17T17:47:48Z,NONE,0.9,Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced
+2026-12-17T18:13:12Z,groq,yh-5e870d930647dad2,INTC,2026-12-17T17:47:48Z,DOWN,0.75,Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced
+2026-12-17T18:13:12Z,groq,yh-5e870d930647dad2,NVDA,2026-12-17T17:47:48Z,NONE,0.9,Intel Is Up 47% This Year but Has Only 14 Buy Ratings. Here’s Why Wall Street Isn’t Convinced
+2026-12-17T18:13:12Z,groq,yh-f83500cbf11a6974,F,2026-12-17T17:48:46Z,NONE,0.6,"Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?"
+2026-12-17T18:13:12Z,groq,yh-f83500cbf11a6974,GM,2026-12-17T17:48:46Z,NONE,0.9,"Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?"
+2026-12-17T18:13:12Z,groq,yh-f83500cbf11a6974,RIVN,2026-12-17T17:48:46Z,NONE,0.9,"Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?"
+2026-12-17T18:13:12Z,groq,yh-f83500cbf11a6974,TSLA,2026-12-17T17:48:46Z,NONE,0.9,"Ford Is Still Down 11% This Year. Could Congress’s 15-Year Ban on Chinese Cars, Now Headed to Trump, Get Ford Stock Back to $13?"
+2026-12-17T18:13:12Z,groq,yh-7ef2adc7cc967b7b,MSFT,2026-12-17T17:50:00Z,UP,0.65,Identity Intelligence Powered by Senzing Now Available in Microsoft 365 Copilot
+2026-12-17T18:13:12Z,groq,yh-ee0cda9e0338758c,ABBV,2026-12-17T17:50:02Z,UP,0.55,"Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today."
+2026-12-17T18:13:12Z,groq,yh-ee0cda9e0338758c,NVDA,2026-12-17T17:50:02Z,NONE,0.9,"Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today."
+2026-12-17T18:13:12Z,groq,yh-ee0cda9e0338758c,UNH,2026-12-17T17:50:02Z,NONE,0.7,"Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today."
+2026-12-17T18:13:12Z,groq,yh-861c842f6beca25c,CVX,2026-12-17T17:50:02Z,NONE,0.85,Chevron vs. Enbridge: Which Energy Giant Is Seeing Better Revenue Trends?
+2026-12-17T18:13:12Z,groq,yh-b8953a1f3d92d305,XOM,2026-12-17T17:51:11Z,NONE,0.9,TotalEnergies stock investors face a 5-year Wall Street test
+2026-12-17T18:13:12Z,groq,yh-4a88beb6790cc1b3,AAPL,2026-12-17T17:51:45Z,NONE,0.8,Bought a “Growth” ETF for Retirement? 37 Cents of Every Dollar Rides on Just 3 Stocks
+2026-12-17T18:13:12Z,groq,yh-4a88beb6790cc1b3,MSFT,2026-12-17T17:51:45Z,NONE,0.8,Bought a “Growth” ETF for Retirement? 37 Cents of Every Dollar Rides on Just 3 Stocks
+2026-12-17T18:13:12Z,groq,yh-4a88beb6790cc1b3,NVDA,2026-12-17T17:51:45Z,NONE,0.8,Bought a “Growth” ETF for Retirement? 37 Cents of Every Dollar Rides on Just 3 Stocks
+2026-12-17T18:13:12Z,groq,yh-894d6850f54a42db,AVGO,2026-12-17T17:52:25Z,UP,0.85,Broadcom Stocks Rise 5.57% as Custom AI Chip Leader Joins Chip Rally
+2026-12-17T18:13:12Z,groq,yh-67c77fc305f0cf62,AMZN,2026-12-17T17:52:44Z,DOWN,0.6,"NYC's Amazon bill could do more harm than good, fmr. Instacart president explains"
+2026-12-17T18:13:12Z,groq,yh-a19c533918b3e92c,GOOGL,2026-12-17T17:53:00Z,UP,0.6,Infotech Names Four Machine Learning Platforms as Champions in 2026 Emotional Footprint Report
+2026-12-17T18:13:12Z,groq,yh-a19c533918b3e92c,MSFT,2026-12-17T17:53:00Z,UP,0.6,Infotech Names Four Machine Learning Platforms as Champions in 2026 Emotional Footprint Report
+2026-12-17T18:13:12Z,groq,yh-21c4869cd3519af4,COIN,2026-12-17T17:53:07Z,NONE,0.9,Why Is a Senator Asking Ripple About Its Donation to Trump’s Ballroom?
+2026-12-17T18:13:12Z,groq,yh-f5eed85c75ae11ef,MSFT,2026-12-17T17:53:40Z,DOWN,0.55,Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs
+2026-12-17T18:13:12Z,groq,yh-f5eed85c75ae11ef,ORCL,2026-12-17T17:53:40Z,UP,0.65,Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs
+2026-12-17T18:13:12Z,groq,yh-026428b35b7c8f3e,AVGO,2026-12-17T17:54:20Z,NONE,0.9,Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
+2026-12-17T18:13:12Z,groq,yh-026428b35b7c8f3e,MRVL,2026-12-17T17:54:20Z,NONE,0.9,Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
+2026-12-17T18:13:12Z,groq,yh-026428b35b7c8f3e,NVDA,2026-12-17T17:54:20Z,NONE,0.9,Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
+2026-12-17T18:13:12Z,groq,yh-026428b35b7c8f3e,WFC,2026-12-17T17:54:20Z,NONE,0.9,Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
+2026-12-17T18:13:12Z,groq,yh-7a636391074b5026,NVDA,2026-12-17T17:54:41Z,NONE,0.9,Attorney General Blanche unaware of immediate Alice Huang charges
+2026-12-17T18:13:12Z,groq,yh-6a14b4f8af983461,MRVL,2026-12-17T17:55:27Z,UP,0.8,Marvell Technology Stocks Surge 8.5% as Custom AI Chip Makers Lead Rally
+2026-12-17T18:13:12Z,groq,yh-d1a556af0585384e,META,2026-12-17T17:55:36Z,UP,0.75,Meta Platforms Stocks Gain 3.4% as AI Spending Fears Ease
+2026-12-17T18:13:12Z,groq,yh-efd092356d03d034,GOOGL,2026-12-17T17:55:41Z,NONE,0.9,Oracle Stocks Rise 5.6% as Chip Export Relief Revives the AI Cloud Trade
+2026-12-17T18:13:12Z,groq,yh-efd092356d03d034,META,2026-12-17T17:55:41Z,NONE,0.9,Oracle Stocks Rise 5.6% as Chip Export Relief Revives the AI Cloud Trade
+2026-12-17T18:13:12Z,groq,yh-efd092356d03d034,ORCL,2026-12-17T17:55:41Z,UP,0.7,Oracle Stocks Rise 5.6% as Chip Export Relief Revives the AI Cloud Trade
+2026-12-17T18:13:12Z,groq,yh-3fe51aae07777788,AAPL,2026-12-17T17:56:02Z,NONE,0.9,Sandisk Stocks Rise 3.39% as Memory Names Rally Ahead of Micron's Report
+2026-12-17T18:13:12Z,groq,yh-3fe51aae07777788,MU,2026-12-17T17:56:02Z,NONE,0.85,Sandisk Stocks Rise 3.39% as Memory Names Rally Ahead of Micron's Report
+2026-12-17T18:13:12Z,groq,yh-a44f4bcbe0a1b69c,XOM,2026-12-17T17:56:06Z,UP,0.95,ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval
+2026-12-17T18:13:12Z,groq,yh-040635f6d7f47aa7,CVX,2026-12-17T17:56:11Z,UP,0.9,Chevron Stocks Rise 2.06% as Gulf Tanker Attacks Lift Oil Prices
+2026-12-17T18:13:12Z,groq,yh-4859a2c8f00f0de3,ARM,2026-12-17T17:56:17Z,UP,0.95,Arm Holdings Stocks Jump 10.19% as UK Puts AI and Chips at Core of 10-Year Plan
+2026-12-17T18:13:12Z,groq,yh-e83fbdc4bb73eee9,TSM,2026-12-17T17:56:23Z,NONE,0.7,KLA Stocks Rise 4.65% as 2-Nanometer Fab Buildout Expands in Texas
+2026-12-17T18:13:12Z,groq,yh-a0b405c5af9b57ca,TSM,2026-12-17T17:56:30Z,NONE,0.7,Tokyo Electron Stocks Rise 5.88% as U.S. Fab Plans Brighten Equipment Demand
+2026-12-17T18:13:12Z,groq,yh-24b1a250025eb8e8,MU,2026-12-17T17:56:34Z,NONE,0.85,Western Digital Stocks Climb 6.42% as Hard Drive Makers Rebound With Memory
+2026-12-17T18:13:12Z,groq,yh-49908c321adddaf5,MU,2026-12-17T17:56:42Z,NONE,0.85,Seagate Stocks Jump 8.77% as Storage Names Rally Before Micron's Report
+2026-12-17T18:13:12Z,groq,yh-dbe873b4631af28e,MU,2026-12-17T17:56:55Z,NONE,0.85,Kioxia Stocks Surge 10.72% as Memory Rally Revives Ahead of Micron Results
+2026-12-17T18:13:12Z,groq,yh-a3a60f1e1ce5e34d,TSM,2026-12-17T17:57:20Z,NONE,0.75,ASML Stocks Rise 4.61% as TSMC and Samsung Unveil New Texas Fabs
+2026-12-17T18:13:12Z,groq,yh-140677a173e5e0d8,AAPL,2026-12-17T17:58:25Z,UP,0.6,Micron Stocks Rise 2.01% Ahead of $61.5 Billion Quarter Test Tonight
+2026-12-17T18:13:12Z,groq,yh-140677a173e5e0d8,MU,2026-12-17T17:58:25Z,UP,0.9,Micron Stocks Rise 2.01% Ahead of $61.5 Billion Quarter Test Tonight
+2026-12-17T18:13:12Z,groq,yh-99a3899b8158196f,GOOGL,2026-12-17T17:59:29Z,NONE,0.9,TeraWulf Rises 3% on $5.25 Billion Anthropic-Backed Bond Pricing: “Significant Positive”
+2026-12-17T18:13:12Z,groq,yh-92902a36fa4c38a0,GOOGL,2026-12-17T18:00:00Z,NONE,0.9,"SoloRack Rents Whole Mac mini M6 Machines to Developers From 24 Hours, With Mac Studio M5 Ultra Coming Soon"
+2026-12-17T18:13:12Z,groq,yh-e1ad8737f896610c,NVDA,2026-12-17T18:00:13Z,UP,0.55,"GE Vernova Rises 5%, Eaton Up 5% as Anthropic Seeks $17 Billion Loan for Nvidia Chips"
+2026-12-17T18:13:12Z,groq,yh-731e5496af888a3c,NVDA,2026-12-17T18:01:58Z,NONE,0.92,Bitcoin Bounces But Fear Index Stays Low: Is a Double Bottom Forming?
+2026-12-17T18:13:12Z,groq,yh-5c5ef07919556e2f,NVDA,2026-12-17T18:03:10Z,NONE,0.94,Investors Have Bought $2 Trillion of U.S. Stocks With This Type of Fund in 2026
+2026-12-17T18:13:12Z,groq,yh-8e895b12890276f1,NVDA,2026-12-17T18:05:02Z,NONE,0.93,Is a Recession Coming in 2027? 3 Recession-Resistant Consumer Stocks to Own Either Way.
+2026-12-17T18:13:12Z,groq,yh-db2c82ea1a78ccb7,NVDA,2026-12-17T18:05:02Z,NONE,0.95,"Casey's Sells a Lot of Gas, but Most of Its Profit Comes From Inside the Store"
+2026-12-17T18:13:12Z,groq,yh-e48e2830dd155ee5,DIS,2026-12-17T18:06:34Z,NONE,0.96,Character.AI Wins Court Approval to Sell Business for $25M Despite Higher Bid
+2026-12-17T18:17:56Z,gemini,yh-1f314e84dbb40deb,AVGO,2026-12-17T18:08:31Z,NONE,0.8,"Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)"
+2026-12-17T18:17:56Z,gemini,yh-1f314e84dbb40deb,CAT,2026-12-17T18:08:31Z,NONE,0.8,"Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)"
+2026-12-17T18:17:56Z,gemini,yh-1f314e84dbb40deb,GOOGL,2026-12-17T18:08:31Z,NONE,0.8,"Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)"
+2026-12-17T18:17:56Z,gemini,yh-1f314e84dbb40deb,MSFT,2026-12-17T18:08:31Z,NONE,0.8,"Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)"
+2026-12-17T18:17:56Z,gemini,yh-1f314e84dbb40deb,MU,2026-12-17T18:08:31Z,NONE,0.7,"Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)"
+2026-12-17T18:17:56Z,gemini,yh-1f314e84dbb40deb,NVDA,2026-12-17T18:08:31Z,NONE,0.8,"Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)"
+2026-12-17T18:17:56Z,gemini,yh-4f57894f2ed84ec3,AMD,2026-12-17T18:12:34Z,NONE,0.7,Could Nvidia be 'dead money' for a while?
+2026-12-17T18:17:56Z,gemini,yh-4f57894f2ed84ec3,AVGO,2026-12-17T18:12:34Z,NONE,0.7,Could Nvidia be 'dead money' for a while?
+2026-12-17T18:17:56Z,gemini,yh-4f57894f2ed84ec3,MU,2026-12-17T18:12:34Z,NONE,0.7,Could Nvidia be 'dead money' for a while?
+2026-12-17T18:17:56Z,gemini,yh-4f57894f2ed84ec3,NVDA,2026-12-17T18:12:34Z,NONE,0.7,Could Nvidia be 'dead money' for a while?
+2026-12-17T18:17:56Z,gemini,yh-9ebe2ff2706cc6cb,QBTS,2026-12-17T18:14:21Z,NONE,0.9,What Arqit Quantum (ARQQ) Said on Its H2 Earnings Call
+2026-12-17T18:17:56Z,gemini,yh-5acb43852c2e1bf4,NVDA,2026-12-17T18:15:51Z,DOWN,0.6,Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang
+2026-12-17T18:17:56Z,gemini,yh-5acb43852c2e1bf4,SMCI,2026-12-17T18:15:51Z,NONE,0.9,Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang
+2026-12-17T18:17:56Z,groq,yh-1f314e84dbb40deb,AVGO,2026-12-17T18:08:31Z,NONE,0.9,"Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)"
+2026-12-17T18:17:56Z,groq,yh-1f314e84dbb40deb,CAT,2026-12-17T18:08:31Z,NONE,0.9,"Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)"
+2026-12-17T18:17:56Z,groq,yh-1f314e84dbb40deb,GOOGL,2026-12-17T18:08:31Z,NONE,0.9,"Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)"
+2026-12-17T18:17:56Z,groq,yh-1f314e84dbb40deb,MSFT,2026-12-17T18:08:31Z,NONE,0.9,"Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)"
+2026-12-17T18:17:56Z,groq,yh-1f314e84dbb40deb,MU,2026-12-17T18:08:31Z,NONE,0.9,"Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)"
+2026-12-17T18:17:56Z,groq,yh-1f314e84dbb40deb,NVDA,2026-12-17T18:08:31Z,NONE,0.9,"Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)"
+2026-12-17T18:17:56Z,groq,yh-4f57894f2ed84ec3,AMD,2026-12-17T18:12:34Z,UP,0.7,Could Nvidia be 'dead money' for a while?
+2026-12-17T18:17:56Z,groq,yh-4f57894f2ed84ec3,AVGO,2026-12-17T18:12:34Z,UP,0.7,Could Nvidia be 'dead money' for a while?
+2026-12-17T18:17:56Z,groq,yh-4f57894f2ed84ec3,MU,2026-12-17T18:12:34Z,UP,0.7,Could Nvidia be 'dead money' for a while?
+2026-12-17T18:17:56Z,groq,yh-4f57894f2ed84ec3,NVDA,2026-12-17T18:12:34Z,DOWN,0.75,Could Nvidia be 'dead money' for a while?
+2026-12-17T18:17:56Z,groq,yh-9ebe2ff2706cc6cb,QBTS,2026-12-17T18:14:21Z,NONE,0.9,What Arqit Quantum (ARQQ) Said on Its H2 Earnings Call
+2026-12-17T18:17:56Z,groq,yh-5acb43852c2e1bf4,NVDA,2026-12-17T18:15:51Z,DOWN,0.85,Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang
+2026-12-17T18:17:56Z,groq,yh-5acb43852c2e1bf4,SMCI,2026-12-17T18:15:51Z,NONE,0.9,Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang
+2026-12-17T18:21:09Z,gemini,yh-f2474f3023aa8bef,GOOGL,2026-12-17T17:29:00Z,NONE,0.1,"Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market"
+2026-12-17T18:21:09Z,gemini,yh-f2474f3023aa8bef,MU,2026-12-17T17:29:00Z,NONE,0.1,"Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market"
+2026-12-17T18:21:09Z,groq,yh-f2474f3023aa8bef,GOOGL,2026-12-17T17:29:00Z,NONE,0.85,"Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market"
+2026-12-17T18:21:09Z,groq,yh-f2474f3023aa8bef,MU,2026-12-17T17:29:00Z,NONE,0.85,"Nvidia, Anthropic, Micron, Alphabet, Moderna, Accenture, and More Stocks That Explain Today’s Market"
+2026-12-17T18:24:13Z,gemini,yh-93c028042596351b,CVNA,2026-12-17T18:12:29Z,UP,0.8,CarMax Soars 15% on Blowout Earnings: CEO Says Sales “Significantly Outpaced the Industry”
+2026-12-17T18:24:13Z,gemini,yh-75474e04e2c2efc3,AMZN,2026-12-17T18:18:25Z,NONE,0.9,MercadoLibre vs. Target: Which Stock Is a Better Buy for 2027?
+2026-12-17T18:24:13Z,gemini,yh-75474e04e2c2efc3,GOOGL,2026-12-17T18:18:25Z,NONE,0.9,MercadoLibre vs. Target: Which Stock Is a Better Buy for 2027?
+2026-12-17T18:24:13Z,groq,yh-93c028042596351b,CVNA,2026-12-17T18:12:29Z,NONE,0.9,CarMax Soars 15% on Blowout Earnings: CEO Says Sales “Significantly Outpaced the Industry”
+2026-12-17T18:24:13Z,groq,yh-75474e04e2c2efc3,AMZN,2026-12-17T18:18:25Z,NONE,0.9,MercadoLibre vs. Target: Which Stock Is a Better Buy for 2027?
+2026-12-17T18:24:13Z,groq,yh-75474e04e2c2efc3,GOOGL,2026-12-17T18:18:25Z,NONE,0.9,MercadoLibre vs. Target: Which Stock Is a Better Buy for 2027?

@@ -36,3 +36,13 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-03T18:10:34Z,close,gemini,MSTR,,,,0.75,yh-bd5e41b940eac1f9,ok,Bitcoin Rebounds at the Wall Street Open as Crypto CEOs Calm Encryption Fears
 2026-12-03T18:42:26Z,open,gemini,GE,buy,14,339.24,0.7,yh-96fd1ed042c69b06,ok,"GE Vernova Rises 4% as CEO Lifts Q4 Orders Outlook, Sees $250 Billion Backlog in 2027"
 2026-12-03T20:35:53Z,close_all,,"ABT,COIN,CRM,CRWD,GE,IBM,IONQ,MU,NVDA,RGTI",,,,,,ok,10 posizioni
+2026-12-17T18:13:12Z,open,gemini,ORCL,buy,41,120.38,0.8,yh-7edaa340137dc644,ok,Oracle stock rises on OpenAI data center gas pipeline approval
+2026-12-17T18:13:12Z,open,gemini,INTC,buy,86,57.85,0.8,yh-539d55f4210ba632,ok,Intel Soars 8% as Chip Rally Rolls on Days After Nikkei Reported Toray Packaging Push
+2026-12-17T18:13:12Z,open,gemini,AVGO,buy,13,384.675,0.8,yh-026428b35b7c8f3e,ok,Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch ‘Will Likely Scale Even Faster’
+2026-12-17T18:13:12Z,open,gemini,MRVL,buy,28,174.58,0.8,yh-6a14b4f8af983461,ok,Marvell Technology Stocks Surge 8.5% as Custom AI Chip Makers Lead Rally
+2026-12-17T18:13:12Z,open,gemini,ARM,buy,26,190.4,0.8,yh-4859a2c8f00f0de3,ok,Arm Holdings Stocks Jump 10.19% as UK Puts AI and Chips at Core of 10-Year Plan
+2026-12-17T18:13:12Z,open,gemini,AMD,buy,10,500.25,0.7,yh-55a398cb131e24b0,ok,Why Advanced Micro Devices Just Jumped Again
+2026-12-17T18:13:12Z,open,gemini,QCOM,buy,30,166.79,0.7,yh-5d21f8e85798840b,ok,Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China
+2026-12-17T18:13:12Z,open,gemini,NVDA,buy,36,137.42,0.7,yh-4b6f3d82c5779b60,ok,"Nvidia shares jump 10% as Howard Lutnick defends China chip controls, Jensen Huang"
+2026-12-17T18:13:12Z,open,gemini,META,buy,7,708.65,0.7,yh-d1a556af0585384e,ok,Meta Platforms Stocks Gain 3.4% as AI Spending Fears Ease
+2026-12-17T18:13:12Z,open,gemini,XOM,buy,33,149.89,0.7,yh-a44f4bcbe0a1b69c,ok,ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval
