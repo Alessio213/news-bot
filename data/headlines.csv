@@ -5180,3 +5180,37 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-17T19:08:27Z,groq,yh-e343466f47f8f978,HD,2026-12-17T18:49:51Z,NONE,0.8,Amazon.com vs. Home Depot: Which Stock Is a Better Buy for 2027?
 2026-12-17T19:08:27Z,groq,yh-a6e7baacfc2a7f3a,GOOGL,2026-12-17T18:50:01Z,NONE,0.8,Constellation Energy vs. NextEra Energy: Which Nuclear Power Giant Is Seeing Superior Revenue Trends?
 2026-12-17T19:08:27Z,groq,yh-90f7d54a8de65d08,MS,2026-12-17T19:00:00Z,NONE,0.8,Morgan Stanley Investment Management's Growth & Innovation Makes Additional Investment in Ramp
+2026-12-17T19:11:35Z,gemini,yh-b28ed8f62c7bf400,NVDA,2026-12-17T18:25:25Z,UP,0.65,Nvidia catapults US stocks after Lutnick hearing provides ‘no smoking gun’
+2026-12-17T19:11:35Z,gemini,yh-ba45e637c522c810,MS,2026-12-17T18:47:50Z,NONE,0.8,"Momentum Trade Is Over, Be Tactical on Equities, Says Morgan Stanley's Caron"
+2026-12-17T19:11:35Z,gemini,yh-96be68ebcf64e29a,NVDA,2026-12-17T18:51:00Z,UP,0.6,Lutnick Deflects Blame for Nvidia Allegations at Senate Hearing
+2026-12-17T19:11:35Z,gemini,yh-6c71b03950ec4f7f,GOOGL,2026-12-17T18:54:43Z,NONE,0.7,$1 Billion Penalty Doesn’t Mean Anything To Google
+2026-12-17T19:11:35Z,gemini,yh-f0b28e95121f9b5e,AMZN,2026-12-17T19:00:00Z,NONE,0.7,"Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon"
+2026-12-17T19:11:35Z,gemini,yh-f0b28e95121f9b5e,META,2026-12-17T19:00:00Z,NONE,0.7,"Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon"
+2026-12-17T19:11:35Z,gemini,yh-f0b28e95121f9b5e,NVDA,2026-12-17T19:00:00Z,NONE,0.7,"Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon"
+2026-12-17T19:11:35Z,gemini,yh-f0b28e95121f9b5e,ORCL,2026-12-17T19:00:00Z,NONE,0.8,"Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon"
+2026-12-17T19:11:35Z,gemini,yh-f0b28e95121f9b5e,PLTR,2026-12-17T19:00:00Z,NONE,0.7,"Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon"
+2026-12-17T19:11:35Z,gemini,yh-6dbe9f11edb206ae,MSFT,2026-12-17T19:04:08Z,NONE,0.8,"‘Has Got Room to Go,’ Says Citizens Analyst Pat Walravens of Oracle Stock. Shares Just Climbed 7% but Are Still Down 37% This Year"
+2026-12-17T19:11:35Z,gemini,yh-6dbe9f11edb206ae,NVDA,2026-12-17T19:04:08Z,NONE,0.8,"‘Has Got Room to Go,’ Says Citizens Analyst Pat Walravens of Oracle Stock. Shares Just Climbed 7% but Are Still Down 37% This Year"
+2026-12-17T19:11:35Z,gemini,yh-6dbe9f11edb206ae,ORCL,2026-12-17T19:04:08Z,UP,0.6,"‘Has Got Room to Go,’ Says Citizens Analyst Pat Walravens of Oracle Stock. Shares Just Climbed 7% but Are Still Down 37% This Year"
+2026-12-17T19:11:35Z,gemini,yh-f321518e7eebbf6c,MU,2026-12-17T19:06:56Z,UP,0.6,"SanDisk Rises 6% Despite Wells Fargo Slashing Its Price Target to $100 From $163, as Memory Stocks Rally Ahead of Micron’s Report"
+2026-12-17T19:11:35Z,groq,yh-b28ed8f62c7bf400,NVDA,2026-12-17T18:25:25Z,UP,0.7,Nvidia catapults US stocks after Lutnick hearing provides ‘no smoking gun’
+2026-12-17T19:11:35Z,groq,yh-ba45e637c522c810,MS,2026-12-17T18:47:50Z,NONE,0.9,"Momentum Trade Is Over, Be Tactical on Equities, Says Morgan Stanley's Caron"
+2026-12-17T19:11:35Z,groq,yh-96be68ebcf64e29a,NVDA,2026-12-17T18:51:00Z,NONE,0.8,Lutnick Deflects Blame for Nvidia Allegations at Senate Hearing
+2026-12-17T19:11:35Z,groq,yh-6c71b03950ec4f7f,GOOGL,2026-12-17T18:54:43Z,NONE,0.85,$1 Billion Penalty Doesn’t Mean Anything To Google
+2026-12-17T19:11:35Z,groq,yh-f0b28e95121f9b5e,AMZN,2026-12-17T19:00:00Z,DOWN,0.6,"Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon"
+2026-12-17T19:11:35Z,groq,yh-f0b28e95121f9b5e,META,2026-12-17T19:00:00Z,DOWN,0.6,"Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon"
+2026-12-17T19:11:35Z,groq,yh-f0b28e95121f9b5e,NVDA,2026-12-17T19:00:00Z,DOWN,0.6,"Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon"
+2026-12-17T19:11:35Z,groq,yh-f0b28e95121f9b5e,ORCL,2026-12-17T19:00:00Z,NONE,0.9,"Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon"
+2026-12-17T19:11:35Z,groq,yh-f0b28e95121f9b5e,PLTR,2026-12-17T19:00:00Z,DOWN,0.6,"Cathie Wood Sells $1.4M in Nvidia Stock; Trims Meta, Palantir, and Amazon"
+2026-12-17T19:11:35Z,groq,yh-6dbe9f11edb206ae,MSFT,2026-12-17T19:04:08Z,NONE,0.9,"‘Has Got Room to Go,’ Says Citizens Analyst Pat Walravens of Oracle Stock. Shares Just Climbed 7% but Are Still Down 37% This Year"
+2026-12-17T19:11:35Z,groq,yh-6dbe9f11edb206ae,NVDA,2026-12-17T19:04:08Z,NONE,0.9,"‘Has Got Room to Go,’ Says Citizens Analyst Pat Walravens of Oracle Stock. Shares Just Climbed 7% but Are Still Down 37% This Year"
+2026-12-17T19:11:35Z,groq,yh-6dbe9f11edb206ae,ORCL,2026-12-17T19:04:08Z,UP,0.75,"‘Has Got Room to Go,’ Says Citizens Analyst Pat Walravens of Oracle Stock. Shares Just Climbed 7% but Are Still Down 37% This Year"
+2026-12-17T19:11:35Z,groq,yh-f321518e7eebbf6c,MU,2026-12-17T19:06:56Z,UP,0.65,"SanDisk Rises 6% Despite Wells Fargo Slashing Its Price Target to $100 From $163, as Memory Stocks Rally Ahead of Micron’s Report"
+2026-12-17T19:14:43Z,gemini,yh-afe796c1ec85d8cb,GS,2026-12-17T19:03:00Z,NONE,0.3,Goldman Sachs sees twist in oil supply amid Hormuz crisis
+2026-12-17T19:14:43Z,groq,yh-afe796c1ec85d8cb,GS,2026-12-17T19:03:00Z,NONE,0.7,Goldman Sachs sees twist in oil supply amid Hormuz crisis
+2026-12-17T19:17:47Z,gemini,yh-988fb9d648f9951f,NVDA,2026-12-17T19:05:02Z,NONE,0.0,The Semiconductor Sell-Off Is a Buying Opportunity. Here Are My Top 3 Picks.
+2026-12-17T19:17:47Z,gemini,yh-d1ff14e3c8777f47,IBM,2026-12-17T19:07:00Z,NONE,0.0,Hyde Park Capital Advises ClearObject on the Sale of Its Engineering Services Business Unit to SodiusWillert
+2026-12-17T19:17:47Z,gemini,yh-54dbebc5dfb37966,CSCO,2026-12-17T19:08:00Z,NONE,0.0,"Symmatrics Launches SymFabric™, Bringing Quantum-Secure, AI-Resistant Keys to Carrier and Data Center Networks Without a Hardware Refresh"
+2026-12-17T19:17:47Z,groq,yh-988fb9d648f9951f,NVDA,2026-12-17T19:05:02Z,NONE,0.8,The Semiconductor Sell-Off Is a Buying Opportunity. Here Are My Top 3 Picks.
+2026-12-17T19:17:47Z,groq,yh-d1ff14e3c8777f47,IBM,2026-12-17T19:07:00Z,NONE,0.7,Hyde Park Capital Advises ClearObject on the Sale of Its Engineering Services Business Unit to SodiusWillert
+2026-12-17T19:17:47Z,groq,yh-54dbebc5dfb37966,CSCO,2026-12-17T19:08:00Z,NONE,0.8,"Symmatrics Launches SymFabric™, Bringing Quantum-Secure, AI-Resistant Keys to Carrier and Data Center Networks Without a Hardware Refresh"
