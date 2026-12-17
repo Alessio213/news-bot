@@ -2939,9 +2939,23 @@
   "yh-81677be2ca620f0d",
   "t:wells fargo raises its block target to 136 is it still too low",
   "yh-622280bbad6ebd8c",
-  "t:nvidia stock is still down 43 from its high but analysts see 60 upside should a 17 billion financing deal worry investors"
+  "t:nvidia stock is still down 43 from its high but analysts see 60 upside should a 17 billion financing deal worry investors",
+  "yh-afc85c7ff5364e0a",
+  "t:nvidia proposes new revenue sharing terms to cloud providers",
+  "yh-d917b6657e5e0534",
+  "t:applied materials soars 6 lam research up 7 as chip rally extends on easing china trade fears",
+  "yh-802cb7fe14db0519",
+  "t:google finance lands on iphone with a dedicated ios app",
+  "yh-6ae2424e319e374f",
+  "t:us senators warren and scott summon nvidia board for a public hearing",
+  "yh-3106ad86d364272b",
+  "t:carvana cvna stock may be 29 undervalued despite volume growth news",
+  "yh-a61110c7d66c0511",
+  "t:how power plant approval at chevron cvx has changed its investment story",
+  "yh-9bd24d14906607ef",
+  "t:taiwan semi locks in on texas county for 22 6 billion project"
  ],
- "last_news_check": "2026-12-17T19:30:12Z",
+ "last_news_check": "2026-12-17T19:41:08Z",
  "open_virtual": [
   {
    "day": "2026-12-17",
@@ -3371,6 +3385,17 @@
    "entry_time": "2026-12-17T19:20:52Z",
    "entry_price": 58.88,
    "headline": "Bill Ackman Backs the Bull Case on Uber: Commoditized Robotaxis Help Its Network"
+  },
+  {
+   "day": "2026-12-17",
+   "model": "gemini",
+   "symbol": "AMAT",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-d917b6657e5e0534",
+   "entry_time": "2026-12-17T19:33:23Z",
+   "entry_price": 323.38,
+   "headline": "Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears"
   }
  ],
  "last_open_day": "2026-12-17",
@@ -3378,5 +3403,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-17T19:30:12Z"
+ "yahoo_last": "2026-12-17T19:39:33Z"
 }

@@ -5244,3 +5244,23 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-17T19:30:12Z,gemini,yh-622280bbad6ebd8c,NVDA,2026-12-17T19:23:08Z,NONE,0.0,"Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors?"
 2026-12-17T19:30:12Z,groq,yh-81677be2ca620f0d,XYZ,2026-12-17T19:15:43Z,NONE,0.9,Wells Fargo Raises Its Block Target to $136. Is It Still Too Low?
 2026-12-17T19:30:12Z,groq,yh-622280bbad6ebd8c,NVDA,2026-12-17T19:23:08Z,UP,0.7,"Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors?"
+2026-12-17T19:33:23Z,gemini,yh-afc85c7ff5364e0a,NVDA,2026-12-17T18:40:55Z,NONE,0.5,Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers
+2026-12-17T19:33:23Z,gemini,yh-d917b6657e5e0534,AMAT,2026-12-17T19:16:54Z,UP,0.8,"Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears"
+2026-12-17T19:33:23Z,gemini,yh-d917b6657e5e0534,NVDA,2026-12-17T19:16:54Z,UP,0.7,"Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears"
+2026-12-17T19:33:23Z,groq,yh-afc85c7ff5364e0a,NVDA,2026-12-17T18:40:55Z,UP,0.65,Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers
+2026-12-17T19:33:23Z,groq,yh-d917b6657e5e0534,AMAT,2026-12-17T19:16:54Z,NONE,0.2,"Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears"
+2026-12-17T19:33:23Z,groq,yh-d917b6657e5e0534,NVDA,2026-12-17T19:16:54Z,NONE,0.2,"Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears"
+2026-12-17T19:36:29Z,gemini,yh-802cb7fe14db0519,GOOGL,2026-12-17T19:01:29Z,NONE,0.4,Google Finance lands on iPhone with a dedicated iOS app
+2026-12-17T19:36:29Z,gemini,yh-6ae2424e319e374f,NVDA,2026-12-17T19:23:00Z,DOWN,0.6,US Senators Warren And Scott Summon Nvidia Board For A Public Hearing
+2026-12-17T19:36:29Z,groq,yh-802cb7fe14db0519,GOOGL,2026-12-17T19:01:29Z,NONE,0.6,Google Finance lands on iPhone with a dedicated iOS app
+2026-12-17T19:36:29Z,groq,yh-6ae2424e319e374f,NVDA,2026-12-17T19:23:00Z,DOWN,0.8,US Senators Warren And Scott Summon Nvidia Board For A Public Hearing
+2026-12-17T19:39:33Z,gemini,yh-3106ad86d364272b,CVNA,2026-12-17T19:22:41Z,NONE,0.2,Carvana (CVNA) Stock May Be 29% Undervalued Despite Volume Growth News
+2026-12-17T19:39:33Z,gemini,yh-a61110c7d66c0511,CVX,2026-12-17T19:22:57Z,UP,0.6,How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story
+2026-12-17T19:39:33Z,gemini,yh-a61110c7d66c0511,MSFT,2026-12-17T19:22:57Z,NONE,0.4,How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story
+2026-12-17T19:39:33Z,gemini,yh-9bd24d14906607ef,NVDA,2026-12-17T19:34:19Z,NONE,0.3,Taiwan Semi Locks in on Texas County For $22.6 Billion Project
+2026-12-17T19:39:33Z,gemini,yh-9bd24d14906607ef,TSM,2026-12-17T19:34:19Z,UP,0.6,Taiwan Semi Locks in on Texas County For $22.6 Billion Project
+2026-12-17T19:39:33Z,groq,yh-3106ad86d364272b,CVNA,2026-12-17T19:22:41Z,UP,0.6,Carvana (CVNA) Stock May Be 29% Undervalued Despite Volume Growth News
+2026-12-17T19:39:33Z,groq,yh-a61110c7d66c0511,CVX,2026-12-17T19:22:57Z,UP,0.7,How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story
+2026-12-17T19:39:33Z,groq,yh-a61110c7d66c0511,MSFT,2026-12-17T19:22:57Z,NONE,0.8,How Power Plant Approval At Chevron (CVX) Has Changed Its Investment Story
+2026-12-17T19:39:33Z,groq,yh-9bd24d14906607ef,NVDA,2026-12-17T19:34:19Z,NONE,0.85,Taiwan Semi Locks in on Texas County For $22.6 Billion Project
+2026-12-17T19:39:33Z,groq,yh-9bd24d14906607ef,TSM,2026-12-17T19:34:19Z,UP,0.75,Taiwan Semi Locks in on Texas County For $22.6 Billion Project
