@@ -5018,3 +5018,31 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-17T18:24:13Z,groq,yh-93c028042596351b,CVNA,2026-12-17T18:12:29Z,NONE,0.9,CarMax Soars 15% on Blowout Earnings: CEO Says Sales “Significantly Outpaced the Industry”
 2026-12-17T18:24:13Z,groq,yh-75474e04e2c2efc3,AMZN,2026-12-17T18:18:25Z,NONE,0.9,MercadoLibre vs. Target: Which Stock Is a Better Buy for 2027?
 2026-12-17T18:24:13Z,groq,yh-75474e04e2c2efc3,GOOGL,2026-12-17T18:18:25Z,NONE,0.9,MercadoLibre vs. Target: Which Stock Is a Better Buy for 2027?
+2026-12-17T18:27:19Z,gemini,yh-f238e59c39fcdfcb,MSFT,2026-12-17T18:13:40Z,DOWN,0.6,Market Chatter: Microsoft Omits Copilot Paid Seat Count Amid Slowing Growth
+2026-12-17T18:27:19Z,gemini,yh-a5c975e5da10723b,PLTR,2026-12-17T18:15:30Z,NONE,0.4,Citi’s names preferred software picks after AI summit
+2026-12-17T18:27:19Z,gemini,yh-a5c975e5da10723b,SNOW,2026-12-17T18:15:30Z,NONE,0.4,Citi’s names preferred software picks after AI summit
+2026-12-17T18:27:19Z,gemini,yh-a568ab41ee9a305b,NVDA,2026-12-17T18:18:25Z,UP,0.6,Update: Equity Markets Rally Intraday as Nvidia Leads Tech Higher
+2026-12-17T18:27:19Z,groq,yh-f238e59c39fcdfcb,MSFT,2026-12-17T18:13:40Z,DOWN,0.62,Market Chatter: Microsoft Omits Copilot Paid Seat Count Amid Slowing Growth
+2026-12-17T18:27:19Z,groq,yh-a5c975e5da10723b,PLTR,2026-12-17T18:15:30Z,NONE,0.55,Citi’s names preferred software picks after AI summit
+2026-12-17T18:27:19Z,groq,yh-a5c975e5da10723b,SNOW,2026-12-17T18:15:30Z,NONE,0.55,Citi’s names preferred software picks after AI summit
+2026-12-17T18:27:19Z,groq,yh-a568ab41ee9a305b,NVDA,2026-12-17T18:18:25Z,UP,0.71,Update: Equity Markets Rally Intraday as Nvidia Leads Tech Higher
+2026-12-17T18:30:28Z,gemini,yh-d70589d7aa00fc89,NVDA,2026-12-17T18:03:21Z,NONE,0.0,L’Oréal Buys a Front-Row Seat in Armani’s Future
+2026-12-17T18:30:28Z,gemini,yh-64e9e816c735eb92,TXN,2026-12-17T18:08:12Z,NONE,0.8,Why Texas Instruments Stock Is Up 5.4% And What's Next
+2026-12-17T18:30:28Z,gemini,yh-80aaf5c17e1f6e18,BA,2026-12-17T18:08:57Z,NONE,0.9,Why UPS Risks Could Look Smaller Inside 3 ETFs
+2026-12-17T18:30:28Z,gemini,yh-0952d2169fb49d6b,ORCL,2026-12-17T18:17:24Z,NONE,0.5,Oracle Promises “$30 Billion Plus” in Free Cash Flow by 2029. Can It Get There?
+2026-12-17T18:30:28Z,groq,yh-d70589d7aa00fc89,NVDA,2026-12-17T18:03:21Z,NONE,0.9,L’Oréal Buys a Front-Row Seat in Armani’s Future
+2026-12-17T18:30:28Z,groq,yh-64e9e816c735eb92,TXN,2026-12-17T18:08:12Z,UP,0.85,Why Texas Instruments Stock Is Up 5.4% And What's Next
+2026-12-17T18:30:28Z,groq,yh-80aaf5c17e1f6e18,BA,2026-12-17T18:08:57Z,NONE,0.9,Why UPS Risks Could Look Smaller Inside 3 ETFs
+2026-12-17T18:30:28Z,groq,yh-0952d2169fb49d6b,ORCL,2026-12-17T18:17:24Z,DOWN,0.6,Oracle Promises “$30 Billion Plus” in Free Cash Flow by 2029. Can It Get There?
+2026-12-17T18:33:39Z,gemini,yh-6b08d633da7786bb,GOOGL,2026-12-17T18:12:04Z,NONE,0.5,Why Did Lululemon Go Quiet On Last Year's Goal?
+2026-12-17T18:33:39Z,gemini,yh-16d5c48069e51883,BBAI,2026-12-17T18:19:36Z,NONE,0.5,BigBear.ai vs. IonQ: Here's the Stock I'd Buy Today
+2026-12-17T18:33:39Z,gemini,yh-16d5c48069e51883,IONQ,2026-12-17T18:19:36Z,NONE,0.5,BigBear.ai vs. IonQ: Here's the Stock I'd Buy Today
+2026-12-17T18:33:39Z,gemini,yh-3f5c9fb40260d0c9,NVDA,2026-12-17T18:20:02Z,NONE,0.5,Here Are My Top 10 Stocks to Buy Before 2027 Arrives
+2026-12-17T18:33:39Z,gemini,yh-34101f4392acd2aa,HIMS,2026-12-17T18:20:02Z,NONE,0.5,Eli Lilly vs. Pfizer: Which Pharma Giant Is Seeing the Better Revenue Trend?
+2026-12-17T18:33:39Z,gemini,yh-34101f4392acd2aa,LLY,2026-12-17T18:20:02Z,NONE,0.5,Eli Lilly vs. Pfizer: Which Pharma Giant Is Seeing the Better Revenue Trend?
+2026-12-17T18:33:39Z,groq,yh-6b08d633da7786bb,GOOGL,2026-12-17T18:12:04Z,DOWN,0.35,Why Did Lululemon Go Quiet On Last Year's Goal?
+2026-12-17T18:33:39Z,groq,yh-16d5c48069e51883,BBAI,2026-12-17T18:19:36Z,NONE,0.9,BigBear.ai vs. IonQ: Here's the Stock I'd Buy Today
+2026-12-17T18:33:39Z,groq,yh-16d5c48069e51883,IONQ,2026-12-17T18:19:36Z,NONE,0.9,BigBear.ai vs. IonQ: Here's the Stock I'd Buy Today
+2026-12-17T18:33:39Z,groq,yh-3f5c9fb40260d0c9,NVDA,2026-12-17T18:20:02Z,NONE,0.9,Here Are My Top 10 Stocks to Buy Before 2027 Arrives
+2026-12-17T18:33:39Z,groq,yh-34101f4392acd2aa,HIMS,2026-12-17T18:20:02Z,NONE,0.95,Eli Lilly vs. Pfizer: Which Pharma Giant Is Seeing the Better Revenue Trend?
+2026-12-17T18:33:39Z,groq,yh-34101f4392acd2aa,LLY,2026-12-17T18:20:02Z,UP,0.6,Eli Lilly vs. Pfizer: Which Pharma Giant Is Seeing the Better Revenue Trend?
