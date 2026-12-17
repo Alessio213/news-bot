@@ -5288,3 +5288,19 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-17T19:51:54Z,groq,yh-afc87d447bdef7ce,GOOGL,2026-12-17T19:29:37Z,NONE,0.3,S&P 500 Nears A Slide Not Seen Since 1941
 2026-12-17T19:51:54Z,groq,yh-81320d71ccebc5d7,NVDA,2026-12-17T19:39:02Z,NONE,0.2,Should You Buy Nvidia Stock Before Jan. 5?
 2026-12-17T19:51:54Z,groq,yh-9699be59255424ba,COST,2026-12-17T19:40:02Z,UP,0.6,Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?
+2026-12-17T19:55:01Z,gemini,yh-18728696baa5b2ef,WFC,2026-12-17T19:41:18Z,NONE,0.2,Cadence Rises 5% as Wells Fargo Names It a Top Chip Stock for 2027
+2026-12-17T19:55:01Z,gemini,yh-bb7ee6169176cd05,MU,2026-12-17T19:46:46Z,DOWN,0.85,Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860
+2026-12-17T19:55:01Z,gemini,yh-cb165a548aa7667e,MSFT,2026-12-17T19:48:27Z,NONE,0.3,Why Microsoft could be the 'best cybersecurity company in the world'
+2026-12-17T19:55:01Z,groq,yh-18728696baa5b2ef,WFC,2026-12-17T19:41:18Z,NONE,0.8,Cadence Rises 5% as Wells Fargo Names It a Top Chip Stock for 2027
+2026-12-17T19:55:01Z,groq,yh-bb7ee6169176cd05,MU,2026-12-17T19:46:46Z,DOWN,0.95,Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860
+2026-12-17T19:55:01Z,groq,yh-cb165a548aa7667e,MSFT,2026-12-17T19:48:27Z,NONE,0.6,Why Microsoft could be the 'best cybersecurity company in the world'
+2026-12-17T19:58:11Z,gemini,yh-934deb0b270368d5,AMZN,2026-12-17T19:44:55Z,NONE,0.0,ReturnPro & NRF Release Latest Data on Holiday Retail Returns
+2026-12-17T19:58:11Z,gemini,yh-934deb0b270368d5,WMT,2026-12-17T19:44:55Z,NONE,0.0,ReturnPro & NRF Release Latest Data on Holiday Retail Returns
+2026-12-17T19:58:11Z,groq,yh-934deb0b270368d5,AMZN,2026-12-17T19:44:55Z,NONE,0.6,ReturnPro & NRF Release Latest Data on Holiday Retail Returns
+2026-12-17T19:58:11Z,groq,yh-934deb0b270368d5,WMT,2026-12-17T19:44:55Z,NONE,0.6,ReturnPro & NRF Release Latest Data on Holiday Retail Returns
+2026-12-17T20:01:15Z,gemini,yh-8c0588feff2b86d8,NVDA,2026-12-17T19:49:01Z,NONE,1.0,Here's Where I Think Procter & Gamble Stock Will Be in 5 Years
+2026-12-17T20:01:15Z,gemini,yh-8c0588feff2b86d8,PG,2026-12-17T19:49:01Z,NONE,0.8,Here's Where I Think Procter & Gamble Stock Will Be in 5 Years
+2026-12-17T20:01:15Z,groq,yh-8c0588feff2b86d8,NVDA,2026-12-17T19:49:01Z,NONE,0.9,Here's Where I Think Procter & Gamble Stock Will Be in 5 Years
+2026-12-17T20:01:15Z,groq,yh-8c0588feff2b86d8,PG,2026-12-17T19:49:01Z,UP,0.85,Here's Where I Think Procter & Gamble Stock Will Be in 5 Years
+2026-12-17T20:02:48Z,gemini,146917772,JPM,2026-12-17T20:01:22Z,NONE,0.1,J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey
+2026-12-17T20:02:48Z,groq,146917772,JPM,2026-12-17T20:01:22Z,NONE,0.65,J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey
