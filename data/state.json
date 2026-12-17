@@ -2981,9 +2981,41 @@
   "yh-8c0588feff2b86d8",
   "t:here s where i think procter gamble stock will be in 5 years",
   "146917772",
-  "t:j p morgan asset management releases 2026 not for profit healthcare investment survey"
+  "t:j p morgan asset management releases 2026 not for profit healthcare investment survey",
+  "146919390",
+  "t:wells fargo and susquehanna adjust price targets for applied materials",
+  "146919392",
+  "t:goldman sachs adjusts price target on nucor",
+  "yh-b27379b7198b5272",
+  "t:apollo soars 7 on 17 billion anthropic chip talks partner sees 1 8 trillion of external finance needs",
+  "yh-c70c12e6ae595672",
+  "t:spacex spcx colossus 3 expectations mask the cash flow burden",
+  "yh-1211f514fe522885",
+  "t:howard lutnick is moving more stocks than just nvidia",
+  "yh-fc1515a1ed42f108",
+  "t:nvidia stock gets a boost from lutnick s senate grilling",
+  "yh-6ddb11443c894f0c",
+  "t:lutnick evaded responsibility in testimony says panetta",
+  "yh-56d1daa0be2d3566",
+  "t:dunesday showdown reveals what s at stake for disney and skydance",
+  "yh-47891fc47267315a",
+  "t:rigetti computing is still down 50 this year despite a 6 gain today alongside ionq can rgti stock hit 14 by the end of 2027",
+  "yh-8a90b1db5a32656e",
+  "t:why anthropic wants 17 billion in debt when it has a 250 billion cash stockpile",
+  "yh-269164ef543f78b8",
+  "t:the nasdaq is back in the green for 2026 but tech stocks are still 22 off their high",
+  "yh-0d882c2019bdfeb3",
+  "t:prediction where could bitcoin end 2026",
+  "yh-feed86b8793a1de9",
+  "t:applovin could accelerate access to big brands with 1 5 billion criteo deal",
+  "yh-3393274e28deca33",
+  "t:why ge vernova stock keeps climbing",
+  "yh-efab4aa915e3a706",
+  "t:amazon leo could be its next big bet but is it worth the risk",
+  "yh-f4ddd9b46554f162",
+  "t:a new era for markets in motion here s to the community that made 2026 a great one"
  ],
- "last_news_check": "2026-12-17T20:02:48Z",
+ "last_news_check": "2026-12-17T20:13:46Z",
  "open_virtual": [
   {
    "day": "2026-12-17",
@@ -3435,6 +3467,17 @@
    "entry_time": "2026-12-17T20:01:15Z",
    "entry_price": 171.65,
    "headline": "Here's Where I Think Procter & Gamble Stock Will Be in 5 Years"
+  },
+  {
+   "day": "2026-12-17",
+   "model": "groq",
+   "symbol": "AAPL",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-269164ef543f78b8",
+   "entry_time": "2026-12-17T20:07:28Z",
+   "entry_price": 328.5,
+   "headline": "The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High"
   }
  ],
  "last_open_day": "2026-12-17",
@@ -3442,5 +3485,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-17T20:01:15Z"
+ "yahoo_last": "2026-12-17T20:13:46Z"
 }

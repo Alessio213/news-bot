@@ -5304,3 +5304,57 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-17T20:01:15Z,groq,yh-8c0588feff2b86d8,PG,2026-12-17T19:49:01Z,UP,0.85,Here's Where I Think Procter & Gamble Stock Will Be in 5 Years
 2026-12-17T20:02:48Z,gemini,146917772,JPM,2026-12-17T20:01:22Z,NONE,0.1,J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey
 2026-12-17T20:02:48Z,groq,146917772,JPM,2026-12-17T20:01:22Z,NONE,0.65,J.P. Morgan Asset Management Releases 2026 Not-for-Profit Healthcare Investment Survey
+2026-12-17T20:04:23Z,gemini,146919390,AMAT,2026-12-17T20:02:11Z,NONE,0.5,Wells Fargo and Susquehanna Adjust Price Targets for Applied Materials
+2026-12-17T20:04:23Z,gemini,146919392,GS,2026-12-17T20:02:33Z,NONE,0.6,Goldman Sachs Adjusts Price Target on Nucor
+2026-12-17T20:04:23Z,gemini,yh-b27379b7198b5272,NVDA,2026-12-17T19:52:44Z,UP,0.65,Apollo Soars 7% on $17 Billion Anthropic Chip Talks: Partner Sees “$1.8 Trillion of External Finance Needs”
+2026-12-17T20:04:23Z,gemini,yh-c70c12e6ae595672,NVDA,2026-12-17T19:57:13Z,NONE,0.5,SpaceX (SPCX): Colossus 3 Expectations Mask the Cash Flow Burden
+2026-12-17T20:04:23Z,groq,146919390,AMAT,2026-12-17T20:02:11Z,NONE,0.6,Wells Fargo and Susquehanna Adjust Price Targets for Applied Materials
+2026-12-17T20:04:23Z,groq,146919392,GS,2026-12-17T20:02:33Z,NONE,0.9,Goldman Sachs Adjusts Price Target on Nucor
+2026-12-17T20:04:23Z,groq,yh-b27379b7198b5272,NVDA,2026-12-17T19:52:44Z,NONE,0.8,Apollo Soars 7% on $17 Billion Anthropic Chip Talks: Partner Sees “$1.8 Trillion of External Finance Needs”
+2026-12-17T20:04:23Z,groq,yh-c70c12e6ae595672,NVDA,2026-12-17T19:57:13Z,NONE,0.9,SpaceX (SPCX): Colossus 3 Expectations Mask the Cash Flow Burden
+2026-12-17T20:07:28Z,gemini,yh-1211f514fe522885,NVDA,2026-12-17T19:13:00Z,NONE,0.0,Howard Lutnick Is Moving More Stocks Than Just Nvidia
+2026-12-17T20:07:28Z,gemini,yh-fc1515a1ed42f108,AMD,2026-12-17T19:29:00Z,NONE,0.0,Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling
+2026-12-17T20:07:28Z,gemini,yh-fc1515a1ed42f108,AVGO,2026-12-17T19:29:00Z,NONE,0.0,Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling
+2026-12-17T20:07:28Z,gemini,yh-fc1515a1ed42f108,NVDA,2026-12-17T19:29:00Z,UP,0.6,Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling
+2026-12-17T20:07:28Z,gemini,yh-6ddb11443c894f0c,NVDA,2026-12-17T19:34:59Z,NONE,0.0,"Lutnick 'Evaded Responsibility' in Testimony, Says Panetta"
+2026-12-17T20:07:28Z,gemini,yh-56d1daa0be2d3566,DIS,2026-12-17T19:48:00Z,NONE,0.0,‘Dunesday’ Showdown Reveals What’s at Stake for Disney and Skydance
+2026-12-17T20:07:28Z,gemini,yh-47891fc47267315a,IBM,2026-12-17T19:51:29Z,NONE,0.0,Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?
+2026-12-17T20:07:28Z,gemini,yh-47891fc47267315a,IONQ,2026-12-17T19:51:29Z,NONE,0.0,Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?
+2026-12-17T20:07:28Z,gemini,yh-47891fc47267315a,QBTS,2026-12-17T19:51:29Z,NONE,0.0,Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?
+2026-12-17T20:07:28Z,gemini,yh-47891fc47267315a,RGTI,2026-12-17T19:51:29Z,NONE,0.0,Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?
+2026-12-17T20:07:28Z,gemini,yh-8a90b1db5a32656e,AMZN,2026-12-17T19:55:00Z,NONE,0.0,Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile
+2026-12-17T20:07:28Z,gemini,yh-8a90b1db5a32656e,GS,2026-12-17T19:55:00Z,NONE,0.0,Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile
+2026-12-17T20:07:28Z,gemini,yh-8a90b1db5a32656e,JPM,2026-12-17T19:55:00Z,NONE,0.0,Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile
+2026-12-17T20:07:28Z,gemini,yh-269164ef543f78b8,AAPL,2026-12-17T19:58:30Z,UP,0.55,"The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High"
+2026-12-17T20:07:28Z,gemini,yh-269164ef543f78b8,MU,2026-12-17T19:58:30Z,UP,0.55,"The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High"
+2026-12-17T20:07:28Z,gemini,yh-0d882c2019bdfeb3,COIN,2026-12-17T19:58:55Z,NONE,0.0,Prediction: Where Could Bitcoin End 2026?
+2026-12-17T20:07:28Z,groq,yh-1211f514fe522885,NVDA,2026-12-17T19:13:00Z,NONE,0.7,Howard Lutnick Is Moving More Stocks Than Just Nvidia
+2026-12-17T20:07:28Z,groq,yh-fc1515a1ed42f108,AMD,2026-12-17T19:29:00Z,NONE,0.8,Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling
+2026-12-17T20:07:28Z,groq,yh-fc1515a1ed42f108,AVGO,2026-12-17T19:29:00Z,NONE,0.8,Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling
+2026-12-17T20:07:28Z,groq,yh-fc1515a1ed42f108,NVDA,2026-12-17T19:29:00Z,UP,0.85,Nvidia Stock Gets a Boost From Lutnick’s Senate Grilling
+2026-12-17T20:07:28Z,groq,yh-6ddb11443c894f0c,NVDA,2026-12-17T19:34:59Z,DOWN,0.75,"Lutnick 'Evaded Responsibility' in Testimony, Says Panetta"
+2026-12-17T20:07:28Z,groq,yh-56d1daa0be2d3566,DIS,2026-12-17T19:48:00Z,NONE,0.7,‘Dunesday’ Showdown Reveals What’s at Stake for Disney and Skydance
+2026-12-17T20:07:28Z,groq,yh-47891fc47267315a,IBM,2026-12-17T19:51:29Z,NONE,0.9,Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?
+2026-12-17T20:07:28Z,groq,yh-47891fc47267315a,IONQ,2026-12-17T19:51:29Z,NONE,0.8,Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?
+2026-12-17T20:07:28Z,groq,yh-47891fc47267315a,QBTS,2026-12-17T19:51:29Z,NONE,0.9,Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?
+2026-12-17T20:07:28Z,groq,yh-47891fc47267315a,RGTI,2026-12-17T19:51:29Z,UP,0.6,Rigetti Computing Is Still Down 50% This Year Despite a 6% Gain Today Alongside IonQ. Can RGTI Stock Hit $14 by the End of 2027?
+2026-12-17T20:07:28Z,groq,yh-8a90b1db5a32656e,AMZN,2026-12-17T19:55:00Z,NONE,0.75,Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile
+2026-12-17T20:07:28Z,groq,yh-8a90b1db5a32656e,GS,2026-12-17T19:55:00Z,NONE,0.75,Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile
+2026-12-17T20:07:28Z,groq,yh-8a90b1db5a32656e,JPM,2026-12-17T19:55:00Z,NONE,0.75,Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile
+2026-12-17T20:07:28Z,groq,yh-269164ef543f78b8,AAPL,2026-12-17T19:58:30Z,UP,0.8,"The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High"
+2026-12-17T20:07:28Z,groq,yh-269164ef543f78b8,MU,2026-12-17T19:58:30Z,UP,0.8,"The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High"
+2026-12-17T20:07:28Z,groq,yh-0d882c2019bdfeb3,COIN,2026-12-17T19:58:55Z,NONE,0.8,Prediction: Where Could Bitcoin End 2026?
+2026-12-17T20:10:39Z,gemini,yh-feed86b8793a1de9,APP,2026-12-17T20:00:00Z,UP,0.65,AppLovin could accelerate access to big brands with $1.5 billion Criteo deal
+2026-12-17T20:10:39Z,groq,yh-feed86b8793a1de9,APP,2026-12-17T20:00:00Z,UP,0.75,AppLovin could accelerate access to big brands with $1.5 billion Criteo deal
+2026-12-17T20:13:46Z,gemini,yh-3393274e28deca33,AAPL,2026-12-17T20:03:50Z,NONE,1.0,Why GE Vernova Stock Keeps Climbing
+2026-12-17T20:13:46Z,gemini,yh-3393274e28deca33,MU,2026-12-17T20:03:50Z,NONE,1.0,Why GE Vernova Stock Keeps Climbing
+2026-12-17T20:13:46Z,gemini,yh-3393274e28deca33,NVDA,2026-12-17T20:03:50Z,NONE,1.0,Why GE Vernova Stock Keeps Climbing
+2026-12-17T20:13:46Z,gemini,yh-efab4aa915e3a706,AMZN,2026-12-17T20:05:01Z,NONE,0.8,Amazon Leo Could Be Its Next Big Bet. But Is It Worth the Risk?
+2026-12-17T20:13:46Z,gemini,yh-efab4aa915e3a706,NVDA,2026-12-17T20:05:01Z,NONE,1.0,Amazon Leo Could Be Its Next Big Bet. But Is It Worth the Risk?
+2026-12-17T20:13:46Z,gemini,yh-f4ddd9b46554f162,KO,2026-12-17T20:07:00Z,NONE,1.0,"A new era for markets, in motion. Here's to the community that made 2026 a great one."
+2026-12-17T20:13:46Z,groq,yh-3393274e28deca33,AAPL,2026-12-17T20:03:50Z,NONE,0.9,Why GE Vernova Stock Keeps Climbing
+2026-12-17T20:13:46Z,groq,yh-3393274e28deca33,MU,2026-12-17T20:03:50Z,NONE,0.9,Why GE Vernova Stock Keeps Climbing
+2026-12-17T20:13:46Z,groq,yh-3393274e28deca33,NVDA,2026-12-17T20:03:50Z,NONE,0.9,Why GE Vernova Stock Keeps Climbing
+2026-12-17T20:13:46Z,groq,yh-efab4aa915e3a706,AMZN,2026-12-17T20:05:01Z,NONE,0.8,Amazon Leo Could Be Its Next Big Bet. But Is It Worth the Risk?
+2026-12-17T20:13:46Z,groq,yh-efab4aa915e3a706,NVDA,2026-12-17T20:05:01Z,NONE,0.9,Amazon Leo Could Be Its Next Big Bet. But Is It Worth the Risk?
+2026-12-17T20:13:46Z,groq,yh-f4ddd9b46554f162,KO,2026-12-17T20:07:00Z,NONE,0.9,"A new era for markets, in motion. Here's to the community that made 2026 a great one."
