@@ -2919,9 +2919,29 @@
   "yh-d1ff14e3c8777f47",
   "t:hyde park capital advises clearobject on the sale of its engineering services business unit to sodiuswillert",
   "yh-54dbebc5dfb37966",
-  "t:symmatrics launches symfabric bringing quantum secure ai resistant keys to carrier and data center networks without a hardware refresh"
+  "t:symmatrics launches symfabric bringing quantum secure ai resistant keys to carrier and data center networks without a hardware refresh",
+  "yh-28203eacba2de384",
+  "t:broadcom soars 7 in chip rally as musk calls spacex chip report not true",
+  "yh-da1bd031da73c5a4",
+  "t:bill ackman backs the bull case on uber commoditized robotaxis help its network",
+  "yh-1fba4cbfb5e207ea",
+  "t:could spacex actually climb 99 or is morgan stanley totally wrong",
+  "yh-4c1a48eb3d0394fa",
+  "t:berkshire hathaway is up 11 in a year howard marks expects more mortal performance after buffett time to buy",
+  "yh-0b3997db9bb0d210",
+  "t:a monster print from micron is coming per adam parker today s report decides whether the selloff was wrong",
+  "yh-6eb0d97633dbaf50",
+  "t:td cowen s 450 target says snowflake s 21 selloff went too far",
+  "yh-f2c6b62a6e1cffa8",
+  "t:clutch report b2b buyers now start their provider search in ai almost as often as google",
+  "yh-d990a7a1640026ec",
+  "t:nvidia mulls rev sharing for non us data centers to avoid chip diversions",
+  "yh-81677be2ca620f0d",
+  "t:wells fargo raises its block target to 136 is it still too low",
+  "yh-622280bbad6ebd8c",
+  "t:nvidia stock is still down 43 from its high but analysts see 60 upside should a 17 billion financing deal worry investors"
  ],
- "last_news_check": "2026-12-17T19:19:20Z",
+ "last_news_check": "2026-12-17T19:30:12Z",
  "open_virtual": [
   {
    "day": "2026-12-17",
@@ -3340,6 +3360,17 @@
    "entry_time": "2026-12-17T19:05:16Z",
    "entry_price": 354.8,
    "headline": "Applied Materials Stocks Rise 4.73% as U.S. Fab Wave Builds in Texas"
+  },
+  {
+   "day": "2026-12-17",
+   "model": "groq",
+   "symbol": "UBER",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-da1bd031da73c5a4",
+   "entry_time": "2026-12-17T19:20:52Z",
+   "entry_price": 58.88,
+   "headline": "Bill Ackman Backs the Bull Case on Uber: Commoditized Robotaxis Help Its Network"
   }
  ],
  "last_open_day": "2026-12-17",
@@ -3347,5 +3378,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-17T19:17:47Z"
+ "yahoo_last": "2026-12-17T19:30:12Z"
 }

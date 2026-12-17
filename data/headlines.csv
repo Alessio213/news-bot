@@ -5214,3 +5214,33 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-17T19:17:47Z,groq,yh-988fb9d648f9951f,NVDA,2026-12-17T19:05:02Z,NONE,0.8,The Semiconductor Sell-Off Is a Buying Opportunity. Here Are My Top 3 Picks.
 2026-12-17T19:17:47Z,groq,yh-d1ff14e3c8777f47,IBM,2026-12-17T19:07:00Z,NONE,0.7,Hyde Park Capital Advises ClearObject on the Sale of Its Engineering Services Business Unit to SodiusWillert
 2026-12-17T19:17:47Z,groq,yh-54dbebc5dfb37966,CSCO,2026-12-17T19:08:00Z,NONE,0.8,"Symmatrics Launches SymFabric™, Bringing Quantum-Secure, AI-Resistant Keys to Carrier and Data Center Networks Without a Hardware Refresh"
+2026-12-17T19:20:52Z,gemini,yh-28203eacba2de384,AVGO,2026-12-17T19:05:28Z,UP,0.6,Broadcom Soars 7% in Chip Rally as Musk Calls SpaceX Chip Report “Not true”
+2026-12-17T19:20:52Z,gemini,yh-28203eacba2de384,MU,2026-12-17T19:05:28Z,NONE,0.1,Broadcom Soars 7% in Chip Rally as Musk Calls SpaceX Chip Report “Not true”
+2026-12-17T19:20:52Z,gemini,yh-da1bd031da73c5a4,GOOGL,2026-12-17T19:08:09Z,NONE,0.2,Bill Ackman Backs the Bull Case on Uber: Commoditized Robotaxis Help Its Network
+2026-12-17T19:20:52Z,gemini,yh-da1bd031da73c5a4,UBER,2026-12-17T19:08:09Z,UP,0.55,Bill Ackman Backs the Bull Case on Uber: Commoditized Robotaxis Help Its Network
+2026-12-17T19:20:52Z,gemini,yh-1fba4cbfb5e207ea,MS,2026-12-17T19:09:18Z,NONE,0.3,Could SpaceX Actually Climb 99%? Or Is Morgan Stanley Totally Wrong?
+2026-12-17T19:20:52Z,gemini,yh-4c1a48eb3d0394fa,KO,2026-12-17T19:10:31Z,NONE,0.4,Berkshire Hathaway Is Up 11% in a Year. Howard Marks Expects “More Mortal” Performance After Buffett. Time to Buy?
+2026-12-17T19:20:52Z,gemini,yh-0b3997db9bb0d210,AAPL,2026-12-17T19:11:05Z,NONE,0.2,"“A Monster Print From Micron” Is Coming, per Adam Parker. Today’s Report Decides Whether the Selloff Was Wrong"
+2026-12-17T19:20:52Z,gemini,yh-0b3997db9bb0d210,MU,2026-12-17T19:11:05Z,NONE,0.3,"“A Monster Print From Micron” Is Coming, per Adam Parker. Today’s Report Decides Whether the Selloff Was Wrong"
+2026-12-17T19:20:52Z,gemini,yh-0b3997db9bb0d210,SMCI,2026-12-17T19:11:05Z,NONE,0.2,"“A Monster Print From Micron” Is Coming, per Adam Parker. Today’s Report Decides Whether the Selloff Was Wrong"
+2026-12-17T19:20:52Z,gemini,yh-6eb0d97633dbaf50,MSFT,2026-12-17T19:11:47Z,NONE,0.3,TD Cowen’s $450 Target Says Snowflake’s 21% Selloff Went Too Far
+2026-12-17T19:20:52Z,gemini,yh-6eb0d97633dbaf50,SNOW,2026-12-17T19:11:47Z,UP,0.55,TD Cowen’s $450 Target Says Snowflake’s 21% Selloff Went Too Far
+2026-12-17T19:20:52Z,gemini,yh-f2c6b62a6e1cffa8,GOOGL,2026-12-17T19:18:00Z,DOWN,0.4,Clutch Report: B2B Buyers Now Start Their Provider Search in AI Almost as Often as Google
+2026-12-17T19:20:52Z,groq,yh-28203eacba2de384,AVGO,2026-12-17T19:05:28Z,UP,0.95,Broadcom Soars 7% in Chip Rally as Musk Calls SpaceX Chip Report “Not true”
+2026-12-17T19:20:52Z,groq,yh-28203eacba2de384,MU,2026-12-17T19:05:28Z,NONE,0.9,Broadcom Soars 7% in Chip Rally as Musk Calls SpaceX Chip Report “Not true”
+2026-12-17T19:20:52Z,groq,yh-da1bd031da73c5a4,GOOGL,2026-12-17T19:08:09Z,NONE,0.9,Bill Ackman Backs the Bull Case on Uber: Commoditized Robotaxis Help Its Network
+2026-12-17T19:20:52Z,groq,yh-da1bd031da73c5a4,UBER,2026-12-17T19:08:09Z,UP,0.8,Bill Ackman Backs the Bull Case on Uber: Commoditized Robotaxis Help Its Network
+2026-12-17T19:20:52Z,groq,yh-1fba4cbfb5e207ea,MS,2026-12-17T19:09:18Z,NONE,0.9,Could SpaceX Actually Climb 99%? Or Is Morgan Stanley Totally Wrong?
+2026-12-17T19:20:52Z,groq,yh-4c1a48eb3d0394fa,KO,2026-12-17T19:10:31Z,NONE,0.9,Berkshire Hathaway Is Up 11% in a Year. Howard Marks Expects “More Mortal” Performance After Buffett. Time to Buy?
+2026-12-17T19:20:52Z,groq,yh-0b3997db9bb0d210,AAPL,2026-12-17T19:11:05Z,NONE,0.9,"“A Monster Print From Micron” Is Coming, per Adam Parker. Today’s Report Decides Whether the Selloff Was Wrong"
+2026-12-17T19:20:52Z,groq,yh-0b3997db9bb0d210,MU,2026-12-17T19:11:05Z,UP,0.7,"“A Monster Print From Micron” Is Coming, per Adam Parker. Today’s Report Decides Whether the Selloff Was Wrong"
+2026-12-17T19:20:52Z,groq,yh-0b3997db9bb0d210,SMCI,2026-12-17T19:11:05Z,NONE,0.9,"“A Monster Print From Micron” Is Coming, per Adam Parker. Today’s Report Decides Whether the Selloff Was Wrong"
+2026-12-17T19:20:52Z,groq,yh-6eb0d97633dbaf50,MSFT,2026-12-17T19:11:47Z,NONE,0.9,TD Cowen’s $450 Target Says Snowflake’s 21% Selloff Went Too Far
+2026-12-17T19:20:52Z,groq,yh-6eb0d97633dbaf50,SNOW,2026-12-17T19:11:47Z,UP,0.85,TD Cowen’s $450 Target Says Snowflake’s 21% Selloff Went Too Far
+2026-12-17T19:20:52Z,groq,yh-f2c6b62a6e1cffa8,GOOGL,2026-12-17T19:18:00Z,UP,0.75,Clutch Report: B2B Buyers Now Start Their Provider Search in AI Almost as Often as Google
+2026-12-17T19:24:05Z,gemini,yh-d990a7a1640026ec,NVDA,2026-12-17T19:21:12Z,NONE,0.4,Nvidia mulls rev-sharing for non-US data centers to avoid chip diversions
+2026-12-17T19:24:05Z,groq,yh-d990a7a1640026ec,NVDA,2026-12-17T19:21:12Z,UP,0.6,Nvidia mulls rev-sharing for non-US data centers to avoid chip diversions
+2026-12-17T19:30:12Z,gemini,yh-81677be2ca620f0d,XYZ,2026-12-17T19:15:43Z,NONE,0.0,Wells Fargo Raises Its Block Target to $136. Is It Still Too Low?
+2026-12-17T19:30:12Z,gemini,yh-622280bbad6ebd8c,NVDA,2026-12-17T19:23:08Z,NONE,0.0,"Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors?"
+2026-12-17T19:30:12Z,groq,yh-81677be2ca620f0d,XYZ,2026-12-17T19:15:43Z,NONE,0.9,Wells Fargo Raises Its Block Target to $136. Is It Still Too Low?
+2026-12-17T19:30:12Z,groq,yh-622280bbad6ebd8c,NVDA,2026-12-17T19:23:08Z,UP,0.7,"Nvidia Stock Is Still Down 43% From Its High, but Analysts See 60% Upside. Should a $17 Billion Financing Deal Worry Investors?"
