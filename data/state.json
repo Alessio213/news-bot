@@ -2795,9 +2795,31 @@
   "yh-3f5c9fb40260d0c9",
   "t:here are my top 10 stocks to buy before 2027 arrives",
   "yh-34101f4392acd2aa",
-  "t:eli lilly vs pfizer which pharma giant is seeing the better revenue trend"
+  "t:eli lilly vs pfizer which pharma giant is seeing the better revenue trend",
+  "yh-adc55f964b60c24a",
+  "t:sen warren wants to hear from bessent rubio on nvidia",
+  "yh-2681fa1d8dc6e073",
+  "t:jim cramer sk hynix s rally will gun the microns korea just handed micron a running start",
+  "yh-196e479105c8e466",
+  "t:rotten avengers doomsday reviews lash walt disney amc shares",
+  "yh-fcd3ca5189dcb4d3",
+  "t:is micron s 35b buyback program enough to jumpstart the stock",
+  "yh-8bde5195b7394ba9",
+  "t:iat reinsurance tied to billionaire peter kellogg has 19 of its 203 million stock portfolio in amgen",
+  "yh-d6cfea09290aa016",
+  "t:meta will give employees monthly ai token budgets starting in january",
+  "yh-6971411e29b57b55",
+  "t:meta has 55 buy ratings and just one sell and it s up 10 in a month here s what wall street expects",
+  "yh-8a0b5818afb4bb29",
+  "t:tesla rises 4 as ai rally lifts nasdaq ahead of micron earnings",
+  "yh-bfb97ecd253ec928",
+  "t:what to expect from constellation brands stock in 2027",
+  "yh-214eba6d375a5d14",
+  "t:mp materials and usa rare earth both have washington s support only one has a price floor at home",
+  "yh-2165455824973b38",
+  "t:takeaways from lutnick testimony economic warning signs on wall street"
  ],
- "last_news_check": "2026-12-17T18:35:26Z",
+ "last_news_check": "2026-12-17T18:46:12Z",
  "open_virtual": [
   {
    "day": "2026-12-17",
@@ -3106,6 +3128,28 @@
    "entry_time": "2026-12-17T18:24:13Z",
    "entry_price": 77.82,
    "headline": "CarMax Soars 15% on Blowout Earnings: CEO Says Sales \u201cSignificantly Outpaced the Industry\u201d"
+  },
+  {
+   "day": "2026-12-17",
+   "model": "groq",
+   "symbol": "DIS",
+   "label": "DOWN",
+   "confidence": 0.85,
+   "news_id": "yh-196e479105c8e466",
+   "entry_time": "2026-12-17T18:36:58Z",
+   "entry_price": 126.26,
+   "headline": "Rotten 'Avengers: Doomsday' Reviews Lash Walt Disney, AMC Shares"
+  },
+  {
+   "day": "2026-12-17",
+   "model": "groq",
+   "symbol": "TSLA",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-8a0b5818afb4bb29",
+   "entry_time": "2026-12-17T18:46:12Z",
+   "entry_price": 376.66,
+   "headline": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings"
   }
  ],
  "last_open_day": "2026-12-17",
@@ -3113,5 +3157,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-17T18:33:39Z"
+ "yahoo_last": "2026-12-17T18:46:12Z"
 }

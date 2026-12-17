@@ -5046,3 +5046,41 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-17T18:33:39Z,groq,yh-3f5c9fb40260d0c9,NVDA,2026-12-17T18:20:02Z,NONE,0.9,Here Are My Top 10 Stocks to Buy Before 2027 Arrives
 2026-12-17T18:33:39Z,groq,yh-34101f4392acd2aa,HIMS,2026-12-17T18:20:02Z,NONE,0.95,Eli Lilly vs. Pfizer: Which Pharma Giant Is Seeing the Better Revenue Trend?
 2026-12-17T18:33:39Z,groq,yh-34101f4392acd2aa,LLY,2026-12-17T18:20:02Z,UP,0.6,Eli Lilly vs. Pfizer: Which Pharma Giant Is Seeing the Better Revenue Trend?
+2026-12-17T18:36:58Z,gemini,yh-adc55f964b60c24a,NVDA,2026-12-17T17:59:02Z,DOWN,0.55,"Sen. Warren Wants to Hear from Bessent, Rubio on Nvidia"
+2026-12-17T18:36:58Z,gemini,yh-2681fa1d8dc6e073,AAPL,2026-12-17T18:06:31Z,NONE,0.4,Jim Cramer: SK Hynix’s Rally “Will Gun the Microns.” Korea Just Handed Micron a Running Start
+2026-12-17T18:36:58Z,gemini,yh-2681fa1d8dc6e073,MU,2026-12-17T18:06:31Z,UP,0.65,Jim Cramer: SK Hynix’s Rally “Will Gun the Microns.” Korea Just Handed Micron a Running Start
+2026-12-17T18:36:58Z,gemini,yh-196e479105c8e466,DIS,2026-12-17T18:31:10Z,DOWN,0.6,"Rotten 'Avengers: Doomsday' Reviews Lash Walt Disney, AMC Shares"
+2026-12-17T18:36:58Z,gemini,yh-fcd3ca5189dcb4d3,MU,2026-12-17T18:34:44Z,NONE,0.4,Is Micron's $35B buyback program enough to jumpstart the stock?
+2026-12-17T18:36:58Z,groq,yh-adc55f964b60c24a,NVDA,2026-12-17T17:59:02Z,DOWN,0.7,"Sen. Warren Wants to Hear from Bessent, Rubio on Nvidia"
+2026-12-17T18:36:58Z,groq,yh-2681fa1d8dc6e073,AAPL,2026-12-17T18:06:31Z,NONE,0.9,Jim Cramer: SK Hynix’s Rally “Will Gun the Microns.” Korea Just Handed Micron a Running Start
+2026-12-17T18:36:58Z,groq,yh-2681fa1d8dc6e073,MU,2026-12-17T18:06:31Z,UP,0.75,Jim Cramer: SK Hynix’s Rally “Will Gun the Microns.” Korea Just Handed Micron a Running Start
+2026-12-17T18:36:58Z,groq,yh-196e479105c8e466,DIS,2026-12-17T18:31:10Z,DOWN,0.85,"Rotten 'Avengers: Doomsday' Reviews Lash Walt Disney, AMC Shares"
+2026-12-17T18:36:58Z,groq,yh-fcd3ca5189dcb4d3,MU,2026-12-17T18:34:44Z,UP,0.8,Is Micron's $35B buyback program enough to jumpstart the stock?
+2026-12-17T18:40:04Z,gemini,yh-8bde5195b7394ba9,AMD,2026-12-17T18:29:51Z,NONE,0.0,"IAT Reinsurance, Tied to Billionaire Peter Kellogg, Has 19% of Its $203 Million Stock Portfolio in Amgen"
+2026-12-17T18:40:04Z,gemini,yh-d6cfea09290aa016,CRM,2026-12-17T18:32:35Z,NONE,0.0,Meta Will Give Employees Monthly AI Token Budgets Starting in January
+2026-12-17T18:40:04Z,gemini,yh-d6cfea09290aa016,META,2026-12-17T18:32:35Z,NONE,0.0,Meta Will Give Employees Monthly AI Token Budgets Starting in January
+2026-12-17T18:40:04Z,gemini,yh-d6cfea09290aa016,TSLA,2026-12-17T18:32:35Z,NONE,0.0,Meta Will Give Employees Monthly AI Token Budgets Starting in January
+2026-12-17T18:40:04Z,gemini,yh-6971411e29b57b55,GOOGL,2026-12-17T18:33:21Z,NONE,0.0,"Meta Has 55 Buy Ratings and Just One Sell, and It’s Up 10% in a Month. Here’s What Wall Street Expects"
+2026-12-17T18:40:04Z,gemini,yh-6971411e29b57b55,META,2026-12-17T18:33:21Z,NONE,0.0,"Meta Has 55 Buy Ratings and Just One Sell, and It’s Up 10% in a Month. Here’s What Wall Street Expects"
+2026-12-17T18:40:04Z,gemini,yh-6971411e29b57b55,SNAP,2026-12-17T18:33:21Z,NONE,0.0,"Meta Has 55 Buy Ratings and Just One Sell, and It’s Up 10% in a Month. Here’s What Wall Street Expects"
+2026-12-17T18:40:04Z,groq,yh-8bde5195b7394ba9,AMD,2026-12-17T18:29:51Z,NONE,0.85,"IAT Reinsurance, Tied to Billionaire Peter Kellogg, Has 19% of Its $203 Million Stock Portfolio in Amgen"
+2026-12-17T18:40:04Z,groq,yh-d6cfea09290aa016,CRM,2026-12-17T18:32:35Z,NONE,0.85,Meta Will Give Employees Monthly AI Token Budgets Starting in January
+2026-12-17T18:40:04Z,groq,yh-d6cfea09290aa016,META,2026-12-17T18:32:35Z,NONE,0.7,Meta Will Give Employees Monthly AI Token Budgets Starting in January
+2026-12-17T18:40:04Z,groq,yh-d6cfea09290aa016,TSLA,2026-12-17T18:32:35Z,NONE,0.85,Meta Will Give Employees Monthly AI Token Budgets Starting in January
+2026-12-17T18:40:04Z,groq,yh-6971411e29b57b55,GOOGL,2026-12-17T18:33:21Z,NONE,0.85,"Meta Has 55 Buy Ratings and Just One Sell, and It’s Up 10% in a Month. Here’s What Wall Street Expects"
+2026-12-17T18:40:04Z,groq,yh-6971411e29b57b55,META,2026-12-17T18:33:21Z,UP,0.65,"Meta Has 55 Buy Ratings and Just One Sell, and It’s Up 10% in a Month. Here’s What Wall Street Expects"
+2026-12-17T18:40:04Z,groq,yh-6971411e29b57b55,SNAP,2026-12-17T18:33:21Z,NONE,0.85,"Meta Has 55 Buy Ratings and Just One Sell, and It’s Up 10% in a Month. Here’s What Wall Street Expects"
+2026-12-17T18:46:12Z,gemini,yh-8a0b5818afb4bb29,MU,2026-12-17T18:33:38Z,NONE,0.4,Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings
+2026-12-17T18:46:12Z,gemini,yh-8a0b5818afb4bb29,NVDA,2026-12-17T18:33:38Z,NONE,0.3,Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings
+2026-12-17T18:46:12Z,gemini,yh-8a0b5818afb4bb29,TSLA,2026-12-17T18:33:38Z,NONE,0.3,Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings
+2026-12-17T18:46:12Z,gemini,yh-bfb97ecd253ec928,NVDA,2026-12-17T18:35:02Z,NONE,0.9,What to Expect From Constellation Brands Stock in 2027
+2026-12-17T18:46:12Z,gemini,yh-214eba6d375a5d14,GM,2026-12-17T18:35:02Z,NONE,0.9,MP Materials and USA Rare Earth Both Have Washington's Support. Only One Has a Price Floor at Home.
+2026-12-17T18:46:12Z,gemini,yh-214eba6d375a5d14,NVDA,2026-12-17T18:35:02Z,NONE,0.9,MP Materials and USA Rare Earth Both Have Washington's Support. Only One Has a Price Floor at Home.
+2026-12-17T18:46:12Z,gemini,yh-2165455824973b38,NVDA,2026-12-17T18:43:33Z,NONE,0.6,"Takeaways from Lutnick testimony, economic warning signs on Wall Street"
+2026-12-17T18:46:12Z,groq,yh-8a0b5818afb4bb29,MU,2026-12-17T18:33:38Z,NONE,0.6,Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings
+2026-12-17T18:46:12Z,groq,yh-8a0b5818afb4bb29,NVDA,2026-12-17T18:33:38Z,UP,0.7,Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings
+2026-12-17T18:46:12Z,groq,yh-8a0b5818afb4bb29,TSLA,2026-12-17T18:33:38Z,UP,0.8,Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings
+2026-12-17T18:46:12Z,groq,yh-bfb97ecd253ec928,NVDA,2026-12-17T18:35:02Z,NONE,0.9,What to Expect From Constellation Brands Stock in 2027
+2026-12-17T18:46:12Z,groq,yh-214eba6d375a5d14,GM,2026-12-17T18:35:02Z,NONE,0.9,MP Materials and USA Rare Earth Both Have Washington's Support. Only One Has a Price Floor at Home.
+2026-12-17T18:46:12Z,groq,yh-214eba6d375a5d14,NVDA,2026-12-17T18:35:02Z,NONE,0.9,MP Materials and USA Rare Earth Both Have Washington's Support. Only One Has a Price Floor at Home.
+2026-12-17T18:46:12Z,groq,yh-2165455824973b38,NVDA,2026-12-17T18:43:33Z,NONE,0.8,"Takeaways from Lutnick testimony, economic warning signs on Wall Street"
