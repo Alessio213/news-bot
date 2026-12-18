@@ -3345,9 +3345,23 @@
   "147768328",
   "t:nike implements hiring freeze and travel reductions for fiscal second half",
   "147768333",
-  "t:coinbase discloses security incident at third party identity provider"
+  "t:coinbase discloses security incident at third party identity provider",
+  "yh-db3865cc5afac442",
+  "t:strategists say the ai sell off has gone too far these are the stocks they favor now",
+  "yh-ad4555b5700cee89",
+  "t:anthropic vs palantir which ai software stock is the better buy",
+  "yh-35d07e3bb0370cae",
+  "t:how you might qualify for apple s iphone settlement",
+  "yh-a1c89a7a09a5126e",
+  "t:sector update financial stocks advance friday afternoon",
+  "yh-28907754c986c320",
+  "t:micron faces export control risks favorable supply demand dynamics bofa says",
+  "yh-fc5f99fa1f85d19d",
+  "t:cash app s owner to pay nearly 1b to settle doj money laundering trafficking charges after execs laughed off crime surge",
+  "yh-ebb33df02ca3d87e",
+  "t:bidding war brewing for london listed f 35 supplier"
  ],
- "last_news_check": "2026-12-18T19:04:22Z",
+ "last_news_check": "2026-12-18T19:15:35Z",
  "open_virtual": [
   {
    "day": "2026-12-18",
@@ -3898,6 +3912,17 @@
    "entry_time": "2026-12-18T19:02:48Z",
    "entry_price": 484.91,
    "headline": "Evercore ISI Adjusts Price Target on AppLovin to $600 From $540"
+  },
+  {
+   "day": "2026-12-18",
+   "model": "gemini",
+   "symbol": "XYZ",
+   "label": "DOWN",
+   "confidence": 0.85,
+   "news_id": "yh-fc5f99fa1f85d19d",
+   "entry_time": "2026-12-18T19:10:48Z",
+   "entry_price": 73.14,
+   "headline": "Cash App\u2019s owner to pay nearly $1B to settle DOJ money laundering, trafficking charges \u2013 after execs laughed off crime surge"
   }
  ],
  "last_open_day": "2026-12-18",
@@ -3905,5 +3930,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-18T19:04:22Z"
+ "yahoo_last": "2026-12-18T19:14:04Z"
 }

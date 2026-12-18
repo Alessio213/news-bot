@@ -5792,3 +5792,17 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-18T19:04:22Z,groq,147768310,GM,2026-12-18T19:02:23Z,NONE,0.55,General Motors Scales Back Efforts to Move Supply Chain Away From China
 2026-12-18T19:04:22Z,groq,147768328,NKE,2026-12-18T19:02:36Z,DOWN,0.6,Nike Implements Hiring Freeze and Travel Reductions for Fiscal Second Half
 2026-12-18T19:04:22Z,groq,147768333,COIN,2026-12-18T19:02:46Z,DOWN,0.8,Coinbase Discloses Security Incident at Third-Party Identity Provider
+2026-12-18T19:07:44Z,gemini,yh-db3865cc5afac442,NVDA,2026-12-18T18:55:50Z,NONE,0.5,Strategists Say the AI Sell-Off Has Gone Too Far. These Are the Stocks They Favor Now
+2026-12-18T19:07:44Z,gemini,yh-ad4555b5700cee89,PLTR,2026-12-18T18:56:01Z,NONE,0.5,Anthropic vs. Palantir: Which AI Software Stock Is the Better Buy?
+2026-12-18T19:07:44Z,gemini,yh-35d07e3bb0370cae,AAPL,2026-12-18T18:56:08Z,NONE,0.5,How you might qualify for Apple's iPhone settlement
+2026-12-18T19:07:44Z,gemini,yh-a1c89a7a09a5126e,COIN,2026-12-18T18:57:08Z,NONE,0.5,Sector Update: Financial Stocks Advance Friday Afternoon
+2026-12-18T19:07:44Z,gemini,yh-28907754c986c320,MU,2026-12-18T18:59:14Z,NONE,0.5,"Micron Faces Export Control Risks, Favorable Supply-Demand Dynamics, BofA Says"
+2026-12-18T19:07:44Z,groq,yh-db3865cc5afac442,NVDA,2026-12-18T18:55:50Z,UP,0.7,Strategists Say the AI Sell-Off Has Gone Too Far. These Are the Stocks They Favor Now
+2026-12-18T19:07:44Z,groq,yh-ad4555b5700cee89,PLTR,2026-12-18T18:56:01Z,UP,0.65,Anthropic vs. Palantir: Which AI Software Stock Is the Better Buy?
+2026-12-18T19:07:44Z,groq,yh-35d07e3bb0370cae,AAPL,2026-12-18T18:56:08Z,NONE,0.8,How you might qualify for Apple's iPhone settlement
+2026-12-18T19:07:44Z,groq,yh-a1c89a7a09a5126e,COIN,2026-12-18T18:57:08Z,NONE,0.9,Sector Update: Financial Stocks Advance Friday Afternoon
+2026-12-18T19:07:44Z,groq,yh-28907754c986c320,MU,2026-12-18T18:59:14Z,DOWN,0.75,"Micron Faces Export Control Risks, Favorable Supply-Demand Dynamics, BofA Says"
+2026-12-18T19:10:48Z,gemini,yh-fc5f99fa1f85d19d,XYZ,2026-12-18T18:49:10Z,DOWN,0.85,"Cash App’s owner to pay nearly $1B to settle DOJ money laundering, trafficking charges – after execs laughed off crime surge"
+2026-12-18T19:10:48Z,gemini,yh-ebb33df02ca3d87e,BA,2026-12-18T18:57:59Z,NONE,0.2,Bidding war brewing for London-listed F-35 supplier
+2026-12-18T19:10:48Z,groq,yh-fc5f99fa1f85d19d,XYZ,2026-12-18T18:49:10Z,NONE,0.7,"Cash App’s owner to pay nearly $1B to settle DOJ money laundering, trafficking charges – after execs laughed off crime surge"
+2026-12-18T19:10:48Z,groq,yh-ebb33df02ca3d87e,BA,2026-12-18T18:57:59Z,NONE,0.7,Bidding war brewing for London-listed F-35 supplier
