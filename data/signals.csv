@@ -227,3 +227,63 @@ day,model,symbol,label,confidence,news_id,entry_time,entry_price,exit_time,exit_
 2026-12-17,gemini,AMAT,UP,0.8,yh-d917b6657e5e0534,2026-12-17T19:33:23Z,323.38,2026-12-17T20:35:45Z,323.11,-0.0835,"Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears"
 2026-12-17,groq,PG,UP,0.85,yh-8c0588feff2b86d8,2026-12-17T20:01:15Z,171.65,2026-12-17T20:35:45Z,171.66,0.0058,Here's Where I Think Procter & Gamble Stock Will Be in 5 Years
 2026-12-17,groq,AAPL,UP,0.8,yh-269164ef543f78b8,2026-12-17T20:07:28Z,328.5,2026-12-17T20:35:45Z,328.935,0.1324,"The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High"
+2026-12-18,gemini,MU,DOWN,0.85,yh-1e785f021b940303,2026-12-18T17:58:57Z,795.32,2026-12-18T20:35:38Z,801.72,-0.8047,Micron Stocks Slide 7.92% as a Record Quarter Meets a Thinner Guidance Beat
+2026-12-18,gemini,CCL,UP,0.8,yh-9cea0f2900da59de,2026-12-18T17:58:57Z,31.395,2026-12-18T20:35:38Z,31.675,0.8919,Carnival (CCL) Q4 Net Income Hits Record $3.1B
+2026-12-18,gemini,MSTR,DOWN,0.75,yh-2136978adf18b255,2026-12-18T17:58:57Z,57.94,2026-12-18T20:35:38Z,58.82,-1.5188,Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly
+2026-12-18,groq,COIN,DOWN,0.9,yh-2136978adf18b255,2026-12-18T17:58:57Z,92.715,2026-12-18T20:35:38Z,93.63,-0.9869,Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly
+2026-12-18,groq,CCL,UP,0.9,yh-9cea0f2900da59de,2026-12-18T17:58:57Z,31.395,2026-12-18T20:35:38Z,31.675,0.8919,Carnival (CCL) Q4 Net Income Hits Record $3.1B
+2026-12-18,groq,HOOD,DOWN,0.85,yh-2136978adf18b255,2026-12-18T17:58:57Z,73.375,2026-12-18T20:35:38Z,73.625,-0.3407,Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly
+2026-12-18,groq,MSTR,DOWN,0.85,yh-2136978adf18b255,2026-12-18T17:58:57Z,57.94,2026-12-18T20:35:38Z,58.82,-1.5188,Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly
+2026-12-18,groq,AMD,UP,0.8,yh-3ce6598f947f3594,2026-12-18T17:58:57Z,511.38,2026-12-18T20:35:38Z,511.7,0.0626,Wells Fargo Sets $650 AMD Stock Target on AI Chip Growth
+2026-12-18,groq,IBM,DOWN,0.8,yh-40d3ed9726b56ff7,2026-12-18T17:58:57Z,278.14,2026-12-18T20:35:38Z,279.89,-0.6292,IBM (IBM) Stock May Trade At A Discount After Quantum Revenue Forecast
+2026-12-18,groq,COST,UP,0.8,yh-4ae6ddd408653a65,2026-12-18T17:58:57Z,1038.01,2026-12-18T20:35:38Z,1037.835,-0.0169,Earnings Beat Tests The Costco Stock Case
+2026-12-18,groq,AAL,UP,0.8,yh-96ecbf52fb04a8b9,2026-12-18T17:58:57Z,12.39,2026-12-18T20:35:38Z,12.49,0.8071,"Carnival Rallies As Demand Fuels Record Revenue, Analyst Shifts Airline Ratings"
+2026-12-18,groq,KO,UP,0.75,yh-2eac134798f2e0c5,2026-12-18T17:58:57Z,93.525,2026-12-18T20:35:38Z,93.285,-0.2566,"Coca-Cola, Procter & Gamble Lead Consumer Staples' 2026 Gains, BofA Says"
+2026-12-18,groq,PG,UP,0.75,yh-2eac134798f2e0c5,2026-12-18T17:58:57Z,174.11,2026-12-18T20:35:38Z,174.21,0.0574,"Coca-Cola, Procter & Gamble Lead Consumer Staples' 2026 Gains, BofA Says"
+2026-12-18,groq,PM,UP,0.75,yh-2eac134798f2e0c5,2026-12-18T17:58:57Z,181.67,2026-12-18T20:35:38Z,180.59,-0.5945,"Coca-Cola, Procter & Gamble Lead Consumer Staples' 2026 Gains, BofA Says"
+2026-12-18,groq,CRWD,UP,0.75,yh-f444343901e1d44b,2026-12-18T17:58:57Z,255.41,2026-12-18T20:35:38Z,255.835,0.1664,"AI Spending to Accelerate Cybersecurity Market Growth in 2027, BofA Securities Says"
+2026-12-18,groq,NET,UP,0.75,yh-f444343901e1d44b,2026-12-18T17:58:57Z,376.93,2026-12-18T20:35:38Z,372.53,-1.1673,"AI Spending to Accelerate Cybersecurity Market Growth in 2027, BofA Securities Says"
+2026-12-18,groq,PANW,UP,0.75,yh-f444343901e1d44b,2026-12-18T17:58:57Z,488.24,2026-12-18T20:35:38Z,486.86,-0.2826,"AI Spending to Accelerate Cybersecurity Market Growth in 2027, BofA Securities Says"
+2026-12-18,groq,NKE,DOWN,0.75,yh-1d54c3aad4e12191,2026-12-18T17:58:57Z,32.48,2026-12-18T20:35:38Z,32.235,0.7543,"Nike to freeze hiring and cut travel as sales decline persists, Bloomberg reports"
+2026-12-18,groq,JNJ,DOWN,0.7,yh-8cb27d2ff477e786,2026-12-18T17:58:57Z,254.785,2026-12-18T20:35:38Z,255.3,-0.2021,"Nanobiotix Sinks 38% as J&J-Run Phase 3 Slips to 2028, Pushing Back “A Key Validation”"
+2026-12-18,groq,DIS,DOWN,0.7,yh-f380126c3938e0d8,2026-12-18T17:58:57Z,129.29,2026-12-18T20:35:38Z,129.05,0.1856,Disney Shares Slide As Avengers: Doomsday Gets Marvel's Worst Reviews. But It's On Track To Break A Box Office Record.
+2026-12-18,groq,AMZN,UP,0.7,yh-73afcfc660be2efd,2026-12-18T17:58:57Z,265.72,2026-12-18T20:35:38Z,264.925,-0.2992,The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility
+2026-12-18,groq,MSFT,UP,0.7,yh-9f6993ebdcf393d3,2026-12-18T17:58:57Z,448.405,2026-12-18T20:35:38Z,452.91,1.0047,Microsoft Stock Named Top Large-Cap Pick For 2027
+2026-12-18,gemini,PANW,UP,0.85,yh-afce984ece2bae0d,2026-12-18T18:03:17Z,486.155,2026-12-18T20:35:38Z,486.86,0.145,Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target
+2026-12-18,gemini,CRWD,UP,0.85,yh-79bcc1e59404a688,2026-12-18T18:03:17Z,255.11,2026-12-18T20:35:38Z,255.835,0.2842,CrowdStrike Stocks Jump 8.67% as Wells Fargo Names Cybersecurity a 2027 Winner
+2026-12-18,groq,ZS,UP,0.88,yh-45256c8197d64ace,2026-12-18T18:03:17Z,284.94,2026-12-18T20:35:38Z,285.0,0.0211,"Zscaler Stocks Jump 8.63%, Tracking CrowdStrike Under Their Merger Deal"
+2026-12-18,groq,MU,DOWN,0.75,yh-e85fc2c82e5e2663,2026-12-18T18:03:17Z,797.095,2026-12-18T20:35:38Z,801.72,-0.5802,Jim Cramer: Micron Is “Being Punished” for Calling Its Buyback Opportunistic. It Has $52 Billion Left to Change That
+2026-12-18,groq,NVDA,DOWN,0.75,yh-11d34eef9ce2d633,2026-12-18T18:03:17Z,139.045,2026-12-18T20:35:38Z,140.1,-0.7587,Nvidia Stocks Move Lower as Cloud Partners Face Tougher Export Checks
+2026-12-18,gemini,NFLX,UP,0.8,yh-3b586a2e3dcde1f0,2026-12-18T18:13:41Z,61.85,2026-12-18T20:35:38Z,61.665,-0.2991,Netflix Stocks Rise After FIFA Confirms Its $3.8 Billion World Cup Win
+2026-12-18,gemini,NKE,DOWN,0.8,yh-aad4e0fe0871ba97,2026-12-18T18:13:41Z,32.355,2026-12-18T20:35:38Z,32.235,0.3709,Nike Stocks Fall 4.73% as Greater China Sales Sink 29%
+2026-12-18,gemini,LLY,DOWN,0.75,yh-f1ac60f46d6474f9,2026-12-18T18:13:41Z,1314.27,2026-12-18T20:35:38Z,1317.22,-0.2245,Eli Lilly Stocks Fall 2.26% as Novo's Glemway Approval Opens a New Obesity Front
+2026-12-18,groq,NFLX,UP,0.85,yh-3b586a2e3dcde1f0,2026-12-18T18:13:41Z,61.85,2026-12-18T20:35:38Z,61.665,-0.2991,Netflix Stocks Rise After FIFA Confirms Its $3.8 Billion World Cup Win
+2026-12-18,groq,XOM,UP,0.8,yh-47d281de3255871a,2026-12-18T18:13:41Z,153.4,2026-12-18T20:35:38Z,153.66,0.1695,Exxon Stock Rises on a $14.5 Billion LNG Bet
+2026-12-18,groq,LLY,DOWN,0.8,yh-f1ac60f46d6474f9,2026-12-18T18:13:41Z,1314.27,2026-12-18T20:35:38Z,1317.22,-0.2245,Eli Lilly Stocks Fall 2.26% as Novo's Glemway Approval Opens a New Obesity Front
+2026-12-18,groq,AAPL,DOWN,0.8,yh-6d756d1c6aa75b45,2026-12-18T18:13:41Z,337.24,2026-12-18T20:35:38Z,337.22,0.0059,MoffettNathanson Flags Growing Risks for Apple Stock in 2027
+2026-12-18,groq,RIVN,UP,0.75,yh-829cfca3008f7b9e,2026-12-18T18:13:41Z,12.49,2026-12-18T20:35:38Z,12.535,0.3603,Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?
+2026-12-18,groq,ABBV,UP,0.8,yh-3e402281154d8086,2026-12-18T18:33:04Z,285.38,2026-12-18T20:35:38Z,285.36,-0.007,AbbVie (ABBV) Reports Positive Phase 3 Results In Hidradenitis Suppurativa
+2026-12-18,gemini,ARM,DOWN,0.7,yh-52427245bef789e4,2026-12-18T18:36:18Z,194.41,2026-12-18T20:35:38Z,194.26,0.0772,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
+2026-12-18,gemini,UBER,UP,0.7,yh-178cd8f2b2dbd91c,2026-12-18T18:36:18Z,59.7,2026-12-18T20:35:38Z,59.95,0.4188,Darden Stocks Jump 5.22% as Sales Beat and Olive Garden Heads to Uber Eats
+2026-12-18,gemini,INTC,DOWN,0.7,yh-56ceb968b144f703,2026-12-18T18:36:18Z,58.305,2026-12-18T20:35:38Z,58.19,0.1972,Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness
+2026-12-18,gemini,TSLA,UP,0.7,yh-abd0e2755489d5c3,2026-12-18T18:36:18Z,389.06,2026-12-18T20:35:38Z,389.49,0.1105,Tesla Stocks Rise 2.82% as Seaport Lifts Its Target to $483
+2026-12-18,gemini,AMZN,DOWN,0.7,yh-ea7f68b06fe65172,2026-12-18T18:36:18Z,265.9,2026-12-18T20:35:38Z,264.925,0.3667,"Amazon Warns of 5,000 Jobs at Risk as New York Approves Delivery Protection Act"
+2026-12-18,groq,TSLA,UP,0.9,yh-abd0e2755489d5c3,2026-12-18T18:36:18Z,389.06,2026-12-18T20:35:38Z,389.49,0.1105,Tesla Stocks Rise 2.82% as Seaport Lifts Its Target to $483
+2026-12-18,groq,ARM,DOWN,0.85,yh-52427245bef789e4,2026-12-18T18:36:18Z,194.41,2026-12-18T20:35:38Z,194.26,0.0772,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
+2026-12-18,groq,INTC,DOWN,0.85,yh-56ceb968b144f703,2026-12-18T18:36:18Z,58.305,2026-12-18T20:35:38Z,58.19,0.1972,Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness
+2026-12-18,groq,META,DOWN,0.8,yh-1575a6ff66de155f,2026-12-18T18:36:18Z,713.89,2026-12-18T20:35:38Z,713.72,0.0238,Meta Loses UK Court Fight Over 10% Revenue Penalty Rules
+2026-12-18,groq,AVGO,UP,0.75,yh-2dda4597b0d48dfb,2026-12-18T18:36:18Z,389.755,2026-12-18T20:35:38Z,390.485,0.1873,Broadcom CEO Delivers Fresh Challenge to Nvidia as Custom AI Chips Gain Ground
+2026-12-18,gemini,NVDA,UP,0.75,yh-11ed89c44ce3428b,2026-12-18T18:39:39Z,138.89,2026-12-18T20:35:38Z,140.1,0.8712,"Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points"
+2026-12-18,groq,NIO,DOWN,0.8,yh-2b5268572eb9b892,2026-12-18T18:42:44Z,2.67,2026-12-18T20:35:38Z,2.675,-0.1873,"Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars"
+2026-12-18,gemini,DIS,UP,0.7,yh-668233c7cb242846,2026-12-18T18:55:05Z,129.27,2026-12-18T20:35:38Z,129.05,-0.1702,Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout
+2026-12-18,groq,APP,UP,0.78,147767080,2026-12-18T19:02:48Z,484.91,2026-12-18T20:35:38Z,493.805,1.8344,Evercore ISI Adjusts Price Target on AppLovin to $600 From $540
+2026-12-18,gemini,XYZ,DOWN,0.85,yh-fc5f99fa1f85d19d,2026-12-18T19:10:48Z,73.14,2026-12-18T20:35:38Z,73.52,-0.5196,"Cash App’s owner to pay nearly $1B to settle DOJ money laundering, trafficking charges – after execs laughed off crime surge"
+2026-12-18,groq,ORCL,UP,0.7,yh-6ecbddfb4c0ebbb9,2026-12-18T19:20:20Z,120.23,2026-12-18T20:35:38Z,120.805,0.4783,Energy Transfer Stock: Regulators Approve Its Pipeline for Oracle’s Data Center
+2026-12-18,groq,MRVL,UP,0.7,yh-b9b62a5eca303e40,2026-12-18T19:26:39Z,173.87,2026-12-18T20:35:38Z,173.25,-0.3566,How Could Marvell Technology (MRVL) New AEC Line Reshape AI Data Center Links?
+2026-12-18,groq,PEP,DOWN,0.75,147841978,2026-12-18T20:02:17Z,139.22,2026-12-18T20:35:38Z,139.28,-0.0431,BTIG Downgrades PepsiCo to Neutral
+2026-12-18,groq,LIN,UP,0.7,147841971,2026-12-18T20:02:17Z,496.315,2026-12-18T20:35:38Z,496.21,-0.0212,Citigroup Analyst Maintains Bullish Rating on Linde
+2026-12-18,groq,PYPL,DOWN,0.72,yh-7ab8a21f5c1d4587,2026-12-18T20:03:54Z,55.455,2026-12-18T20:35:38Z,55.425,0.0541,"Greenlight Sold Every PayPal Share and Opened an $82 Million Century Aluminum Stake, a 13F From Billionaire David Einhorn’s Fund Shows"
+2026-12-18,groq,GOOGL,UP,0.7,yh-c72cb295087bd248,2026-12-18T20:16:09Z,283.07,2026-12-18T20:35:38Z,282.88,-0.0671,Musk Praises Google’s “Very Impressive Model Production Line.” Alphabet Is Shipping Cheaper Models Fast
+2026-12-18,gemini,IONQ,UP,0.7,yh-ce8ac310f7e90d57,2026-12-18T20:19:19Z,36.4,2026-12-18T20:35:38Z,36.365,-0.0962,"IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech"
+2026-12-18,groq,IONQ,UP,0.9,yh-ce8ac310f7e90d57,2026-12-18T20:19:19Z,36.4,2026-12-18T20:35:38Z,36.365,-0.0962,"IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech"
+2026-12-18,groq,TSM,UP,0.8,yh-df392e7c55cca6dc,2026-12-18T20:19:19Z,356.395,2026-12-18T20:35:38Z,356.27,-0.0351,"America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion"

@@ -5968,3 +5968,13 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-18T20:29:21Z,gemini,yh-97a2dc22f17b4157,GOOGL,2026-12-18T20:26:00Z,NONE,0.0,"Renting, Buying, EMI or Second-Hand: The 2026 Cost of a 43-Inch Smart TV for a Bangalore Tenant on an 11-Month Project Posting, as Rentomojo Lists It at ₹1,024 a Month on an 11-Month Plan"
 2026-12-18T20:29:21Z,groq,yh-718b8caf205e667a,NVDA,2026-12-18T20:19:57Z,NONE,0.8,Hive CEO says efficient machines keep mining margin near 18%
 2026-12-18T20:29:21Z,groq,yh-97a2dc22f17b4157,GOOGL,2026-12-18T20:26:00Z,NONE,0.9,"Renting, Buying, EMI or Second-Hand: The 2026 Cost of a 43-Inch Smart TV for a Bangalore Tenant on an 11-Month Project Posting, as Rentomojo Lists It at ₹1,024 a Month on an 11-Month Plan"
+2026-12-18T20:32:31Z,gemini,yh-18643d06bbf94c3c,META,2026-12-18T20:07:27Z,NONE,0.1,Meta (META) Stock Looks Cheap Based On Future Cash Flow
+2026-12-18T20:32:31Z,gemini,yh-bc895a84a9de95d7,UNH,2026-12-18T20:07:58Z,NONE,0.1,What Does UnitedHealth Group (UNH) Pharmacy Reshuffle Say About Its Growth Plans?
+2026-12-18T20:32:31Z,gemini,yh-1093c33451ae3eb8,META,2026-12-18T20:09:10Z,NONE,0.1,What Does PayPal Holdings (PYPL) Hiring A New Product Chief Mean?
+2026-12-18T20:32:31Z,gemini,yh-1093c33451ae3eb8,PYPL,2026-12-18T20:09:10Z,NONE,0.1,What Does PayPal Holdings (PYPL) Hiring A New Product Chief Mean?
+2026-12-18T20:32:31Z,gemini,yh-1093c33451ae3eb8,SOFI,2026-12-18T20:09:10Z,NONE,0.1,What Does PayPal Holdings (PYPL) Hiring A New Product Chief Mean?
+2026-12-18T20:32:31Z,groq,yh-18643d06bbf94c3c,META,2026-12-18T20:07:27Z,UP,0.7,Meta (META) Stock Looks Cheap Based On Future Cash Flow
+2026-12-18T20:32:31Z,groq,yh-bc895a84a9de95d7,UNH,2026-12-18T20:07:58Z,NONE,0.6,What Does UnitedHealth Group (UNH) Pharmacy Reshuffle Say About Its Growth Plans?
+2026-12-18T20:32:31Z,groq,yh-1093c33451ae3eb8,META,2026-12-18T20:09:10Z,NONE,0.9,What Does PayPal Holdings (PYPL) Hiring A New Product Chief Mean?
+2026-12-18T20:32:31Z,groq,yh-1093c33451ae3eb8,PYPL,2026-12-18T20:09:10Z,UP,0.65,What Does PayPal Holdings (PYPL) Hiring A New Product Chief Mean?
+2026-12-18T20:32:31Z,groq,yh-1093c33451ae3eb8,SOFI,2026-12-18T20:09:10Z,NONE,0.9,What Does PayPal Holdings (PYPL) Hiring A New Product Chief Mean?

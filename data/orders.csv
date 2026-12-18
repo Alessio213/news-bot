@@ -57,3 +57,4 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-18T18:13:41Z,open,gemini,LLY,sell,3,1314.27,0.75,yh-f1ac60f46d6474f9,ok,Eli Lilly Stocks Fall 2.26% as Novo's Glemway Approval Opens a New Obesity Front
 2026-12-18T18:36:18Z,open,gemini,ARM,sell,25,194.41,0.7,yh-52427245bef789e4,ok,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
 2026-12-18T18:36:18Z,open,gemini,UBER,buy,83,59.7,0.7,yh-178cd8f2b2dbd91c,ok,Darden Stocks Jump 5.22% as Sales Beat and Olive Garden Heads to Uber Eats
+2026-12-18T20:35:38Z,close_all,,"ARM,CCL,CRWD,LLY,MSTR,MU,NFLX,NKE,PANW,UBER",,,,,,ok,10 posizioni
