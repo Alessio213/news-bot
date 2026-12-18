@@ -5856,3 +5856,27 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-18T19:51:27Z,groq,yh-648ea469e9d308ea,WFC,2026-12-18T19:33:31Z,NONE,0.9,"Why $250,000 Arriving All at Once at 67 Needs a Different Plan Than a Paycheck, and the 3 ETFs That Fit It"
 2026-12-18T19:51:27Z,groq,yh-551e01ac08d3f0dd,JPM,2026-12-18T19:37:02Z,NONE,0.9,Why Anthropic Stock Is Up Again
 2026-12-18T19:51:27Z,groq,yh-551e01ac08d3f0dd,NVDA,2026-12-18T19:37:02Z,NONE,0.9,Why Anthropic Stock Is Up Again
+2026-12-18T20:02:17Z,gemini,147841968,AMZN,2026-12-18T20:01:19Z,UP,0.6,Amazon Partners with Zipline for Drone Delivery
+2026-12-18T20:02:17Z,gemini,147841969,UNH,2026-12-18T20:01:21Z,NONE,0.8,Family of Late UnitedHealthcare CEO Brian Thompson Speaks at Sentencing Hearing
+2026-12-18T20:02:17Z,gemini,147841970,BAC,2026-12-18T20:01:31Z,NONE,0.7,BofA Securities Analysts Comment on Post-Quantum Cryptography Transition
+2026-12-18T20:02:17Z,gemini,147841971,LIN,2026-12-18T20:01:45Z,UP,0.6,Citigroup Analyst Maintains Bullish Rating on Linde
+2026-12-18T20:02:17Z,gemini,147841973,NET,2026-12-18T20:01:54Z,UP,0.6,Citi Maintains Buy Rating and $450 Price Target for Cloudflare
+2026-12-18T20:02:17Z,gemini,147841976,CVX,2026-12-18T20:01:56Z,NONE,0.5,Hess Midstream to Rebrand as Rockcrest Infrastructure Following Chevron Acquisition
+2026-12-18T20:02:17Z,gemini,147841978,PEP,2026-12-18T20:02:00Z,DOWN,0.6,BTIG Downgrades PepsiCo to Neutral
+2026-12-18T20:02:17Z,groq,147841968,AMZN,2026-12-18T20:01:19Z,UP,0.55,Amazon Partners with Zipline for Drone Delivery
+2026-12-18T20:02:17Z,groq,147841969,UNH,2026-12-18T20:01:21Z,NONE,0.9,Family of Late UnitedHealthcare CEO Brian Thompson Speaks at Sentencing Hearing
+2026-12-18T20:02:17Z,groq,147841970,BAC,2026-12-18T20:01:31Z,NONE,0.85,BofA Securities Analysts Comment on Post-Quantum Cryptography Transition
+2026-12-18T20:02:17Z,groq,147841971,LIN,2026-12-18T20:01:45Z,UP,0.7,Citigroup Analyst Maintains Bullish Rating on Linde
+2026-12-18T20:02:17Z,groq,147841973,NET,2026-12-18T20:01:54Z,UP,0.7,Citi Maintains Buy Rating and $450 Price Target for Cloudflare
+2026-12-18T20:02:17Z,groq,147841976,CVX,2026-12-18T20:01:56Z,NONE,0.8,Hess Midstream to Rebrand as Rockcrest Infrastructure Following Chevron Acquisition
+2026-12-18T20:02:17Z,groq,147841978,PEP,2026-12-18T20:02:00Z,DOWN,0.75,BTIG Downgrades PepsiCo to Neutral
+2026-12-18T20:03:54Z,gemini,yh-7ab8a21f5c1d4587,PYPL,2026-12-18T19:39:10Z,DOWN,0.6,"Greenlight Sold Every PayPal Share and Opened an $82 Million Century Aluminum Stake, a 13F From Billionaire David Einhorn’s Fund Shows"
+2026-12-18T20:03:54Z,gemini,yh-cf75d083f6bf6b06,MA,2026-12-18T19:47:17Z,NONE,0.8,Credit Card Delinquencies Are Falling but These 3 Lender Dividend Stocks Have Gotten Cheaper
+2026-12-18T20:03:54Z,gemini,yh-cf75d083f6bf6b06,V,2026-12-18T19:47:17Z,NONE,0.8,Credit Card Delinquencies Are Falling but These 3 Lender Dividend Stocks Have Gotten Cheaper
+2026-12-18T20:03:54Z,groq,yh-7ab8a21f5c1d4587,PYPL,2026-12-18T19:39:10Z,DOWN,0.72,"Greenlight Sold Every PayPal Share and Opened an $82 Million Century Aluminum Stake, a 13F From Billionaire David Einhorn’s Fund Shows"
+2026-12-18T20:03:54Z,groq,yh-cf75d083f6bf6b06,MA,2026-12-18T19:47:17Z,NONE,0.92,Credit Card Delinquencies Are Falling but These 3 Lender Dividend Stocks Have Gotten Cheaper
+2026-12-18T20:03:54Z,groq,yh-cf75d083f6bf6b06,V,2026-12-18T19:47:17Z,NONE,0.92,Credit Card Delinquencies Are Falling but These 3 Lender Dividend Stocks Have Gotten Cheaper
+2026-12-18T20:06:58Z,gemini,yh-4a3ec9caf640dca1,AVGO,2026-12-18T19:50:51Z,NONE,0.0,What Explains The Move In Broadcom Stock?
+2026-12-18T20:06:58Z,gemini,yh-4a3ec9caf640dca1,NVDA,2026-12-18T19:50:51Z,NONE,0.0,What Explains The Move In Broadcom Stock?
+2026-12-18T20:06:58Z,groq,yh-4a3ec9caf640dca1,AVGO,2026-12-18T19:50:51Z,NONE,0.6,What Explains The Move In Broadcom Stock?
+2026-12-18T20:06:58Z,groq,yh-4a3ec9caf640dca1,NVDA,2026-12-18T19:50:51Z,NONE,0.6,What Explains The Move In Broadcom Stock?

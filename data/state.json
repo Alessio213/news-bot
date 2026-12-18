@@ -3401,9 +3401,29 @@
   "yh-648ea469e9d308ea",
   "t:why 250 000 arriving all at once at 67 needs a different plan than a paycheck and the 3 etfs that fit it",
   "yh-551e01ac08d3f0dd",
-  "t:why anthropic stock is up again"
+  "t:why anthropic stock is up again",
+  "147841968",
+  "t:amazon partners with zipline for drone delivery",
+  "147841969",
+  "t:family of late unitedhealthcare ceo brian thompson speaks at sentencing hearing",
+  "147841970",
+  "t:bofa securities analysts comment on post quantum cryptography transition",
+  "147841971",
+  "t:citigroup analyst maintains bullish rating on linde",
+  "147841973",
+  "t:citi maintains buy rating and 450 price target for cloudflare",
+  "147841976",
+  "t:hess midstream to rebrand as rockcrest infrastructure following chevron acquisition",
+  "147841978",
+  "t:btig downgrades pepsico to neutral",
+  "yh-7ab8a21f5c1d4587",
+  "t:greenlight sold every paypal share and opened an 82 million century aluminum stake a 13f from billionaire david einhorn s fund shows",
+  "yh-cf75d083f6bf6b06",
+  "t:credit card delinquencies are falling but these 3 lender dividend stocks have gotten cheaper",
+  "yh-4a3ec9caf640dca1",
+  "t:what explains the move in broadcom stock"
  ],
- "last_news_check": "2026-12-18T19:59:14Z",
+ "last_news_check": "2026-12-18T20:10:01Z",
  "open_virtual": [
   {
    "day": "2026-12-18",
@@ -3987,6 +4007,39 @@
    "entry_time": "2026-12-18T19:26:39Z",
    "entry_price": 173.87,
    "headline": "How Could Marvell Technology (MRVL) New AEC Line Reshape AI Data Center Links?"
+  },
+  {
+   "day": "2026-12-18",
+   "model": "groq",
+   "symbol": "PEP",
+   "label": "DOWN",
+   "confidence": 0.75,
+   "news_id": 147841978,
+   "entry_time": "2026-12-18T20:02:17Z",
+   "entry_price": 139.22,
+   "headline": "BTIG Downgrades PepsiCo to Neutral"
+  },
+  {
+   "day": "2026-12-18",
+   "model": "groq",
+   "symbol": "LIN",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": 147841971,
+   "entry_time": "2026-12-18T20:02:17Z",
+   "entry_price": 496.315,
+   "headline": "Citigroup Analyst Maintains Bullish Rating on Linde"
+  },
+  {
+   "day": "2026-12-18",
+   "model": "groq",
+   "symbol": "PYPL",
+   "label": "DOWN",
+   "confidence": 0.72,
+   "news_id": "yh-7ab8a21f5c1d4587",
+   "entry_time": "2026-12-18T20:03:54Z",
+   "entry_price": 55.455,
+   "headline": "Greenlight Sold Every PayPal Share and Opened an $82 Million Century Aluminum Stake, a 13F From Billionaire David Einhorn\u2019s Fund Shows"
   }
  ],
  "last_open_day": "2026-12-18",
@@ -3994,5 +4047,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-18T19:57:42Z"
+ "yahoo_last": "2026-12-18T20:10:01Z"
 }
