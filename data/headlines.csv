@@ -5632,3 +5632,31 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-18T18:19:57Z,groq,yh-835c3f2d3de652c2,PANW,2026-12-18T18:09:09Z,NONE,0.9,"Three Stocks Trade In Buy Zones, Including One You Probably Missed"
 2026-12-18T18:19:57Z,groq,yh-7193154f23f2fe91,MSFT,2026-12-18T18:13:58Z,NONE,0.8,"Microsoft’s $9.7B AI Partner Clears a Texas Power Hurdle, but It Still Needs to Find $6B"
 2026-12-18T18:19:57Z,groq,yh-333c9a4d8e4a40b1,GOOGL,2026-12-18T18:15:42Z,NONE,0.85,Could Anthropic set the pace for consolidating AI revenue?
+2026-12-18T18:23:21Z,gemini,yh-6094e969b6485783,JNJ,2026-12-18T18:07:27Z,NONE,0.0,"If You Sell a Small Business for $1 Million at 64, This Is Roughly What the Proceeds Can Pay You Each Month in Dividends"
+2026-12-18T18:23:21Z,gemini,yh-6094e969b6485783,KO,2026-12-18T18:07:27Z,NONE,0.0,"If You Sell a Small Business for $1 Million at 64, This Is Roughly What the Proceeds Can Pay You Each Month in Dividends"
+2026-12-18T18:23:21Z,gemini,yh-6094e969b6485783,PG,2026-12-18T18:07:27Z,NONE,0.0,"If You Sell a Small Business for $1 Million at 64, This Is Roughly What the Proceeds Can Pay You Each Month in Dividends"
+2026-12-18T18:23:21Z,gemini,yh-6094e969b6485783,XOM,2026-12-18T18:07:27Z,NONE,0.0,"If You Sell a Small Business for $1 Million at 64, This Is Roughly What the Proceeds Can Pay You Each Month in Dividends"
+2026-12-18T18:23:21Z,groq,yh-6094e969b6485783,JNJ,2026-12-18T18:07:27Z,NONE,0.9,"If You Sell a Small Business for $1 Million at 64, This Is Roughly What the Proceeds Can Pay You Each Month in Dividends"
+2026-12-18T18:23:21Z,groq,yh-6094e969b6485783,KO,2026-12-18T18:07:27Z,NONE,0.9,"If You Sell a Small Business for $1 Million at 64, This Is Roughly What the Proceeds Can Pay You Each Month in Dividends"
+2026-12-18T18:23:21Z,groq,yh-6094e969b6485783,PG,2026-12-18T18:07:27Z,NONE,0.9,"If You Sell a Small Business for $1 Million at 64, This Is Roughly What the Proceeds Can Pay You Each Month in Dividends"
+2026-12-18T18:23:21Z,groq,yh-6094e969b6485783,XOM,2026-12-18T18:07:27Z,NONE,0.9,"If You Sell a Small Business for $1 Million at 64, This Is Roughly What the Proceeds Can Pay You Each Month in Dividends"
+2026-12-18T18:26:26Z,gemini,yh-800807418395c29f,NVDA,2026-12-18T17:45:53Z,NONE,0.5,Jensen Safe as Nvidia CEO After Lutnick Testimony: Ives
+2026-12-18T18:26:26Z,gemini,yh-4fb8e60cef1c4930,ORCL,2026-12-18T17:54:31Z,NONE,0.5,Musk Says Grok 4.8 Is “Not Yet a Leading Model.” SpaceX’s AI Story Now Rides on Grok 3.6T
+2026-12-18T18:26:26Z,gemini,yh-9df71610788b2ae3,WMT,2026-12-18T18:20:13Z,NONE,0.5,"Your Bank Knows What You Bought, Here Come The Ads"
+2026-12-18T18:26:26Z,groq,yh-800807418395c29f,NVDA,2026-12-18T17:45:53Z,DOWN,0.6,Jensen Safe as Nvidia CEO After Lutnick Testimony: Ives
+2026-12-18T18:26:26Z,groq,yh-4fb8e60cef1c4930,ORCL,2026-12-18T17:54:31Z,NONE,0.9,Musk Says Grok 4.8 Is “Not Yet a Leading Model.” SpaceX’s AI Story Now Rides on Grok 3.6T
+2026-12-18T18:26:26Z,groq,yh-9df71610788b2ae3,WMT,2026-12-18T18:20:13Z,NONE,0.9,"Your Bank Knows What You Bought, Here Come The Ads"
+2026-12-18T18:29:35Z,gemini,yh-6ac6c11df59681a4,GOOGL,2026-12-18T18:08:23Z,NONE,0.1,Reddit (RDDT) Valuation Back In Focus As Google Data Deal Nears Final 120 Days
+2026-12-18T18:29:35Z,gemini,yh-d6a92a82d42ed618,GOOGL,2026-12-18T18:17:00Z,NONE,0.0,"Uber's record losing streak is over, but the threat remains"
+2026-12-18T18:29:35Z,gemini,yh-d6a92a82d42ed618,TSLA,2026-12-18T18:17:00Z,NONE,0.0,"Uber's record losing streak is over, but the threat remains"
+2026-12-18T18:29:35Z,gemini,yh-4accafa57391ff60,IBM,2026-12-18T18:21:19Z,NONE,0.0,Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)
+2026-12-18T18:29:35Z,gemini,yh-4accafa57391ff60,MU,2026-12-18T18:21:19Z,DOWN,0.6,Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)
+2026-12-18T18:29:35Z,gemini,yh-4accafa57391ff60,NKE,2026-12-18T18:21:19Z,NONE,0.0,Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)
+2026-12-18T18:29:35Z,gemini,yh-4accafa57391ff60,PLTR,2026-12-18T18:21:19Z,NONE,0.0,Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)
+2026-12-18T18:29:35Z,groq,yh-6ac6c11df59681a4,GOOGL,2026-12-18T18:08:23Z,NONE,0.6,Reddit (RDDT) Valuation Back In Focus As Google Data Deal Nears Final 120 Days
+2026-12-18T18:29:35Z,groq,yh-d6a92a82d42ed618,GOOGL,2026-12-18T18:17:00Z,NONE,0.9,"Uber's record losing streak is over, but the threat remains"
+2026-12-18T18:29:35Z,groq,yh-d6a92a82d42ed618,TSLA,2026-12-18T18:17:00Z,NONE,0.9,"Uber's record losing streak is over, but the threat remains"
+2026-12-18T18:29:35Z,groq,yh-4accafa57391ff60,IBM,2026-12-18T18:21:19Z,NONE,0.9,Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)
+2026-12-18T18:29:35Z,groq,yh-4accafa57391ff60,MU,2026-12-18T18:21:19Z,DOWN,0.85,Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)
+2026-12-18T18:29:35Z,groq,yh-4accafa57391ff60,NKE,2026-12-18T18:21:19Z,NONE,0.9,Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)
+2026-12-18T18:29:35Z,groq,yh-4accafa57391ff60,PLTR,2026-12-18T18:21:19Z,NONE,0.9,Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)
