@@ -5758,3 +5758,37 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-18T18:45:51Z,groq,yh-73c1125ef1ebcd15,HOOD,2026-12-18T18:43:06Z,NONE,0.9,The privacy toggle for onchain finance
 2026-12-18T18:48:56Z,gemini,yh-924a59222c6a4893,NKE,2026-12-18T18:46:44Z,NONE,0.8,How Nike lost its edge — and its customers
 2026-12-18T18:48:56Z,groq,yh-924a59222c6a4893,NKE,2026-12-18T18:46:44Z,DOWN,0.85,How Nike lost its edge — and its customers
+2026-12-18T18:55:05Z,gemini,yh-27926cb2127534ae,MU,2026-12-18T18:44:01Z,NONE,0.3,Why SanDisk Keeps Falling
+2026-12-18T18:55:05Z,gemini,yh-668233c7cb242846,DIS,2026-12-18T18:47:17Z,UP,0.7,Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout
+2026-12-18T18:55:05Z,gemini,yh-668233c7cb242846,NFLX,2026-12-18T18:47:17Z,NONE,0.8,Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout
+2026-12-18T18:55:05Z,groq,yh-27926cb2127534ae,MU,2026-12-18T18:44:01Z,NONE,0.4,Why SanDisk Keeps Falling
+2026-12-18T18:55:05Z,groq,yh-668233c7cb242846,DIS,2026-12-18T18:47:17Z,UP,0.7,Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout
+2026-12-18T18:55:05Z,groq,yh-668233c7cb242846,NFLX,2026-12-18T18:47:17Z,NONE,0.9,Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout
+2026-12-18T19:02:48Z,gemini,147767072,DIS,2026-12-18T19:01:49Z,UP,0.6,Disney China and Shanghai Disney Resort Partner with Ant Group for Digital Payments
+2026-12-18T19:02:48Z,gemini,147767075,RIVN,2026-12-18T19:01:50Z,NONE,0.4,HedFleet Unveils R2PD Adventure Patrol Vehicle Based on Rivian R2
+2026-12-18T19:02:48Z,gemini,147767080,APP,2026-12-18T19:01:53Z,UP,0.65,Evercore ISI Adjusts Price Target on AppLovin to $600 From $540
+2026-12-18T19:02:48Z,gemini,147767081,SOFI,2026-12-18T19:01:54Z,UP,0.55,SoFi Technologies Announces Strategic Partnership with EDX Markets
+2026-12-18T19:02:48Z,gemini,147767082,CCL,2026-12-18T19:01:55Z,NONE,0.4,Carnival Corporation Announces Executive Leadership Transitions
+2026-12-18T19:02:48Z,gemini,147767085,CCL,2026-12-18T19:01:55Z,UP,0.75,Carnival Corporation Reports Fourth Quarter and Full Year 2026 Financial Results
+2026-12-18T19:02:48Z,groq,147767072,DIS,2026-12-18T19:01:49Z,UP,0.65,Disney China and Shanghai Disney Resort Partner with Ant Group for Digital Payments
+2026-12-18T19:02:48Z,groq,147767075,RIVN,2026-12-18T19:01:50Z,NONE,0.75,HedFleet Unveils R2PD Adventure Patrol Vehicle Based on Rivian R2
+2026-12-18T19:02:48Z,groq,147767080,APP,2026-12-18T19:01:53Z,UP,0.78,Evercore ISI Adjusts Price Target on AppLovin to $600 From $540
+2026-12-18T19:02:48Z,groq,147767081,SOFI,2026-12-18T19:01:54Z,UP,0.62,SoFi Technologies Announces Strategic Partnership with EDX Markets
+2026-12-18T19:02:48Z,groq,147767082,CCL,2026-12-18T19:01:55Z,NONE,0.85,Carnival Corporation Announces Executive Leadership Transitions
+2026-12-18T19:02:48Z,groq,147767085,CCL,2026-12-18T19:01:55Z,UP,0.82,Carnival Corporation Reports Fourth Quarter and Full Year 2026 Financial Results
+2026-12-18T19:04:22Z,gemini,147768256,NET,2026-12-18T19:02:01Z,NONE,0.5,Cloudflare CEO Matthew Prince Discusses AI Cybersecurity Risks
+2026-12-18T19:04:22Z,gemini,147768257,NET,2026-12-18T19:02:01Z,UP,0.65,BofA Securities Reaffirms Buy Rating on Cloudflare Amid Cybersecurity Sector Outlook
+2026-12-18T19:04:22Z,gemini,147768274,CRWD,2026-12-18T19:02:09Z,UP,0.6,Wells Fargo Adjusts Price Target on CrowdStrike Holdings to $280 From $265
+2026-12-18T19:04:22Z,gemini,147768295,HIMS,2026-12-18T19:02:18Z,UP,0.6,Hims & Hers Launches New Tropical Tadalafil Gummy and Oral Sildenafil Spray
+2026-12-18T19:04:22Z,gemini,147768307,GM,2026-12-18T19:02:23Z,NONE,0.5,General Motors to Acquire Brazil's PACE and Invest $247 Million
+2026-12-18T19:04:22Z,gemini,147768310,GM,2026-12-18T19:02:23Z,NONE,0.4,General Motors Scales Back Efforts to Move Supply Chain Away From China
+2026-12-18T19:04:22Z,gemini,147768328,NKE,2026-12-18T19:02:36Z,NONE,0.4,Nike Implements Hiring Freeze and Travel Reductions for Fiscal Second Half
+2026-12-18T19:04:22Z,gemini,147768333,COIN,2026-12-18T19:02:46Z,DOWN,0.6,Coinbase Discloses Security Incident at Third-Party Identity Provider
+2026-12-18T19:04:22Z,groq,147768256,NET,2026-12-18T19:02:01Z,NONE,0.6,Cloudflare CEO Matthew Prince Discusses AI Cybersecurity Risks
+2026-12-18T19:04:22Z,groq,147768257,NET,2026-12-18T19:02:01Z,UP,0.65,BofA Securities Reaffirms Buy Rating on Cloudflare Amid Cybersecurity Sector Outlook
+2026-12-18T19:04:22Z,groq,147768274,CRWD,2026-12-18T19:02:09Z,UP,0.7,Wells Fargo Adjusts Price Target on CrowdStrike Holdings to $280 From $265
+2026-12-18T19:04:22Z,groq,147768295,HIMS,2026-12-18T19:02:18Z,NONE,0.6,Hims & Hers Launches New Tropical Tadalafil Gummy and Oral Sildenafil Spray
+2026-12-18T19:04:22Z,groq,147768307,GM,2026-12-18T19:02:23Z,NONE,0.55,General Motors to Acquire Brazil's PACE and Invest $247 Million
+2026-12-18T19:04:22Z,groq,147768310,GM,2026-12-18T19:02:23Z,NONE,0.55,General Motors Scales Back Efforts to Move Supply Chain Away From China
+2026-12-18T19:04:22Z,groq,147768328,NKE,2026-12-18T19:02:36Z,DOWN,0.6,Nike Implements Hiring Freeze and Travel Reductions for Fiscal Second Half
+2026-12-18T19:04:22Z,groq,147768333,COIN,2026-12-18T19:02:46Z,DOWN,0.8,Coinbase Discloses Security Incident at Third-Party Identity Provider

@@ -3313,9 +3313,41 @@
   "yh-73c1125ef1ebcd15",
   "t:the privacy toggle for onchain finance",
   "yh-924a59222c6a4893",
-  "t:how nike lost its edge and its customers"
+  "t:how nike lost its edge and its customers",
+  "yh-27926cb2127534ae",
+  "t:why sandisk keeps falling",
+  "yh-668233c7cb242846",
+  "t:disney just raised its dividend 33 and finally surpassed its pre pandemic payout",
+  "147767072",
+  "t:disney china and shanghai disney resort partner with ant group for digital payments",
+  "147767075",
+  "t:hedfleet unveils r2pd adventure patrol vehicle based on rivian r2",
+  "147767080",
+  "t:evercore isi adjusts price target on applovin to 600 from 540",
+  "147767081",
+  "t:sofi technologies announces strategic partnership with edx markets",
+  "147767082",
+  "t:carnival corporation announces executive leadership transitions",
+  "147767085",
+  "t:carnival corporation reports fourth quarter and full year 2026 financial results",
+  "147768256",
+  "t:cloudflare ceo matthew prince discusses ai cybersecurity risks",
+  "147768257",
+  "t:bofa securities reaffirms buy rating on cloudflare amid cybersecurity sector outlook",
+  "147768274",
+  "t:wells fargo adjusts price target on crowdstrike holdings to 280 from 265",
+  "147768295",
+  "t:hims hers launches new tropical tadalafil gummy and oral sildenafil spray",
+  "147768307",
+  "t:general motors to acquire brazil s pace and invest 247 million",
+  "147768310",
+  "t:general motors scales back efforts to move supply chain away from china",
+  "147768328",
+  "t:nike implements hiring freeze and travel reductions for fiscal second half",
+  "147768333",
+  "t:coinbase discloses security incident at third party identity provider"
  ],
- "last_news_check": "2026-12-18T18:53:33Z",
+ "last_news_check": "2026-12-18T19:04:22Z",
  "open_virtual": [
   {
    "day": "2026-12-18",
@@ -3844,6 +3876,28 @@
    "entry_time": "2026-12-18T18:42:44Z",
    "entry_price": 2.67,
    "headline": "Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars"
+  },
+  {
+   "day": "2026-12-18",
+   "model": "gemini",
+   "symbol": "DIS",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-668233c7cb242846",
+   "entry_time": "2026-12-18T18:55:05Z",
+   "entry_price": 129.27,
+   "headline": "Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout"
+  },
+  {
+   "day": "2026-12-18",
+   "model": "groq",
+   "symbol": "APP",
+   "label": "UP",
+   "confidence": 0.78,
+   "news_id": 147767080,
+   "entry_time": "2026-12-18T19:02:48Z",
+   "entry_price": 484.91,
+   "headline": "Evercore ISI Adjusts Price Target on AppLovin to $600 From $540"
   }
  ],
  "last_open_day": "2026-12-18",
@@ -3851,5 +3905,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-18T18:52:02Z"
+ "yahoo_last": "2026-12-18T19:04:22Z"
 }
