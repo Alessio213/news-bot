@@ -3359,9 +3359,27 @@
   "yh-fc5f99fa1f85d19d",
   "t:cash app s owner to pay nearly 1b to settle doj money laundering trafficking charges after execs laughed off crime surge",
   "yh-ebb33df02ca3d87e",
-  "t:bidding war brewing for london listed f 35 supplier"
+  "t:bidding war brewing for london listed f 35 supplier",
+  "yh-f074b02a629b6db7",
+  "t:why nike stock is sinking today",
+  "yh-e47819f51cced400",
+  "t:ai shopping agents will hand the power back to bargain hunters in 2027",
+  "yh-6ecbddfb4c0ebbb9",
+  "t:energy transfer stock regulators approve its pipeline for oracle s data center",
+  "yh-9ff98e12aa93748c",
+  "t:after major market exit american airlines has more bad news for loyal customers",
+  "yh-b9b62a5eca303e40",
+  "t:how could marvell technology mrvl new aec line reshape ai data center links",
+  "yh-eeb9fc5bd612f5d4",
+  "t:is anthropic pbc ant fully priced after its 42 rally",
+  "yh-4de9447ee7f18fef",
+  "t:paypal pypl stock trades at a discount to its earnings value",
+  "yh-f31a38d9f1a7d7be",
+  "t:apple aapl is scaling back vision pro development",
+  "yh-10e087c7fc400f24",
+  "t:carnival q4 earnings call highlights"
  ],
- "last_news_check": "2026-12-18T19:15:35Z",
+ "last_news_check": "2026-12-18T19:26:39Z",
  "open_virtual": [
   {
    "day": "2026-12-18",
@@ -3923,6 +3941,28 @@
    "entry_time": "2026-12-18T19:10:48Z",
    "entry_price": 73.14,
    "headline": "Cash App\u2019s owner to pay nearly $1B to settle DOJ money laundering, trafficking charges \u2013 after execs laughed off crime surge"
+  },
+  {
+   "day": "2026-12-18",
+   "model": "groq",
+   "symbol": "ORCL",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-6ecbddfb4c0ebbb9",
+   "entry_time": "2026-12-18T19:20:20Z",
+   "entry_price": 120.23,
+   "headline": "Energy Transfer Stock: Regulators Approve Its Pipeline for Oracle\u2019s Data Center"
+  },
+  {
+   "day": "2026-12-18",
+   "model": "groq",
+   "symbol": "MRVL",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-b9b62a5eca303e40",
+   "entry_time": "2026-12-18T19:26:39Z",
+   "entry_price": 173.87,
+   "headline": "How Could Marvell Technology (MRVL) New AEC Line Reshape AI Data Center Links?"
   }
  ],
  "last_open_day": "2026-12-18",
@@ -3930,5 +3970,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-18T19:14:04Z"
+ "yahoo_last": "2026-12-18T19:26:39Z"
 }

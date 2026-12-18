@@ -5806,3 +5806,21 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-18T19:10:48Z,gemini,yh-ebb33df02ca3d87e,BA,2026-12-18T18:57:59Z,NONE,0.2,Bidding war brewing for London-listed F-35 supplier
 2026-12-18T19:10:48Z,groq,yh-fc5f99fa1f85d19d,XYZ,2026-12-18T18:49:10Z,NONE,0.7,"Cash App’s owner to pay nearly $1B to settle DOJ money laundering, trafficking charges – after execs laughed off crime surge"
 2026-12-18T19:10:48Z,groq,yh-ebb33df02ca3d87e,BA,2026-12-18T18:57:59Z,NONE,0.7,Bidding war brewing for London-listed F-35 supplier
+2026-12-18T19:17:07Z,gemini,yh-f074b02a629b6db7,NKE,2026-12-18T19:04:02Z,DOWN,0.8,Why Nike Stock Is Sinking Today
+2026-12-18T19:17:07Z,gemini,yh-e47819f51cced400,AMZN,2026-12-18T19:07:32Z,NONE,0.6,AI Shopping Agents Will Hand the Power Back to Bargain Hunters in 2027
+2026-12-18T19:17:07Z,groq,yh-f074b02a629b6db7,NKE,2026-12-18T19:04:02Z,DOWN,0.85,Why Nike Stock Is Sinking Today
+2026-12-18T19:17:07Z,groq,yh-e47819f51cced400,AMZN,2026-12-18T19:07:32Z,NONE,0.7,AI Shopping Agents Will Hand the Power Back to Bargain Hunters in 2027
+2026-12-18T19:20:20Z,gemini,yh-6ecbddfb4c0ebbb9,ORCL,2026-12-18T19:02:22Z,UP,0.6,Energy Transfer Stock: Regulators Approve Its Pipeline for Oracle’s Data Center
+2026-12-18T19:20:20Z,groq,yh-6ecbddfb4c0ebbb9,ORCL,2026-12-18T19:02:22Z,UP,0.7,Energy Transfer Stock: Regulators Approve Its Pipeline for Oracle’s Data Center
+2026-12-18T19:23:35Z,gemini,yh-9ff98e12aa93748c,AAL,2026-12-18T19:17:00Z,NONE,0.4,"After major market exit, American Airlines has more bad news for loyal customers"
+2026-12-18T19:23:35Z,groq,yh-9ff98e12aa93748c,AAL,2026-12-18T19:17:00Z,DOWN,0.66,"After major market exit, American Airlines has more bad news for loyal customers"
+2026-12-18T19:26:39Z,gemini,yh-b9b62a5eca303e40,MRVL,2026-12-18T19:10:12Z,UP,0.65,How Could Marvell Technology (MRVL) New AEC Line Reshape AI Data Center Links?
+2026-12-18T19:26:39Z,gemini,yh-eeb9fc5bd612f5d4,NVDA,2026-12-18T19:10:42Z,NONE,0.8,Is Anthropic PBC (ANT) Fully Priced After Its 42% Rally?
+2026-12-18T19:26:39Z,gemini,yh-4de9447ee7f18fef,PYPL,2026-12-18T19:11:04Z,NONE,0.7,PayPal (PYPL) Stock Trades At A Discount To Its Earnings Value
+2026-12-18T19:26:39Z,gemini,yh-f31a38d9f1a7d7be,AAPL,2026-12-18T19:11:35Z,DOWN,0.6,Apple (AAPL) Is Scaling Back Vision Pro Development
+2026-12-18T19:26:39Z,gemini,yh-10e087c7fc400f24,CCL,2026-12-18T19:12:26Z,UP,0.7,Carnival Q4 Earnings Call Highlights
+2026-12-18T19:26:39Z,groq,yh-b9b62a5eca303e40,MRVL,2026-12-18T19:10:12Z,UP,0.7,How Could Marvell Technology (MRVL) New AEC Line Reshape AI Data Center Links?
+2026-12-18T19:26:39Z,groq,yh-eeb9fc5bd612f5d4,NVDA,2026-12-18T19:10:42Z,NONE,0.9,Is Anthropic PBC (ANT) Fully Priced After Its 42% Rally?
+2026-12-18T19:26:39Z,groq,yh-4de9447ee7f18fef,PYPL,2026-12-18T19:11:04Z,NONE,0.9,PayPal (PYPL) Stock Trades At A Discount To Its Earnings Value
+2026-12-18T19:26:39Z,groq,yh-f31a38d9f1a7d7be,AAPL,2026-12-18T19:11:35Z,DOWN,0.6,Apple (AAPL) Is Scaling Back Vision Pro Development
+2026-12-18T19:26:39Z,groq,yh-10e087c7fc400f24,CCL,2026-12-18T19:12:26Z,UP,0.75,Carnival Q4 Earnings Call Highlights
