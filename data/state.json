@@ -3377,9 +3377,11 @@
   "yh-f31a38d9f1a7d7be",
   "t:apple aapl is scaling back vision pro development",
   "yh-10e087c7fc400f24",
-  "t:carnival q4 earnings call highlights"
+  "t:carnival q4 earnings call highlights",
+  "yh-bb3054d387c17b84",
+  "t:europe s central banks are starting to split"
  ],
- "last_news_check": "2026-12-18T19:26:39Z",
+ "last_news_check": "2026-12-18T19:37:29Z",
  "open_virtual": [
   {
    "day": "2026-12-18",
@@ -3970,5 +3972,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-18T19:26:39Z"
+ "yahoo_last": "2026-12-18T19:35:57Z"
 }

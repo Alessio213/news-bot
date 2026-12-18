@@ -5824,3 +5824,5 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-18T19:26:39Z,groq,yh-4de9447ee7f18fef,PYPL,2026-12-18T19:11:04Z,NONE,0.9,PayPal (PYPL) Stock Trades At A Discount To Its Earnings Value
 2026-12-18T19:26:39Z,groq,yh-f31a38d9f1a7d7be,AAPL,2026-12-18T19:11:35Z,DOWN,0.6,Apple (AAPL) Is Scaling Back Vision Pro Development
 2026-12-18T19:26:39Z,groq,yh-10e087c7fc400f24,CCL,2026-12-18T19:12:26Z,UP,0.75,Carnival Q4 Earnings Call Highlights
+2026-12-18T19:29:51Z,gemini,yh-bb3054d387c17b84,NVDA,2026-12-18T19:18:19Z,NONE,0.9,Europe’s Central Banks Are Starting to Split
+2026-12-18T19:29:51Z,groq,yh-bb3054d387c17b84,NVDA,2026-12-18T19:18:19Z,NONE,0.9,Europe’s Central Banks Are Starting to Split
