@@ -5958,3 +5958,13 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-18T20:19:19Z,groq,yh-ce8ac310f7e90d57,RGTI,2026-12-18T19:41:42Z,NONE,0.9,"IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech"
 2026-12-18T20:19:19Z,groq,yh-69fc7ee0b3e561b0,NKE,2026-12-18T20:07:38Z,DOWN,0.75,"“We’re Losing Market Share,” Admits Nike’s CFO. His Plan Still Targets $3 to $3.50 of EPS by Fiscal 2031"
 2026-12-18T20:19:19Z,groq,yh-25c072e4c888ebb3,DIS,2026-12-18T20:13:00Z,NONE,0.6,Popular arcade chain turns to Disney as losses mount
+2026-12-18T20:23:08Z,gemini,yh-5d33095dbed2d0c5,DIS,2026-12-18T20:12:15Z,NONE,0.0,Better Entertainment Stock for 2027: Comcast vs. Walt Disney
+2026-12-18T20:23:08Z,groq,yh-5d33095dbed2d0c5,DIS,2026-12-18T20:12:15Z,DOWN,0.6,Better Entertainment Stock for 2027: Comcast vs. Walt Disney
+2026-12-18T20:26:18Z,gemini,yh-5a35391d680ac51a,DAL,2026-12-18T20:19:27Z,UP,0.65,"3 Airline Stocks to Buy for 2027, According to Goldman Sachs"
+2026-12-18T20:26:18Z,gemini,yh-5a35391d680ac51a,GS,2026-12-18T20:19:27Z,NONE,0.8,"3 Airline Stocks to Buy for 2027, According to Goldman Sachs"
+2026-12-18T20:26:18Z,groq,yh-5a35391d680ac51a,DAL,2026-12-18T20:19:27Z,UP,0.6,"3 Airline Stocks to Buy for 2027, According to Goldman Sachs"
+2026-12-18T20:26:18Z,groq,yh-5a35391d680ac51a,GS,2026-12-18T20:19:27Z,NONE,0.8,"3 Airline Stocks to Buy for 2027, According to Goldman Sachs"
+2026-12-18T20:29:21Z,gemini,yh-718b8caf205e667a,NVDA,2026-12-18T20:19:57Z,NONE,0.0,Hive CEO says efficient machines keep mining margin near 18%
+2026-12-18T20:29:21Z,gemini,yh-97a2dc22f17b4157,GOOGL,2026-12-18T20:26:00Z,NONE,0.0,"Renting, Buying, EMI or Second-Hand: The 2026 Cost of a 43-Inch Smart TV for a Bangalore Tenant on an 11-Month Project Posting, as Rentomojo Lists It at ₹1,024 a Month on an 11-Month Plan"
+2026-12-18T20:29:21Z,groq,yh-718b8caf205e667a,NVDA,2026-12-18T20:19:57Z,NONE,0.8,Hive CEO says efficient machines keep mining margin near 18%
+2026-12-18T20:29:21Z,groq,yh-97a2dc22f17b4157,GOOGL,2026-12-18T20:26:00Z,NONE,0.9,"Renting, Buying, EMI or Second-Hand: The 2026 Cost of a 43-Inch Smart TV for a Bangalore Tenant on an 11-Month Project Posting, as Rentomojo Lists It at ₹1,024 a Month on an 11-Month Plan"
