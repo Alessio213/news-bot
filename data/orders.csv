@@ -52,3 +52,6 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-18T17:58:57Z,open,gemini,MSTR,sell,86,57.94,0.75,yh-2136978adf18b255,ok,Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly
 2026-12-18T18:03:17Z,open,gemini,PANW,buy,10,486.155,0.85,yh-afce984ece2bae0d,ok,Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target
 2026-12-18T18:03:17Z,open,gemini,CRWD,buy,19,255.11,0.85,yh-79bcc1e59404a688,ok,CrowdStrike Stocks Jump 8.67% as Wells Fargo Names Cybersecurity a 2027 Winner
+2026-12-18T18:13:41Z,open,gemini,NFLX,buy,80,61.85,0.8,yh-3b586a2e3dcde1f0,ok,Netflix Stocks Rise After FIFA Confirms Its $3.8 Billion World Cup Win
+2026-12-18T18:13:41Z,open,gemini,NKE,sell,154,32.355,0.8,yh-aad4e0fe0871ba97,ok,Nike Stocks Fall 4.73% as Greater China Sales Sink 29%
+2026-12-18T18:13:41Z,open,gemini,LLY,sell,3,1314.27,0.75,yh-f1ac60f46d6474f9,ok,Eli Lilly Stocks Fall 2.26% as Novo's Glemway Approval Opens a New Obesity Front

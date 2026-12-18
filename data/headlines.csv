@@ -5580,3 +5580,55 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-18T18:03:17Z,groq,yh-79bcc1e59404a688,ZS,2026-12-18T17:58:08Z,NONE,0.9,CrowdStrike Stocks Jump 8.67% as Wells Fargo Names Cybersecurity a 2027 Winner
 2026-12-18T18:07:27Z,gemini,yh-02b33761359300ce,MU,2026-12-18T18:05:25Z,NONE,0.6,"Micron delivers monster earnings, but Wall Street isn't buying it"
 2026-12-18T18:07:27Z,groq,yh-02b33761359300ce,MU,2026-12-18T18:05:25Z,DOWN,0.65,"Micron delivers monster earnings, but Wall Street isn't buying it"
+2026-12-18T18:10:35Z,gemini,yh-90ad784b8c68eb08,NKE,2026-12-18T18:07:15Z,DOWN,0.6,Analyst says Nike has a major problem: 'Big is the enemy of cool'
+2026-12-18T18:10:35Z,groq,yh-90ad784b8c68eb08,NKE,2026-12-18T18:07:15Z,DOWN,0.75,Analyst says Nike has a major problem: 'Big is the enemy of cool'
+2026-12-18T18:13:41Z,gemini,yh-96a04d58bad57762,MU,2026-12-18T17:58:07Z,NONE,0.0,Stanley Druckenmiller Opened a New Western Digital Stake in the Third Quarter. Today It’s Sliding 5% on Micron’s Demand Warning
+2026-12-18T18:13:41Z,gemini,yh-c251073f23bea125,LLY,2026-12-18T18:00:22Z,NONE,0.0,Novo Nordisk Stocks Fall 3.95% Despite FDA Approval of Glemway
+2026-12-18T18:13:41Z,gemini,yh-47d281de3255871a,XOM,2026-12-18T18:02:10Z,NONE,0.0,Exxon Stock Rises on a $14.5 Billion LNG Bet
+2026-12-18T18:13:41Z,gemini,yh-829cfca3008f7b9e,AMZN,2026-12-18T18:02:57Z,NONE,0.0,Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?
+2026-12-18T18:13:41Z,gemini,yh-829cfca3008f7b9e,LCID,2026-12-18T18:02:57Z,NONE,0.0,Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?
+2026-12-18T18:13:41Z,gemini,yh-829cfca3008f7b9e,RIVN,2026-12-18T18:02:57Z,NONE,0.0,Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?
+2026-12-18T18:13:41Z,gemini,yh-829cfca3008f7b9e,TSLA,2026-12-18T18:02:57Z,NONE,0.0,Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?
+2026-12-18T18:13:41Z,gemini,yh-829cfca3008f7b9e,UBER,2026-12-18T18:02:57Z,NONE,0.0,Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?
+2026-12-18T18:13:41Z,gemini,yh-adcf72992dfbb174,NVDA,2026-12-18T18:03:04Z,NONE,0.0,Anthropic Climbs 4% to a Record High as Index Funds Get Ready to Buy Ahead of Its Nasdaq-100 Debut. It’s Up 48% in a Month
+2026-12-18T18:13:41Z,gemini,yh-adcf72992dfbb174,ORCL,2026-12-18T18:03:04Z,NONE,0.0,Anthropic Climbs 4% to a Record High as Index Funds Get Ready to Buy Ahead of Its Nasdaq-100 Debut. It’s Up 48% in a Month
+2026-12-18T18:13:41Z,gemini,yh-09ce9d1a2f07ca93,NVDA,2026-12-18T18:05:01Z,NONE,0.0,Should You Buy Rivian Stock Before Its Next Autonomy Push? Here's the Price Where I'd Start a Position.
+2026-12-18T18:13:41Z,gemini,yh-09ce9d1a2f07ca93,RIVN,2026-12-18T18:05:01Z,NONE,0.0,Should You Buy Rivian Stock Before Its Next Autonomy Push? Here's the Price Where I'd Start a Position.
+2026-12-18T18:13:41Z,gemini,yh-fde47872e360e73c,MU,2026-12-18T18:06:58Z,NONE,0.0,Lam Research Stocks Fall 2.42% as Micron Trims Its First-Half Capex Plan
+2026-12-18T18:13:41Z,gemini,yh-3b586a2e3dcde1f0,NFLX,2026-12-18T18:07:10Z,UP,0.8,Netflix Stocks Rise After FIFA Confirms Its $3.8 Billion World Cup Win
+2026-12-18T18:13:41Z,gemini,yh-f1ac60f46d6474f9,LLY,2026-12-18T18:07:24Z,DOWN,0.75,Eli Lilly Stocks Fall 2.26% as Novo's Glemway Approval Opens a New Obesity Front
+2026-12-18T18:13:41Z,gemini,yh-aad4e0fe0871ba97,NKE,2026-12-18T18:07:29Z,DOWN,0.8,Nike Stocks Fall 4.73% as Greater China Sales Sink 29%
+2026-12-18T18:13:41Z,gemini,yh-6d756d1c6aa75b45,AAPL,2026-12-18T18:07:52Z,DOWN,0.6,MoffettNathanson Flags Growing Risks for Apple Stock in 2027
+2026-12-18T18:13:41Z,gemini,yh-6d756d1c6aa75b45,GOOGL,2026-12-18T18:07:52Z,NONE,0.0,MoffettNathanson Flags Growing Risks for Apple Stock in 2027
+2026-12-18T18:13:41Z,gemini,yh-fb37acec6c8845fc,MSFT,2026-12-18T18:09:01Z,NONE,0.0,Citi Cuts Microsoft Stock Target to $650 but Remains Bullish
+2026-12-18T18:13:41Z,groq,yh-96a04d58bad57762,MU,2026-12-18T17:58:07Z,DOWN,0.7,Stanley Druckenmiller Opened a New Western Digital Stake in the Third Quarter. Today It’s Sliding 5% on Micron’s Demand Warning
+2026-12-18T18:13:41Z,groq,yh-c251073f23bea125,LLY,2026-12-18T18:00:22Z,NONE,0.4,Novo Nordisk Stocks Fall 3.95% Despite FDA Approval of Glemway
+2026-12-18T18:13:41Z,groq,yh-47d281de3255871a,XOM,2026-12-18T18:02:10Z,UP,0.8,Exxon Stock Rises on a $14.5 Billion LNG Bet
+2026-12-18T18:13:41Z,groq,yh-829cfca3008f7b9e,AMZN,2026-12-18T18:02:57Z,NONE,0.9,Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?
+2026-12-18T18:13:41Z,groq,yh-829cfca3008f7b9e,LCID,2026-12-18T18:02:57Z,NONE,0.9,Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?
+2026-12-18T18:13:41Z,groq,yh-829cfca3008f7b9e,RIVN,2026-12-18T18:02:57Z,UP,0.75,Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?
+2026-12-18T18:13:41Z,groq,yh-829cfca3008f7b9e,TSLA,2026-12-18T18:02:57Z,NONE,0.9,Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?
+2026-12-18T18:13:41Z,groq,yh-829cfca3008f7b9e,UBER,2026-12-18T18:02:57Z,NONE,0.9,Rivian Is Up 13% This Week but Still Down 37% in 2026 Despite a Record R2 Ramp. Can RIVN Hit Analysts’ $18 Target by 2028?
+2026-12-18T18:13:41Z,groq,yh-adcf72992dfbb174,NVDA,2026-12-18T18:03:04Z,NONE,0.9,Anthropic Climbs 4% to a Record High as Index Funds Get Ready to Buy Ahead of Its Nasdaq-100 Debut. It’s Up 48% in a Month
+2026-12-18T18:13:41Z,groq,yh-adcf72992dfbb174,ORCL,2026-12-18T18:03:04Z,NONE,0.9,Anthropic Climbs 4% to a Record High as Index Funds Get Ready to Buy Ahead of Its Nasdaq-100 Debut. It’s Up 48% in a Month
+2026-12-18T18:13:41Z,groq,yh-09ce9d1a2f07ca93,NVDA,2026-12-18T18:05:01Z,NONE,0.9,Should You Buy Rivian Stock Before Its Next Autonomy Push? Here's the Price Where I'd Start a Position.
+2026-12-18T18:13:41Z,groq,yh-09ce9d1a2f07ca93,RIVN,2026-12-18T18:05:01Z,UP,0.6,Should You Buy Rivian Stock Before Its Next Autonomy Push? Here's the Price Where I'd Start a Position.
+2026-12-18T18:13:41Z,groq,yh-fde47872e360e73c,MU,2026-12-18T18:06:58Z,DOWN,0.75,Lam Research Stocks Fall 2.42% as Micron Trims Its First-Half Capex Plan
+2026-12-18T18:13:41Z,groq,yh-3b586a2e3dcde1f0,NFLX,2026-12-18T18:07:10Z,UP,0.85,Netflix Stocks Rise After FIFA Confirms Its $3.8 Billion World Cup Win
+2026-12-18T18:13:41Z,groq,yh-f1ac60f46d6474f9,LLY,2026-12-18T18:07:24Z,DOWN,0.8,Eli Lilly Stocks Fall 2.26% as Novo's Glemway Approval Opens a New Obesity Front
+2026-12-18T18:13:41Z,groq,yh-aad4e0fe0871ba97,NKE,2026-12-18T18:07:29Z,DOWN,0.9,Nike Stocks Fall 4.73% as Greater China Sales Sink 29%
+2026-12-18T18:13:41Z,groq,yh-6d756d1c6aa75b45,AAPL,2026-12-18T18:07:52Z,DOWN,0.8,MoffettNathanson Flags Growing Risks for Apple Stock in 2027
+2026-12-18T18:13:41Z,groq,yh-6d756d1c6aa75b45,GOOGL,2026-12-18T18:07:52Z,NONE,0.7,MoffettNathanson Flags Growing Risks for Apple Stock in 2027
+2026-12-18T18:13:41Z,groq,yh-fb37acec6c8845fc,MSFT,2026-12-18T18:09:01Z,DOWN,0.6,Citi Cuts Microsoft Stock Target to $650 but Remains Bullish
+2026-12-18T18:16:53Z,gemini,yh-df5eab8c0a9d34cf,NKE,2026-12-18T18:06:04Z,DOWN,0.75,Nike Reveals New Details About How Jordan and Sportswear Are Dragging Down Results
+2026-12-18T18:16:53Z,gemini,yh-ae4595927b32d7ae,NVDA,2026-12-18T18:13:07Z,NONE,0.5,Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report
+2026-12-18T18:16:53Z,groq,yh-df5eab8c0a9d34cf,NKE,2026-12-18T18:06:04Z,DOWN,0.8,Nike Reveals New Details About How Jordan and Sportswear Are Dragging Down Results
+2026-12-18T18:16:53Z,groq,yh-ae4595927b32d7ae,NVDA,2026-12-18T18:13:07Z,DOWN,0.7,Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO: Report
+2026-12-18T18:19:57Z,gemini,yh-cdddbe98a0722936,COIN,2026-12-18T17:52:03Z,DOWN,0.6,Coinbase Drops Identity Verification Provider After Customer Data Breach
+2026-12-18T18:19:57Z,gemini,yh-835c3f2d3de652c2,PANW,2026-12-18T18:09:09Z,NONE,0.9,"Three Stocks Trade In Buy Zones, Including One You Probably Missed"
+2026-12-18T18:19:57Z,gemini,yh-7193154f23f2fe91,MSFT,2026-12-18T18:13:58Z,NONE,0.8,"Microsoft’s $9.7B AI Partner Clears a Texas Power Hurdle, but It Still Needs to Find $6B"
+2026-12-18T18:19:57Z,gemini,yh-333c9a4d8e4a40b1,GOOGL,2026-12-18T18:15:42Z,NONE,0.9,Could Anthropic set the pace for consolidating AI revenue?
+2026-12-18T18:19:57Z,groq,yh-cdddbe98a0722936,COIN,2026-12-18T17:52:03Z,DOWN,0.75,Coinbase Drops Identity Verification Provider After Customer Data Breach
+2026-12-18T18:19:57Z,groq,yh-835c3f2d3de652c2,PANW,2026-12-18T18:09:09Z,NONE,0.9,"Three Stocks Trade In Buy Zones, Including One You Probably Missed"
+2026-12-18T18:19:57Z,groq,yh-7193154f23f2fe91,MSFT,2026-12-18T18:13:58Z,NONE,0.8,"Microsoft’s $9.7B AI Partner Clears a Texas Power Hurdle, but It Still Needs to Find $6B"
+2026-12-18T18:19:57Z,groq,yh-333c9a4d8e4a40b1,GOOGL,2026-12-18T18:15:42Z,NONE,0.85,Could Anthropic set the pace for consolidating AI revenue?
