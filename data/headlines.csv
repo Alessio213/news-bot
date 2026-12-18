@@ -5390,3 +5390,193 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-17T20:32:33Z,groq,yh-db1878bb7eaa8468,NVDA,2026-12-17T20:10:25Z,DOWN,0.7,What Is Nvidia (NVDA) Telling Investors As Senate Scrutiny Of China Shipments Grows?
 2026-12-17T20:32:33Z,groq,yh-2fa47037c3578f55,AMD,2026-12-17T20:10:25Z,NONE,0.8,Advanced Micro Devices (AMD) Stock Still Looks Undervalued Despite Its 235% Run
 2026-12-17T20:32:33Z,groq,yh-7d8393ce243baa1e,GOOGL,2026-12-17T20:23:00Z,NONE,0.9,"What a 55-Inch Smart TV Costs a Delhi Tenant Over an 11-Month Lease in 2026, Rented, Bought, on EMI or Second-Hand, as Rentomojo Lists a 55-Inch Google TV at ₹2,080 a Month and a 32-Inch at ₹803 on an 11-Month Plan"
+2026-12-18T17:58:57Z,gemini,yh-2136978adf18b255,MSTR,2026-12-18T17:09:00Z,DOWN,0.75,Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly
+2026-12-18T17:58:57Z,gemini,yh-40d3ed9726b56ff7,IBM,2026-12-18T17:09:09Z,NONE,0.5,IBM (IBM) Stock May Trade At A Discount After Quantum Revenue Forecast
+2026-12-18T17:58:57Z,gemini,yh-f444343901e1d44b,CRWD,2026-12-18T17:09:18Z,NONE,0.4,"AI Spending to Accelerate Cybersecurity Market Growth in 2027, BofA Securities Says"
+2026-12-18T17:58:57Z,gemini,yh-f444343901e1d44b,NET,2026-12-18T17:09:18Z,NONE,0.4,"AI Spending to Accelerate Cybersecurity Market Growth in 2027, BofA Securities Says"
+2026-12-18T17:58:57Z,gemini,yh-f444343901e1d44b,PANW,2026-12-18T17:09:18Z,NONE,0.4,"AI Spending to Accelerate Cybersecurity Market Growth in 2027, BofA Securities Says"
+2026-12-18T17:58:57Z,gemini,yh-4ae6ddd408653a65,COST,2026-12-18T17:09:43Z,NONE,0.5,Earnings Beat Tests The Costco Stock Case
+2026-12-18T17:58:57Z,gemini,yh-814b41f8ad7e3779,CCL,2026-12-18T17:12:45Z,UP,0.65,What Do Carnival (CCL) Record 2026 Results And New Leaders Mean Now?
+2026-12-18T17:58:57Z,gemini,yh-956629f6fd6f7c1e,GOOGL,2026-12-18T17:12:53Z,NONE,0.4,"Google Launches Gemini Helium As A Lower-Cost AI Model Amid Pricing War With OpenAI, Anthropic"
+2026-12-18T17:58:57Z,gemini,yh-127f7218c26e8676,WMT,2026-12-18T17:12:54Z,NONE,0.9,Here are the biggest South Florida industrial leases of 2026
+2026-12-18T17:58:57Z,gemini,yh-323d4c7c7fd41903,GM,2026-12-18T17:14:11Z,NONE,0.4,"General Motors eases supplier mandate to decouple from China, Reuters reports"
+2026-12-18T17:58:57Z,gemini,yh-87bf0ef8e615b2f6,MU,2026-12-18T17:15:36Z,DOWN,0.8,Micron stock slumps as Wall Street says some guidance was 'underwhelming'
+2026-12-18T17:58:57Z,gemini,yh-5336780a3d6143d5,MU,2026-12-18T17:15:50Z,DOWN,0.75,"Top Midday Stories: Micron Q1 Earnings Top Estimates, Shares Fall; DOJ Sought to Question Commerce Official Over Alleged Nvidia Chip Smuggling to China"
+2026-12-18T17:58:57Z,gemini,yh-5336780a3d6143d5,NVDA,2026-12-18T17:15:50Z,NONE,0.4,"Top Midday Stories: Micron Q1 Earnings Top Estimates, Shares Fall; DOJ Sought to Question Commerce Official Over Alleged Nvidia Chip Smuggling to China"
+2026-12-18T17:58:57Z,gemini,yh-cfcb54715f7d30f4,MU,2026-12-18T17:16:00Z,NONE,0.4,Why Micron Stock’s Post-Earnings Tumble Is a Good Sign for AI
+2026-12-18T17:58:57Z,gemini,yh-893c9463017b69de,BAC,2026-12-18T17:17:00Z,NONE,0.5,Bank of America confirms 9 dividend payouts for early 2027
+2026-12-18T17:58:57Z,gemini,yh-7cd2816cf3ecabee,MCD,2026-12-18T17:17:04Z,NONE,0.8,Chipotle (CMG) Stock's Slide: Bargain Or Warning?
+2026-12-18T17:58:57Z,gemini,yh-9526b28b548e18e7,KO,2026-12-18T17:17:07Z,NONE,0.5,"$10,000 in Pepsi vs. $10,000 in Coca-Cola: Which Could Be Worth More by 2030?"
+2026-12-18T17:58:57Z,gemini,yh-9526b28b548e18e7,PEP,2026-12-18T17:17:07Z,NONE,0.5,"$10,000 in Pepsi vs. $10,000 in Coca-Cola: Which Could Be Worth More by 2030?"
+2026-12-18T17:58:57Z,gemini,yh-73afcfc660be2efd,AMZN,2026-12-18T17:20:02Z,NONE,0.5,The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility
+2026-12-18T17:58:57Z,gemini,yh-73afcfc660be2efd,NVDA,2026-12-18T17:20:02Z,NONE,0.5,The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility
+2026-12-18T17:58:57Z,gemini,yh-73afcfc660be2efd,WMT,2026-12-18T17:20:02Z,NONE,0.5,The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility
+2026-12-18T17:58:57Z,gemini,yh-b2ffd576ae86db0a,HD,2026-12-18T17:20:10Z,NONE,0.5,Citi’s top broadlines & hardlines picks for 2027
+2026-12-18T17:58:57Z,gemini,yh-b2ffd576ae86db0a,WMT,2026-12-18T17:20:10Z,NONE,0.5,Citi’s top broadlines & hardlines picks for 2027
+2026-12-18T17:58:57Z,gemini,yh-9cea0f2900da59de,CCL,2026-12-18T17:20:31Z,UP,0.8,Carnival (CCL) Q4 Net Income Hits Record $3.1B
+2026-12-18T17:58:57Z,gemini,yh-a09542f8349052f3,NVDA,2026-12-18T17:22:18Z,NONE,0.4,NVDA: Jensen Huang's $1 Trillion Nvidia Forecast Is Getting Closer
+2026-12-18T17:58:57Z,gemini,yh-96ecbf52fb04a8b9,AAL,2026-12-18T17:23:45Z,UP,0.6,"Carnival Rallies As Demand Fuels Record Revenue, Analyst Shifts Airline Ratings"
+2026-12-18T17:58:57Z,gemini,yh-96ecbf52fb04a8b9,CCL,2026-12-18T17:23:45Z,UP,0.75,"Carnival Rallies As Demand Fuels Record Revenue, Analyst Shifts Airline Ratings"
+2026-12-18T17:58:57Z,gemini,yh-0f5838b904318bb0,AVGO,2026-12-18T17:27:00Z,NONE,0.5,Why Call Centers Are the New AI Trade
+2026-12-18T17:58:57Z,gemini,yh-0f5838b904318bb0,GOOGL,2026-12-18T17:27:00Z,NONE,0.5,Why Call Centers Are the New AI Trade
+2026-12-18T17:58:57Z,gemini,yh-0f5838b904318bb0,MSFT,2026-12-18T17:27:00Z,NONE,0.5,Why Call Centers Are the New AI Trade
+2026-12-18T17:58:57Z,gemini,yh-0f5838b904318bb0,NVDA,2026-12-18T17:27:00Z,NONE,0.5,Why Call Centers Are the New AI Trade
+2026-12-18T17:58:57Z,gemini,yh-fd5118b728bf9ffb,MU,2026-12-18T17:29:26Z,DOWN,0.6,Micron (MU) Q1 2027 Earnings Call Transcript
+2026-12-18T17:58:57Z,gemini,yh-1e785f021b940303,MU,2026-12-18T17:30:03Z,DOWN,0.85,Micron Stocks Slide 7.92% as a Record Quarter Meets a Thinner Guidance Beat
+2026-12-18T17:58:57Z,gemini,yh-9f6993ebdcf393d3,MSFT,2026-12-18T17:30:12Z,UP,0.6,Microsoft Stock Named Top Large-Cap Pick For 2027
+2026-12-18T17:58:57Z,gemini,yh-705be291c1b67c46,KO,2026-12-18T17:30:50Z,NONE,0.5,20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Consumer Staples Giants You Never Sell
+2026-12-18T17:58:57Z,gemini,yh-705be291c1b67c46,PEP,2026-12-18T17:30:50Z,NONE,0.5,20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Consumer Staples Giants You Never Sell
+2026-12-18T17:58:57Z,gemini,yh-705be291c1b67c46,PM,2026-12-18T17:30:50Z,NONE,0.5,20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Consumer Staples Giants You Never Sell
+2026-12-18T17:58:57Z,gemini,yh-d172145d7a07aef4,NVDA,2026-12-18T17:31:43Z,NONE,0.4,"Nvidia board says it had to bring Jensen Huang back, NYT reports"
+2026-12-18T17:58:57Z,gemini,yh-f4743973d030c0ca,GOOGL,2026-12-18T17:33:00Z,DOWN,0.5,Google reverses major AI policy in $1 billion settlement
+2026-12-18T17:58:57Z,gemini,yh-4b6b66be5f739dbf,HOOD,2026-12-18T17:35:00Z,NONE,0.4,Robinhood Wants AI Chatbots to Pick Up the Slack From Crypto
+2026-12-18T17:58:57Z,gemini,yh-4b6b66be5f739dbf,META,2026-12-18T17:35:00Z,NONE,0.0,Robinhood Wants AI Chatbots to Pick Up the Slack From Crypto
+2026-12-18T17:58:57Z,gemini,yh-eafe36257f99dfee,NVDA,2026-12-18T17:35:01Z,NONE,0.0,It Looks Like This Will Be the Best-Performing Sector of 2026. Can It Continue to Outperform?
+2026-12-18T17:58:57Z,gemini,yh-857a57283ec11fb2,TSLA,2026-12-18T17:40:00Z,DOWN,0.5,DRI Stock Jumps On Exclusive Uber Eats Deal: UBER Shares Head For 3-Week Losing Streak Over Tesla Rivalry Concerns
+2026-12-18T17:58:57Z,gemini,yh-857a57283ec11fb2,UBER,2026-12-18T17:40:00Z,UP,0.5,DRI Stock Jumps On Exclusive Uber Eats Deal: UBER Shares Head For 3-Week Losing Streak Over Tesla Rivalry Concerns
+2026-12-18T17:58:57Z,gemini,yh-573cb682c4642f3c,NVDA,2026-12-18T17:40:13Z,NONE,0.0,"U.S. Commerce Secretary Howard Lutnick Didn't Drop a 'Smoking Gun' on Nvidia CEO Jensen Huang, But One Still Could Be Coming"
+2026-12-18T17:58:57Z,gemini,yh-05cb7ee36a1d6920,LLY,2026-12-18T17:44:00Z,UP,0.5,Why Novo’s Next-Generation Weight-Loss Drug Isn’t the Hail Mary It Needs
+2026-12-18T17:58:57Z,gemini,yh-1d54c3aad4e12191,NKE,2026-12-18T17:46:19Z,DOWN,0.6,"Nike to freeze hiring and cut travel as sales decline persists, Bloomberg reports"
+2026-12-18T17:58:57Z,gemini,yh-9217f5d8aa15fb77,GM,2026-12-18T17:47:00Z,UP,0.6,GM Tapped to Make Tomahawks. Why That’s a Good Idea.
+2026-12-18T17:58:57Z,gemini,yh-cba967370c59b6b6,MU,2026-12-18T17:51:00Z,NONE,0.0,Nvidia Stock’s 12% Lutnick Rally Looks Like Desperation
+2026-12-18T17:58:57Z,gemini,yh-cba967370c59b6b6,NVDA,2026-12-18T17:51:00Z,DOWN,0.5,Nvidia Stock’s 12% Lutnick Rally Looks Like Desperation
+2026-12-18T17:58:57Z,groq,yh-23727be6fba60d6c,COIN,2026-12-18T16:59:22Z,NONE,0.9,What Moved Robinhood Stock?
+2026-12-18T17:58:57Z,groq,yh-23727be6fba60d6c,HOOD,2026-12-18T16:59:22Z,NONE,0.85,What Moved Robinhood Stock?
+2026-12-18T17:58:57Z,groq,yh-8cb27d2ff477e786,JNJ,2026-12-18T16:59:26Z,DOWN,0.7,"Nanobiotix Sinks 38% as J&J-Run Phase 3 Slips to 2028, Pushing Back “A Key Validation”"
+2026-12-18T17:58:57Z,groq,yh-649bceef9ab8b3ad,MSFT,2026-12-18T17:00:00Z,UP,0.6,ADL and JLens Welcome Microsoft Shareholders' Overwhelming Rejection of Two Israel-Related Human Rights Reporting Proposals
+2026-12-18T17:58:57Z,groq,yh-a788aa8096f3e8f5,AMZN,2026-12-18T17:00:00Z,NONE,0.9,Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking
+2026-12-18T17:58:57Z,groq,yh-a788aa8096f3e8f5,MSFT,2026-12-18T17:00:00Z,NONE,0.8,Microsoft Accelerates Effort to Ward Off AI-Assisted Hacking
+2026-12-18T17:58:57Z,groq,yh-02bd035b76c07711,ORCL,2026-12-18T17:00:39Z,NONE,0.9,Companies Are Cutting Jobs While Spending More on AI — Which Workers Are Exposed To AI Layoffs?
+2026-12-18T17:58:57Z,groq,yh-c40ac9256dae3405,MU,2026-12-18T17:02:12Z,DOWN,0.75,Samsung Stocks Move Lower as Micron Flags Softer NAND Demand
+2026-12-18T17:58:57Z,groq,yh-50033a649c20a66c,TSLA,2026-12-18T17:02:19Z,NONE,0.85,Elon Musk Gives Update on Plan for SpaceX and Personal Shares He’s Donating to Trump Accounts for Kids
+2026-12-18T17:58:57Z,groq,yh-f380126c3938e0d8,DIS,2026-12-18T17:02:52Z,DOWN,0.7,Disney Shares Slide As Avengers: Doomsday Gets Marvel's Worst Reviews. But It's On Track To Break A Box Office Record.
+2026-12-18T17:58:57Z,groq,yh-fa529bf0801458a9,MU,2026-12-18T17:03:00Z,NONE,0.9,"Jim Cramer has a new verdict on SpaceX, Nvidia and Micron stocks"
+2026-12-18T17:58:57Z,groq,yh-fa529bf0801458a9,NVDA,2026-12-18T17:03:00Z,NONE,0.9,"Jim Cramer has a new verdict on SpaceX, Nvidia and Micron stocks"
+2026-12-18T17:58:57Z,groq,yh-3ce6598f947f3594,AMD,2026-12-18T17:03:13Z,UP,0.8,Wells Fargo Sets $650 AMD Stock Target on AI Chip Growth
+2026-12-18T17:58:57Z,groq,yh-3ce6598f947f3594,NVDA,2026-12-18T17:03:13Z,NONE,0.9,Wells Fargo Sets $650 AMD Stock Target on AI Chip Growth
+2026-12-18T17:58:57Z,groq,yh-3ce6598f947f3594,WFC,2026-12-18T17:03:13Z,NONE,0.9,Wells Fargo Sets $650 AMD Stock Target on AI Chip Growth
+2026-12-18T17:58:57Z,groq,yh-b86269f299b06f83,AAPL,2026-12-18T17:03:32Z,NONE,0.9,Alphabet Stock: What Is Behind Thursday's Move?
+2026-12-18T17:58:57Z,groq,yh-b86269f299b06f83,GOOGL,2026-12-18T17:03:32Z,NONE,0.85,Alphabet Stock: What Is Behind Thursday's Move?
+2026-12-18T17:58:57Z,groq,yh-e025bdef1d21b953,NVDA,2026-12-18T17:04:02Z,DOWN,0.7,Could These 4 Letters Destroy Nvidia? Hint: They're Not About Jensen Huang.
+2026-12-18T17:58:57Z,groq,yh-878a59fd1f0670f6,GS,2026-12-18T17:04:22Z,NONE,0.9,Elon Musk Expands SpaceX Stock Giveaway for American Children
+2026-12-18T17:58:57Z,groq,yh-19e02fb6ad9a4e4c,COST,2026-12-18T17:05:13Z,NONE,0.8,Costco Just Paid Its Biggest Special Dividend Ever. History Says What the Stock Did After the Last 3.
+2026-12-18T17:58:57Z,groq,yh-19e02fb6ad9a4e4c,NVDA,2026-12-18T17:05:13Z,NONE,0.9,Costco Just Paid Its Biggest Special Dividend Ever. History Says What the Stock Did After the Last 3.
+2026-12-18T17:58:57Z,groq,yh-4cb6063f83a39b71,COIN,2026-12-18T17:05:41Z,DOWN,0.8,Coinbase says third-party vendor breach exposed some customer data
+2026-12-18T17:58:57Z,groq,yh-8874e036ad021b7f,AMZN,2026-12-18T17:05:42Z,NONE,0.9,SpaceX goes for first-ever Starship double rocket catch this weekend
+2026-12-18T17:58:57Z,groq,yh-8874e036ad021b7f,BA,2026-12-18T17:05:42Z,NONE,0.9,SpaceX goes for first-ever Starship double rocket catch this weekend
+2026-12-18T17:58:57Z,groq,yh-2eac134798f2e0c5,BAC,2026-12-18T17:06:35Z,NONE,0.9,"Coca-Cola, Procter & Gamble Lead Consumer Staples' 2026 Gains, BofA Says"
+2026-12-18T17:58:57Z,groq,yh-2eac134798f2e0c5,KO,2026-12-18T17:06:35Z,UP,0.75,"Coca-Cola, Procter & Gamble Lead Consumer Staples' 2026 Gains, BofA Says"
+2026-12-18T17:58:57Z,groq,yh-2eac134798f2e0c5,PG,2026-12-18T17:06:35Z,UP,0.75,"Coca-Cola, Procter & Gamble Lead Consumer Staples' 2026 Gains, BofA Says"
+2026-12-18T17:58:57Z,groq,yh-2eac134798f2e0c5,PM,2026-12-18T17:06:35Z,UP,0.75,"Coca-Cola, Procter & Gamble Lead Consumer Staples' 2026 Gains, BofA Says"
+2026-12-18T17:58:57Z,groq,yh-7668b0b2c7632dc8,AMZN,2026-12-18T17:07:24Z,DOWN,0.6,"Andy Jassy Says Amazon Will “Almost Surely” Move NYC Deliveries Out. Now That the Bill Passed, Who Pays?"
+2026-12-18T17:58:57Z,groq,yh-7668b0b2c7632dc8,WMT,2026-12-18T17:07:24Z,NONE,0.9,"Andy Jassy Says Amazon Will “Almost Surely” Move NYC Deliveries Out. Now That the Bill Passed, Who Pays?"
+2026-12-18T17:58:57Z,groq,yh-85c09d0dd5cff06d,MSFT,2026-12-18T17:08:00Z,NONE,0.7,“The Fastest Ramp in the History of Capitalism”: AI Revenue Could Reach $400 Billion. Nvidia’s Customers Can Pay
+2026-12-18T17:58:57Z,groq,yh-85c09d0dd5cff06d,NVDA,2026-12-18T17:08:00Z,UP,0.85,“The Fastest Ramp in the History of Capitalism”: AI Revenue Could Reach $400 Billion. Nvidia’s Customers Can Pay
+2026-12-18T17:58:57Z,groq,yh-85c09d0dd5cff06d,ORCL,2026-12-18T17:08:00Z,NONE,0.7,“The Fastest Ramp in the History of Capitalism”: AI Revenue Could Reach $400 Billion. Nvidia’s Customers Can Pay
+2026-12-18T17:58:57Z,groq,yh-5bb04ce62ca90ea0,AAPL,2026-12-18T17:08:32Z,NONE,0.7,Wall Street stocks rally rolls on
+2026-12-18T17:58:57Z,groq,yh-5bb04ce62ca90ea0,MU,2026-12-18T17:08:32Z,NONE,0.7,Wall Street stocks rally rolls on
+2026-12-18T17:58:57Z,groq,yh-5bb04ce62ca90ea0,NVDA,2026-12-18T17:08:32Z,NONE,0.7,Wall Street stocks rally rolls on
+2026-12-18T17:58:57Z,groq,yh-ac6c7bb1551f0b70,MU,2026-12-18T17:08:34Z,NONE,0.7,"Will Christmas Week Deliver Cheery Earnings From HR Outsourcer Paychex, KB Home?"
+2026-12-18T17:58:57Z,groq,yh-ac6c7bb1551f0b70,ORCL,2026-12-18T17:08:34Z,NONE,0.7,"Will Christmas Week Deliver Cheery Earnings From HR Outsourcer Paychex, KB Home?"
+2026-12-18T17:58:57Z,groq,yh-2136978adf18b255,COIN,2026-12-18T17:09:00Z,DOWN,0.9,Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly
+2026-12-18T17:58:57Z,groq,yh-2136978adf18b255,HOOD,2026-12-18T17:09:00Z,DOWN,0.85,Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly
+2026-12-18T17:58:57Z,groq,yh-2136978adf18b255,MSTR,2026-12-18T17:09:00Z,DOWN,0.85,Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly
+2026-12-18T17:58:57Z,groq,yh-40d3ed9726b56ff7,IBM,2026-12-18T17:09:09Z,DOWN,0.8,IBM (IBM) Stock May Trade At A Discount After Quantum Revenue Forecast
+2026-12-18T17:58:57Z,groq,yh-f444343901e1d44b,CRWD,2026-12-18T17:09:18Z,UP,0.75,"AI Spending to Accelerate Cybersecurity Market Growth in 2027, BofA Securities Says"
+2026-12-18T17:58:57Z,groq,yh-f444343901e1d44b,NET,2026-12-18T17:09:18Z,UP,0.75,"AI Spending to Accelerate Cybersecurity Market Growth in 2027, BofA Securities Says"
+2026-12-18T17:58:57Z,groq,yh-f444343901e1d44b,PANW,2026-12-18T17:09:18Z,UP,0.75,"AI Spending to Accelerate Cybersecurity Market Growth in 2027, BofA Securities Says"
+2026-12-18T17:58:57Z,groq,yh-4ae6ddd408653a65,COST,2026-12-18T17:09:43Z,UP,0.8,Earnings Beat Tests The Costco Stock Case
+2026-12-18T17:58:57Z,groq,yh-814b41f8ad7e3779,CCL,2026-12-18T17:12:45Z,UP,0.7,What Do Carnival (CCL) Record 2026 Results And New Leaders Mean Now?
+2026-12-18T17:58:57Z,groq,yh-956629f6fd6f7c1e,GOOGL,2026-12-18T17:12:53Z,UP,0.75,"Google Launches Gemini Helium As A Lower-Cost AI Model Amid Pricing War With OpenAI, Anthropic"
+2026-12-18T17:58:57Z,groq,yh-127f7218c26e8676,WMT,2026-12-18T17:12:54Z,NONE,0.9,Here are the biggest South Florida industrial leases of 2026
+2026-12-18T17:58:57Z,groq,yh-323d4c7c7fd41903,GM,2026-12-18T17:14:11Z,NONE,0.6,"General Motors eases supplier mandate to decouple from China, Reuters reports"
+2026-12-18T17:58:57Z,groq,yh-87bf0ef8e615b2f6,MU,2026-12-18T17:15:36Z,DOWN,0.85,Micron stock slumps as Wall Street says some guidance was 'underwhelming'
+2026-12-18T17:58:57Z,groq,yh-5336780a3d6143d5,MU,2026-12-18T17:15:50Z,DOWN,0.6,"Top Midday Stories: Micron Q1 Earnings Top Estimates, Shares Fall; DOJ Sought to Question Commerce Official Over Alleged Nvidia Chip Smuggling to China"
+2026-12-18T17:58:57Z,groq,yh-5336780a3d6143d5,NVDA,2026-12-18T17:15:50Z,DOWN,0.6,"Top Midday Stories: Micron Q1 Earnings Top Estimates, Shares Fall; DOJ Sought to Question Commerce Official Over Alleged Nvidia Chip Smuggling to China"
+2026-12-18T17:58:57Z,groq,yh-cfcb54715f7d30f4,MU,2026-12-18T17:16:00Z,UP,0.55,Why Micron Stock’s Post-Earnings Tumble Is a Good Sign for AI
+2026-12-18T17:58:57Z,groq,yh-893c9463017b69de,BAC,2026-12-18T17:17:00Z,UP,0.6,Bank of America confirms 9 dividend payouts for early 2027
+2026-12-18T17:58:57Z,groq,yh-7cd2816cf3ecabee,MCD,2026-12-18T17:17:04Z,NONE,0.9,Chipotle (CMG) Stock's Slide: Bargain Or Warning?
+2026-12-18T17:58:57Z,groq,yh-9526b28b548e18e7,KO,2026-12-18T17:17:07Z,NONE,0.9,"$10,000 in Pepsi vs. $10,000 in Coca-Cola: Which Could Be Worth More by 2030?"
+2026-12-18T17:58:57Z,groq,yh-9526b28b548e18e7,PEP,2026-12-18T17:17:07Z,NONE,0.9,"$10,000 in Pepsi vs. $10,000 in Coca-Cola: Which Could Be Worth More by 2030?"
+2026-12-18T17:58:57Z,groq,yh-73afcfc660be2efd,AMZN,2026-12-18T17:20:02Z,UP,0.7,The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility
+2026-12-18T17:58:57Z,groq,yh-73afcfc660be2efd,NVDA,2026-12-18T17:20:02Z,NONE,0.9,The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility
+2026-12-18T17:58:57Z,groq,yh-73afcfc660be2efd,WMT,2026-12-18T17:20:02Z,UP,0.6,The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility
+2026-12-18T17:58:57Z,groq,yh-b2ffd576ae86db0a,HD,2026-12-18T17:20:10Z,NONE,0.9,Citi’s top broadlines & hardlines picks for 2027
+2026-12-18T17:58:57Z,groq,yh-b2ffd576ae86db0a,WMT,2026-12-18T17:20:10Z,NONE,0.9,Citi’s top broadlines & hardlines picks for 2027
+2026-12-18T17:58:57Z,groq,yh-9cea0f2900da59de,CCL,2026-12-18T17:20:31Z,UP,0.9,Carnival (CCL) Q4 Net Income Hits Record $3.1B
+2026-12-18T17:58:57Z,groq,yh-a09542f8349052f3,NVDA,2026-12-18T17:22:18Z,UP,0.65,NVDA: Jensen Huang's $1 Trillion Nvidia Forecast Is Getting Closer
+2026-12-18T17:58:57Z,groq,yh-96ecbf52fb04a8b9,AAL,2026-12-18T17:23:45Z,UP,0.8,"Carnival Rallies As Demand Fuels Record Revenue, Analyst Shifts Airline Ratings"
+2026-12-18T17:58:57Z,groq,yh-96ecbf52fb04a8b9,CCL,2026-12-18T17:23:45Z,UP,0.85,"Carnival Rallies As Demand Fuels Record Revenue, Analyst Shifts Airline Ratings"
+2026-12-18T17:58:57Z,groq,yh-0f5838b904318bb0,AVGO,2026-12-18T17:27:00Z,NONE,0.9,Why Call Centers Are the New AI Trade
+2026-12-18T17:58:57Z,groq,yh-0f5838b904318bb0,GOOGL,2026-12-18T17:27:00Z,NONE,0.9,Why Call Centers Are the New AI Trade
+2026-12-18T17:58:57Z,groq,yh-0f5838b904318bb0,MSFT,2026-12-18T17:27:00Z,NONE,0.9,Why Call Centers Are the New AI Trade
+2026-12-18T17:58:57Z,groq,yh-0f5838b904318bb0,NVDA,2026-12-18T17:27:00Z,NONE,0.9,Why Call Centers Are the New AI Trade
+2026-12-18T17:58:57Z,groq,yh-fd5118b728bf9ffb,MU,2026-12-18T17:29:26Z,UP,0.75,Micron (MU) Q1 2027 Earnings Call Transcript
+2026-12-18T17:58:57Z,groq,yh-1e785f021b940303,MU,2026-12-18T17:30:03Z,DOWN,0.8,Micron Stocks Slide 7.92% as a Record Quarter Meets a Thinner Guidance Beat
+2026-12-18T17:58:57Z,groq,yh-9f6993ebdcf393d3,MSFT,2026-12-18T17:30:12Z,UP,0.7,Microsoft Stock Named Top Large-Cap Pick For 2027
+2026-12-18T17:58:57Z,groq,yh-705be291c1b67c46,KO,2026-12-18T17:30:50Z,NONE,0.9,20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Consumer Staples Giants You Never Sell
+2026-12-18T17:58:57Z,groq,yh-705be291c1b67c46,PEP,2026-12-18T17:30:50Z,NONE,0.8,20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Consumer Staples Giants You Never Sell
+2026-12-18T17:58:57Z,groq,yh-705be291c1b67c46,PM,2026-12-18T17:30:50Z,NONE,0.8,20 Years On Wall Street Taught Me: 5 Large-Cap High-Yield Consumer Staples Giants You Never Sell
+2026-12-18T17:58:57Z,groq,yh-d172145d7a07aef4,NVDA,2026-12-18T17:31:43Z,DOWN,0.6,"Nvidia board says it had to bring Jensen Huang back, NYT reports"
+2026-12-18T17:58:57Z,groq,yh-f4743973d030c0ca,GOOGL,2026-12-18T17:33:00Z,DOWN,0.7,Google reverses major AI policy in $1 billion settlement
+2026-12-18T17:58:57Z,groq,yh-4b6b66be5f739dbf,HOOD,2026-12-18T17:35:00Z,NONE,0.7,Robinhood Wants AI Chatbots to Pick Up the Slack From Crypto
+2026-12-18T17:58:57Z,groq,yh-4b6b66be5f739dbf,META,2026-12-18T17:35:00Z,NONE,0.9,Robinhood Wants AI Chatbots to Pick Up the Slack From Crypto
+2026-12-18T17:58:57Z,groq,yh-eafe36257f99dfee,NVDA,2026-12-18T17:35:01Z,NONE,0.9,It Looks Like This Will Be the Best-Performing Sector of 2026. Can It Continue to Outperform?
+2026-12-18T17:58:57Z,groq,yh-857a57283ec11fb2,TSLA,2026-12-18T17:40:00Z,NONE,0.85,DRI Stock Jumps On Exclusive Uber Eats Deal: UBER Shares Head For 3-Week Losing Streak Over Tesla Rivalry Concerns
+2026-12-18T17:58:57Z,groq,yh-857a57283ec11fb2,UBER,2026-12-18T17:40:00Z,UP,0.65,DRI Stock Jumps On Exclusive Uber Eats Deal: UBER Shares Head For 3-Week Losing Streak Over Tesla Rivalry Concerns
+2026-12-18T17:58:57Z,groq,yh-573cb682c4642f3c,NVDA,2026-12-18T17:40:13Z,DOWN,0.6,"U.S. Commerce Secretary Howard Lutnick Didn't Drop a 'Smoking Gun' on Nvidia CEO Jensen Huang, But One Still Could Be Coming"
+2026-12-18T17:58:57Z,groq,yh-05cb7ee36a1d6920,LLY,2026-12-18T17:44:00Z,DOWN,0.55,Why Novo’s Next-Generation Weight-Loss Drug Isn’t the Hail Mary It Needs
+2026-12-18T17:58:57Z,groq,yh-1d54c3aad4e12191,NKE,2026-12-18T17:46:19Z,DOWN,0.75,"Nike to freeze hiring and cut travel as sales decline persists, Bloomberg reports"
+2026-12-18T17:58:57Z,groq,yh-9217f5d8aa15fb77,GM,2026-12-18T17:47:00Z,UP,0.6,GM Tapped to Make Tomahawks. Why That’s a Good Idea.
+2026-12-18T17:58:57Z,groq,yh-cba967370c59b6b6,MU,2026-12-18T17:51:00Z,NONE,0.8,Nvidia Stock’s 12% Lutnick Rally Looks Like Desperation
+2026-12-18T17:58:57Z,groq,yh-cba967370c59b6b6,NVDA,2026-12-18T17:51:00Z,DOWN,0.6,Nvidia Stock’s 12% Lutnick Rally Looks Like Desperation
+2026-12-18T18:03:17Z,gemini,yh-afce984ece2bae0d,PANW,2026-12-18T17:58:03Z,UP,0.85,Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target
+2026-12-18T18:03:17Z,gemini,yh-afce984ece2bae0d,ZS,2026-12-18T17:58:03Z,UP,0.6,Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target
+2026-12-18T18:03:17Z,gemini,yh-79bcc1e59404a688,CRWD,2026-12-18T17:58:08Z,UP,0.85,CrowdStrike Stocks Jump 8.67% as Wells Fargo Names Cybersecurity a 2027 Winner
+2026-12-18T18:03:17Z,gemini,yh-79bcc1e59404a688,ZS,2026-12-18T17:58:08Z,UP,0.6,CrowdStrike Stocks Jump 8.67% as Wells Fargo Names Cybersecurity a 2027 Winner
+2026-12-18T18:03:17Z,groq,yh-c0373c27375bfde2,MU,2026-12-18T17:11:25Z,DOWN,0.6,"Opinion: Micron Has “Cut Out the Cyclical Part of Their Business,” per Bill Baruch. Its Half-Booked 2028 Backs Him"
+2026-12-18T18:03:17Z,groq,yh-536e2eead9020131,CRWD,2026-12-18T17:19:45Z,UP,0.8,"Palo Alto Soars 5%, Zscaler Up 7% as Wells Fargo Tips Cybersecurity as a 2027 Winner"
+2026-12-18T18:03:17Z,groq,yh-536e2eead9020131,MSFT,2026-12-18T17:19:45Z,NONE,0.9,"Palo Alto Soars 5%, Zscaler Up 7% as Wells Fargo Tips Cybersecurity as a 2027 Winner"
+2026-12-18T18:03:17Z,groq,yh-536e2eead9020131,NET,2026-12-18T17:19:45Z,UP,0.8,"Palo Alto Soars 5%, Zscaler Up 7% as Wells Fargo Tips Cybersecurity as a 2027 Winner"
+2026-12-18T18:03:17Z,groq,yh-536e2eead9020131,PANW,2026-12-18T17:19:45Z,UP,0.85,"Palo Alto Soars 5%, Zscaler Up 7% as Wells Fargo Tips Cybersecurity as a 2027 Winner"
+2026-12-18T18:03:17Z,groq,yh-536e2eead9020131,ZS,2026-12-18T17:19:45Z,UP,0.8,"Palo Alto Soars 5%, Zscaler Up 7% as Wells Fargo Tips Cybersecurity as a 2027 Winner"
+2026-12-18T18:03:17Z,groq,yh-e85fc2c82e5e2663,MU,2026-12-18T17:25:19Z,DOWN,0.75,Jim Cramer: Micron Is “Being Punished” for Calling Its Buyback Opportunistic. It Has $52 Billion Left to Change That
+2026-12-18T18:03:17Z,groq,yh-83a7a6062e53934b,GOOGL,2026-12-18T17:25:49Z,NONE,0.9,"Opinion: Consumers “Are the Winners of AI,” Not Shareholders, per Scott Galloway. So Where Does That Leave Microsoft and Alphabet?"
+2026-12-18T18:03:17Z,groq,yh-83a7a6062e53934b,META,2026-12-18T17:25:49Z,NONE,0.9,"Opinion: Consumers “Are the Winners of AI,” Not Shareholders, per Scott Galloway. So Where Does That Leave Microsoft and Alphabet?"
+2026-12-18T18:03:17Z,groq,yh-83a7a6062e53934b,MSFT,2026-12-18T17:25:49Z,NONE,0.9,"Opinion: Consumers “Are the Winners of AI,” Not Shareholders, per Scott Galloway. So Where Does That Leave Microsoft and Alphabet?"
+2026-12-18T18:03:17Z,groq,yh-83a7a6062e53934b,ORCL,2026-12-18T17:25:49Z,NONE,0.9,"Opinion: Consumers “Are the Winners of AI,” Not Shareholders, per Scott Galloway. So Where Does That Leave Microsoft and Alphabet?"
+2026-12-18T18:03:17Z,groq,yh-6e874115a3fbd97d,BAC,2026-12-18T17:37:38Z,NONE,0.9,Bank of America Targets $800 for Western Digital—One Clue Explains Why
+2026-12-18T18:03:17Z,groq,yh-7cef22c407bbe21e,AMZN,2026-12-18T17:37:47Z,NONE,0.9,"3G Capital, Co-Founded by Billionaire Jorge Paulo Lemann, Tripled Its Taiwan Semiconductor Stake and Bought Amazon, Nu Holdings and Coupang"
+2026-12-18T18:03:17Z,groq,yh-7cef22c407bbe21e,CVNA,2026-12-18T17:37:47Z,NONE,0.9,"3G Capital, Co-Founded by Billionaire Jorge Paulo Lemann, Tripled Its Taiwan Semiconductor Stake and Bought Amazon, Nu Holdings and Coupang"
+2026-12-18T18:03:17Z,groq,yh-7cef22c407bbe21e,TSM,2026-12-18T17:37:47Z,UP,0.55,"3G Capital, Co-Founded by Billionaire Jorge Paulo Lemann, Tripled Its Taiwan Semiconductor Stake and Bought Amazon, Nu Holdings and Coupang"
+2026-12-18T18:03:17Z,groq,yh-ee663333c28a3e61,NVDA,2026-12-18T17:37:49Z,DOWN,0.7,Warning for Nvidia Investors: OpenAI’s First Chip Beats Vera Rubin by Up to 17x on Performance per Watt
+2026-12-18T18:03:17Z,groq,yh-99f2e1ec03dedd96,MU,2026-12-18T17:39:03Z,DOWN,0.6,New Chinese and Korean Fabs Would Be “a Recipe for Price Declines.” Micron’s CEO Sees No Catch-Up. Who’s Right?
+2026-12-18T18:03:17Z,groq,yh-11d34eef9ce2d633,NVDA,2026-12-18T17:43:37Z,DOWN,0.75,Nvidia Stocks Move Lower as Cloud Partners Face Tougher Export Checks
+2026-12-18T18:03:17Z,groq,yh-0f00b3dfb5e8ac6d,NKE,2026-12-18T17:44:57Z,DOWN,0.65,NIKE (NKE) Q2 2027 Earnings Call Transcript
+2026-12-18T18:03:17Z,groq,yh-77261f0e4461ae2a,TSM,2026-12-18T17:47:59Z,UP,0.55,This Underappreciated Growth Stock Has a Potentially Massive Runway Through 2030
+2026-12-18T18:03:17Z,groq,yh-e4d22917ac5f9685,CRWD,2026-12-18T17:48:20Z,UP,0.8,Wells Fargo Names CrowdStrike Its Top Software Pick With a $280 Price Target
+2026-12-18T18:03:17Z,groq,yh-e4d22917ac5f9685,ORCL,2026-12-18T17:48:20Z,NONE,0.9,Wells Fargo Names CrowdStrike Its Top Software Pick With a $280 Price Target
+2026-12-18T18:03:17Z,groq,yh-e4d22917ac5f9685,PANW,2026-12-18T17:48:20Z,NONE,0.9,Wells Fargo Names CrowdStrike Its Top Software Pick With a $280 Price Target
+2026-12-18T18:03:17Z,groq,yh-e4d22917ac5f9685,WFC,2026-12-18T17:48:20Z,NONE,0.85,Wells Fargo Names CrowdStrike Its Top Software Pick With a $280 Price Target
+2026-12-18T18:03:17Z,groq,yh-d82157337f4755fa,NVDA,2026-12-18T17:51:02Z,NONE,0.95,Schwab's Dividend ETF's 2026 Payout Increase Was Its Smallest Ever. Here's My Take on the Fund Now.
+2026-12-18T18:03:17Z,groq,yh-1e84c788c8da859d,CRWD,2026-12-18T17:51:16Z,NONE,0.9,"Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14%"
+2026-12-18T18:03:17Z,groq,yh-1e84c788c8da859d,MU,2026-12-18T17:51:16Z,NONE,0.9,"Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14%"
+2026-12-18T18:03:17Z,groq,yh-1e84c788c8da859d,NKE,2026-12-18T17:51:16Z,NONE,0.9,"Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14%"
+2026-12-18T18:03:17Z,groq,yh-040daf5893b5c07b,NKE,2026-12-18T17:53:21Z,DOWN,0.8,"Nike Reportedly Freezes Hiring, Tightens Spending Amid Sales Slump – NKE Stock Hits Over 13-Year Lows"
+2026-12-18T18:03:17Z,groq,yh-e1117372bf1519eb,NVDA,2026-12-18T17:53:39Z,DOWN,0.7,What's Going On With Nvidia Stock Friday
+2026-12-18T18:03:17Z,groq,yh-c1fed34b2ac73b97,CRWD,2026-12-18T17:54:04Z,NONE,0.9,SentinelOne Stocks Jump 7.42% in a Broad Cybersecurity Rally
+2026-12-18T18:03:17Z,groq,yh-c1fed34b2ac73b97,PANW,2026-12-18T17:54:04Z,NONE,0.9,SentinelOne Stocks Jump 7.42% in a Broad Cybersecurity Rally
+2026-12-18T18:03:17Z,groq,yh-c1fed34b2ac73b97,ZS,2026-12-18T17:54:04Z,NONE,0.9,SentinelOne Stocks Jump 7.42% in a Broad Cybersecurity Rally
+2026-12-18T18:03:17Z,groq,yh-0adfc4715570b844,CRWD,2026-12-18T17:55:36Z,NONE,0.9,Check Point Stocks Jump 5.46% as Wells Fargo Lifts Target to $165
+2026-12-18T18:03:17Z,groq,yh-0adfc4715570b844,PANW,2026-12-18T17:55:36Z,NONE,0.9,Check Point Stocks Jump 5.46% as Wells Fargo Lifts Target to $165
+2026-12-18T18:03:17Z,groq,yh-45256c8197d64ace,CRWD,2026-12-18T17:56:47Z,NONE,0.9,"Zscaler Stocks Jump 8.63%, Tracking CrowdStrike Under Their Merger Deal"
+2026-12-18T18:03:17Z,groq,yh-45256c8197d64ace,ZS,2026-12-18T17:56:47Z,UP,0.88,"Zscaler Stocks Jump 8.63%, Tracking CrowdStrike Under Their Merger Deal"
+2026-12-18T18:03:17Z,groq,yh-8ed2c52fd885bfa4,PANW,2026-12-18T17:57:06Z,NONE,0.9,Fortinet Stocks Jump 8.76% as Cybersecurity Rally Broadens
+2026-12-18T18:03:17Z,groq,yh-afce984ece2bae0d,CRWD,2026-12-18T17:58:03Z,NONE,0.9,Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target
+2026-12-18T18:03:17Z,groq,yh-afce984ece2bae0d,NET,2026-12-18T17:58:03Z,NONE,0.9,Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target
+2026-12-18T18:03:17Z,groq,yh-afce984ece2bae0d,PANW,2026-12-18T17:58:03Z,UP,0.88,Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target
+2026-12-18T18:03:17Z,groq,yh-afce984ece2bae0d,ZS,2026-12-18T17:58:03Z,NONE,0.9,Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target
+2026-12-18T18:03:17Z,groq,yh-79bcc1e59404a688,CRWD,2026-12-18T17:58:08Z,UP,0.88,CrowdStrike Stocks Jump 8.67% as Wells Fargo Names Cybersecurity a 2027 Winner
+2026-12-18T18:03:17Z,groq,yh-79bcc1e59404a688,ZS,2026-12-18T17:58:08Z,NONE,0.9,CrowdStrike Stocks Jump 8.67% as Wells Fargo Names Cybersecurity a 2027 Winner
+2026-12-18T18:07:27Z,gemini,yh-02b33761359300ce,MU,2026-12-18T18:05:25Z,NONE,0.6,"Micron delivers monster earnings, but Wall Street isn't buying it"
+2026-12-18T18:07:27Z,groq,yh-02b33761359300ce,MU,2026-12-18T18:05:25Z,DOWN,0.65,"Micron delivers monster earnings, but Wall Street isn't buying it"

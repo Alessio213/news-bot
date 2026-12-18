@@ -47,3 +47,8 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-17T18:13:12Z,open,gemini,META,buy,7,708.65,0.7,yh-d1a556af0585384e,ok,Meta Platforms Stocks Gain 3.4% as AI Spending Fears Ease
 2026-12-17T18:13:12Z,open,gemini,XOM,buy,33,149.89,0.7,yh-a44f4bcbe0a1b69c,ok,ExxonMobil Stocks Rise 1.9% After $13.85 Billion Papua LNG Gets Final Approval
 2026-12-17T20:35:45Z,close_all,,"AMD,ARM,AVGO,INTC,META,MRVL,NVDA,ORCL,QCOM,XOM",,,,,,ok,10 posizioni
+2026-12-18T17:58:57Z,open,gemini,MU,sell,6,795.32,0.85,yh-1e785f021b940303,ok,Micron Stocks Slide 7.92% as a Record Quarter Meets a Thinner Guidance Beat
+2026-12-18T17:58:57Z,open,gemini,CCL,buy,159,31.395,0.8,yh-9cea0f2900da59de,ok,Carnival (CCL) Q4 Net Income Hits Record $3.1B
+2026-12-18T17:58:57Z,open,gemini,MSTR,sell,86,57.94,0.75,yh-2136978adf18b255,ok,Strategy Stock Is at the Whim of Bitcoin and 2027 Could Get Ugly
+2026-12-18T18:03:17Z,open,gemini,PANW,buy,10,486.155,0.85,yh-afce984ece2bae0d,ok,Palo Alto Networks Stocks Jump 7.41% to a Record as Wells Fargo Lifts Target
+2026-12-18T18:03:17Z,open,gemini,CRWD,buy,19,255.11,0.85,yh-79bcc1e59404a688,ok,CrowdStrike Stocks Jump 8.67% as Wells Fargo Names Cybersecurity a 2027 Winner
