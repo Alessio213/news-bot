@@ -5848,3 +5848,11 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-18T19:45:13Z,groq,yh-7730bea78871fd68,AXP,2026-12-18T19:21:00Z,NONE,0.9,Week’s Best: Markets Recently Corrected. What Now?
 2026-12-18T19:45:13Z,groq,yh-098af46642dafaad,AMZN,2026-12-18T19:21:34Z,DOWN,0.6,Own Amazon? Its Anthropic Profit Isn't Cash
 2026-12-18T19:45:13Z,groq,yh-7d21d927d1a8226b,NKE,2026-12-18T19:22:21Z,UP,0.8,Nike CEO Says Caitlin Clark’s Sneaker Launch Brought In a ‘New Generation of Consumers’
+2026-12-18T19:51:27Z,gemini,yh-648ea469e9d308ea,AAPL,2026-12-18T19:33:31Z,NONE,0.0,"Why $250,000 Arriving All at Once at 67 Needs a Different Plan Than a Paycheck, and the 3 ETFs That Fit It"
+2026-12-18T19:51:27Z,gemini,yh-648ea469e9d308ea,WFC,2026-12-18T19:33:31Z,NONE,0.0,"Why $250,000 Arriving All at Once at 67 Needs a Different Plan Than a Paycheck, and the 3 ETFs That Fit It"
+2026-12-18T19:51:27Z,gemini,yh-551e01ac08d3f0dd,JPM,2026-12-18T19:37:02Z,NONE,0.0,Why Anthropic Stock Is Up Again
+2026-12-18T19:51:27Z,gemini,yh-551e01ac08d3f0dd,NVDA,2026-12-18T19:37:02Z,NONE,0.0,Why Anthropic Stock Is Up Again
+2026-12-18T19:51:27Z,groq,yh-648ea469e9d308ea,AAPL,2026-12-18T19:33:31Z,NONE,0.9,"Why $250,000 Arriving All at Once at 67 Needs a Different Plan Than a Paycheck, and the 3 ETFs That Fit It"
+2026-12-18T19:51:27Z,groq,yh-648ea469e9d308ea,WFC,2026-12-18T19:33:31Z,NONE,0.9,"Why $250,000 Arriving All at Once at 67 Needs a Different Plan Than a Paycheck, and the 3 ETFs That Fit It"
+2026-12-18T19:51:27Z,groq,yh-551e01ac08d3f0dd,JPM,2026-12-18T19:37:02Z,NONE,0.9,Why Anthropic Stock Is Up Again
+2026-12-18T19:51:27Z,groq,yh-551e01ac08d3f0dd,NVDA,2026-12-18T19:37:02Z,NONE,0.9,Why Anthropic Stock Is Up Again
