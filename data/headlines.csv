@@ -5826,3 +5826,25 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-18T19:26:39Z,groq,yh-10e087c7fc400f24,CCL,2026-12-18T19:12:26Z,UP,0.75,Carnival Q4 Earnings Call Highlights
 2026-12-18T19:29:51Z,gemini,yh-bb3054d387c17b84,NVDA,2026-12-18T19:18:19Z,NONE,0.9,Europe’s Central Banks Are Starting to Split
 2026-12-18T19:29:51Z,groq,yh-bb3054d387c17b84,NVDA,2026-12-18T19:18:19Z,NONE,0.9,Europe’s Central Banks Are Starting to Split
+2026-12-18T19:39:01Z,gemini,yh-d8bad32416ec3792,KO,2026-12-18T19:13:33Z,NONE,0.4,Coca-Cola (KO) Proposed Nordic Bottling Shift Makes It Sole Regional Franchisor
+2026-12-18T19:39:01Z,gemini,yh-71869542ff343690,TSLA,2026-12-18T19:13:41Z,DOWN,0.65,Does Tesla (TSLA) Face A Bigger Robotaxi Setback After The Texas Crash?
+2026-12-18T19:39:01Z,gemini,yh-0dec8219370bf2f7,NVDA,2026-12-18T19:25:02Z,NONE,0.8,"Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts"
+2026-12-18T19:39:01Z,gemini,yh-1849ad1fe1264dd4,NVDA,2026-12-18T19:35:01Z,NONE,0.7,"Micron Just Beat Earnings, Yet Plunged Nearly 10%. If You're Tired of AI Chip Whiplash, These 3 Boring Dividend Stocks Pay Over 5.5% for 2027."
+2026-12-18T19:39:01Z,groq,yh-d8bad32416ec3792,KO,2026-12-18T19:13:33Z,UP,0.65,Coca-Cola (KO) Proposed Nordic Bottling Shift Makes It Sole Regional Franchisor
+2026-12-18T19:39:01Z,groq,yh-71869542ff343690,TSLA,2026-12-18T19:13:41Z,DOWN,0.8,Does Tesla (TSLA) Face A Bigger Robotaxi Setback After The Texas Crash?
+2026-12-18T19:39:01Z,groq,yh-0dec8219370bf2f7,NVDA,2026-12-18T19:25:02Z,NONE,0.9,"Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts"
+2026-12-18T19:39:01Z,groq,yh-1849ad1fe1264dd4,NVDA,2026-12-18T19:35:01Z,NONE,0.9,"Micron Just Beat Earnings, Yet Plunged Nearly 10%. If You're Tired of AI Chip Whiplash, These 3 Boring Dividend Stocks Pay Over 5.5% for 2027."
+2026-12-18T19:42:05Z,gemini,yh-a3a4d8a5f7fc1382,CRWD,2026-12-18T18:46:00Z,NONE,0.1,"Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling"
+2026-12-18T19:42:05Z,gemini,yh-a3a4d8a5f7fc1382,MSFT,2026-12-18T18:46:00Z,NONE,0.1,"Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling"
+2026-12-18T19:42:05Z,gemini,yh-a3a4d8a5f7fc1382,PANW,2026-12-18T18:46:00Z,NONE,0.1,"Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling"
+2026-12-18T19:42:05Z,groq,yh-a3a4d8a5f7fc1382,CRWD,2026-12-18T18:46:00Z,NONE,0.3,"Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling"
+2026-12-18T19:42:05Z,groq,yh-a3a4d8a5f7fc1382,MSFT,2026-12-18T18:46:00Z,UP,0.7,"Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling"
+2026-12-18T19:42:05Z,groq,yh-a3a4d8a5f7fc1382,PANW,2026-12-18T18:46:00Z,UP,0.7,"Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling"
+2026-12-18T19:45:13Z,gemini,yh-e2a95a82a2e925e3,GM,2026-12-18T19:04:37Z,NONE,0.0,"Anthropic Eyes Another Record High, Nears Bullish Targets"
+2026-12-18T19:45:13Z,gemini,yh-7730bea78871fd68,AXP,2026-12-18T19:21:00Z,NONE,0.0,Week’s Best: Markets Recently Corrected. What Now?
+2026-12-18T19:45:13Z,gemini,yh-098af46642dafaad,AMZN,2026-12-18T19:21:34Z,NONE,0.0,Own Amazon? Its Anthropic Profit Isn't Cash
+2026-12-18T19:45:13Z,gemini,yh-7d21d927d1a8226b,NKE,2026-12-18T19:22:21Z,UP,0.55,Nike CEO Says Caitlin Clark’s Sneaker Launch Brought In a ‘New Generation of Consumers’
+2026-12-18T19:45:13Z,groq,yh-e2a95a82a2e925e3,GM,2026-12-18T19:04:37Z,NONE,0.9,"Anthropic Eyes Another Record High, Nears Bullish Targets"
+2026-12-18T19:45:13Z,groq,yh-7730bea78871fd68,AXP,2026-12-18T19:21:00Z,NONE,0.9,Week’s Best: Markets Recently Corrected. What Now?
+2026-12-18T19:45:13Z,groq,yh-098af46642dafaad,AMZN,2026-12-18T19:21:34Z,DOWN,0.6,Own Amazon? Its Anthropic Profit Isn't Cash
+2026-12-18T19:45:13Z,groq,yh-7d21d927d1a8226b,NKE,2026-12-18T19:22:21Z,UP,0.8,Nike CEO Says Caitlin Clark’s Sneaker Launch Brought In a ‘New Generation of Consumers’
