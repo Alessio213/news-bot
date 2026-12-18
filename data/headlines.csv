@@ -5660,3 +5660,83 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-18T18:29:35Z,groq,yh-4accafa57391ff60,MU,2026-12-18T18:21:19Z,DOWN,0.85,Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)
 2026-12-18T18:29:35Z,groq,yh-4accafa57391ff60,NKE,2026-12-18T18:21:19Z,NONE,0.9,Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)
 2026-12-18T18:29:35Z,groq,yh-4accafa57391ff60,PLTR,2026-12-18T18:21:19Z,NONE,0.9,Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)
+2026-12-18T18:33:04Z,gemini,yh-bdba86dfcc513119,SOFI,2026-12-18T18:08:29Z,NONE,0.5,Did Mortgage Score Bundle Just Shift Fair Isaac (FICO) Stock Narrative?
+2026-12-18T18:33:04Z,gemini,yh-71ebbb20f9cbf419,AVGO,2026-12-18T18:09:33Z,NONE,0.5,Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook
+2026-12-18T18:33:04Z,gemini,yh-3e402281154d8086,ABBV,2026-12-18T18:11:06Z,UP,0.65,AbbVie (ABBV) Reports Positive Phase 3 Results In Hidradenitis Suppurativa
+2026-12-18T18:33:04Z,gemini,yh-e92c90be89245ce1,MU,2026-12-18T18:19:01Z,DOWN,0.7,Why Micron Stock Is Down Today
+2026-12-18T18:33:04Z,gemini,yh-e92c90be89245ce1,NVDA,2026-12-18T18:19:01Z,NONE,0.5,Why Micron Stock Is Down Today
+2026-12-18T18:33:04Z,gemini,yh-641ebec73a81a13c,NVDA,2026-12-18T18:21:02Z,NONE,0.5,Nvidia CEO Jensen Huang Has Had 3 Congressional Hearings in December. Here's What Investors Should Know.
+2026-12-18T18:33:04Z,gemini,yh-7e4cbfd8cd489985,NVDA,2026-12-18T18:21:02Z,NONE,0.5,The Stock Market in 2027: Every Sub-5% Gain for the S&P 500 Since 1965 Was Followed by a Double-Digit Year
+2026-12-18T18:33:04Z,gemini,yh-3b9a1b184f369117,NVDA,2026-12-18T18:21:02Z,NONE,0.5,"SpaceX and Tesla Just Called Off Their Merger. Here's What $10,000 in SpaceX Stock Could Be Worth by 2030."
+2026-12-18T18:33:04Z,gemini,yh-3b9a1b184f369117,TSLA,2026-12-18T18:21:02Z,NONE,0.5,"SpaceX and Tesla Just Called Off Their Merger. Here's What $10,000 in SpaceX Stock Could Be Worth by 2030."
+2026-12-18T18:33:04Z,gemini,yh-0b5e585cfb7302a1,MU,2026-12-18T18:30:02Z,DOWN,0.75,Micron Is Plummeting After Earnings. Is the Stock a Buy Right Now?
+2026-12-18T18:33:04Z,groq,yh-bdba86dfcc513119,SOFI,2026-12-18T18:08:29Z,UP,0.6,Did Mortgage Score Bundle Just Shift Fair Isaac (FICO) Stock Narrative?
+2026-12-18T18:33:04Z,groq,yh-71ebbb20f9cbf419,AVGO,2026-12-18T18:09:33Z,UP,0.55,Broadcom (AVGO) Stock May Be 28% Below Fair Value After Raised AI Outlook
+2026-12-18T18:33:04Z,groq,yh-3e402281154d8086,ABBV,2026-12-18T18:11:06Z,UP,0.8,AbbVie (ABBV) Reports Positive Phase 3 Results In Hidradenitis Suppurativa
+2026-12-18T18:33:04Z,groq,yh-e92c90be89245ce1,MU,2026-12-18T18:19:01Z,DOWN,0.7,Why Micron Stock Is Down Today
+2026-12-18T18:33:04Z,groq,yh-e92c90be89245ce1,NVDA,2026-12-18T18:19:01Z,NONE,0.9,Why Micron Stock Is Down Today
+2026-12-18T18:33:04Z,groq,yh-641ebec73a81a13c,NVDA,2026-12-18T18:21:02Z,DOWN,0.6,Nvidia CEO Jensen Huang Has Had 3 Congressional Hearings in December. Here's What Investors Should Know.
+2026-12-18T18:33:04Z,groq,yh-7e4cbfd8cd489985,NVDA,2026-12-18T18:21:02Z,NONE,0.9,The Stock Market in 2027: Every Sub-5% Gain for the S&P 500 Since 1965 Was Followed by a Double-Digit Year
+2026-12-18T18:33:04Z,groq,yh-3b9a1b184f369117,NVDA,2026-12-18T18:21:02Z,NONE,0.9,"SpaceX and Tesla Just Called Off Their Merger. Here's What $10,000 in SpaceX Stock Could Be Worth by 2030."
+2026-12-18T18:33:04Z,groq,yh-3b9a1b184f369117,TSLA,2026-12-18T18:21:02Z,DOWN,0.6,"SpaceX and Tesla Just Called Off Their Merger. Here's What $10,000 in SpaceX Stock Could Be Worth by 2030."
+2026-12-18T18:33:04Z,groq,yh-0b5e585cfb7302a1,MU,2026-12-18T18:30:02Z,DOWN,0.75,Micron Is Plummeting After Earnings. Is the Stock a Buy Right Now?
+2026-12-18T18:36:18Z,gemini,yh-c640e4ea0f20d40c,MU,2026-12-18T18:10:14Z,NONE,0.0,"Micron, Sandisk and Netlist Face Major Test in 2027"
+2026-12-18T18:36:18Z,gemini,yh-52427245bef789e4,AMD,2026-12-18T18:11:49Z,DOWN,0.6,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
+2026-12-18T18:36:18Z,gemini,yh-52427245bef789e4,ARM,2026-12-18T18:11:49Z,DOWN,0.7,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
+2026-12-18T18:36:18Z,gemini,yh-52427245bef789e4,AVGO,2026-12-18T18:11:49Z,DOWN,0.6,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
+2026-12-18T18:36:18Z,gemini,yh-52427245bef789e4,MU,2026-12-18T18:11:49Z,DOWN,0.6,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
+2026-12-18T18:36:18Z,gemini,yh-52427245bef789e4,NVDA,2026-12-18T18:11:49Z,DOWN,0.6,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
+2026-12-18T18:36:18Z,gemini,yh-1575a6ff66de155f,META,2026-12-18T18:12:51Z,DOWN,0.6,Meta Loses UK Court Fight Over 10% Revenue Penalty Rules
+2026-12-18T18:36:18Z,gemini,yh-178cd8f2b2dbd91c,UBER,2026-12-18T18:14:44Z,UP,0.7,Darden Stocks Jump 5.22% as Sales Beat and Olive Garden Heads to Uber Eats
+2026-12-18T18:36:18Z,gemini,yh-56ceb968b144f703,AMD,2026-12-18T18:15:40Z,DOWN,0.6,Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness
+2026-12-18T18:36:18Z,gemini,yh-56ceb968b144f703,INTC,2026-12-18T18:15:40Z,DOWN,0.7,Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness
+2026-12-18T18:36:18Z,gemini,yh-56ceb968b144f703,NVDA,2026-12-18T18:15:40Z,DOWN,0.5,Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness
+2026-12-18T18:36:18Z,gemini,yh-abd0e2755489d5c3,TSLA,2026-12-18T18:15:55Z,UP,0.7,Tesla Stocks Rise 2.82% as Seaport Lifts Its Target to $483
+2026-12-18T18:36:18Z,gemini,yh-2d8b251094ee5f31,CCL,2026-12-18T18:16:25Z,UP,0.7,Carnival Stocks Climb 4.55% as 2027 Guidance Points to About $2.50 a Share
+2026-12-18T18:36:18Z,gemini,yh-9beb19147429471b,MU,2026-12-18T18:16:41Z,NONE,0.0,"Wall Street Sees 142% Upside for SanDisk Stock, Outpacing Micron"
+2026-12-18T18:36:18Z,gemini,yh-2dda4597b0d48dfb,AVGO,2026-12-18T18:16:56Z,UP,0.6,Broadcom CEO Delivers Fresh Challenge to Nvidia as Custom AI Chips Gain Ground
+2026-12-18T18:36:18Z,gemini,yh-2dda4597b0d48dfb,NVDA,2026-12-18T18:16:56Z,DOWN,0.6,Broadcom CEO Delivers Fresh Challenge to Nvidia as Custom AI Chips Gain Ground
+2026-12-18T18:36:18Z,gemini,yh-a044cfe0c1bb734f,AMZN,2026-12-18T18:18:23Z,DOWN,0.6,Amazon Risks Higher Delivery Costs After 41-8 New York Vote
+2026-12-18T18:36:18Z,gemini,yh-ad8bd67bc77d4cde,MU,2026-12-18T18:19:33Z,DOWN,0.7,Wells Fargo Cuts Micron Price Target to $540 on Peak Cycle Fears
+2026-12-18T18:36:18Z,gemini,yh-ad8bd67bc77d4cde,WFC,2026-12-18T18:19:33Z,NONE,0.0,Wells Fargo Cuts Micron Price Target to $540 on Peak Cycle Fears
+2026-12-18T18:36:18Z,gemini,yh-2926290854dfb32e,NVDA,2026-12-18T18:20:34Z,UP,0.6,Nvidia Eyes $5-an-Hour Revenue Share Under GPU Leasing Plan
+2026-12-18T18:36:18Z,gemini,yh-8a0267a89edf5e6c,GOOGL,2026-12-18T18:24:09Z,NONE,0.0,"Bitcoin developers unveil ""Waystone"" quantum defense plan"
+2026-12-18T18:36:18Z,gemini,yh-ea7f68b06fe65172,AMZN,2026-12-18T18:26:32Z,DOWN,0.7,"Amazon Warns of 5,000 Jobs at Risk as New York Approves Delivery Protection Act"
+2026-12-18T18:36:18Z,gemini,yh-779f848f65d83c87,AMZN,2026-12-18T18:30:00Z,NONE,0.0,"Solomon Partners' Scott Moses Revisits Grocery's Future in Second Edition of ""A 'Grocery' Christmas Carol"""
+2026-12-18T18:36:18Z,gemini,yh-779f848f65d83c87,COST,2026-12-18T18:30:00Z,NONE,0.0,"Solomon Partners' Scott Moses Revisits Grocery's Future in Second Edition of ""A 'Grocery' Christmas Carol"""
+2026-12-18T18:36:18Z,gemini,yh-779f848f65d83c87,WMT,2026-12-18T18:30:00Z,NONE,0.0,"Solomon Partners' Scott Moses Revisits Grocery's Future in Second Edition of ""A 'Grocery' Christmas Carol"""
+2026-12-18T18:36:18Z,groq,yh-c640e4ea0f20d40c,MU,2026-12-18T18:10:14Z,DOWN,0.55,"Micron, Sandisk and Netlist Face Major Test in 2027"
+2026-12-18T18:36:18Z,groq,yh-52427245bef789e4,AMD,2026-12-18T18:11:49Z,NONE,0.0,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
+2026-12-18T18:36:18Z,groq,yh-52427245bef789e4,ARM,2026-12-18T18:11:49Z,DOWN,0.85,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
+2026-12-18T18:36:18Z,groq,yh-52427245bef789e4,AVGO,2026-12-18T18:11:49Z,NONE,0.0,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
+2026-12-18T18:36:18Z,groq,yh-52427245bef789e4,MU,2026-12-18T18:11:49Z,NONE,0.0,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
+2026-12-18T18:36:18Z,groq,yh-52427245bef789e4,NVDA,2026-12-18T18:11:49Z,NONE,0.0,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
+2026-12-18T18:36:18Z,groq,yh-1575a6ff66de155f,META,2026-12-18T18:12:51Z,DOWN,0.8,Meta Loses UK Court Fight Over 10% Revenue Penalty Rules
+2026-12-18T18:36:18Z,groq,yh-178cd8f2b2dbd91c,UBER,2026-12-18T18:14:44Z,NONE,0.0,Darden Stocks Jump 5.22% as Sales Beat and Olive Garden Heads to Uber Eats
+2026-12-18T18:36:18Z,groq,yh-56ceb968b144f703,AMD,2026-12-18T18:15:40Z,NONE,0.0,Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness
+2026-12-18T18:36:18Z,groq,yh-56ceb968b144f703,INTC,2026-12-18T18:15:40Z,DOWN,0.85,Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness
+2026-12-18T18:36:18Z,groq,yh-56ceb968b144f703,NVDA,2026-12-18T18:15:40Z,NONE,0.0,Intel Stocks Fall 4.31% as GF Securities Cuts Target on PC Weakness
+2026-12-18T18:36:18Z,groq,yh-abd0e2755489d5c3,TSLA,2026-12-18T18:15:55Z,UP,0.9,Tesla Stocks Rise 2.82% as Seaport Lifts Its Target to $483
+2026-12-18T18:36:18Z,groq,yh-2d8b251094ee5f31,CCL,2026-12-18T18:16:25Z,UP,0.85,Carnival Stocks Climb 4.55% as 2027 Guidance Points to About $2.50 a Share
+2026-12-18T18:36:18Z,groq,yh-9beb19147429471b,MU,2026-12-18T18:16:41Z,NONE,0.0,"Wall Street Sees 142% Upside for SanDisk Stock, Outpacing Micron"
+2026-12-18T18:36:18Z,groq,yh-2dda4597b0d48dfb,AVGO,2026-12-18T18:16:56Z,UP,0.75,Broadcom CEO Delivers Fresh Challenge to Nvidia as Custom AI Chips Gain Ground
+2026-12-18T18:36:18Z,groq,yh-2dda4597b0d48dfb,NVDA,2026-12-18T18:16:56Z,DOWN,0.7,Broadcom CEO Delivers Fresh Challenge to Nvidia as Custom AI Chips Gain Ground
+2026-12-18T18:36:18Z,groq,yh-a044cfe0c1bb734f,AMZN,2026-12-18T18:18:23Z,DOWN,0.75,Amazon Risks Higher Delivery Costs After 41-8 New York Vote
+2026-12-18T18:36:18Z,groq,yh-ad8bd67bc77d4cde,MU,2026-12-18T18:19:33Z,DOWN,0.85,Wells Fargo Cuts Micron Price Target to $540 on Peak Cycle Fears
+2026-12-18T18:36:18Z,groq,yh-ad8bd67bc77d4cde,WFC,2026-12-18T18:19:33Z,NONE,0.9,Wells Fargo Cuts Micron Price Target to $540 on Peak Cycle Fears
+2026-12-18T18:36:18Z,groq,yh-2926290854dfb32e,NVDA,2026-12-18T18:20:34Z,UP,0.6,Nvidia Eyes $5-an-Hour Revenue Share Under GPU Leasing Plan
+2026-12-18T18:36:18Z,groq,yh-ea7f68b06fe65172,AMZN,2026-12-18T18:26:32Z,NONE,0.9,"Amazon Warns of 5,000 Jobs at Risk as New York Approves Delivery Protection Act"
+2026-12-18T18:36:18Z,groq,yh-779f848f65d83c87,COST,2026-12-18T18:30:00Z,NONE,0.9,"Solomon Partners' Scott Moses Revisits Grocery's Future in Second Edition of ""A 'Grocery' Christmas Carol"""
+2026-12-18T18:36:18Z,groq,yh-779f848f65d83c87,WMT,2026-12-18T18:30:00Z,NONE,0.9,"Solomon Partners' Scott Moses Revisits Grocery's Future in Second Edition of ""A 'Grocery' Christmas Carol"""
+2026-12-18T18:39:39Z,gemini,yh-11ed89c44ce3428b,NVDA,2026-12-18T18:29:28Z,UP,0.75,"Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points"
+2026-12-18T18:39:39Z,gemini,yh-43f5c514c2b021d0,MU,2026-12-18T18:38:32Z,DOWN,0.6,"Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues"
+2026-12-18T18:39:39Z,groq,yh-11ed89c44ce3428b,NVDA,2026-12-18T18:29:28Z,UP,0.8,"Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points"
+2026-12-18T18:39:39Z,groq,yh-43f5c514c2b021d0,MU,2026-12-18T18:38:32Z,DOWN,0.6,"Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues"
+2026-12-18T18:42:44Z,gemini,yh-0ac4081f2e7e39f3,NKE,2026-12-18T18:30:00Z,NONE,0.5,"What New Balance, Old Navy and The North Face Got Right in 2026"
+2026-12-18T18:42:44Z,gemini,yh-2b5268572eb9b892,F,2026-12-18T18:38:55Z,NONE,0.4,"Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars"
+2026-12-18T18:42:44Z,gemini,yh-2b5268572eb9b892,GM,2026-12-18T18:38:55Z,NONE,0.4,"Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars"
+2026-12-18T18:42:44Z,gemini,yh-2b5268572eb9b892,NIO,2026-12-18T18:38:55Z,DOWN,0.5,"Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars"
+2026-12-18T18:42:44Z,groq,yh-0ac4081f2e7e39f3,NKE,2026-12-18T18:30:00Z,NONE,0.7,"What New Balance, Old Navy and The North Face Got Right in 2026"
+2026-12-18T18:42:44Z,groq,yh-2b5268572eb9b892,F,2026-12-18T18:38:55Z,UP,0.6,"Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars"
+2026-12-18T18:42:44Z,groq,yh-2b5268572eb9b892,GM,2026-12-18T18:38:55Z,UP,0.6,"Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars"
+2026-12-18T18:42:44Z,groq,yh-2b5268572eb9b892,NIO,2026-12-18T18:38:55Z,DOWN,0.8,"Geely Buys Volvo Plants, XPeng Eyes AI Chip Spinoff As  U.S. Bans Chinese Cars"
