@@ -5880,3 +5880,81 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-18T20:06:58Z,gemini,yh-4a3ec9caf640dca1,NVDA,2026-12-18T19:50:51Z,NONE,0.0,What Explains The Move In Broadcom Stock?
 2026-12-18T20:06:58Z,groq,yh-4a3ec9caf640dca1,AVGO,2026-12-18T19:50:51Z,NONE,0.6,What Explains The Move In Broadcom Stock?
 2026-12-18T20:06:58Z,groq,yh-4a3ec9caf640dca1,NVDA,2026-12-18T19:50:51Z,NONE,0.6,What Explains The Move In Broadcom Stock?
+2026-12-18T20:13:05Z,gemini,yh-d4bf99353aac8467,NVDA,2026-12-18T19:18:28Z,NONE,0.95,Bloodbath for Cannabis Stocks as Federal Reform Hits Another Wall
+2026-12-18T20:13:05Z,gemini,yh-2075f00a810fab3d,BA,2026-12-18T19:54:14Z,NONE,0.9,"Cathie Wood’s ARK Trimmed Its Joby Stake in the Third Quarter. Now the Stock Is Rising 7% Alongside Archer, Though It’s Still Down 73% in 2026"
+2026-12-18T20:13:05Z,gemini,yh-2075f00a810fab3d,INTC,2026-12-18T19:54:14Z,NONE,0.9,"Cathie Wood’s ARK Trimmed Its Joby Stake in the Third Quarter. Now the Stock Is Rising 7% Alongside Archer, Though It’s Still Down 73% in 2026"
+2026-12-18T20:13:05Z,gemini,yh-f52fb4abb36b72be,NIO,2026-12-18T19:55:29Z,NONE,0.85,Nio Is Up 8% This Week but Still Down 48% in 2026 Despite Surging Revenue. Can NIO Stock Hit Analysts’ $5 Target by 2028?
+2026-12-18T20:13:05Z,gemini,yh-a4343ff1c7c3b854,AVGO,2026-12-18T20:05:02Z,NONE,0.9,"Broadcom vs. SK hynix: Two AI Powerhouses, but One Looks Like a Bargain for 2027"
+2026-12-18T20:13:05Z,gemini,yh-c064adab100030d9,HOOD,2026-12-18T20:05:02Z,NONE,0.9,Robinhood Markets vs. Interactive Brokers Group: Which Stock Is a Better Buy for 2027?
+2026-12-18T20:13:05Z,groq,yh-d4bf99353aac8467,NVDA,2026-12-18T19:18:28Z,NONE,0.9,Bloodbath for Cannabis Stocks as Federal Reform Hits Another Wall
+2026-12-18T20:13:05Z,groq,yh-2075f00a810fab3d,BA,2026-12-18T19:54:14Z,NONE,0.9,"Cathie Wood’s ARK Trimmed Its Joby Stake in the Third Quarter. Now the Stock Is Rising 7% Alongside Archer, Though It’s Still Down 73% in 2026"
+2026-12-18T20:13:05Z,groq,yh-2075f00a810fab3d,INTC,2026-12-18T19:54:14Z,NONE,0.9,"Cathie Wood’s ARK Trimmed Its Joby Stake in the Third Quarter. Now the Stock Is Rising 7% Alongside Archer, Though It’s Still Down 73% in 2026"
+2026-12-18T20:13:05Z,groq,yh-f52fb4abb36b72be,NIO,2026-12-18T19:55:29Z,NONE,0.8,Nio Is Up 8% This Week but Still Down 48% in 2026 Despite Surging Revenue. Can NIO Stock Hit Analysts’ $5 Target by 2028?
+2026-12-18T20:13:05Z,groq,yh-a4343ff1c7c3b854,AVGO,2026-12-18T20:05:02Z,NONE,0.75,"Broadcom vs. SK hynix: Two AI Powerhouses, but One Looks Like a Bargain for 2027"
+2026-12-18T20:13:05Z,groq,yh-c064adab100030d9,HOOD,2026-12-18T20:05:02Z,NONE,0.75,Robinhood Markets vs. Interactive Brokers Group: Which Stock Is a Better Buy for 2027?
+2026-12-18T20:16:09Z,gemini,yh-c88aafb94f5f5ef7,MU,2026-12-18T19:36:32Z,UP,0.6,"Opinion: Expectations Are “Too Low Currently,” per Lyn Alden. Micron Could Survive a 70% Estimate Cut and Stay Cheap"
+2026-12-18T20:16:09Z,gemini,yh-c88aafb94f5f5ef7,NVDA,2026-12-18T19:36:32Z,NONE,0.5,"Opinion: Expectations Are “Too Low Currently,” per Lyn Alden. Micron Could Survive a 70% Estimate Cut and Stay Cheap"
+2026-12-18T20:16:09Z,gemini,yh-ba8968b2fa1bdd07,BABA,2026-12-18T19:38:28Z,NONE,0.5,"Open Models Do Most of the Job “for 10% of the Price,” per Scott Galloway. That’s Bad News for Anthropic"
+2026-12-18T20:16:09Z,gemini,yh-ba8968b2fa1bdd07,GOOGL,2026-12-18T19:38:28Z,NONE,0.5,"Open Models Do Most of the Job “for 10% of the Price,” per Scott Galloway. That’s Bad News for Anthropic"
+2026-12-18T20:16:09Z,gemini,yh-87ee02815732e2c7,NIO,2026-12-18T19:56:17Z,NONE,0.5,Musk Calls China “the Biggest and Toughest Market in the World.” Is Tesla’s Model Y Really No. 1?
+2026-12-18T20:16:09Z,gemini,yh-87ee02815732e2c7,TSLA,2026-12-18T19:56:17Z,NONE,0.5,Musk Calls China “the Biggest and Toughest Market in the World.” Is Tesla’s Model Y Really No. 1?
+2026-12-18T20:16:09Z,gemini,yh-13a488d5064069e1,MS,2026-12-18T20:01:29Z,NONE,0.5,Rocket Lab Is Down 61% From Its May High. Is Morgan Stanley’s $103 Target Totally Wrong?
+2026-12-18T20:16:09Z,gemini,yh-13e74fb19ce9742c,GOOGL,2026-12-18T20:02:04Z,NONE,0.5,The EU Fined TikTok a Record $2 Billion Over Infinite Scroll. That’s a Warning for Meta
+2026-12-18T20:16:09Z,gemini,yh-13e74fb19ce9742c,META,2026-12-18T20:02:04Z,DOWN,0.55,The EU Fined TikTok a Record $2 Billion Over Infinite Scroll. That’s a Warning for Meta
+2026-12-18T20:16:09Z,gemini,yh-c72cb295087bd248,GOOGL,2026-12-18T20:02:34Z,UP,0.6,Musk Praises Google’s “Very Impressive Model Production Line.” Alphabet Is Shipping Cheaper Models Fast
+2026-12-18T20:16:09Z,gemini,yh-e3ef308ac5dbbfd6,AMD,2026-12-18T20:05:17Z,NONE,0.5,"“22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder"
+2026-12-18T20:16:09Z,gemini,yh-e3ef308ac5dbbfd6,BABA,2026-12-18T20:05:17Z,NONE,0.5,"“22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder"
+2026-12-18T20:16:09Z,gemini,yh-e3ef308ac5dbbfd6,NVDA,2026-12-18T20:05:17Z,DOWN,0.6,"“22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder"
+2026-12-18T20:16:09Z,gemini,yh-63c0477ebb318055,MU,2026-12-18T20:06:45Z,UP,0.65,"Micron's DRAM Confidence Offsets NAND Softness, Buyback Pace Supports Buy Case, UBS Says"
+2026-12-18T20:16:09Z,gemini,yh-180053a9c2a6ec9d,GOOGL,2026-12-18T20:08:08Z,NONE,0.5,"Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”"
+2026-12-18T20:16:09Z,gemini,yh-180053a9c2a6ec9d,TSLA,2026-12-18T20:08:08Z,UP,0.7,"Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”"
+2026-12-18T20:16:09Z,gemini,yh-180053a9c2a6ec9d,UBER,2026-12-18T20:08:08Z,NONE,0.5,"Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”"
+2026-12-18T20:16:09Z,groq,yh-c88aafb94f5f5ef7,MU,2026-12-18T19:36:32Z,UP,0.55,"Opinion: Expectations Are “Too Low Currently,” per Lyn Alden. Micron Could Survive a 70% Estimate Cut and Stay Cheap"
+2026-12-18T20:16:09Z,groq,yh-c88aafb94f5f5ef7,NVDA,2026-12-18T19:36:32Z,UP,0.55,"Opinion: Expectations Are “Too Low Currently,” per Lyn Alden. Micron Could Survive a 70% Estimate Cut and Stay Cheap"
+2026-12-18T20:16:09Z,groq,yh-ba8968b2fa1bdd07,BABA,2026-12-18T19:38:28Z,NONE,0.0,"Open Models Do Most of the Job “for 10% of the Price,” per Scott Galloway. That’s Bad News for Anthropic"
+2026-12-18T20:16:09Z,groq,yh-ba8968b2fa1bdd07,GOOGL,2026-12-18T19:38:28Z,NONE,0.0,"Open Models Do Most of the Job “for 10% of the Price,” per Scott Galloway. That’s Bad News for Anthropic"
+2026-12-18T20:16:09Z,groq,yh-87ee02815732e2c7,NIO,2026-12-18T19:56:17Z,NONE,0.0,Musk Calls China “the Biggest and Toughest Market in the World.” Is Tesla’s Model Y Really No. 1?
+2026-12-18T20:16:09Z,groq,yh-87ee02815732e2c7,TSLA,2026-12-18T19:56:17Z,DOWN,0.6,Musk Calls China “the Biggest and Toughest Market in the World.” Is Tesla’s Model Y Really No. 1?
+2026-12-18T20:16:09Z,groq,yh-13a488d5064069e1,MS,2026-12-18T20:01:29Z,NONE,0.0,Rocket Lab Is Down 61% From Its May High. Is Morgan Stanley’s $103 Target Totally Wrong?
+2026-12-18T20:16:09Z,groq,yh-13e74fb19ce9742c,GOOGL,2026-12-18T20:02:04Z,NONE,0.0,The EU Fined TikTok a Record $2 Billion Over Infinite Scroll. That’s a Warning for Meta
+2026-12-18T20:16:09Z,groq,yh-13e74fb19ce9742c,META,2026-12-18T20:02:04Z,NONE,0.0,The EU Fined TikTok a Record $2 Billion Over Infinite Scroll. That’s a Warning for Meta
+2026-12-18T20:16:09Z,groq,yh-c72cb295087bd248,GOOGL,2026-12-18T20:02:34Z,UP,0.7,Musk Praises Google’s “Very Impressive Model Production Line.” Alphabet Is Shipping Cheaper Models Fast
+2026-12-18T20:16:09Z,groq,yh-e3ef308ac5dbbfd6,AMD,2026-12-18T20:05:17Z,NONE,0.0,"“22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder"
+2026-12-18T20:16:09Z,groq,yh-e3ef308ac5dbbfd6,BABA,2026-12-18T20:05:17Z,NONE,0.0,"“22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder"
+2026-12-18T20:16:09Z,groq,yh-e3ef308ac5dbbfd6,NVDA,2026-12-18T20:05:17Z,DOWN,0.6,"“22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder"
+2026-12-18T20:16:09Z,groq,yh-63c0477ebb318055,MU,2026-12-18T20:06:45Z,UP,0.7,"Micron's DRAM Confidence Offsets NAND Softness, Buyback Pace Supports Buy Case, UBS Says"
+2026-12-18T20:16:09Z,groq,yh-180053a9c2a6ec9d,GOOGL,2026-12-18T20:08:08Z,NONE,0.0,"Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”"
+2026-12-18T20:16:09Z,groq,yh-180053a9c2a6ec9d,TSLA,2026-12-18T20:08:08Z,UP,0.85,"Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”"
+2026-12-18T20:16:09Z,groq,yh-180053a9c2a6ec9d,UBER,2026-12-18T20:08:08Z,NONE,0.7,"Tesla Rises 3% as Seaport Lifts Target to $483, Sees “Legitimate Multitrillion-Dollar Opportunity”"
+2026-12-18T20:19:19Z,gemini,yh-88249d35b425eab5,PLTR,2026-12-18T19:24:05Z,DOWN,0.6,"18% Upside for Palantir? Mizuho Thinks So, and Here’s How"
+2026-12-18T20:19:19Z,gemini,yh-7ae92de98f3c8f11,AMD,2026-12-18T19:28:07Z,NONE,0.5,"GOP Lawmakers Thinking About Lutnick Replacement, Says Allen"
+2026-12-18T20:19:19Z,gemini,yh-3ad16dbbc529651c,AMAT,2026-12-18T19:39:30Z,DOWN,0.65,"Micron’s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock"
+2026-12-18T20:19:19Z,gemini,yh-3ad16dbbc529651c,MU,2026-12-18T19:39:30Z,DOWN,0.7,"Micron’s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock"
+2026-12-18T20:19:19Z,gemini,yh-2c05d85c50d2d033,GM,2026-12-18T19:40:30Z,NONE,0.5,Rivian’s Self-Driving Could Be “Only Six Months Behind” Tesla Next Year. Tesla’s FSD Lead Is Shrinking
+2026-12-18T20:19:19Z,gemini,yh-2c05d85c50d2d033,NVDA,2026-12-18T19:40:30Z,NONE,0.5,Rivian’s Self-Driving Could Be “Only Six Months Behind” Tesla Next Year. Tesla’s FSD Lead Is Shrinking
+2026-12-18T20:19:19Z,gemini,yh-2c05d85c50d2d033,RIVN,2026-12-18T19:40:30Z,DOWN,0.6,Rivian’s Self-Driving Could Be “Only Six Months Behind” Tesla Next Year. Tesla’s FSD Lead Is Shrinking
+2026-12-18T20:19:19Z,gemini,yh-2c05d85c50d2d033,TSLA,2026-12-18T19:40:30Z,DOWN,0.6,Rivian’s Self-Driving Could Be “Only Six Months Behind” Tesla Next Year. Tesla’s FSD Lead Is Shrinking
+2026-12-18T20:19:19Z,gemini,yh-df392e7c55cca6dc,AAPL,2026-12-18T19:41:02Z,NONE,0.5,"America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion"
+2026-12-18T20:19:19Z,gemini,yh-df392e7c55cca6dc,INTC,2026-12-18T19:41:02Z,NONE,0.5,"America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion"
+2026-12-18T20:19:19Z,gemini,yh-df392e7c55cca6dc,TSM,2026-12-18T19:41:02Z,UP,0.6,"America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion"
+2026-12-18T20:19:19Z,gemini,yh-ce8ac310f7e90d57,IONQ,2026-12-18T19:41:42Z,UP,0.7,"IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech"
+2026-12-18T20:19:19Z,gemini,yh-ce8ac310f7e90d57,QBTS,2026-12-18T19:41:42Z,NONE,0.5,"IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech"
+2026-12-18T20:19:19Z,gemini,yh-ce8ac310f7e90d57,RGTI,2026-12-18T19:41:42Z,UP,0.6,"IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech"
+2026-12-18T20:19:19Z,gemini,yh-69fc7ee0b3e561b0,NKE,2026-12-18T20:07:38Z,DOWN,0.75,"“We’re Losing Market Share,” Admits Nike’s CFO. His Plan Still Targets $3 to $3.50 of EPS by Fiscal 2031"
+2026-12-18T20:19:19Z,gemini,yh-25c072e4c888ebb3,DIS,2026-12-18T20:13:00Z,NONE,0.5,Popular arcade chain turns to Disney as losses mount
+2026-12-18T20:19:19Z,groq,yh-88249d35b425eab5,PLTR,2026-12-18T19:24:05Z,DOWN,0.55,"18% Upside for Palantir? Mizuho Thinks So, and Here’s How"
+2026-12-18T20:19:19Z,groq,yh-7ae92de98f3c8f11,AMD,2026-12-18T19:28:07Z,NONE,0.9,"GOP Lawmakers Thinking About Lutnick Replacement, Says Allen"
+2026-12-18T20:19:19Z,groq,yh-3ad16dbbc529651c,AMAT,2026-12-18T19:39:30Z,NONE,0.9,"Micron’s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock"
+2026-12-18T20:19:19Z,groq,yh-3ad16dbbc529651c,MU,2026-12-18T19:39:30Z,DOWN,0.85,"Micron’s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock"
+2026-12-18T20:19:19Z,groq,yh-2c05d85c50d2d033,GM,2026-12-18T19:40:30Z,NONE,0.9,Rivian’s Self-Driving Could Be “Only Six Months Behind” Tesla Next Year. Tesla’s FSD Lead Is Shrinking
+2026-12-18T20:19:19Z,groq,yh-2c05d85c50d2d033,NVDA,2026-12-18T19:40:30Z,NONE,0.9,Rivian’s Self-Driving Could Be “Only Six Months Behind” Tesla Next Year. Tesla’s FSD Lead Is Shrinking
+2026-12-18T20:19:19Z,groq,yh-2c05d85c50d2d033,RIVN,2026-12-18T19:40:30Z,UP,0.6,Rivian’s Self-Driving Could Be “Only Six Months Behind” Tesla Next Year. Tesla’s FSD Lead Is Shrinking
+2026-12-18T20:19:19Z,groq,yh-2c05d85c50d2d033,TSLA,2026-12-18T19:40:30Z,NONE,0.9,Rivian’s Self-Driving Could Be “Only Six Months Behind” Tesla Next Year. Tesla’s FSD Lead Is Shrinking
+2026-12-18T20:19:19Z,groq,yh-df392e7c55cca6dc,AAPL,2026-12-18T19:41:02Z,NONE,0.9,"America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion"
+2026-12-18T20:19:19Z,groq,yh-df392e7c55cca6dc,INTC,2026-12-18T19:41:02Z,NONE,0.9,"America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion"
+2026-12-18T20:19:19Z,groq,yh-df392e7c55cca6dc,TSM,2026-12-18T19:41:02Z,UP,0.8,"America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion"
+2026-12-18T20:19:19Z,groq,yh-ce8ac310f7e90d57,IONQ,2026-12-18T19:41:42Z,UP,0.9,"IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech"
+2026-12-18T20:19:19Z,groq,yh-ce8ac310f7e90d57,QBTS,2026-12-18T19:41:42Z,NONE,0.9,"IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech"
+2026-12-18T20:19:19Z,groq,yh-ce8ac310f7e90d57,RGTI,2026-12-18T19:41:42Z,NONE,0.9,"IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech"
+2026-12-18T20:19:19Z,groq,yh-69fc7ee0b3e561b0,NKE,2026-12-18T20:07:38Z,DOWN,0.75,"“We’re Losing Market Share,” Admits Nike’s CFO. His Plan Still Targets $3 to $3.50 of EPS by Fiscal 2031"
+2026-12-18T20:19:19Z,groq,yh-25c072e4c888ebb3,DIS,2026-12-18T20:13:00Z,NONE,0.6,Popular arcade chain turns to Disney as losses mount
