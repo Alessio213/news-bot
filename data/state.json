@@ -3621,9 +3621,19 @@
   "yh-b6d01dfe7742e43f",
   "t:ionq sinks 9 after registering 3 45 million shares for resale by an existing holder as chip curbs weigh on tech stocks",
   "yh-d3daf9837c955ef8",
-  "t:your spy holds about 540 per 10 000 in nvidia"
+  "t:your spy holds about 540 per 10 000 in nvidia",
+  "yh-d69965992b7f681c",
+  "t:a 19 billion fund bought these 3 stocks last quarter",
+  "yh-f2404a0e2a14cadc",
+  "t:intel falls 4 despite china ai chip pledges as house passes most comprehensive package of export controls",
+  "yh-23cb19072c428ea9",
+  "t:bloom energy falls 3 vertiv down 7 as chip export curbs hit ai infrastructure stocks",
+  "yh-4f8ed78e409b3853",
+  "t:kla stock is 51 below its june 30 close time to buy before trump decides on the chip bill",
+  "yh-2fa8069efbf82263",
+  "t:what will decide vistra stock over the next six months"
  ],
- "last_news_check": "2026-12-22T20:10:34Z",
+ "last_news_check": "2026-12-22T20:21:19Z",
  "open_virtual": [
   {
    "day": "2026-12-22",
@@ -3877,6 +3887,17 @@
    "entry_time": "2026-12-22T20:05:53Z",
    "entry_price": 32.845,
    "headline": "IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks"
+  },
+  {
+   "day": "2026-12-22",
+   "model": "gemini",
+   "symbol": "INTC",
+   "label": "DOWN",
+   "confidence": 0.7,
+   "news_id": "yh-f2404a0e2a14cadc",
+   "entry_time": "2026-12-22T20:18:10Z",
+   "entry_price": 56.27,
+   "headline": "Intel Falls 4% Despite China AI Chip Pledges as House Passes \u201cMost Comprehensive Package of Export Controls\u201d"
   }
  ],
  "last_open_day": "2026-12-22",
@@ -3884,5 +3905,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-22T20:08:57Z"
+ "yahoo_last": "2026-12-22T20:21:19Z"
 }

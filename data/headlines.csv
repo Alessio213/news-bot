@@ -6176,3 +6176,21 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-22T20:05:53Z,groq,yh-b6d01dfe7742e43f,RGTI,2026-12-22T19:57:18Z,NONE,0.92,IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks
 2026-12-22T20:08:57Z,gemini,yh-d3daf9837c955ef8,MRVL,2026-12-22T19:50:05Z,NONE,0.0,"Your SPY Holds About $540 Per $10,000 In Nvidia"
 2026-12-22T20:08:57Z,groq,yh-d3daf9837c955ef8,MRVL,2026-12-22T19:50:05Z,NONE,0.9,"Your SPY Holds About $540 Per $10,000 In Nvidia"
+2026-12-22T20:18:10Z,gemini,yh-d69965992b7f681c,BA,2026-12-22T19:50:19Z,NONE,0.0,A $19 Billion Fund Bought These 3 Stocks Last Quarter
+2026-12-22T20:18:10Z,gemini,yh-d69965992b7f681c,MU,2026-12-22T19:50:19Z,NONE,0.0,A $19 Billion Fund Bought These 3 Stocks Last Quarter
+2026-12-22T20:18:10Z,gemini,yh-d69965992b7f681c,ORCL,2026-12-22T19:50:19Z,NONE,0.0,A $19 Billion Fund Bought These 3 Stocks Last Quarter
+2026-12-22T20:18:10Z,gemini,yh-f2404a0e2a14cadc,BABA,2026-12-22T20:00:46Z,NONE,0.0,Intel Falls 4% Despite China AI Chip Pledges as House Passes “Most Comprehensive Package of Export Controls”
+2026-12-22T20:18:10Z,gemini,yh-f2404a0e2a14cadc,INTC,2026-12-22T20:00:46Z,DOWN,0.7,Intel Falls 4% Despite China AI Chip Pledges as House Passes “Most Comprehensive Package of Export Controls”
+2026-12-22T20:18:10Z,gemini,yh-23cb19072c428ea9,ORCL,2026-12-22T20:01:28Z,NONE,0.0,"Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks"
+2026-12-22T20:18:10Z,gemini,yh-4f8ed78e409b3853,AMAT,2026-12-22T20:02:21Z,NONE,0.0,KLA Stock Is 51% Below Its June 30 Close. Time to Buy Before Trump Decides on the Chip Bill?
+2026-12-22T20:18:10Z,groq,yh-d69965992b7f681c,BA,2026-12-22T19:50:19Z,NONE,0.2,A $19 Billion Fund Bought These 3 Stocks Last Quarter
+2026-12-22T20:18:10Z,groq,yh-d69965992b7f681c,MU,2026-12-22T19:50:19Z,NONE,0.2,A $19 Billion Fund Bought These 3 Stocks Last Quarter
+2026-12-22T20:18:10Z,groq,yh-d69965992b7f681c,ORCL,2026-12-22T19:50:19Z,UP,0.4,A $19 Billion Fund Bought These 3 Stocks Last Quarter
+2026-12-22T20:18:10Z,groq,yh-f2404a0e2a14cadc,BABA,2026-12-22T20:00:46Z,NONE,0.3,Intel Falls 4% Despite China AI Chip Pledges as House Passes “Most Comprehensive Package of Export Controls”
+2026-12-22T20:18:10Z,groq,yh-f2404a0e2a14cadc,INTC,2026-12-22T20:00:46Z,DOWN,0.9,Intel Falls 4% Despite China AI Chip Pledges as House Passes “Most Comprehensive Package of Export Controls”
+2026-12-22T20:18:10Z,groq,yh-23cb19072c428ea9,ORCL,2026-12-22T20:01:28Z,NONE,0.2,"Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks"
+2026-12-22T20:18:10Z,groq,yh-4f8ed78e409b3853,AMAT,2026-12-22T20:02:21Z,NONE,0.2,KLA Stock Is 51% Below Its June 30 Close. Time to Buy Before Trump Decides on the Chip Bill?
+2026-12-22T20:21:19Z,gemini,yh-2fa8069efbf82263,AMZN,2026-12-22T20:00:04Z,UP,0.55,What Will Decide Vistra Stock Over The Next Six Months?
+2026-12-22T20:21:19Z,gemini,yh-2fa8069efbf82263,META,2026-12-22T20:00:04Z,NONE,0.95,What Will Decide Vistra Stock Over The Next Six Months?
+2026-12-22T20:21:19Z,groq,yh-2fa8069efbf82263,AMZN,2026-12-22T20:00:04Z,NONE,0.4,What Will Decide Vistra Stock Over The Next Six Months?
+2026-12-22T20:21:19Z,groq,yh-2fa8069efbf82263,META,2026-12-22T20:00:04Z,NONE,0.9,What Will Decide Vistra Stock Over The Next Six Months?
