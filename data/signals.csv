@@ -287,3 +287,48 @@ day,model,symbol,label,confidence,news_id,entry_time,entry_price,exit_time,exit_
 2026-12-18,gemini,IONQ,UP,0.7,yh-ce8ac310f7e90d57,2026-12-18T20:19:19Z,36.4,2026-12-18T20:35:38Z,36.365,-0.0962,"IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech"
 2026-12-18,groq,IONQ,UP,0.9,yh-ce8ac310f7e90d57,2026-12-18T20:19:19Z,36.4,2026-12-18T20:35:38Z,36.365,-0.0962,"IonQ Soars 9%, Quantinuum and Rigetti Up 14% as Quantum Stocks Rally With Tech"
 2026-12-18,groq,TSM,UP,0.8,yh-df392e7c55cca6dc,2026-12-18T20:19:19Z,356.395,2026-12-18T20:35:38Z,356.27,-0.0351,"America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion"
+2026-12-22,gemini,NVDA,DOWN,0.8,yh-475f34ed0a85e612,2026-12-22T19:48:47Z,135.27,2026-12-22T20:35:32Z,135.025,0.1811,US tech stocks slide after AI chip export crackdown
+2026-12-22,gemini,RBLX,DOWN,0.8,yh-f3d08499960b3209,2026-12-22T19:48:47Z,75.35,2026-12-22T20:35:32Z,75.42,-0.0929,US government sues Roblox for alleged failure to protect children from predators
+2026-12-22,groq,MU,DOWN,0.9,yh-63be98630b242081,2026-12-22T19:48:47Z,768.87,2026-12-22T20:35:32Z,770.89,-0.2627,Micron Falls 3% as Congress Sends Trump the “Strongest Package of Export Controls of All Time”
+2026-12-22,groq,NVDA,DOWN,0.85,yh-475f34ed0a85e612,2026-12-22T19:48:47Z,135.27,2026-12-22T20:35:32Z,135.025,0.1811,US tech stocks slide after AI chip export crackdown
+2026-12-22,groq,RBLX,DOWN,0.85,yh-f3d08499960b3209,2026-12-22T19:48:47Z,75.35,2026-12-22T20:35:32Z,75.42,-0.0929,US government sues Roblox for alleged failure to protect children from predators
+2026-12-22,groq,CAT,DOWN,0.8,149696983,2026-12-22T19:48:47Z,573.99,2026-12-22T20:35:32Z,573.9,0.0157,Securities Class Action Lawsuit Filed Against Caterpillar Inc.
+2026-12-22,groq,NKE,DOWN,0.8,yh-7542de9cb9b7502e,2026-12-22T19:48:47Z,32.395,2026-12-22T20:35:32Z,32.605,-0.6482,Nike just discarded a superstar it signed for life
+2026-12-22,groq,MA,UP,0.75,149696953,2026-12-22T19:48:47Z,667.34,2026-12-22T20:35:32Z,669.04,0.2547,Mastercard SpendingPulse Reports 5.7% Growth in U.S. Holiday Retail Sales
+2026-12-22,groq,NET,UP,0.75,149696975,2026-12-22T19:48:47Z,387.16,2026-12-22T20:35:32Z,386.69,-0.1214,Cloudflare Named Cybersecurity Company of the Year at 2026 SANS Difference Makers Awards
+2026-12-22,groq,GM,UP,0.75,149696985,2026-12-22T19:48:47Z,89.02,2026-12-22T20:35:32Z,89.265,0.2752,General Motors and Google Cloud Collaborate on Gemini-Powered OnStar AI Assistant
+2026-12-22,groq,SOFI,DOWN,0.75,149696988,2026-12-22T19:48:47Z,12.94,2026-12-22T20:35:32Z,12.93,0.0773,Attorneys Investigate SoFi Over Alleged Unauthorized Data Sharing
+2026-12-22,groq,ORCL,UP,0.75,yh-e3334e850ee11835,2026-12-22T19:48:47Z,117.515,2026-12-22T20:35:32Z,117.33,-0.1574,Oracle (ORCL) Lands Federal AI Workforce Role While Expanding Into Clinical Trials
+2026-12-22,groq,ABT,UP,0.7,149696955,2026-12-22T19:48:47Z,106.17,2026-12-22T20:35:32Z,106.08,-0.0848,Abbott Showcases New Biowearable Glucose Monitoring Technologies
+2026-12-22,groq,SNOW,UP,0.7,149696959,2026-12-22T19:48:47Z,292.685,2026-12-22T20:35:32Z,293.0,0.1076,VIRA Modernizes Enterprise Data Infrastructure with Snowflake
+2026-12-22,groq,AMD,DOWN,0.7,yh-fe11ce696db94e30,2026-12-22T19:48:47Z,471.625,2026-12-22T20:35:32Z,470.76,0.1834,"What’s in the chip export bill, who stands to lose and will Trump sign it?"
+2026-12-22,groq,INTC,DOWN,0.7,yh-fe11ce696db94e30,2026-12-22T19:48:47Z,56.66,2026-12-22T20:35:32Z,56.425,0.4148,"What’s in the chip export bill, who stands to lose and will Trump sign it?"
+2026-12-22,groq,DDOG,UP,0.7,yh-7ae0e4e8f35b1bc4,2026-12-22T19:48:47Z,196.58,2026-12-22T20:35:32Z,195.59,-0.5036,Datadog vs. Docusign: Which Tech Company Is Having a Better Revenue Trend?
+2026-12-22,groq,AMZN,UP,0.7,yh-f23bf2a99e7d8f0e,2026-12-22T19:48:47Z,272.09,2026-12-22T20:35:32Z,272.155,0.0239,Amazon Is 1 of the Best Large-Cap Growth Stocks to Buy in December and Hold for 20 Years
+2026-12-22,gemini,MRVL,DOWN,0.8,yh-824b2e112269e36e,2026-12-22T19:56:19Z,160.105,2026-12-22T20:35:32Z,160.11,-0.0031,Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump
+2026-12-22,groq,MRVL,DOWN,0.85,yh-824b2e112269e36e,2026-12-22T19:56:19Z,160.105,2026-12-22T20:35:32Z,160.11,-0.0031,Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump
+2026-12-22,groq,BABA,DOWN,0.8,yh-58debdd5375616b4,2026-12-22T19:59:25Z,84.57,2026-12-22T20:35:32Z,84.57,-0.0,Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver
+2026-12-22,gemini,IONQ,DOWN,0.8,yh-b6d01dfe7742e43f,2026-12-22T20:05:53Z,32.845,2026-12-22T20:35:32Z,32.58,0.8068,IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks
+2026-12-22,groq,IONQ,DOWN,0.88,yh-b6d01dfe7742e43f,2026-12-22T20:05:53Z,32.845,2026-12-22T20:35:32Z,32.58,0.8068,IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks
+2026-12-22,gemini,INTC,DOWN,0.7,yh-f2404a0e2a14cadc,2026-12-22T20:18:10Z,56.27,2026-12-22T20:35:32Z,56.425,-0.2755,Intel Falls 4% Despite China AI Chip Pledges as House Passes “Most Comprehensive Package of Export Controls”
+2026-12-22,groq,COST,UP,0.75,yh-549eaedad520f2e1,2026-12-22T20:24:25Z,1047.5,2026-12-22T20:35:32Z,1047.89,0.0372,Costco says more Executive member benefits are coming
+2026-12-22,groq,XOM,UP,0.7,yh-3a5ec4f24c7773e4,2026-12-22T20:30:38Z,158.74,2026-12-22T20:35:32Z,158.9,0.1008,How Investors Are Reacting To ExxonMobil Stock Papua LNG Approval
+2026-12-22,gemini,ARM,DOWN,0.8,yh-b6ff7033e77bf311,2026-12-22T20:33:48Z,186.85,2026-12-22T20:35:32Z,186.86,-0.0054,Arm's China Revenue Fell 15% While Everything Else Grew 39%
+2026-12-22,gemini,AMAT,DOWN,0.8,yh-16f9747e75d311c6,2026-12-22T20:33:48Z,299.125,2026-12-22T20:35:32Z,298.82,0.102,"Applied Materials Stock Drops, but Its Growth Outside China Hit 27%"
+2026-12-22,gemini,AMD,DOWN,0.8,yh-f5f475cc8a497615,2026-12-22T20:33:48Z,470.68,2026-12-22T20:35:32Z,470.76,-0.017,Mizuho Lifts AMD Stock Target to $620 as Congress Votes on Chip Exports
+2026-12-22,gemini,SMCI,DOWN,0.8,yh-fed93950685f563b,2026-12-22T20:33:48Z,25.725,2026-12-22T20:35:32Z,25.77,-0.1749,Super Micro Stock Falls Despite New AI Storage Server
+2026-12-22,gemini,BAC,UP,0.8,yh-0778f7785ab7a1e4,2026-12-22T20:33:48Z,46.445,2026-12-22T20:35:32Z,46.435,-0.0215,"Fed Gives JPMorgan, BofA Unexpected Capital Reprieve"
+2026-12-22,gemini,JPM,UP,0.8,yh-0778f7785ab7a1e4,2026-12-22T20:33:48Z,307.25,2026-12-22T20:35:32Z,307.14,-0.0358,"Fed Gives JPMorgan, BofA Unexpected Capital Reprieve"
+2026-12-22,gemini,TSM,DOWN,0.7,yh-b162b29e7818a8c1,2026-12-22T20:33:48Z,345.68,2026-12-22T20:35:32Z,345.6,0.0231,China Is 9% of TSMC's Sales. Its Forecast Is the Bigger Test
+2026-12-22,gemini,ORCL,DOWN,0.7,yh-ac8bf77550b9a0fd,2026-12-22T20:33:48Z,117.34,2026-12-22T20:35:32Z,117.33,0.0085,Oracle's $263 Billion in Data Center Leases Aren't on Its Balance Sheet
+2026-12-22,gemini,MU,DOWN,0.7,yh-d9a1e0652169de3d,2026-12-22T20:33:48Z,771.26,2026-12-22T20:35:32Z,770.89,0.048,Argus Cuts Micron Stock Target by $300 and Still Says Buy
+2026-12-22,gemini,PLTR,DOWN,0.7,yh-5f574fd900008745,2026-12-22T20:33:48Z,204.79,2026-12-22T20:35:32Z,204.955,-0.0806,Michael Burry Makes $208 Bet Against Palantir Stock
+2026-12-22,gemini,META,DOWN,0.7,yh-bb38489c84182f83,2026-12-22T20:33:48Z,732.35,2026-12-22T20:35:32Z,731.81,0.0737,Meta Faces Fresh Antitrust Heat Over WhatsApp AI Ban
+2026-12-22,groq,AMAT,DOWN,0.9,yh-16f9747e75d311c6,2026-12-22T20:33:48Z,299.125,2026-12-22T20:35:32Z,298.82,0.102,"Applied Materials Stock Drops, but Its Growth Outside China Hit 27%"
+2026-12-22,groq,ARM,DOWN,0.85,yh-b6ff7033e77bf311,2026-12-22T20:33:48Z,186.85,2026-12-22T20:35:32Z,186.86,-0.0054,Arm's China Revenue Fell 15% While Everything Else Grew 39%
+2026-12-22,groq,TSM,DOWN,0.85,yh-b162b29e7818a8c1,2026-12-22T20:33:48Z,345.68,2026-12-22T20:35:32Z,345.6,0.0231,China Is 9% of TSMC's Sales. Its Forecast Is the Bigger Test
+2026-12-22,groq,SMCI,DOWN,0.85,yh-fed93950685f563b,2026-12-22T20:33:48Z,25.725,2026-12-22T20:35:32Z,25.77,-0.1749,Super Micro Stock Falls Despite New AI Storage Server
+2026-12-22,groq,PLTR,DOWN,0.85,yh-b117ba72919d9875,2026-12-22T20:33:48Z,204.79,2026-12-22T20:35:32Z,204.955,-0.0806,Michael Burry Dumps Nvidia and Bets Against Palantir Again
+2026-12-22,groq,META,DOWN,0.85,yh-bb38489c84182f83,2026-12-22T20:33:48Z,732.35,2026-12-22T20:35:32Z,731.81,0.0737,Meta Faces Fresh Antitrust Heat Over WhatsApp AI Ban
+2026-12-22,groq,BAC,UP,0.75,yh-0778f7785ab7a1e4,2026-12-22T20:33:48Z,46.445,2026-12-22T20:35:32Z,46.435,-0.0215,"Fed Gives JPMorgan, BofA Unexpected Capital Reprieve"
+2026-12-22,groq,JPM,UP,0.75,yh-0778f7785ab7a1e4,2026-12-22T20:33:48Z,307.25,2026-12-22T20:35:32Z,307.14,-0.0358,"Fed Gives JPMorgan, BofA Unexpected Capital Reprieve"

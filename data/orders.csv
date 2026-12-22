@@ -63,3 +63,5 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-22T19:56:19Z,open,gemini,MRVL,sell,31,160.105,0.8,yh-824b2e112269e36e,ok,Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump
 2026-12-22T20:05:53Z,open,gemini,IONQ,sell,152,32.845,0.8,yh-b6d01dfe7742e43f,ok,IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks
 2026-12-22T20:18:10Z,open,gemini,INTC,sell,88,56.27,0.7,yh-f2404a0e2a14cadc,ok,Intel Falls 4% Despite China AI Chip Pledges as House Passes “Most Comprehensive Package of Export Controls”
+2026-12-22T20:33:48Z,close,gemini,INTC,,,,0.7,yh-e29b8e7988261efd,ok,Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses
+2026-12-22T20:35:32Z,close_all,,"IONQ,MRVL,NVDA,RBLX",,,,,,ok,4 posizioni

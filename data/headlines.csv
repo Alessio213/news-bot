@@ -6218,3 +6218,67 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-22T20:30:38Z,groq,yh-a2b122df4d944fb0,CRWD,2026-12-22T20:10:03Z,NONE,0.9,Should Fortinet Stock's New High Stop You From Buying?
 2026-12-22T20:30:38Z,groq,yh-a2b122df4d944fb0,CSCO,2026-12-22T20:10:03Z,NONE,0.9,Should Fortinet Stock's New High Stop You From Buying?
 2026-12-22T20:30:38Z,groq,yh-fd90693a62bb2917,NVDA,2026-12-22T20:20:03Z,NONE,0.9,"If There's a Market Crash in 2027, Here's the Warren Buffett Advice I'm Following"
+2026-12-22T20:33:48Z,gemini,yh-b6ff7033e77bf311,ARM,2026-12-22T20:12:16Z,DOWN,0.8,Arm's China Revenue Fell 15% While Everything Else Grew 39%
+2026-12-22T20:33:48Z,gemini,yh-0020539b1d4fde0b,META,2026-12-22T20:12:21Z,NONE,0.6,KeyBanc Trims Meta Stock Target to $880 and Keeps Overweight Rating
+2026-12-22T20:33:48Z,gemini,yh-16f9747e75d311c6,AMAT,2026-12-22T20:12:24Z,DOWN,0.8,"Applied Materials Stock Drops, but Its Growth Outside China Hit 27%"
+2026-12-22T20:33:48Z,gemini,yh-b162b29e7818a8c1,TSM,2026-12-22T20:12:35Z,DOWN,0.7,China Is 9% of TSMC's Sales. Its Forecast Is the Bigger Test
+2026-12-22T20:33:48Z,gemini,yh-9029d0c854bcb07e,AVGO,2026-12-22T20:12:38Z,DOWN,0.7,Five Customers Now Bring In Half of Broadcom's Revenue
+2026-12-22T20:33:48Z,gemini,yh-ac8bf77550b9a0fd,ORCL,2026-12-22T20:12:41Z,DOWN,0.7,Oracle's $263 Billion in Data Center Leases Aren't on Its Balance Sheet
+2026-12-22T20:33:48Z,gemini,yh-f5f475cc8a497615,AMD,2026-12-22T20:17:04Z,DOWN,0.8,Mizuho Lifts AMD Stock Target to $620 as Congress Votes on Chip Exports
+2026-12-22T20:33:48Z,gemini,yh-d9a1e0652169de3d,MU,2026-12-22T20:17:07Z,DOWN,0.7,Argus Cuts Micron Stock Target by $300 and Still Says Buy
+2026-12-22T20:33:48Z,gemini,yh-e29b8e7988261efd,BABA,2026-12-22T20:17:09Z,UP,0.6,Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses
+2026-12-22T20:33:48Z,gemini,yh-e29b8e7988261efd,INTC,2026-12-22T20:17:09Z,UP,0.7,Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses
+2026-12-22T20:33:48Z,gemini,yh-e29b8e7988261efd,NVDA,2026-12-22T20:17:09Z,DOWN,0.7,Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses
+2026-12-22T20:33:48Z,gemini,yh-a88234e611b38f5d,NVDA,2026-12-22T20:17:12Z,DOWN,0.8,Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast
+2026-12-22T20:33:48Z,gemini,yh-fed93950685f563b,SMCI,2026-12-22T20:18:23Z,DOWN,0.8,Super Micro Stock Falls Despite New AI Storage Server
+2026-12-22T20:33:48Z,gemini,yh-5f574fd900008745,NVDA,2026-12-22T20:18:56Z,NONE,0.5,Michael Burry Makes $208 Bet Against Palantir Stock
+2026-12-22T20:33:48Z,gemini,yh-5f574fd900008745,PLTR,2026-12-22T20:18:56Z,DOWN,0.7,Michael Burry Makes $208 Bet Against Palantir Stock
+2026-12-22T20:33:48Z,gemini,yh-0778f7785ab7a1e4,BAC,2026-12-22T20:18:59Z,UP,0.8,"Fed Gives JPMorgan, BofA Unexpected Capital Reprieve"
+2026-12-22T20:33:48Z,gemini,yh-0778f7785ab7a1e4,JPM,2026-12-22T20:18:59Z,UP,0.8,"Fed Gives JPMorgan, BofA Unexpected Capital Reprieve"
+2026-12-22T20:33:48Z,gemini,yh-2aaebb2cb437dc83,MRVL,2026-12-22T20:19:02Z,DOWN,0.8,Marvell Stock Falls 7% as China Chip Bill Overshadows Security Win
+2026-12-22T20:33:48Z,gemini,yh-07ecfd54c2fed92f,MSFT,2026-12-22T20:19:09Z,NONE,0.5,Citi Reveals What Could Drive AI Stocks Higher in 2027
+2026-12-22T20:33:48Z,gemini,yh-bc8c16f677ceac4c,BABA,2026-12-22T20:19:12Z,UP,0.6,Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles
+2026-12-22T20:33:48Z,gemini,yh-bc8c16f677ceac4c,INTC,2026-12-22T20:19:12Z,UP,0.7,Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles
+2026-12-22T20:33:48Z,gemini,yh-bc8c16f677ceac4c,NVDA,2026-12-22T20:19:12Z,DOWN,0.7,Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles
+2026-12-22T20:33:48Z,gemini,yh-bb38489c84182f83,META,2026-12-22T20:19:14Z,DOWN,0.7,Meta Faces Fresh Antitrust Heat Over WhatsApp AI Ban
+2026-12-22T20:33:48Z,gemini,yh-44abaf8a064ce13c,META,2026-12-22T20:19:17Z,DOWN,0.7,Meta Faces Fresh AI Scrutiny in Its 500 Million-User Market
+2026-12-22T20:33:48Z,gemini,yh-4922beb4e93062fd,AVGO,2026-12-22T20:19:19Z,UP,0.7,Broadcom Stock Gets Buy Upgrade on Custom AI Chip Potential
+2026-12-22T20:33:48Z,gemini,yh-5da413a055a7d136,IONQ,2026-12-22T20:19:33Z,DOWN,0.8,IonQ Stock Falls as Massive Share Resale Filing Surfaces
+2026-12-22T20:33:48Z,gemini,yh-8e5b7117bdac8d37,AMZN,2026-12-22T20:19:56Z,UP,0.6,BofA Raises Vistra Stock Target Twice in Two Days to $215
+2026-12-22T20:33:48Z,gemini,yh-ae3267299e0606ef,MS,2026-12-22T20:19:58Z,NONE,0.5,Morgan Stanley Sees 98% Upside for SpaceX Stock in AI Push
+2026-12-22T20:33:48Z,gemini,yh-ae3267299e0606ef,TSLA,2026-12-22T20:19:58Z,NONE,0.5,Morgan Stanley Sees 98% Upside for SpaceX Stock in AI Push
+2026-12-22T20:33:48Z,gemini,yh-b117ba72919d9875,NVDA,2026-12-22T20:20:01Z,NONE,0.5,Michael Burry Dumps Nvidia and Bets Against Palantir Again
+2026-12-22T20:33:48Z,gemini,yh-b117ba72919d9875,PLTR,2026-12-22T20:20:01Z,DOWN,0.7,Michael Burry Dumps Nvidia and Bets Against Palantir Again
+2026-12-22T20:33:48Z,gemini,yh-df55820915018f3d,NVDA,2026-12-22T20:22:23Z,DOWN,0.8,Nvidia's Credit Rating Downgraded by S&P Global Ratings Over Executive Oversight Deficiencies
+2026-12-22T20:33:48Z,groq,yh-b6ff7033e77bf311,ARM,2026-12-22T20:12:16Z,DOWN,0.85,Arm's China Revenue Fell 15% While Everything Else Grew 39%
+2026-12-22T20:33:48Z,groq,yh-0020539b1d4fde0b,META,2026-12-22T20:12:21Z,DOWN,0.6,KeyBanc Trims Meta Stock Target to $880 and Keeps Overweight Rating
+2026-12-22T20:33:48Z,groq,yh-16f9747e75d311c6,AMAT,2026-12-22T20:12:24Z,DOWN,0.9,"Applied Materials Stock Drops, but Its Growth Outside China Hit 27%"
+2026-12-22T20:33:48Z,groq,yh-b162b29e7818a8c1,TSM,2026-12-22T20:12:35Z,DOWN,0.85,China Is 9% of TSMC's Sales. Its Forecast Is the Bigger Test
+2026-12-22T20:33:48Z,groq,yh-9029d0c854bcb07e,AVGO,2026-12-22T20:12:38Z,DOWN,0.8,Five Customers Now Bring In Half of Broadcom's Revenue
+2026-12-22T20:33:48Z,groq,yh-ac8bf77550b9a0fd,ORCL,2026-12-22T20:12:41Z,DOWN,0.7,Oracle's $263 Billion in Data Center Leases Aren't on Its Balance Sheet
+2026-12-22T20:33:48Z,groq,yh-f5f475cc8a497615,AMD,2026-12-22T20:17:04Z,DOWN,0.9,Mizuho Lifts AMD Stock Target to $620 as Congress Votes on Chip Exports
+2026-12-22T20:33:48Z,groq,yh-d9a1e0652169de3d,MU,2026-12-22T20:17:07Z,DOWN,0.8,Argus Cuts Micron Stock Target by $300 and Still Says Buy
+2026-12-22T20:33:48Z,groq,yh-e29b8e7988261efd,BABA,2026-12-22T20:17:09Z,NONE,0.6,Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses
+2026-12-22T20:33:48Z,groq,yh-e29b8e7988261efd,INTC,2026-12-22T20:17:09Z,UP,0.85,Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses
+2026-12-22T20:33:48Z,groq,yh-e29b8e7988261efd,NVDA,2026-12-22T20:17:09Z,DOWN,0.8,Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses
+2026-12-22T20:33:48Z,groq,yh-a88234e611b38f5d,NVDA,2026-12-22T20:17:12Z,DOWN,0.9,Nvidia Already Left China AI Chips Out of Its $130 Billion Forecast
+2026-12-22T20:33:48Z,groq,yh-fed93950685f563b,SMCI,2026-12-22T20:18:23Z,DOWN,0.85,Super Micro Stock Falls Despite New AI Storage Server
+2026-12-22T20:33:48Z,groq,yh-5f574fd900008745,NVDA,2026-12-22T20:18:56Z,NONE,0.6,Michael Burry Makes $208 Bet Against Palantir Stock
+2026-12-22T20:33:48Z,groq,yh-5f574fd900008745,PLTR,2026-12-22T20:18:56Z,DOWN,0.75,Michael Burry Makes $208 Bet Against Palantir Stock
+2026-12-22T20:33:48Z,groq,yh-0778f7785ab7a1e4,BAC,2026-12-22T20:18:59Z,UP,0.75,"Fed Gives JPMorgan, BofA Unexpected Capital Reprieve"
+2026-12-22T20:33:48Z,groq,yh-0778f7785ab7a1e4,JPM,2026-12-22T20:18:59Z,UP,0.75,"Fed Gives JPMorgan, BofA Unexpected Capital Reprieve"
+2026-12-22T20:33:48Z,groq,yh-2aaebb2cb437dc83,MRVL,2026-12-22T20:19:02Z,DOWN,0.9,Marvell Stock Falls 7% as China Chip Bill Overshadows Security Win
+2026-12-22T20:33:48Z,groq,yh-07ecfd54c2fed92f,MSFT,2026-12-22T20:19:09Z,NONE,0.8,Citi Reveals What Could Drive AI Stocks Higher in 2027
+2026-12-22T20:33:48Z,groq,yh-bc8c16f677ceac4c,BABA,2026-12-22T20:19:12Z,NONE,0.8,Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles
+2026-12-22T20:33:48Z,groq,yh-bc8c16f677ceac4c,INTC,2026-12-22T20:19:12Z,UP,0.7,Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles
+2026-12-22T20:33:48Z,groq,yh-bc8c16f677ceac4c,NVDA,2026-12-22T20:19:12Z,DOWN,0.8,Intel Eyes $22 Billion AI Chip Opportunity as Nvidia Stumbles
+2026-12-22T20:33:48Z,groq,yh-bb38489c84182f83,META,2026-12-22T20:19:14Z,DOWN,0.85,Meta Faces Fresh Antitrust Heat Over WhatsApp AI Ban
+2026-12-22T20:33:48Z,groq,yh-44abaf8a064ce13c,META,2026-12-22T20:19:17Z,DOWN,0.85,Meta Faces Fresh AI Scrutiny in Its 500 Million-User Market
+2026-12-22T20:33:48Z,groq,yh-4922beb4e93062fd,AVGO,2026-12-22T20:19:19Z,UP,0.75,Broadcom Stock Gets Buy Upgrade on Custom AI Chip Potential
+2026-12-22T20:33:48Z,groq,yh-5da413a055a7d136,IONQ,2026-12-22T20:19:33Z,DOWN,0.9,IonQ Stock Falls as Massive Share Resale Filing Surfaces
+2026-12-22T20:33:48Z,groq,yh-8e5b7117bdac8d37,AMZN,2026-12-22T20:19:56Z,UP,0.65,BofA Raises Vistra Stock Target Twice in Two Days to $215
+2026-12-22T20:33:48Z,groq,yh-ae3267299e0606ef,MS,2026-12-22T20:19:58Z,NONE,0.8,Morgan Stanley Sees 98% Upside for SpaceX Stock in AI Push
+2026-12-22T20:33:48Z,groq,yh-ae3267299e0606ef,TSLA,2026-12-22T20:19:58Z,NONE,0.8,Morgan Stanley Sees 98% Upside for SpaceX Stock in AI Push
+2026-12-22T20:33:48Z,groq,yh-b117ba72919d9875,NVDA,2026-12-22T20:20:01Z,DOWN,0.85,Michael Burry Dumps Nvidia and Bets Against Palantir Again
+2026-12-22T20:33:48Z,groq,yh-b117ba72919d9875,PLTR,2026-12-22T20:20:01Z,DOWN,0.85,Michael Burry Dumps Nvidia and Bets Against Palantir Again
+2026-12-22T20:33:48Z,groq,yh-df55820915018f3d,NVDA,2026-12-22T20:22:23Z,DOWN,0.9,Nvidia's Credit Rating Downgraded by S&P Global Ratings Over Executive Oversight Deficiencies
