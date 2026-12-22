@@ -58,3 +58,6 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-18T18:36:18Z,open,gemini,ARM,sell,25,194.41,0.7,yh-52427245bef789e4,ok,Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools
 2026-12-18T18:36:18Z,open,gemini,UBER,buy,83,59.7,0.7,yh-178cd8f2b2dbd91c,ok,Darden Stocks Jump 5.22% as Sales Beat and Olive Garden Heads to Uber Eats
 2026-12-18T20:35:38Z,close_all,,"ARM,CCL,CRWD,LLY,MSTR,MU,NFLX,NKE,PANW,UBER",,,,,,ok,10 posizioni
+2026-12-22T19:48:47Z,open,gemini,NVDA,sell,36,135.27,0.8,yh-475f34ed0a85e612,ok,US tech stocks slide after AI chip export crackdown
+2026-12-22T19:48:47Z,open,gemini,RBLX,sell,66,75.35,0.8,yh-f3d08499960b3209,ok,US government sues Roblox for alleged failure to protect children from predators
+2026-12-22T19:56:19Z,open,gemini,MRVL,sell,31,160.105,0.8,yh-824b2e112269e36e,ok,Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump
