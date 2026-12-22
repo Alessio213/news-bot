@@ -6154,3 +6154,25 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-22T19:59:25Z,groq,yh-93b3fb9b5006867b,MRVL,2026-12-22T19:43:26Z,DOWN,0.75,Marvell Forecasts $3.9 Billion in Quarterly Revenue as Stock Falls 8.5%
 2026-12-22T19:59:25Z,groq,yh-58debdd5375616b4,BABA,2026-12-22T19:49:14Z,DOWN,0.8,Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver
 2026-12-22T19:59:25Z,groq,yh-58debdd5375616b4,INTC,2026-12-22T19:49:14Z,DOWN,0.8,Intel's $20 Billion in China AI Chip Commitments Could Take Years to Deliver
+2026-12-22T20:02:47Z,gemini,149758261,MSFT,2026-12-22T20:01:36Z,NONE,0.8,Microsoft Resolves Xbox Service Outage
+2026-12-22T20:02:47Z,gemini,149758262,ORCL,2026-12-22T20:01:38Z,NONE,0.6,Oracle Corporation Japan Reports First Half Fiscal Results
+2026-12-22T20:02:47Z,gemini,149758263,CRM,2026-12-22T20:01:49Z,NONE,0.9,Salesforce Security Chief Recognized in CI50 AI Defense Ranking
+2026-12-22T20:02:47Z,groq,149758261,MSFT,2026-12-22T20:01:36Z,NONE,0.6,Microsoft Resolves Xbox Service Outage
+2026-12-22T20:02:47Z,groq,149758262,ORCL,2026-12-22T20:01:38Z,NONE,0.7,Oracle Corporation Japan Reports First Half Fiscal Results
+2026-12-22T20:02:47Z,groq,149758263,CRM,2026-12-22T20:01:49Z,NONE,0.65,Salesforce Security Chief Recognized in CI50 AI Defense Ranking
+2026-12-22T20:04:20Z,gemini,149759289,JPM,2026-12-22T20:02:34Z,NONE,0.8,JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC
+2026-12-22T20:04:20Z,gemini,149759290,NVDA,2026-12-22T20:02:36Z,DOWN,0.75,S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook
+2026-12-22T20:04:20Z,gemini,149759292,UBER,2026-12-22T20:02:43Z,UP,0.65,Uber to Bring WeRide Autonomous Vehicles to London
+2026-12-22T20:04:20Z,groq,149759289,JPM,2026-12-22T20:02:34Z,NONE,0.6,JPMorgan Chase & Co. Discloses Major Holding in Burberry Group PLC
+2026-12-22T20:04:20Z,groq,149759290,NVDA,2026-12-22T20:02:36Z,DOWN,0.7,S&P Global Ratings Downgrades NVIDIA to 'AA-' with Negative Outlook
+2026-12-22T20:04:20Z,groq,149759292,UBER,2026-12-22T20:02:43Z,UP,0.55,Uber to Bring WeRide Autonomous Vehicles to London
+2026-12-22T20:05:53Z,gemini,yh-b6d01dfe7742e43f,IONQ,2026-12-22T19:57:18Z,DOWN,0.8,IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks
+2026-12-22T20:05:53Z,gemini,yh-b6d01dfe7742e43f,NVDA,2026-12-22T19:57:18Z,NONE,0.3,IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks
+2026-12-22T20:05:53Z,gemini,yh-b6d01dfe7742e43f,QBTS,2026-12-22T19:57:18Z,NONE,0.5,IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks
+2026-12-22T20:05:53Z,gemini,yh-b6d01dfe7742e43f,RGTI,2026-12-22T19:57:18Z,NONE,0.5,IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks
+2026-12-22T20:05:53Z,groq,yh-b6d01dfe7742e43f,IONQ,2026-12-22T19:57:18Z,DOWN,0.88,IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks
+2026-12-22T20:05:53Z,groq,yh-b6d01dfe7742e43f,NVDA,2026-12-22T19:57:18Z,NONE,0.92,IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks
+2026-12-22T20:05:53Z,groq,yh-b6d01dfe7742e43f,QBTS,2026-12-22T19:57:18Z,NONE,0.92,IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks
+2026-12-22T20:05:53Z,groq,yh-b6d01dfe7742e43f,RGTI,2026-12-22T19:57:18Z,NONE,0.92,IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks
+2026-12-22T20:08:57Z,gemini,yh-d3daf9837c955ef8,MRVL,2026-12-22T19:50:05Z,NONE,0.0,"Your SPY Holds About $540 Per $10,000 In Nvidia"
+2026-12-22T20:08:57Z,groq,yh-d3daf9837c955ef8,MRVL,2026-12-22T19:50:05Z,NONE,0.9,"Your SPY Holds About $540 Per $10,000 In Nvidia"
