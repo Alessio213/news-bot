@@ -6194,3 +6194,27 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-22T20:21:19Z,gemini,yh-2fa8069efbf82263,META,2026-12-22T20:00:04Z,NONE,0.95,What Will Decide Vistra Stock Over The Next Six Months?
 2026-12-22T20:21:19Z,groq,yh-2fa8069efbf82263,AMZN,2026-12-22T20:00:04Z,NONE,0.4,What Will Decide Vistra Stock Over The Next Six Months?
 2026-12-22T20:21:19Z,groq,yh-2fa8069efbf82263,META,2026-12-22T20:00:04Z,NONE,0.9,What Will Decide Vistra Stock Over The Next Six Months?
+2026-12-22T20:24:25Z,gemini,yh-da00bb0b17f3caa1,COST,2026-12-22T20:13:00Z,NONE,0.4,Costco shares big expansion plans as competition heats up
+2026-12-22T20:24:25Z,gemini,yh-da00bb0b17f3caa1,WMT,2026-12-22T20:13:00Z,NONE,0.5,Costco shares big expansion plans as competition heats up
+2026-12-22T20:24:25Z,gemini,yh-549eaedad520f2e1,COST,2026-12-22T20:13:00Z,NONE,0.4,Costco says more Executive member benefits are coming
+2026-12-22T20:24:25Z,gemini,yh-d8c77a19b9b01aad,AAPL,2026-12-22T20:21:17Z,NONE,0.8,How Wall Street legend Carl Icahn lost most of his $25B fortune — and the disastrous bets behind his downfall
+2026-12-22T20:24:25Z,groq,yh-da00bb0b17f3caa1,COST,2026-12-22T20:13:00Z,UP,0.7,Costco shares big expansion plans as competition heats up
+2026-12-22T20:24:25Z,groq,yh-da00bb0b17f3caa1,WMT,2026-12-22T20:13:00Z,NONE,0.5,Costco shares big expansion plans as competition heats up
+2026-12-22T20:24:25Z,groq,yh-549eaedad520f2e1,COST,2026-12-22T20:13:00Z,UP,0.75,Costco says more Executive member benefits are coming
+2026-12-22T20:24:25Z,groq,yh-d8c77a19b9b01aad,AAPL,2026-12-22T20:21:17Z,NONE,0.6,How Wall Street legend Carl Icahn lost most of his $25B fortune — and the disastrous bets behind his downfall
+2026-12-22T20:30:38Z,gemini,yh-7490755f5b515689,MRVL,2026-12-22T20:07:30Z,NONE,0.0,Lumentum Holdings (LITE) After The Marvell Deal Narrative Looks Undervalued
+2026-12-22T20:30:38Z,gemini,yh-06a09bc6868df091,NKE,2026-12-22T20:08:02Z,NONE,0.0,Why Did NIKE (NKE) Shares Climb After Its Latest Update?
+2026-12-22T20:30:38Z,gemini,yh-3a5ec4f24c7773e4,XOM,2026-12-22T20:08:05Z,NONE,0.0,How Investors Are Reacting To ExxonMobil Stock Papua LNG Approval
+2026-12-22T20:30:38Z,gemini,yh-c530ff960b8eb25f,KO,2026-12-22T20:08:26Z,NONE,0.0,Coca-Cola (KO) Stock May Trade Near Fair Value After Nordic Bottling Shift
+2026-12-22T20:30:38Z,gemini,yh-34e019ddfc14f3ec,INTC,2026-12-22T20:08:42Z,NONE,0.0,AI Chip Export Curbs Might Change The Case For Investing In Intel (INTC)
+2026-12-22T20:30:38Z,gemini,yh-a2b122df4d944fb0,CRWD,2026-12-22T20:10:03Z,NONE,0.0,Should Fortinet Stock's New High Stop You From Buying?
+2026-12-22T20:30:38Z,gemini,yh-a2b122df4d944fb0,CSCO,2026-12-22T20:10:03Z,NONE,0.0,Should Fortinet Stock's New High Stop You From Buying?
+2026-12-22T20:30:38Z,gemini,yh-fd90693a62bb2917,NVDA,2026-12-22T20:20:03Z,NONE,0.0,"If There's a Market Crash in 2027, Here's the Warren Buffett Advice I'm Following"
+2026-12-22T20:30:38Z,groq,yh-7490755f5b515689,MRVL,2026-12-22T20:07:30Z,UP,0.6,Lumentum Holdings (LITE) After The Marvell Deal Narrative Looks Undervalued
+2026-12-22T20:30:38Z,groq,yh-06a09bc6868df091,NKE,2026-12-22T20:08:02Z,UP,0.55,Why Did NIKE (NKE) Shares Climb After Its Latest Update?
+2026-12-22T20:30:38Z,groq,yh-3a5ec4f24c7773e4,XOM,2026-12-22T20:08:05Z,UP,0.7,How Investors Are Reacting To ExxonMobil Stock Papua LNG Approval
+2026-12-22T20:30:38Z,groq,yh-c530ff960b8eb25f,KO,2026-12-22T20:08:26Z,NONE,0.8,Coca-Cola (KO) Stock May Trade Near Fair Value After Nordic Bottling Shift
+2026-12-22T20:30:38Z,groq,yh-34e019ddfc14f3ec,INTC,2026-12-22T20:08:42Z,NONE,0.7,AI Chip Export Curbs Might Change The Case For Investing In Intel (INTC)
+2026-12-22T20:30:38Z,groq,yh-a2b122df4d944fb0,CRWD,2026-12-22T20:10:03Z,NONE,0.9,Should Fortinet Stock's New High Stop You From Buying?
+2026-12-22T20:30:38Z,groq,yh-a2b122df4d944fb0,CSCO,2026-12-22T20:10:03Z,NONE,0.9,Should Fortinet Stock's New High Stop You From Buying?
+2026-12-22T20:30:38Z,groq,yh-fd90693a62bb2917,NVDA,2026-12-22T20:20:03Z,NONE,0.9,"If There's a Market Crash in 2027, Here's the Warren Buffett Advice I'm Following"

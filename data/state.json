@@ -3631,9 +3631,29 @@
   "yh-4f8ed78e409b3853",
   "t:kla stock is 51 below its june 30 close time to buy before trump decides on the chip bill",
   "yh-2fa8069efbf82263",
-  "t:what will decide vistra stock over the next six months"
+  "t:what will decide vistra stock over the next six months",
+  "yh-da00bb0b17f3caa1",
+  "t:costco shares big expansion plans as competition heats up",
+  "yh-549eaedad520f2e1",
+  "t:costco says more executive member benefits are coming",
+  "yh-d8c77a19b9b01aad",
+  "t:how wall street legend carl icahn lost most of his 25b fortune and the disastrous bets behind his downfall",
+  "yh-7490755f5b515689",
+  "t:lumentum holdings lite after the marvell deal narrative looks undervalued",
+  "yh-06a09bc6868df091",
+  "t:why did nike nke shares climb after its latest update",
+  "yh-3a5ec4f24c7773e4",
+  "t:how investors are reacting to exxonmobil stock papua lng approval",
+  "yh-c530ff960b8eb25f",
+  "t:coca cola ko stock may trade near fair value after nordic bottling shift",
+  "yh-34e019ddfc14f3ec",
+  "t:ai chip export curbs might change the case for investing in intel intc",
+  "yh-a2b122df4d944fb0",
+  "t:should fortinet stock s new high stop you from buying",
+  "yh-fd90693a62bb2917",
+  "t:if there s a market crash in 2027 here s the warren buffett advice i m following"
  ],
- "last_news_check": "2026-12-22T20:21:19Z",
+ "last_news_check": "2026-12-22T20:32:16Z",
  "open_virtual": [
   {
    "day": "2026-12-22",
@@ -3898,6 +3918,28 @@
    "entry_time": "2026-12-22T20:18:10Z",
    "entry_price": 56.27,
    "headline": "Intel Falls 4% Despite China AI Chip Pledges as House Passes \u201cMost Comprehensive Package of Export Controls\u201d"
+  },
+  {
+   "day": "2026-12-22",
+   "model": "groq",
+   "symbol": "COST",
+   "label": "UP",
+   "confidence": 0.75,
+   "news_id": "yh-549eaedad520f2e1",
+   "entry_time": "2026-12-22T20:24:25Z",
+   "entry_price": 1047.5,
+   "headline": "Costco says more Executive member benefits are coming"
+  },
+  {
+   "day": "2026-12-22",
+   "model": "groq",
+   "symbol": "XOM",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-3a5ec4f24c7773e4",
+   "entry_time": "2026-12-22T20:30:38Z",
+   "entry_price": 158.74,
+   "headline": "How Investors Are Reacting To ExxonMobil Stock Papua LNG Approval"
   }
  ],
  "last_open_day": "2026-12-22",
@@ -3905,5 +3947,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-22T20:21:19Z"
+ "yahoo_last": "2026-12-22T20:30:38Z"
 }
