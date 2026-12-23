@@ -6426,3 +6426,19 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-23T19:40:19Z,groq,yh-439cc2e4f5fe53f3,TMUS,2026-12-23T19:35:00Z,UP,0.8,AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers
 2026-12-23T19:46:25Z,gemini,yh-0273a971a59e88af,META,2026-12-23T19:33:00Z,NONE,0.4,Morgan Stanley ties Meta stock’s 2027 test to an AT&T bond gap
 2026-12-23T19:46:25Z,groq,yh-0273a971a59e88af,META,2026-12-23T19:33:00Z,NONE,0.6,Morgan Stanley ties Meta stock’s 2027 test to an AT&T bond gap
+2026-12-23T19:52:37Z,gemini,yh-9476c2c33f91f6f6,MSTR,2026-12-23T19:42:24Z,NONE,0.8,Why Ether Beats Hyperliquid in 2027
+2026-12-23T19:52:37Z,groq,yh-9476c2c33f91f6f6,MSTR,2026-12-23T19:42:24Z,NONE,0.6,Why Ether Beats Hyperliquid in 2027
+2026-12-23T19:55:43Z,gemini,yh-1f231173166e5837,AVGO,2026-12-23T19:47:00Z,NONE,0.4,Morgan Stanley sends strong signal to Broadcom stock investors
+2026-12-23T19:55:43Z,gemini,yh-1f231173166e5837,NVDA,2026-12-23T19:47:00Z,NONE,0.8,Morgan Stanley sends strong signal to Broadcom stock investors
+2026-12-23T19:55:43Z,gemini,yh-2401da0e5b47abe0,GE,2026-12-23T19:50:02Z,NONE,0.5,GE Aerospace vs. SpaceX: Is the Space Industry's Biggest Growth Story Worth Its Sky-High Valuation?
+2026-12-23T19:55:43Z,groq,yh-1f231173166e5837,AVGO,2026-12-23T19:47:00Z,NONE,0.4,Morgan Stanley sends strong signal to Broadcom stock investors
+2026-12-23T19:55:43Z,groq,yh-1f231173166e5837,NVDA,2026-12-23T19:47:00Z,NONE,0.9,Morgan Stanley sends strong signal to Broadcom stock investors
+2026-12-23T19:55:43Z,groq,yh-2401da0e5b47abe0,GE,2026-12-23T19:50:02Z,NONE,0.8,GE Aerospace vs. SpaceX: Is the Space Industry's Biggest Growth Story Worth Its Sky-High Valuation?
+2026-12-23T19:58:49Z,gemini,yh-cf5281a9adaeb72b,IONQ,2026-12-23T19:40:02Z,NONE,0.8,Should You Buy IonQ Stock Before 2027?
+2026-12-23T19:58:49Z,gemini,yh-cf5281a9adaeb72b,NVDA,2026-12-23T19:40:02Z,NONE,0.9,Should You Buy IonQ Stock Before 2027?
+2026-12-23T19:58:49Z,gemini,yh-8286be1d84c34b4f,NVDA,2026-12-23T19:45:02Z,NONE,0.9,Better AI Stock: Nvidia vs. Anthropic
+2026-12-23T19:58:49Z,gemini,yh-018e30b2c0dd70f3,NVDA,2026-12-23T19:50:02Z,NONE,0.9,Jensen Huang Will Start 2027 Back in Charge of Nvidia. Here's the 1 Industrial Stock I'd Buy Before the Year Begins.
+2026-12-23T19:58:49Z,groq,yh-cf5281a9adaeb72b,IONQ,2026-12-23T19:40:02Z,NONE,0.3,Should You Buy IonQ Stock Before 2027?
+2026-12-23T19:58:49Z,groq,yh-cf5281a9adaeb72b,NVDA,2026-12-23T19:40:02Z,NONE,0.8,Should You Buy IonQ Stock Before 2027?
+2026-12-23T19:58:49Z,groq,yh-8286be1d84c34b4f,NVDA,2026-12-23T19:45:02Z,NONE,0.7,Better AI Stock: Nvidia vs. Anthropic
+2026-12-23T19:58:49Z,groq,yh-018e30b2c0dd70f3,NVDA,2026-12-23T19:50:02Z,NONE,0.4,Jensen Huang Will Start 2027 Back in Charge of Nvidia. Here's the 1 Industrial Stock I'd Buy Before the Year Begins.
