@@ -6480,3 +6480,59 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-23T20:14:21Z,groq,yh-da4fd1841f8d63c7,NVDA,2026-12-23T20:02:37Z,NONE,0.9,"Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record"
 2026-12-23T20:17:31Z,gemini,yh-850bbb0f4e612a59,ORCL,2026-12-23T20:13:00Z,UP,0.55,Jim Cramer sends blunt warning to Oracle stock bears
 2026-12-23T20:17:31Z,groq,yh-850bbb0f4e612a59,ORCL,2026-12-23T20:13:00Z,UP,0.7,Jim Cramer sends blunt warning to Oracle stock bears
+2026-12-23T20:23:43Z,gemini,yh-08e6851f808cdbc7,TSLA,2026-12-23T20:02:52Z,UP,0.6,"Musk: Tesla’s First Customer Cybercab “Delivered Itself, Naturally.” Now Tesla Has to Sell Thousands More"
+2026-12-23T20:23:43Z,gemini,yh-08e6851f808cdbc7,UBER,2026-12-23T20:02:52Z,NONE,0.5,"Musk: Tesla’s First Customer Cybercab “Delivered Itself, Naturally.” Now Tesla Has to Sell Thousands More"
+2026-12-23T20:23:43Z,gemini,yh-5973175609b8ed36,AMAT,2026-12-23T20:08:51Z,NONE,0.8,Mizuho Cut Its Lam Research Target to $275 From $360. It Still Sees 53% Upside
+2026-12-23T20:23:43Z,gemini,yh-171a6b1951b0d5f1,NVDA,2026-12-23T20:09:31Z,UP,0.6,CoreWeave Soars 7% as Altimeter’s Brad Gerstner Buys Back In: “Too Cheap to Ignore”
+2026-12-23T20:23:43Z,gemini,yh-ba68e482a3001ed8,ABBV,2026-12-23T20:10:00Z,NONE,0.4,"After a 28% Sell-Off, Viking Therapeutics Faces a Make-or-Break Year"
+2026-12-23T20:23:43Z,gemini,yh-ba68e482a3001ed8,LLY,2026-12-23T20:10:00Z,NONE,0.5,"After a 28% Sell-Off, Viking Therapeutics Faces a Make-or-Break Year"
+2026-12-23T20:23:43Z,groq,yh-08e6851f808cdbc7,TSLA,2026-12-23T20:02:52Z,UP,0.75,"Musk: Tesla’s First Customer Cybercab “Delivered Itself, Naturally.” Now Tesla Has to Sell Thousands More"
+2026-12-23T20:23:43Z,groq,yh-08e6851f808cdbc7,UBER,2026-12-23T20:02:52Z,NONE,0.95,"Musk: Tesla’s First Customer Cybercab “Delivered Itself, Naturally.” Now Tesla Has to Sell Thousands More"
+2026-12-23T20:23:43Z,groq,yh-5973175609b8ed36,AMAT,2026-12-23T20:08:51Z,NONE,0.95,Mizuho Cut Its Lam Research Target to $275 From $360. It Still Sees 53% Upside
+2026-12-23T20:23:43Z,groq,yh-171a6b1951b0d5f1,NVDA,2026-12-23T20:09:31Z,NONE,0.9,CoreWeave Soars 7% as Altimeter’s Brad Gerstner Buys Back In: “Too Cheap to Ignore”
+2026-12-23T20:23:43Z,groq,yh-ba68e482a3001ed8,ABBV,2026-12-23T20:10:00Z,NONE,0.6,"After a 28% Sell-Off, Viking Therapeutics Faces a Make-or-Break Year"
+2026-12-23T20:23:43Z,groq,yh-ba68e482a3001ed8,LLY,2026-12-23T20:10:00Z,NONE,0.95,"After a 28% Sell-Off, Viking Therapeutics Faces a Make-or-Break Year"
+2026-12-23T20:26:47Z,gemini,yh-a194d5e177044ce0,AMD,2026-12-23T20:03:47Z,NONE,0.0,"Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value"
+2026-12-23T20:26:47Z,gemini,yh-a194d5e177044ce0,AVGO,2026-12-23T20:03:47Z,NONE,0.0,"Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value"
+2026-12-23T20:26:47Z,gemini,yh-a194d5e177044ce0,NVDA,2026-12-23T20:03:47Z,NONE,0.0,"Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value"
+2026-12-23T20:26:47Z,gemini,yh-a194d5e177044ce0,TSM,2026-12-23T20:03:47Z,NONE,0.0,"Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value"
+2026-12-23T20:26:47Z,gemini,yh-3da1c25acaf1507b,COIN,2026-12-23T20:04:04Z,NONE,0.0,Anthropic Turns One of Bitcoin's Biggest Fears on Its Head
+2026-12-23T20:26:47Z,gemini,yh-d491f71d6aaed3c1,MU,2026-12-23T20:06:07Z,NONE,0.0,Micron Technology (MU) Rebounds As The Market Weighs Its Undervalued AI Memory Story
+2026-12-23T20:26:47Z,gemini,yh-f8fd5745ecce64ac,GOOGL,2026-12-23T20:07:32Z,NONE,0.0,Reddit (RDDT) Stock Gets Fair Value Trim As Analysts Weigh Search And Ad Risks
+2026-12-23T20:26:47Z,gemini,yh-aede68b2b3c8ea56,BA,2026-12-23T20:07:42Z,NONE,0.0,Boeing (BA) Stock Looks Undervalued After A 39% Three Year Fall
+2026-12-23T20:26:47Z,gemini,yh-4ef72eed78dd3ff2,ABT,2026-12-23T20:10:04Z,NONE,0.0,Is Johnson & Johnson Stock A Safe Investment?
+2026-12-23T20:26:47Z,gemini,yh-4ef72eed78dd3ff2,JNJ,2026-12-23T20:10:04Z,NONE,0.0,Is Johnson & Johnson Stock A Safe Investment?
+2026-12-23T20:26:47Z,gemini,yh-2c58674403872e9b,CAT,2026-12-23T20:10:04Z,NONE,0.0,Is Too Much Of Your Money In Caterpillar Stock?
+2026-12-23T20:26:47Z,gemini,yh-c441ac0ddd78fa45,NVDA,2026-12-23T20:13:01Z,DOWN,0.6,S&P Warns Nvidia Could Face Another Painful Downgrade
+2026-12-23T20:26:47Z,gemini,yh-915bbd127632b280,DIS,2026-12-23T20:17:00Z,NONE,0.0,Netflix Stock Gets a Fresh Revenue Play Beyond Streaming
+2026-12-23T20:26:47Z,gemini,yh-915bbd127632b280,NFLX,2026-12-23T20:17:00Z,NONE,0.0,Netflix Stock Gets a Fresh Revenue Play Beyond Streaming
+2026-12-23T20:26:47Z,gemini,yh-a3f59d4cc8e859cc,NVDA,2026-12-23T20:21:44Z,UP,0.55,"Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China"
+2026-12-23T20:26:47Z,gemini,yh-35ad093b0ef1665f,AVGO,2026-12-23T20:22:53Z,UP,0.65,Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast
+2026-12-23T20:26:47Z,groq,yh-a194d5e177044ce0,AMD,2026-12-23T20:03:47Z,UP,0.6,"Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value"
+2026-12-23T20:26:47Z,groq,yh-a194d5e177044ce0,AVGO,2026-12-23T20:03:47Z,NONE,0.9,"Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value"
+2026-12-23T20:26:47Z,groq,yh-a194d5e177044ce0,NVDA,2026-12-23T20:03:47Z,NONE,0.9,"Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value"
+2026-12-23T20:26:47Z,groq,yh-a194d5e177044ce0,TSM,2026-12-23T20:03:47Z,NONE,0.9,"Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value"
+2026-12-23T20:26:47Z,groq,yh-3da1c25acaf1507b,COIN,2026-12-23T20:04:04Z,NONE,0.9,Anthropic Turns One of Bitcoin's Biggest Fears on Its Head
+2026-12-23T20:26:47Z,groq,yh-d491f71d6aaed3c1,MU,2026-12-23T20:06:07Z,UP,0.85,Micron Technology (MU) Rebounds As The Market Weighs Its Undervalued AI Memory Story
+2026-12-23T20:26:47Z,groq,yh-f8fd5745ecce64ac,GOOGL,2026-12-23T20:07:32Z,NONE,0.9,Reddit (RDDT) Stock Gets Fair Value Trim As Analysts Weigh Search And Ad Risks
+2026-12-23T20:26:47Z,groq,yh-aede68b2b3c8ea56,BA,2026-12-23T20:07:42Z,UP,0.6,Boeing (BA) Stock Looks Undervalued After A 39% Three Year Fall
+2026-12-23T20:26:47Z,groq,yh-4ef72eed78dd3ff2,ABT,2026-12-23T20:10:04Z,NONE,0.9,Is Johnson & Johnson Stock A Safe Investment?
+2026-12-23T20:26:47Z,groq,yh-4ef72eed78dd3ff2,JNJ,2026-12-23T20:10:04Z,NONE,0.9,Is Johnson & Johnson Stock A Safe Investment?
+2026-12-23T20:26:47Z,groq,yh-2c58674403872e9b,CAT,2026-12-23T20:10:04Z,DOWN,0.55,Is Too Much Of Your Money In Caterpillar Stock?
+2026-12-23T20:26:47Z,groq,yh-c441ac0ddd78fa45,NVDA,2026-12-23T20:13:01Z,DOWN,0.8,S&P Warns Nvidia Could Face Another Painful Downgrade
+2026-12-23T20:26:47Z,groq,yh-915bbd127632b280,DIS,2026-12-23T20:17:00Z,NONE,0.9,Netflix Stock Gets a Fresh Revenue Play Beyond Streaming
+2026-12-23T20:26:47Z,groq,yh-915bbd127632b280,NFLX,2026-12-23T20:17:00Z,UP,0.7,Netflix Stock Gets a Fresh Revenue Play Beyond Streaming
+2026-12-23T20:26:47Z,groq,yh-a3f59d4cc8e859cc,NVDA,2026-12-23T20:21:44Z,UP,0.75,"Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China"
+2026-12-23T20:26:47Z,groq,yh-35ad093b0ef1665f,AVGO,2026-12-23T20:22:53Z,UP,0.85,Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast
+2026-12-23T20:29:56Z,gemini,yh-bd8f8af2ced4270c,COIN,2026-12-23T20:06:05Z,NONE,0.4,Coinbase Global (COIN) Joins Post Quantum Alliance To Protect Ethereum Security
+2026-12-23T20:29:56Z,gemini,yh-70bb5696380ce860,MS,2026-12-23T20:15:43Z,NONE,0.5,What Morgan Stanley Sees in Anthropic (ANT)
+2026-12-23T20:29:56Z,gemini,yh-93c210923a0d95ee,BAC,2026-12-23T20:15:44Z,NONE,0.5,Bank of America Cut Oklo (OKLO) but Kept Its Buy. Why?
+2026-12-23T20:29:56Z,gemini,yh-2bbd90a5ec9f03e4,BAC,2026-12-23T20:15:46Z,NONE,0.5,Why Bank of America Calls Quantinuum (QNT) “Current Performance Leader”
+2026-12-23T20:29:56Z,gemini,yh-df3f132865db530d,RIVN,2026-12-23T20:15:50Z,NONE,0.5,5 Next Generation Stocks to Buy According to Hedge Funds
+2026-12-23T20:29:56Z,gemini,yh-fa77bb5ee349462e,CRM,2026-12-23T20:20:01Z,NONE,0.5,Docusign vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?
+2026-12-23T20:29:56Z,groq,yh-bd8f8af2ced4270c,COIN,2026-12-23T20:06:05Z,UP,0.65,Coinbase Global (COIN) Joins Post Quantum Alliance To Protect Ethereum Security
+2026-12-23T20:29:56Z,groq,yh-70bb5696380ce860,MS,2026-12-23T20:15:43Z,NONE,0.9,What Morgan Stanley Sees in Anthropic (ANT)
+2026-12-23T20:29:56Z,groq,yh-93c210923a0d95ee,BAC,2026-12-23T20:15:44Z,NONE,0.9,Bank of America Cut Oklo (OKLO) but Kept Its Buy. Why?
+2026-12-23T20:29:56Z,groq,yh-2bbd90a5ec9f03e4,BAC,2026-12-23T20:15:46Z,NONE,0.9,Why Bank of America Calls Quantinuum (QNT) “Current Performance Leader”
+2026-12-23T20:29:56Z,groq,yh-df3f132865db530d,RIVN,2026-12-23T20:15:50Z,NONE,0.9,5 Next Generation Stocks to Buy According to Hedge Funds
+2026-12-23T20:29:56Z,groq,yh-fa77bb5ee349462e,CRM,2026-12-23T20:20:01Z,NONE,0.9,Docusign vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?
