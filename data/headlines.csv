@@ -6442,3 +6442,17 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-23T19:58:49Z,groq,yh-cf5281a9adaeb72b,NVDA,2026-12-23T19:40:02Z,NONE,0.8,Should You Buy IonQ Stock Before 2027?
 2026-12-23T19:58:49Z,groq,yh-8286be1d84c34b4f,NVDA,2026-12-23T19:45:02Z,NONE,0.7,Better AI Stock: Nvidia vs. Anthropic
 2026-12-23T19:58:49Z,groq,yh-018e30b2c0dd70f3,NVDA,2026-12-23T19:50:02Z,NONE,0.4,Jensen Huang Will Start 2027 Back in Charge of Nvidia. Here's the 1 Industrial Stock I'd Buy Before the Year Begins.
+2026-12-23T20:03:32Z,gemini,150542786,MSFT,2026-12-23T20:01:26Z,DOWN,0.55,UK CMA Continues Investigation into Microsoft's Business Software Ecosystem
+2026-12-23T20:03:32Z,groq,150542786,MSFT,2026-12-23T20:01:26Z,DOWN,0.62,UK CMA Continues Investigation into Microsoft's Business Software Ecosystem
+2026-12-23T20:05:07Z,gemini,yh-b7b5f2da8772e5d0,META,2026-12-23T19:40:04Z,NONE,0.0,Does AOM ETF Protect Your Savings In A Crash?
+2026-12-23T20:05:07Z,gemini,yh-b7b5f2da8772e5d0,TSLA,2026-12-23T19:40:04Z,NONE,0.0,Does AOM ETF Protect Your Savings In A Crash?
+2026-12-23T20:05:07Z,gemini,yh-54e5b72c8efed218,AMZN,2026-12-23T19:48:39Z,NONE,0.0,How Would You Fix Take-Two's Profit Margin?
+2026-12-23T20:05:07Z,gemini,yh-54e5b72c8efed218,NVDA,2026-12-23T19:48:39Z,NONE,0.0,How Would You Fix Take-Two's Profit Margin?
+2026-12-23T20:05:07Z,gemini,yh-8b9241a067f21dec,AMD,2026-12-23T19:58:12Z,NONE,0.1,Oppenheimer Warns Chip Investors Are Overlooking Big Risk
+2026-12-23T20:05:07Z,gemini,yh-8b9241a067f21dec,NVDA,2026-12-23T19:58:12Z,NONE,0.1,Oppenheimer Warns Chip Investors Are Overlooking Big Risk
+2026-12-23T20:05:07Z,groq,yh-b7b5f2da8772e5d0,META,2026-12-23T19:40:04Z,NONE,0.9,Does AOM ETF Protect Your Savings In A Crash?
+2026-12-23T20:05:07Z,groq,yh-b7b5f2da8772e5d0,TSLA,2026-12-23T19:40:04Z,NONE,0.9,Does AOM ETF Protect Your Savings In A Crash?
+2026-12-23T20:05:07Z,groq,yh-54e5b72c8efed218,AMZN,2026-12-23T19:48:39Z,NONE,0.9,How Would You Fix Take-Two's Profit Margin?
+2026-12-23T20:05:07Z,groq,yh-54e5b72c8efed218,NVDA,2026-12-23T19:48:39Z,NONE,0.9,How Would You Fix Take-Two's Profit Margin?
+2026-12-23T20:05:07Z,groq,yh-8b9241a067f21dec,AMD,2026-12-23T19:58:12Z,NONE,0.8,Oppenheimer Warns Chip Investors Are Overlooking Big Risk
+2026-12-23T20:05:07Z,groq,yh-8b9241a067f21dec,NVDA,2026-12-23T19:58:12Z,NONE,0.8,Oppenheimer Warns Chip Investors Are Overlooking Big Risk
