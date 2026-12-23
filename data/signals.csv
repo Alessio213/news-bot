@@ -332,3 +332,16 @@ day,model,symbol,label,confidence,news_id,entry_time,entry_price,exit_time,exit_
 2026-12-22,groq,META,DOWN,0.85,yh-bb38489c84182f83,2026-12-22T20:33:48Z,732.35,2026-12-22T20:35:32Z,731.81,0.0737,Meta Faces Fresh Antitrust Heat Over WhatsApp AI Ban
 2026-12-22,groq,BAC,UP,0.75,yh-0778f7785ab7a1e4,2026-12-22T20:33:48Z,46.445,2026-12-22T20:35:32Z,46.435,-0.0215,"Fed Gives JPMorgan, BofA Unexpected Capital Reprieve"
 2026-12-22,groq,JPM,UP,0.75,yh-0778f7785ab7a1e4,2026-12-22T20:33:48Z,307.25,2026-12-22T20:35:32Z,307.14,-0.0358,"Fed Gives JPMorgan, BofA Unexpected Capital Reprieve"
+2026-12-23,groq,TSLA,DOWN,0.8,yh-585a26f69d9f198b,2026-12-23T19:27:31Z,393.33,2026-12-23T20:36:04Z,393.82,-0.1246,Musk Claims a 2 Million-Car Pace. Tesla Built 1.76 Million Over Four Quarters
+2026-12-23,groq,MU,UP,0.75,yh-6573ee9a3408f5f0,2026-12-23T19:27:31Z,768.78,2026-12-23T20:36:04Z,769.62,0.1093,"Micron, SanDisk, and SK hynix Are Rebounding in Pre-Market After Export-Bill Sell-Off — Here’s Why"
+2026-12-23,groq,BA,DOWN,0.75,yh-e4ba0373630f567c,2026-12-23T19:27:31Z,161.29,2026-12-23T20:36:04Z,160.98,0.1922,November Durable Goods Orders Fall More Than Expected Amid Civilian Aircraft Slump
+2026-12-23,groq,NKE,DOWN,0.75,yh-da034f690eee1381,2026-12-23T19:27:31Z,32.825,2026-12-23T20:36:04Z,32.775,0.1523,Time may be running out for Nike CEO Elliott Hill
+2026-12-23,groq,HIMS,UP,0.7,150479526,2026-12-23T19:27:31Z,13.3,2026-12-23T20:36:04Z,13.255,-0.3383,Hims & Hers Health Launches New Hair Care and Weight Loss Medication Access
+2026-12-23,groq,AMAT,DOWN,0.7,yh-286423a91fb850ad,2026-12-23T19:27:31Z,297.67,2026-12-23T20:36:04Z,299.54,-0.6282,Applied Materials (AMAT): AI Spending Digestion Fears Pressure Chip Fabrication Equipment Manufacturers
+2026-12-23,groq,NFLX,UP,0.7,yh-8d8509bfb8842d56,2026-12-23T19:27:31Z,64.495,2026-12-23T20:36:04Z,64.335,-0.2481,Netflix Eyes Bigger Share of $99 Billion Merchandise Market
+2026-12-23,groq,GOOGL,DOWN,0.7,yh-defa713c92aa4632,2026-12-23T19:27:31Z,288.99,2026-12-23T20:36:04Z,288.87,0.0415,California Deals Alphabet's Waymo an Unexpected Blow
+2026-12-23,groq,NVDA,UP,0.7,yh-6aceba115393d6c0,2026-12-23T19:27:31Z,138.595,2026-12-23T20:36:04Z,139.775,0.8514,Nvidia CEO sends clear message to stock investors on comeback
+2026-12-23,gemini,NVDA,DOWN,0.8,yh-234f66a3cb363ca7,2026-12-23T19:34:08Z,138.955,2026-12-23T20:36:04Z,139.775,-0.5901,"NVIDIA (NVDA) Faces Governance Pressure, Is The 39% Undervaluation Case Still Intact?"
+2026-12-23,groq,TMUS,UP,0.8,yh-439cc2e4f5fe53f3,2026-12-23T19:40:19Z,169.88,2026-12-23T20:36:04Z,170.41,0.312,AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers
+2026-12-23,groq,ORCL,UP,0.7,yh-850bbb0f4e612a59,2026-12-23T20:17:31Z,118.27,2026-12-23T20:36:04Z,118.215,-0.0465,Jim Cramer sends blunt warning to Oracle stock bears
+2026-12-23,groq,AVGO,UP,0.85,yh-35ad093b0ef1665f,2026-12-23T20:26:47Z,398.1,2026-12-23T20:36:04Z,399.375,0.3203,Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast

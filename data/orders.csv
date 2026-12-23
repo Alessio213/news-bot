@@ -66,3 +66,4 @@ time,action,model,symbol,side,qty,price_ref,confidence,news_id,status,detail
 2026-12-22T20:33:48Z,close,gemini,INTC,,,,0.7,yh-e29b8e7988261efd,ok,Intel Wins Up to $22 Billion in China AI Chip Pledges as Nvidia Pauses
 2026-12-22T20:35:32Z,close_all,,"IONQ,MRVL,NVDA,RBLX",,,,,,ok,4 posizioni
 2026-12-23T19:34:08Z,open,gemini,NVDA,sell,35,138.955,0.8,yh-234f66a3cb363ca7,ok,"NVIDIA (NVDA) Faces Governance Pressure, Is The 39% Undervaluation Case Still Intact?"
+2026-12-23T20:36:04Z,close_all,,NVDA,,,,,,ok,1 posizioni

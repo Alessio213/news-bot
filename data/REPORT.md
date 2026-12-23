@@ -2,12 +2,12 @@
 
 ## Conto paper contro S&P 500
 
-Dal 2026-12-01 al 2026-12-22 (5 giornate):
+Dal 2026-12-01 al 2026-12-23 (6 giornate):
 
 | | Rendimento |
 |---|---|
-| Bot (conto paper) | +0.03% |
-| S&P 500 (SPY) | -1.33% |
+| Bot (conto paper) | +0.00% |
+| S&P 500 (SPY) | -0.60% |
 
 ## Qualità delle previsioni per modello
 
@@ -15,14 +15,14 @@ Ogni segnale forte = operazione virtuale dalla notizia alla chiusura, senza cost
 
 | Modello | Segnali | Azzeccati | Media per segnale | Somma | Solo UP | Solo DOWN |
 |---|---|---|---|---|---|---|
-| gemini | 94 | 49% | -0.11% | -10.81% | +0.27% (57) | -0.71% (37) |
-| groq | 239 | 52% | -0.06% | -14.33% | +0.16% (146) | -0.40% (93) |
+| gemini | 95 | 48% | -0.12% | -11.40% | +0.27% (57) | -0.71% (38) |
+| groq | 251 | 53% | -0.05% | -13.74% | +0.16% (153) | -0.39% (98) |
 
 ## Attività
 
-- gemini: 3525 notizie valutate (UP 595, DOWN 411, NONE 2519)
-- groq: 2758 notizie valutate (UP 617, DOWN 454, NONE 1687)
-- Ordini aperti: 57, errori sugli ordini: 0
+- gemini: 3652 notizie valutate (UP 610, DOWN 418, NONE 2624)
+- groq: 2885 notizie valutate (UP 640, DOWN 468, NONE 1777)
+- Ordini aperti: 58, errori sugli ordini: 0
 - Errori registrati: 11 (vedi data/errors.csv)
 
 Modelli attuali: Gemini `gemini-flash-lite-latest`, Groq `openai/gpt-oss-120b`. Ordini veri (paper) dal modello: `gemini`.
