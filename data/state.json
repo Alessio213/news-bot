@@ -3831,9 +3831,23 @@
   "yh-54e5b72c8efed218",
   "t:how would you fix take two s profit margin",
   "yh-8b9241a067f21dec",
-  "t:oppenheimer warns chip investors are overlooking big risk"
+  "t:oppenheimer warns chip investors are overlooking big risk",
+  "yh-02db2b89e1dee057",
+  "t:is a 60 40 portfolio still right for retirees",
+  "yh-96a7ac1ef3a3910f",
+  "t:does ishares aoa really make your money safer",
+  "yh-02e412eb71407d33",
+  "t:super micro computer has surged 29 in a week including 5 today what will it take to get smci stock back to 43",
+  "yh-7e21fde48eb7a9f4",
+  "t:is too much of your money in intel stock",
+  "yh-8f026eb9d5d557e1",
+  "t:is nike stock still worth holding",
+  "yh-da4fd1841f8d63c7",
+  "t:forget nvidia welltower the stock that rents to grandma just closed at another record",
+  "yh-850bbb0f4e612a59",
+  "t:jim cramer sends blunt warning to oracle stock bears"
  ],
- "last_news_check": "2026-12-23T20:11:17Z",
+ "last_news_check": "2026-12-23T20:22:10Z",
  "open_virtual": [
   {
    "day": "2026-12-23",
@@ -3955,6 +3969,17 @@
    "entry_time": "2026-12-23T19:40:19Z",
    "entry_price": 169.88,
    "headline": "AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers"
+  },
+  {
+   "day": "2026-12-23",
+   "model": "groq",
+   "symbol": "ORCL",
+   "label": "UP",
+   "confidence": 0.7,
+   "news_id": "yh-850bbb0f4e612a59",
+   "entry_time": "2026-12-23T20:17:31Z",
+   "entry_price": 118.27,
+   "headline": "Jim Cramer sends blunt warning to Oracle stock bears"
   }
  ],
  "last_open_day": "2026-12-23",
@@ -3962,5 +3987,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-23T20:11:17Z"
+ "yahoo_last": "2026-12-23T20:20:39Z"
 }

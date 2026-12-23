@@ -6456,3 +6456,27 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-23T20:05:07Z,groq,yh-54e5b72c8efed218,NVDA,2026-12-23T19:48:39Z,NONE,0.9,How Would You Fix Take-Two's Profit Margin?
 2026-12-23T20:05:07Z,groq,yh-8b9241a067f21dec,AMD,2026-12-23T19:58:12Z,NONE,0.8,Oppenheimer Warns Chip Investors Are Overlooking Big Risk
 2026-12-23T20:05:07Z,groq,yh-8b9241a067f21dec,NVDA,2026-12-23T19:58:12Z,NONE,0.8,Oppenheimer Warns Chip Investors Are Overlooking Big Risk
+2026-12-23T20:14:21Z,gemini,yh-02db2b89e1dee057,AMZN,2026-12-23T19:50:07Z,NONE,0.0,Is A 60/40 Portfolio Still Right For Retirees?
+2026-12-23T20:14:21Z,gemini,yh-02db2b89e1dee057,NVDA,2026-12-23T19:50:07Z,NONE,0.0,Is A 60/40 Portfolio Still Right For Retirees?
+2026-12-23T20:14:21Z,gemini,yh-96a7ac1ef3a3910f,AMZN,2026-12-23T19:50:07Z,NONE,0.0,Does iShares AOA Really Make Your Money Safer?
+2026-12-23T20:14:21Z,gemini,yh-96a7ac1ef3a3910f,NVDA,2026-12-23T19:50:07Z,NONE,0.0,Does iShares AOA Really Make Your Money Safer?
+2026-12-23T20:14:21Z,gemini,yh-02e412eb71407d33,AMD,2026-12-23T19:57:13Z,NONE,0.0,"Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?"
+2026-12-23T20:14:21Z,gemini,yh-02e412eb71407d33,NVDA,2026-12-23T19:57:13Z,NONE,0.0,"Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?"
+2026-12-23T20:14:21Z,gemini,yh-02e412eb71407d33,SMCI,2026-12-23T19:57:13Z,NONE,0.0,"Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?"
+2026-12-23T20:14:21Z,gemini,yh-7e21fde48eb7a9f4,INTC,2026-12-23T20:00:06Z,NONE,0.0,Is Too Much Of Your Money In Intel Stock?
+2026-12-23T20:14:21Z,gemini,yh-7e21fde48eb7a9f4,MU,2026-12-23T20:00:06Z,NONE,0.0,Is Too Much Of Your Money In Intel Stock?
+2026-12-23T20:14:21Z,gemini,yh-8f026eb9d5d557e1,NKE,2026-12-23T20:00:06Z,NONE,0.0,Is Nike Stock Still Worth Holding?
+2026-12-23T20:14:21Z,gemini,yh-da4fd1841f8d63c7,NVDA,2026-12-23T20:02:37Z,NONE,0.0,"Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record"
+2026-12-23T20:14:21Z,groq,yh-02db2b89e1dee057,AMZN,2026-12-23T19:50:07Z,NONE,0.9,Is A 60/40 Portfolio Still Right For Retirees?
+2026-12-23T20:14:21Z,groq,yh-02db2b89e1dee057,NVDA,2026-12-23T19:50:07Z,NONE,0.9,Is A 60/40 Portfolio Still Right For Retirees?
+2026-12-23T20:14:21Z,groq,yh-96a7ac1ef3a3910f,AMZN,2026-12-23T19:50:07Z,NONE,0.9,Does iShares AOA Really Make Your Money Safer?
+2026-12-23T20:14:21Z,groq,yh-96a7ac1ef3a3910f,NVDA,2026-12-23T19:50:07Z,NONE,0.9,Does iShares AOA Really Make Your Money Safer?
+2026-12-23T20:14:21Z,groq,yh-02e412eb71407d33,AMD,2026-12-23T19:57:13Z,NONE,0.9,"Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?"
+2026-12-23T20:14:21Z,groq,yh-02e412eb71407d33,NVDA,2026-12-23T19:57:13Z,NONE,0.9,"Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?"
+2026-12-23T20:14:21Z,groq,yh-02e412eb71407d33,SMCI,2026-12-23T19:57:13Z,NONE,0.9,"Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?"
+2026-12-23T20:14:21Z,groq,yh-7e21fde48eb7a9f4,INTC,2026-12-23T20:00:06Z,NONE,0.9,Is Too Much Of Your Money In Intel Stock?
+2026-12-23T20:14:21Z,groq,yh-7e21fde48eb7a9f4,MU,2026-12-23T20:00:06Z,NONE,0.9,Is Too Much Of Your Money In Intel Stock?
+2026-12-23T20:14:21Z,groq,yh-8f026eb9d5d557e1,NKE,2026-12-23T20:00:06Z,NONE,0.9,Is Nike Stock Still Worth Holding?
+2026-12-23T20:14:21Z,groq,yh-da4fd1841f8d63c7,NVDA,2026-12-23T20:02:37Z,NONE,0.9,"Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record"
+2026-12-23T20:17:31Z,gemini,yh-850bbb0f4e612a59,ORCL,2026-12-23T20:13:00Z,UP,0.55,Jim Cramer sends blunt warning to Oracle stock bears
+2026-12-23T20:17:31Z,groq,yh-850bbb0f4e612a59,ORCL,2026-12-23T20:13:00Z,UP,0.7,Jim Cramer sends blunt warning to Oracle stock bears
