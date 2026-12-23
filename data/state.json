@@ -3807,9 +3807,13 @@
   "yh-bd01b7d303c4d462",
   "t:should analyst upgrades require action from disney stock investors",
   "yh-63534c7108b9c22e",
-  "t:could buying credo technology today set you up for life"
+  "t:could buying credo technology today set you up for life",
+  "yh-439cc2e4f5fe53f3",
+  "t:ast spacemobile gets a stronger signal from america s big 3 carriers",
+  "yh-0273a971a59e88af",
+  "t:morgan stanley ties meta stock s 2027 test to an at t bond gap"
  ],
- "last_news_check": "2026-12-23T19:38:47Z",
+ "last_news_check": "2026-12-23T19:49:33Z",
  "open_virtual": [
   {
    "day": "2026-12-23",
@@ -3920,6 +3924,17 @@
    "entry_time": "2026-12-23T19:34:08Z",
    "entry_price": 138.955,
    "headline": "NVIDIA (NVDA) Faces Governance Pressure, Is The 39% Undervaluation Case Still Intact?"
+  },
+  {
+   "day": "2026-12-23",
+   "model": "groq",
+   "symbol": "TMUS",
+   "label": "UP",
+   "confidence": 0.8,
+   "news_id": "yh-439cc2e4f5fe53f3",
+   "entry_time": "2026-12-23T19:40:19Z",
+   "entry_price": 169.88,
+   "headline": "AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers"
   }
  ],
  "last_open_day": "2026-12-23",
@@ -3927,5 +3942,5 @@
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,
- "yahoo_last": "2026-12-23T19:37:12Z"
+ "yahoo_last": "2026-12-23T19:49:33Z"
 }

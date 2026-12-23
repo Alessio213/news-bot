@@ -6420,3 +6420,9 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-23T19:37:12Z,gemini,yh-63534c7108b9c22e,NVDA,2026-12-23T19:22:02Z,NONE,0.1,Could Buying Credo Technology Today Set You Up for Life?
 2026-12-23T19:37:12Z,groq,yh-bd01b7d303c4d462,DIS,2026-12-23T19:10:38Z,UP,0.6,Should Analyst Upgrades Require Action From Disney Stock Investors?
 2026-12-23T19:37:12Z,groq,yh-63534c7108b9c22e,NVDA,2026-12-23T19:22:02Z,NONE,0.9,Could Buying Credo Technology Today Set You Up for Life?
+2026-12-23T19:40:19Z,gemini,yh-439cc2e4f5fe53f3,AMZN,2026-12-23T19:35:00Z,NONE,0.5,AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers
+2026-12-23T19:40:19Z,gemini,yh-439cc2e4f5fe53f3,TMUS,2026-12-23T19:35:00Z,NONE,0.4,AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers
+2026-12-23T19:40:19Z,groq,yh-439cc2e4f5fe53f3,AMZN,2026-12-23T19:35:00Z,NONE,0.6,AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers
+2026-12-23T19:40:19Z,groq,yh-439cc2e4f5fe53f3,TMUS,2026-12-23T19:35:00Z,UP,0.8,AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers
+2026-12-23T19:46:25Z,gemini,yh-0273a971a59e88af,META,2026-12-23T19:33:00Z,NONE,0.4,Morgan Stanley ties Meta stock’s 2027 test to an AT&T bond gap
+2026-12-23T19:46:25Z,groq,yh-0273a971a59e88af,META,2026-12-23T19:33:00Z,NONE,0.6,Morgan Stanley ties Meta stock’s 2027 test to an AT&T bond gap
