@@ -6282,3 +6282,141 @@ time,model,news_id,symbol,published,label,confidence,headline
 2026-12-22T20:33:48Z,groq,yh-b117ba72919d9875,NVDA,2026-12-22T20:20:01Z,DOWN,0.85,Michael Burry Dumps Nvidia and Bets Against Palantir Again
 2026-12-22T20:33:48Z,groq,yh-b117ba72919d9875,PLTR,2026-12-22T20:20:01Z,DOWN,0.85,Michael Burry Dumps Nvidia and Bets Against Palantir Again
 2026-12-22T20:33:48Z,groq,yh-df55820915018f3d,NVDA,2026-12-22T20:22:23Z,DOWN,0.9,Nvidia's Credit Rating Downgraded by S&P Global Ratings Over Executive Oversight Deficiencies
+2026-12-23T19:27:31Z,gemini,150478439,PANW,2026-12-23T19:01:30Z,UP,0.6,Palo Alto Networks Announces Agreement to Acquire Terra Security
+2026-12-23T19:27:31Z,gemini,150478440,V,2026-12-23T19:01:31Z,UP,0.55,DeepLumen Demonstrates Secured Agentic Commerce Enabled by Visa Intelligent Commerce
+2026-12-23T19:27:31Z,gemini,150478442,JNJ,2026-12-23T19:01:34Z,NONE,0.9,Johnson & Johnson Volunteers Pack Hygiene Kits for Humanitarian Aid
+2026-12-23T19:27:31Z,gemini,150478443,META,2026-12-23T19:01:36Z,UP,0.6,UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan
+2026-12-23T19:27:31Z,gemini,150478445,COIN,2026-12-23T19:01:38Z,UP,0.6,Coinbase Adds Dawn (DAWN) to Its Listing Roadmap
+2026-12-23T19:27:31Z,gemini,150478452,TXN,2026-12-23T19:01:41Z,NONE,0.7,STRADVISION to Showcase Technology at Texas Instruments Booth at CES 2027
+2026-12-23T19:27:31Z,gemini,150479526,HIMS,2026-12-23T19:02:12Z,UP,0.65,Hims & Hers Health Launches New Hair Care and Weight Loss Medication Access
+2026-12-23T19:27:31Z,gemini,150479529,GS,2026-12-23T19:02:21Z,UP,0.6,Goldman Sachs to Acquire Suite of Thematic ETFs From KraneShares
+2026-12-23T19:27:31Z,gemini,yh-286423a91fb850ad,AMAT,2026-12-23T18:28:43Z,NONE,0.8,Applied Materials (AMAT): AI Spending Digestion Fears Pressure Chip Fabrication Equipment Manufacturers
+2026-12-23T19:27:31Z,gemini,yh-bb5b39bb6d4fbb7e,CVX,2026-12-23T18:29:23Z,NONE,0.7,Sector Update: Energy
+2026-12-23T19:27:31Z,gemini,yh-585a26f69d9f198b,TSLA,2026-12-23T18:30:02Z,DOWN,0.6,Musk Claims a 2 Million-Car Pace. Tesla Built 1.76 Million Over Four Quarters
+2026-12-23T19:27:31Z,gemini,yh-fa5d7a66c9d270ff,AAPL,2026-12-23T18:31:00Z,NONE,0.8,Here’s What Fueled Apple’s (AAPL) Outperformance in Q3
+2026-12-23T19:27:31Z,gemini,yh-429e5f5ed0cbff3f,CRWD,2026-12-23T18:32:49Z,NONE,0.8,Xerox Stock Is Up 127% in 4 Days as AI Hackers Make Paper Cool Again
+2026-12-23T19:27:31Z,gemini,yh-2d0acdae610c22e9,JPM,2026-12-23T18:33:42Z,NONE,0.8,"Citi, HSBC and JPMorgan Back $1 Billion India Energy Deal"
+2026-12-23T19:27:31Z,gemini,yh-4caaa2976b8fe05e,DIS,2026-12-23T18:33:43Z,NONE,0.8,Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027
+2026-12-23T19:27:31Z,gemini,yh-4caaa2976b8fe05e,NFLX,2026-12-23T18:33:43Z,NONE,0.8,Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027
+2026-12-23T19:27:31Z,gemini,yh-2048f61344ec7375,GOOGL,2026-12-23T18:34:09Z,NONE,0.8,Why Alphabet And Meta’s Cash Matters In AI Spending
+2026-12-23T19:27:31Z,gemini,yh-2048f61344ec7375,META,2026-12-23T18:34:09Z,NONE,0.8,Why Alphabet And Meta’s Cash Matters In AI Spending
+2026-12-23T19:27:31Z,gemini,yh-2048f61344ec7375,ORCL,2026-12-23T18:34:09Z,NONE,0.8,Why Alphabet And Meta’s Cash Matters In AI Spending
+2026-12-23T19:27:31Z,gemini,yh-05cb64cc022b27a7,NVDA,2026-12-23T18:34:10Z,NONE,0.8,Why Malek Cut His Nvidia Conviction From Five To Three
+2026-12-23T19:27:31Z,gemini,yh-76370986902e424d,NVDA,2026-12-23T18:34:11Z,NONE,0.8,Why Higher Interest Rates Threaten The AI Financing Boom
+2026-12-23T19:27:31Z,gemini,yh-bd5b61418f7715f5,PLTR,2026-12-23T18:34:54Z,NONE,0.7,Palantir Stock Nears a Record High. Its Next Earnings Report Could Be Crucial
+2026-12-23T19:27:31Z,gemini,yh-8920f569b2d9c48c,META,2026-12-23T18:35:24Z,NONE,0.8,Sector Update: Tech Stocks Mixed Wednesday Afternoon
+2026-12-23T19:27:31Z,gemini,yh-8920f569b2d9c48c,NVDA,2026-12-23T18:35:24Z,NONE,0.8,Sector Update: Tech Stocks Mixed Wednesday Afternoon
+2026-12-23T19:27:31Z,gemini,yh-add5e0af688fed63,TSLA,2026-12-23T18:36:12Z,UP,0.6,"Elon Musk’s Tesla delivers first Cybercab to private customer, hitting major milestone despite probe"
+2026-12-23T19:27:31Z,gemini,yh-acfed130d181f00b,GS,2026-12-23T18:37:32Z,NONE,0.9,"ClickHouse’s $500M Series E: Broad Platform Plans, No Agent Budget Disclosed"
+2026-12-23T19:27:31Z,gemini,yh-5a79caf8d500db5e,ABBV,2026-12-23T18:38:53Z,NONE,0.8,2026’s Best Stock Returned 744%. These 3 Could Lead the Pack in 2027
+2026-12-23T19:27:31Z,gemini,yh-85f6c02fa8ac6675,TSLA,2026-12-23T18:39:33Z,UP,0.65,Cybercab Arrives On Its Own: Tesla Begins Personal Deliveries Of Steering-Wheel-Less Vehicle In Austin
+2026-12-23T19:27:31Z,gemini,yh-56d50d3c3d665e8a,AAPL,2026-12-23T18:39:51Z,NONE,0.8,ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes
+2026-12-23T19:27:31Z,gemini,yh-56d50d3c3d665e8a,AMD,2026-12-23T18:39:51Z,NONE,0.8,ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes
+2026-12-23T19:27:31Z,gemini,yh-56d50d3c3d665e8a,GOOGL,2026-12-23T18:39:51Z,NONE,0.8,ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes
+2026-12-23T19:27:31Z,gemini,yh-56d50d3c3d665e8a,NVDA,2026-12-23T18:39:51Z,NONE,0.8,ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes
+2026-12-23T19:27:31Z,gemini,yh-ba2a788b55e54ba8,AVGO,2026-12-23T18:40:08Z,NONE,0.8,What Is Driving Cerebras Stock?
+2026-12-23T19:27:31Z,gemini,yh-ba2a788b55e54ba8,MRVL,2026-12-23T18:40:08Z,NONE,0.8,What Is Driving Cerebras Stock?
+2026-12-23T19:27:31Z,gemini,yh-5d7417ae8f87bafa,NVDA,2026-12-23T18:42:38Z,NONE,0.8,Why The Metals Company Stock Rocketed Higher Today
+2026-12-23T19:27:31Z,gemini,yh-634e68961aacbd99,NVDA,2026-12-23T18:44:29Z,NONE,0.8,"First quarter red flags, cheap stocks winning out, Jensen Huang apology tour"
+2026-12-23T19:27:31Z,gemini,yh-cc72f0844b7e0ecc,GOOGL,2026-12-23T18:45:28Z,NONE,0.8,Sector Update: Consumer Stocks Advance in Afternoon Trading
+2026-12-23T19:27:31Z,gemini,yh-cc72f0844b7e0ecc,TSLA,2026-12-23T18:45:28Z,NONE,0.8,Sector Update: Consumer Stocks Advance in Afternoon Trading
+2026-12-23T19:27:31Z,gemini,yh-8d8509bfb8842d56,NFLX,2026-12-23T18:46:18Z,NONE,0.7,Netflix Eyes Bigger Share of $99 Billion Merchandise Market
+2026-12-23T19:27:31Z,gemini,yh-fc2ff00eddc10664,ABBV,2026-12-23T18:50:01Z,NONE,0.8,AbbVie vs. Vertex Pharmaceuticals: Which Pharma Stock Is a Better Buy for 2027?
+2026-12-23T19:27:31Z,gemini,yh-780033d72a1c0ffe,BA,2026-12-23T18:50:03Z,NONE,0.0,What Matters Now For Joby Aviation Stock?
+2026-12-23T19:27:31Z,gemini,yh-aaa5d24b4b3f6e7e,ORCL,2026-12-23T18:53:10Z,NONE,0.0,Cathie Wood’s ARK Holds Anthropic in Four Funds. Today ANT Is Jumping 10% as VanEck’s Matthew Sigel Ties It to a $5.2 Billion Data Center Lease
+2026-12-23T19:27:31Z,gemini,yh-6573ee9a3408f5f0,MU,2026-12-23T18:54:10Z,UP,0.6,"Micron, SanDisk, and SK hynix Are Rebounding in Pre-Market After Export-Bill Sell-Off — Here’s Why"
+2026-12-23T19:27:31Z,gemini,yh-a32ecb460bcdbcc3,AMD,2026-12-23T18:54:47Z,NONE,0.0,"‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside"
+2026-12-23T19:27:31Z,gemini,yh-a32ecb460bcdbcc3,AVGO,2026-12-23T18:54:47Z,NONE,0.0,"‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside"
+2026-12-23T19:27:31Z,gemini,yh-a32ecb460bcdbcc3,NVDA,2026-12-23T18:54:47Z,NONE,0.0,"‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside"
+2026-12-23T19:27:31Z,gemini,yh-a32ecb460bcdbcc3,TSM,2026-12-23T18:54:47Z,NONE,0.0,"‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside"
+2026-12-23T19:27:31Z,gemini,yh-e4ba0373630f567c,BA,2026-12-23T18:55:46Z,DOWN,0.6,November Durable Goods Orders Fall More Than Expected Amid Civilian Aircraft Slump
+2026-12-23T19:27:31Z,gemini,yh-defa713c92aa4632,GOOGL,2026-12-23T18:55:49Z,DOWN,0.6,California Deals Alphabet's Waymo an Unexpected Blow
+2026-12-23T19:27:31Z,gemini,yh-0b50a4104ae3b7cf,HOOD,2026-12-23T19:00:00Z,NONE,0.0,Charles Schwab’s Record Inflows Tell a Different Story Than Its Stock Price
+2026-12-23T19:27:31Z,gemini,yh-34e949607ca4e98a,MSFT,2026-12-23T19:00:11Z,NONE,0.0,EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is ‘Hamstringing’ Itself on AI Data Centers in Race With China
+2026-12-23T19:27:31Z,gemini,yh-d22d378d829fdee2,AVGO,2026-12-23T19:03:02Z,NONE,0.0,"Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027."
+2026-12-23T19:27:31Z,gemini,yh-d22d378d829fdee2,MU,2026-12-23T19:03:02Z,NONE,0.0,"Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027."
+2026-12-23T19:27:31Z,gemini,yh-d22d378d829fdee2,NVDA,2026-12-23T19:03:02Z,NONE,0.0,"Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027."
+2026-12-23T19:27:31Z,gemini,yh-ed50626c9b420ca5,GM,2026-12-23T19:04:27Z,NONE,0.0,"He Took $300,000 From GM Instead of a Monthly Pension Check. At 88 He Was Ringing Up Groceries Five Days a Week, Until Strangers Sent Him $1.7 Million"
+2026-12-23T19:27:31Z,gemini,yh-da034f690eee1381,NKE,2026-12-23T19:14:49Z,DOWN,0.6,Time may be running out for Nike CEO Elliott Hill
+2026-12-23T19:27:31Z,gemini,yh-e7dd4328751c6756,TSLA,2026-12-23T19:15:00Z,NONE,0.0,SpaceX Stock Gets a Boost as Dan Ives Raises Price Target After Starship’s First Full Recovery
+2026-12-23T19:27:31Z,gemini,yh-6aceba115393d6c0,NVDA,2026-12-23T19:17:00Z,NONE,0.0,Nvidia CEO sends clear message to stock investors on comeback
+2026-12-23T19:27:31Z,gemini,yh-77bebf9799b87dbb,NVDA,2026-12-23T19:20:02Z,NONE,0.0,Ethereum Has a Post-Quantum Plan. Here's What Crypto Investors Need to Watch.
+2026-12-23T19:27:31Z,gemini,yh-351c49cc83d379c6,ABNB,2026-12-23T19:20:02Z,NONE,0.0,Airbnb vs. Five Below: Which Stock Is a Better Buy for 2027?
+2026-12-23T19:27:31Z,groq,150478439,PANW,2026-12-23T19:01:30Z,UP,0.65,Palo Alto Networks Announces Agreement to Acquire Terra Security
+2026-12-23T19:27:31Z,groq,150478440,V,2026-12-23T19:01:31Z,NONE,0.8,DeepLumen Demonstrates Secured Agentic Commerce Enabled by Visa Intelligent Commerce
+2026-12-23T19:27:31Z,groq,150478442,JNJ,2026-12-23T19:01:34Z,NONE,0.85,Johnson & Johnson Volunteers Pack Hygiene Kits for Humanitarian Aid
+2026-12-23T19:27:31Z,groq,150478443,META,2026-12-23T19:01:36Z,UP,0.6,UK Competition and Markets Authority Welcomes Meta's Updated Publisher Terms Plan
+2026-12-23T19:27:31Z,groq,150478445,COIN,2026-12-23T19:01:38Z,UP,0.55,Coinbase Adds Dawn (DAWN) to Its Listing Roadmap
+2026-12-23T19:27:31Z,groq,150478452,TXN,2026-12-23T19:01:41Z,NONE,0.9,STRADVISION to Showcase Technology at Texas Instruments Booth at CES 2027
+2026-12-23T19:27:31Z,groq,150479526,HIMS,2026-12-23T19:02:12Z,UP,0.7,Hims & Hers Health Launches New Hair Care and Weight Loss Medication Access
+2026-12-23T19:27:31Z,groq,150479529,GS,2026-12-23T19:02:21Z,UP,0.65,Goldman Sachs to Acquire Suite of Thematic ETFs From KraneShares
+2026-12-23T19:27:31Z,groq,yh-286423a91fb850ad,AMAT,2026-12-23T18:28:43Z,DOWN,0.7,Applied Materials (AMAT): AI Spending Digestion Fears Pressure Chip Fabrication Equipment Manufacturers
+2026-12-23T19:27:31Z,groq,yh-bb5b39bb6d4fbb7e,CVX,2026-12-23T18:29:23Z,NONE,0.85,Sector Update: Energy
+2026-12-23T19:27:31Z,groq,yh-585a26f69d9f198b,TSLA,2026-12-23T18:30:02Z,DOWN,0.8,Musk Claims a 2 Million-Car Pace. Tesla Built 1.76 Million Over Four Quarters
+2026-12-23T19:27:31Z,groq,yh-fa5d7a66c9d270ff,AAPL,2026-12-23T18:31:00Z,NONE,0.8,Here’s What Fueled Apple’s (AAPL) Outperformance in Q3
+2026-12-23T19:27:31Z,groq,yh-429e5f5ed0cbff3f,CRWD,2026-12-23T18:32:49Z,NONE,0.9,Xerox Stock Is Up 127% in 4 Days as AI Hackers Make Paper Cool Again
+2026-12-23T19:27:31Z,groq,yh-2d0acdae610c22e9,JPM,2026-12-23T18:33:42Z,UP,0.6,"Citi, HSBC and JPMorgan Back $1 Billion India Energy Deal"
+2026-12-23T19:27:31Z,groq,yh-4caaa2976b8fe05e,DIS,2026-12-23T18:33:43Z,NONE,0.9,Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027
+2026-12-23T19:27:31Z,groq,yh-4caaa2976b8fe05e,NFLX,2026-12-23T18:33:43Z,NONE,0.7,Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027
+2026-12-23T19:27:31Z,groq,yh-2048f61344ec7375,GOOGL,2026-12-23T18:34:09Z,NONE,0.8,Why Alphabet And Meta’s Cash Matters In AI Spending
+2026-12-23T19:27:31Z,groq,yh-2048f61344ec7375,META,2026-12-23T18:34:09Z,NONE,0.8,Why Alphabet And Meta’s Cash Matters In AI Spending
+2026-12-23T19:27:31Z,groq,yh-2048f61344ec7375,ORCL,2026-12-23T18:34:09Z,NONE,0.8,Why Alphabet And Meta’s Cash Matters In AI Spending
+2026-12-23T19:27:31Z,groq,yh-05cb64cc022b27a7,NVDA,2026-12-23T18:34:10Z,DOWN,0.6,Why Malek Cut His Nvidia Conviction From Five To Three
+2026-12-23T19:27:31Z,groq,yh-76370986902e424d,NVDA,2026-12-23T18:34:11Z,NONE,0.8,Why Higher Interest Rates Threaten The AI Financing Boom
+2026-12-23T19:27:31Z,groq,yh-bd5b61418f7715f5,PLTR,2026-12-23T18:34:54Z,NONE,0.7,Palantir Stock Nears a Record High. Its Next Earnings Report Could Be Crucial
+2026-12-23T19:27:31Z,groq,yh-8920f569b2d9c48c,META,2026-12-23T18:35:24Z,NONE,0.8,Sector Update: Tech Stocks Mixed Wednesday Afternoon
+2026-12-23T19:27:31Z,groq,yh-8920f569b2d9c48c,NVDA,2026-12-23T18:35:24Z,NONE,0.8,Sector Update: Tech Stocks Mixed Wednesday Afternoon
+2026-12-23T19:27:31Z,groq,yh-add5e0af688fed63,TSLA,2026-12-23T18:36:12Z,UP,0.55,"Elon Musk’s Tesla delivers first Cybercab to private customer, hitting major milestone despite probe"
+2026-12-23T19:27:31Z,groq,yh-acfed130d181f00b,GS,2026-12-23T18:37:32Z,NONE,0.8,"ClickHouse’s $500M Series E: Broad Platform Plans, No Agent Budget Disclosed"
+2026-12-23T19:27:31Z,groq,yh-5a79caf8d500db5e,ABBV,2026-12-23T18:38:53Z,NONE,0.8,2026’s Best Stock Returned 744%. These 3 Could Lead the Pack in 2027
+2026-12-23T19:27:31Z,groq,yh-85f6c02fa8ac6675,TSLA,2026-12-23T18:39:33Z,UP,0.6,Cybercab Arrives On Its Own: Tesla Begins Personal Deliveries Of Steering-Wheel-Less Vehicle In Austin
+2026-12-23T19:27:31Z,groq,yh-56d50d3c3d665e8a,AAPL,2026-12-23T18:39:51Z,NONE,0.8,ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes
+2026-12-23T19:27:31Z,groq,yh-56d50d3c3d665e8a,AMD,2026-12-23T18:39:51Z,NONE,0.8,ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes
+2026-12-23T19:27:31Z,groq,yh-56d50d3c3d665e8a,GOOGL,2026-12-23T18:39:51Z,NONE,0.8,ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes
+2026-12-23T19:27:31Z,groq,yh-56d50d3c3d665e8a,NVDA,2026-12-23T18:39:51Z,NONE,0.7,ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes
+2026-12-23T19:27:31Z,groq,yh-ba2a788b55e54ba8,AVGO,2026-12-23T18:40:08Z,NONE,0.85,What Is Driving Cerebras Stock?
+2026-12-23T19:27:31Z,groq,yh-ba2a788b55e54ba8,MRVL,2026-12-23T18:40:08Z,NONE,0.85,What Is Driving Cerebras Stock?
+2026-12-23T19:27:31Z,groq,yh-5d7417ae8f87bafa,NVDA,2026-12-23T18:42:38Z,NONE,0.75,Why The Metals Company Stock Rocketed Higher Today
+2026-12-23T19:27:31Z,groq,yh-634e68961aacbd99,NVDA,2026-12-23T18:44:29Z,DOWN,0.6,"First quarter red flags, cheap stocks winning out, Jensen Huang apology tour"
+2026-12-23T19:27:31Z,groq,yh-cc72f0844b7e0ecc,GOOGL,2026-12-23T18:45:28Z,NONE,0.9,Sector Update: Consumer Stocks Advance in Afternoon Trading
+2026-12-23T19:27:31Z,groq,yh-cc72f0844b7e0ecc,TSLA,2026-12-23T18:45:28Z,NONE,0.9,Sector Update: Consumer Stocks Advance in Afternoon Trading
+2026-12-23T19:27:31Z,groq,yh-8d8509bfb8842d56,NFLX,2026-12-23T18:46:18Z,UP,0.7,Netflix Eyes Bigger Share of $99 Billion Merchandise Market
+2026-12-23T19:27:31Z,groq,yh-fc2ff00eddc10664,ABBV,2026-12-23T18:50:01Z,NONE,0.85,AbbVie vs. Vertex Pharmaceuticals: Which Pharma Stock Is a Better Buy for 2027?
+2026-12-23T19:27:31Z,groq,yh-780033d72a1c0ffe,BA,2026-12-23T18:50:03Z,NONE,0.9,What Matters Now For Joby Aviation Stock?
+2026-12-23T19:27:31Z,groq,yh-aaa5d24b4b3f6e7e,ORCL,2026-12-23T18:53:10Z,NONE,0.9,Cathie Wood’s ARK Holds Anthropic in Four Funds. Today ANT Is Jumping 10% as VanEck’s Matthew Sigel Ties It to a $5.2 Billion Data Center Lease
+2026-12-23T19:27:31Z,groq,yh-6573ee9a3408f5f0,MU,2026-12-23T18:54:10Z,UP,0.75,"Micron, SanDisk, and SK hynix Are Rebounding in Pre-Market After Export-Bill Sell-Off — Here’s Why"
+2026-12-23T19:27:31Z,groq,yh-a32ecb460bcdbcc3,AMD,2026-12-23T18:54:47Z,DOWN,0.6,"‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside"
+2026-12-23T19:27:31Z,groq,yh-a32ecb460bcdbcc3,AVGO,2026-12-23T18:54:47Z,NONE,0.85,"‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside"
+2026-12-23T19:27:31Z,groq,yh-a32ecb460bcdbcc3,NVDA,2026-12-23T18:54:47Z,NONE,0.6,"‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside"
+2026-12-23T19:27:31Z,groq,yh-a32ecb460bcdbcc3,TSM,2026-12-23T18:54:47Z,NONE,0.8,"‘I Remain Long-Term Bearish on the Company’s Earnings,’ Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside"
+2026-12-23T19:27:31Z,groq,yh-e4ba0373630f567c,BA,2026-12-23T18:55:46Z,DOWN,0.75,November Durable Goods Orders Fall More Than Expected Amid Civilian Aircraft Slump
+2026-12-23T19:27:31Z,groq,yh-defa713c92aa4632,GOOGL,2026-12-23T18:55:49Z,DOWN,0.7,California Deals Alphabet's Waymo an Unexpected Blow
+2026-12-23T19:27:31Z,groq,yh-0b50a4104ae3b7cf,HOOD,2026-12-23T19:00:00Z,DOWN,0.6,Charles Schwab’s Record Inflows Tell a Different Story Than Its Stock Price
+2026-12-23T19:27:31Z,groq,yh-34e949607ca4e98a,MSFT,2026-12-23T19:00:11Z,NONE,0.8,EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is ‘Hamstringing’ Itself on AI Data Centers in Race With China
+2026-12-23T19:27:31Z,groq,yh-d22d378d829fdee2,AVGO,2026-12-23T19:03:02Z,NONE,0.7,"Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027."
+2026-12-23T19:27:31Z,groq,yh-d22d378d829fdee2,MU,2026-12-23T19:03:02Z,NONE,0.7,"Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027."
+2026-12-23T19:27:31Z,groq,yh-d22d378d829fdee2,NVDA,2026-12-23T19:03:02Z,NONE,0.7,"Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027."
+2026-12-23T19:27:31Z,groq,yh-ed50626c9b420ca5,GM,2026-12-23T19:04:27Z,NONE,0.9,"He Took $300,000 From GM Instead of a Monthly Pension Check. At 88 He Was Ringing Up Groceries Five Days a Week, Until Strangers Sent Him $1.7 Million"
+2026-12-23T19:27:31Z,groq,yh-da034f690eee1381,NKE,2026-12-23T19:14:49Z,DOWN,0.75,Time may be running out for Nike CEO Elliott Hill
+2026-12-23T19:27:31Z,groq,yh-e7dd4328751c6756,TSLA,2026-12-23T19:15:00Z,NONE,0.9,SpaceX Stock Gets a Boost as Dan Ives Raises Price Target After Starship’s First Full Recovery
+2026-12-23T19:27:31Z,groq,yh-6aceba115393d6c0,NVDA,2026-12-23T19:17:00Z,UP,0.7,Nvidia CEO sends clear message to stock investors on comeback
+2026-12-23T19:27:31Z,groq,yh-77bebf9799b87dbb,NVDA,2026-12-23T19:20:02Z,NONE,0.9,Ethereum Has a Post-Quantum Plan. Here's What Crypto Investors Need to Watch.
+2026-12-23T19:27:31Z,groq,yh-351c49cc83d379c6,ABNB,2026-12-23T19:20:02Z,NONE,0.8,Airbnb vs. Five Below: Which Stock Is a Better Buy for 2027?
+2026-12-23T19:31:04Z,gemini,yh-e7d5d06accb9a82b,AMAT,2026-12-23T19:10:04Z,NONE,0.8,Why Did Applied Materials Stock Fall?
+2026-12-23T19:31:04Z,gemini,yh-3e3c84d6ae4782b1,WMT,2026-12-23T19:22:18Z,NONE,0.9,"She’ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old’s Federal Tax by About $5,600"
+2026-12-23T19:31:04Z,gemini,yh-05fc8c38ffe1a5bc,NFLX,2026-12-23T19:29:23Z,NONE,0.9,Has Netflix outgrown its winning formula?
+2026-12-23T19:31:04Z,groq,yh-e7d5d06accb9a82b,AMAT,2026-12-23T19:10:04Z,NONE,0.4,Why Did Applied Materials Stock Fall?
+2026-12-23T19:31:04Z,groq,yh-3e3c84d6ae4782b1,WMT,2026-12-23T19:22:18Z,NONE,0.9,"She’ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old’s Federal Tax by About $5,600"
+2026-12-23T19:31:04Z,groq,yh-05fc8c38ffe1a5bc,NFLX,2026-12-23T19:29:23Z,NONE,0.8,Has Netflix outgrown its winning formula?
+2026-12-23T19:34:08Z,gemini,yh-234f66a3cb363ca7,NVDA,2026-12-23T19:09:38Z,DOWN,0.8,"NVIDIA (NVDA) Faces Governance Pressure, Is The 39% Undervaluation Case Still Intact?"
+2026-12-23T19:34:08Z,gemini,yh-a00eccc9cc0be1fd,PANW,2026-12-23T19:10:10Z,UP,0.6,"Palo Alto Networks (PANW), What Is Behind The Fresh Attention?"
+2026-12-23T19:34:08Z,gemini,yh-4759a0a6f24a94ef,GOOGL,2026-12-23T19:11:04Z,NONE,0.5,Google Tackles a Hidden Threat to Its AI Ambitions
+2026-12-23T19:34:08Z,gemini,yh-4759a0a6f24a94ef,MSFT,2026-12-23T19:11:04Z,NONE,0.5,Google Tackles a Hidden Threat to Its AI Ambitions
+2026-12-23T19:34:08Z,groq,yh-234f66a3cb363ca7,NVDA,2026-12-23T19:09:38Z,DOWN,0.9,"NVIDIA (NVDA) Faces Governance Pressure, Is The 39% Undervaluation Case Still Intact?"
+2026-12-23T19:34:08Z,groq,yh-a00eccc9cc0be1fd,PANW,2026-12-23T19:10:10Z,UP,0.65,"Palo Alto Networks (PANW), What Is Behind The Fresh Attention?"
+2026-12-23T19:34:08Z,groq,yh-4759a0a6f24a94ef,GOOGL,2026-12-23T19:11:04Z,DOWN,0.55,Google Tackles a Hidden Threat to Its AI Ambitions
+2026-12-23T19:34:08Z,groq,yh-4759a0a6f24a94ef,MSFT,2026-12-23T19:11:04Z,NONE,0.8,Google Tackles a Hidden Threat to Its AI Ambitions
+2026-12-23T19:37:12Z,gemini,yh-bd01b7d303c4d462,DIS,2026-12-23T19:10:38Z,NONE,0.3,Should Analyst Upgrades Require Action From Disney Stock Investors?
+2026-12-23T19:37:12Z,gemini,yh-63534c7108b9c22e,NVDA,2026-12-23T19:22:02Z,NONE,0.1,Could Buying Credo Technology Today Set You Up for Life?
+2026-12-23T19:37:12Z,groq,yh-bd01b7d303c4d462,DIS,2026-12-23T19:10:38Z,UP,0.6,Should Analyst Upgrades Require Action From Disney Stock Investors?
+2026-12-23T19:37:12Z,groq,yh-63534c7108b9c22e,NVDA,2026-12-23T19:22:02Z,NONE,0.9,Could Buying Credo Technology Today Set You Up for Life?
