@@ -2,12 +2,12 @@
 
 ## Conto paper contro S&P 500
 
-Dal 2026-12-01 al 2026-12-23 (6 giornate):
+Dal 2026-12-01 al 2026-12-29 (7 giornate):
 
 | | Rendimento |
 |---|---|
 | Bot (conto paper) | +0.00% |
-| S&P 500 (SPY) | -0.60% |
+| S&P 500 (SPY) | -0.15% |
 
 ## Qualità delle previsioni per modello
 
