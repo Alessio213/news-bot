@@ -3942,65 +3942,9 @@
   "t:own abbott its sensor price cuts are the risk"
  ],
  "last_news_check": "2026-12-31T20:34:45Z",
- "open_virtual": [
-  {
-   "day": "2026-12-31",
-   "model": "groq",
-   "symbol": "IONQ",
-   "label": "UP",
-   "confidence": 0.9,
-   "news_id": "yh-6d843d2996b5436a",
-   "entry_time": "2026-12-31T20:24:45Z",
-   "entry_price": 32.82,
-   "headline": "IonQ\u2019s Index Inclusion Is Not Why I\u2019m Bullish on the Stock"
-  },
-  {
-   "day": "2026-12-31",
-   "model": "groq",
-   "symbol": "CCL",
-   "label": "DOWN",
-   "confidence": 0.7,
-   "news_id": "yh-eb070e2d69d2c66a",
-   "entry_time": "2026-12-31T20:24:45Z",
-   "entry_price": 28.88,
-   "headline": "JetBlue and Frontier plunge over 11% as oil\u2019s surge hits airline and cruise stocks"
-  },
-  {
-   "day": "2026-12-31",
-   "model": "groq",
-   "symbol": "V",
-   "label": "UP",
-   "confidence": 0.7,
-   "news_id": "yh-3ef40a7e7bb71721",
-   "entry_time": "2026-12-31T20:24:45Z",
-   "entry_price": 434.945,
-   "headline": "Visa (V) Wins Even When You Don\u2019t Pay with Visa"
-  },
-  {
-   "day": "2026-12-31",
-   "model": "groq",
-   "symbol": "PANW",
-   "label": "UP",
-   "confidence": 0.7,
-   "news_id": "yh-52e98b92fd998659",
-   "entry_time": "2026-12-31T20:24:45Z",
-   "entry_price": 515.89,
-   "headline": "What Is Driving Palo Alto Networks (PANW) Shares Higher On AI Cyberattack Fears?"
-  },
-  {
-   "day": "2026-12-31",
-   "model": "groq",
-   "symbol": "NVDA",
-   "label": "UP",
-   "confidence": 0.7,
-   "news_id": "yh-72836aeed5d28ce9",
-   "entry_time": "2026-12-31T20:28:21Z",
-   "entry_price": 134.98,
-   "headline": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027"
-  }
- ],
+ "open_virtual": [],
  "last_open_day": "2026-12-31",
- "last_closeout_day": "2026-12-29",
+ "last_closeout_day": "2026-12-31",
  "start_day": "2026-12-01",
  "start_equity": 100000.0,
  "start_spy": 737.61,

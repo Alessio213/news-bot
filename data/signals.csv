@@ -345,3 +345,8 @@ day,model,symbol,label,confidence,news_id,entry_time,entry_price,exit_time,exit_
 2026-12-23,groq,TMUS,UP,0.8,yh-439cc2e4f5fe53f3,2026-12-23T19:40:19Z,169.88,2026-12-23T20:36:04Z,170.41,0.312,AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers
 2026-12-23,groq,ORCL,UP,0.7,yh-850bbb0f4e612a59,2026-12-23T20:17:31Z,118.27,2026-12-23T20:36:04Z,118.215,-0.0465,Jim Cramer sends blunt warning to Oracle stock bears
 2026-12-23,groq,AVGO,UP,0.85,yh-35ad093b0ef1665f,2026-12-23T20:26:47Z,398.1,2026-12-23T20:36:04Z,399.375,0.3203,Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast
+2026-12-31,groq,IONQ,UP,0.9,yh-6d843d2996b5436a,2026-12-31T20:24:45Z,32.82,2026-12-31T20:36:18Z,32.59,-0.7008,IonQ’s Index Inclusion Is Not Why I’m Bullish on the Stock
+2026-12-31,groq,CCL,DOWN,0.7,yh-eb070e2d69d2c66a,2026-12-31T20:24:45Z,28.88,2026-12-31T20:36:18Z,28.885,-0.0173,JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks
+2026-12-31,groq,V,UP,0.7,yh-3ef40a7e7bb71721,2026-12-31T20:24:45Z,434.945,2026-12-31T20:36:18Z,435.38,0.1,Visa (V) Wins Even When You Don’t Pay with Visa
+2026-12-31,groq,PANW,UP,0.7,yh-52e98b92fd998659,2026-12-31T20:24:45Z,515.89,2026-12-31T20:36:18Z,515.38,-0.0989,What Is Driving Palo Alto Networks (PANW) Shares Higher On AI Cyberattack Fears?
+2026-12-31,groq,NVDA,UP,0.7,yh-72836aeed5d28ce9,2026-12-31T20:28:21Z,134.98,2026-12-31T20:36:18Z,134.625,-0.263,Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027

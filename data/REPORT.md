@@ -2,12 +2,12 @@
 
 ## Conto paper contro S&P 500
 
-Dal 2026-12-01 al 2026-12-29 (7 giornate):
+Dal 2026-12-01 al 2026-12-31 (8 giornate):
 
 | | Rendimento |
 |---|---|
 | Bot (conto paper) | +0.00% |
-| S&P 500 (SPY) | -0.15% |
+| S&P 500 (SPY) | -1.99% |
 
 ## Qualità delle previsioni per modello
 
@@ -16,12 +16,12 @@ Ogni segnale forte = operazione virtuale dalla notizia alla chiusura, senza cost
 | Modello | Segnali | Azzeccati | Media per segnale | Somma | Solo UP | Solo DOWN |
 |---|---|---|---|---|---|---|
 | gemini | 95 | 48% | -0.12% | -11.40% | +0.27% (57) | -0.71% (38) |
-| groq | 251 | 53% | -0.05% | -13.74% | +0.16% (153) | -0.39% (98) |
+| groq | 256 | 52% | -0.06% | -14.72% | +0.15% (157) | -0.38% (99) |
 
 ## Attività
 
-- gemini: 3652 notizie valutate (UP 610, DOWN 418, NONE 2624)
-- groq: 2885 notizie valutate (UP 640, DOWN 468, NONE 1777)
+- gemini: 3696 notizie valutate (UP 611, DOWN 419, NONE 2666)
+- groq: 2929 notizie valutate (UP 645, DOWN 478, NONE 1806)
 - Ordini aperti: 58, errori sugli ordini: 0
 - Errori registrati: 11 (vedi data/errors.csv)
 
